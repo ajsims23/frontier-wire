@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-28T21:50:53+00:00",
+  "started_at": "2026-11-29T00:50:49+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -23,7 +23,7 @@
     "arxiv": "ok (40)",
     "hf-papers": "ok (12)",
     "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (18)",
+    "hn": "ok (17)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -44,91 +44,58 @@
   },
   "dropped": [
     {
-      "title": "Source Control from Hell",
-      "reason": "not AI: Generic software engineering discussion on source control without an AI angle."
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "reason": "not AI: General programming project (SFO replica), no AI relevance."
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "reason": "duplicate of 54555716425b"
+      "title": "PocketBase has moved off GitHub",
+      "reason": "not AI: Developer tool hosting migration, no AI angle."
     },
     {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "reason": "score 4: Standard smartphone photo editing feature update with marginal or unclear AI involvement."
-    },
-    {
-      "title": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
-      "reason": "not AI: Starlink usage in military conflict is general geopolitics and satellite internet news without a core AI angle."
-    },
-    {
-      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
-      "reason": "duplicate of 6f6a6b07f17a"
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "reason": "could not verify yet after a second try; dropped"
-    },
-    {
-      "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
-      "reason": "could not verify yet after a second try; dropped"
+      "title": "datasette-charts-pie 0.1a0",
+      "reason": "not AI: Minor software release for a data visualization plugin, not relevant to AI."
     }
   ],
   "written": [],
   "notes": [],
   "mode": "full",
   "timings": {
-    "gather": 98.8,
-    "audit": 0.0,
-    "plan": 1.1,
-    "judge": 1.7,
-    "verify and write": 8.6,
-    "videos": 3.6,
-    "tagging": 0.0,
-    "explainers": 0.0,
-    "trackers": 0.0,
-    "claims": 0.0,
+    "gather": 93.0,
+    "audit": 2.4,
+    "plan": 0.6,
+    "judge": 1.1,
+    "verify and write": -0.0,
+    "videos": 3.7,
+    "tagging": -0.0,
+    "explainers": -0.0,
+    "trackers": -0.0,
+    "claims": -0.0,
     "model tracker": 0.1,
-    "weekly": -0.0,
+    "weekly": 3.2,
     "builders": -0.0,
-    "top voices": 12.1,
-    "briefing": -0.0,
-    "self-review": -0.0,
+    "top voices": 9.9,
+    "briefing": 0.0,
+    "self-review": 1.2,
     "photos": 0.0,
     "stock photos": 0.0,
     "daily email": 0.0,
-    "alerts": 1.6
+    "alerts": 0.8
   },
-  "fetched": 3019,
-  "fresh": 7,
+  "fetched": 3018,
+  "fresh": 3,
+  "audit": "coverage 100% of 5 significant stories; 0 missed, 0 added to this run",
   "plan": {
-    "focus": "Chasing the fallout from AI infrastructure constraints and developer platform shifts.",
-    "priorities": [
-      "Google will require that AI agents use MCP servers, not the REST API,  (Google requiring MCP servers for Workspace apps affects developer strategy.)",
-      "The US aerospace and defense sector is struggling to secure memory chi (Defense sector struggling for chips and power due to AI data centers.)",
-      "Sources: Iran used Starlink to help wage attacks on US forces early in (Starlink restrictions and geopolitical fallout involving SpaceX and AI/tech infrastructure.)",
-      "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victi (Security threat with hidden malware in GGUF models on Hugging Face.)",
-      "Anthropic denies that Claude is ‘trained to sabotage work’ (Anthropic's ongoing response to Claude sabotage claims.)"
-    ],
+    "focus": "Focusing on developer tooling shifts and platform migrations while evaluating the sparse incoming queue.",
+    "priorities": [],
     "thin_areas": [
-      "policy",
-      "safety"
+      "safety",
+      "research"
     ],
     "searches": [],
-    "dig_deeper": [
-      "Google will require that AI agents use MCP servers, not the REST API, ",
-      "The US aerospace and defense sector is struggling to secure memory chi"
-    ]
+    "dig_deeper": []
   },
-  "judged": 7,
-  "kept": 2,
-  "research": {
-    "investigated": 2,
-    "confirmed": 0,
-    "tool_calls": 6
-  },
-  "research_log": [
-    "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victi: unconfirmed (searched “GGUF LLM Models Hidden Malware Hugging Face 2400 Victims”; searched “GGUF models malware Hugging Face”; searched “malspark GGUF models Hugging Face”)",
-    "The US aerospace and defense sector is struggling to secure memory chi: unconfirmed (searched “US aerospace defense sector struggling memory chips AI data center boom Financial Times Christian Davies”; searched “Christian Davies Financial Times aerospace defense memory chips AI data center”; searched “aerospace defense memory chips labor land power factory infrastructure AI data center boom”)"
-  ],
+  "judged": 3,
+  "kept": 0,
   "videos": {
     "OpenAI": "ok (13 in feed, 0 new)",
     "Anthropic": "ok (13 in feed, 0 new)",
@@ -143,21 +110,22 @@
     "Two Minute Papers": "ok (15 in feed, 2 new)",
     "AI Explained": "ok (15 in feed, 2 new)",
     "Lex Fridman": "ok (14 in feed, 0 new)",
-    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
     "No Priors": "ok (2 in feed, 0 new)",
     "Latent Space": "ok (15 in feed, 2 new)",
     "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
     "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (13 in feed, 1 new)",
+    "Big Technology Podcast": "ok (13 in feed, 2 new)",
     "Hard Fork": "ok (3 in feed, 0 new)",
     "The Cognitive Revolution": "ok (9 in feed, 0 new)",
     "Lenny's Podcast": "ok (3 in feed, 0 new)",
     "20VC": "ok (5 in feed, 0 new)"
   },
-  "videos_kept": "10 kept from 12 new",
+  "videos_kept": "12 kept from 12 new",
   "trackers": "filed 0 stories; no tracker changed",
   "claims": "263 tracked, 257 open",
-  "model_tracker": "82 models, 14 changes today",
+  "model_tracker": "82 models, 4 changes today",
+  "weekly": "wrote 2026-W48 with 5 shifts",
   "top_voices_sources": {
     "tv-mollick": "ok (0)",
     "tv-lambert": "ok (0)",
@@ -166,14 +134,15 @@
     "tv-raschka": "ok (0)",
     "tv-karpathy": "ok (0)",
     "tv-evans": "ok (0)",
-    "x-coverage": "ok (4 of 11 articles, bing)",
+    "x-coverage": "ok (3 of 11 articles, bing)",
     "hn": "ok (0)"
   },
   "top_voices": "skipped: only 1 debates passed the checks",
+  "self_review": "18 lines written to data/self_review.md",
   "photos": "0 saved, 0 unavailable",
-  "alerts": "19 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":1}",
-  "ai_requests_run": 13,
-  "ai_tokens_run": 28925,
-  "ai_requests_today": 196,
+  "alerts": "4 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":5}",
+  "ai_requests_run": 7,
+  "ai_tokens_run": 29780,
+  "ai_requests_today": 7,
   "provider_log": []
 }
