@@ -2171,6 +2171,52 @@
    "rationale": "Could provide a self-hosted LLM option for extracting sensitive financial data on secure local infrastructure without sending documents to US APIs. Needs evaluation on DPA-style tasks before trial.",
    "updated": "2026-11-28",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "chinese-open-weight-ai": {
+   "key": "chinese-open-weight-ai",
+   "name": "Chinese open-weight AI",
+   "first_seen": "2026-11-29",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "from": "",
+     "to": "hold",
+     "why": "Congressional report highlights potential compliance and data sovereignty risks for financial-services clients, restricting how DPA should evaluate or adopt such models."
+    }
+   ],
+   "evidence": [
+    "722fe69ea0ce"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "Congressional report highlights potential compliance and data sovereignty risks for financial-services clients, restricting how DPA should evaluate or adopt such models.",
+   "updated": "2026-11-29",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "code-driven-image-generation": {
+   "key": "code-driven-image-generation",
+   "name": "code-driven image generation",
+   "first_seen": "2026-11-29",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "from": "",
+     "to": "assess",
+     "why": "Frontier LLMs produce editable SVGs and PDFs through text output, which could improve financial charts and investor reporting deliverables. Needs evaluation on DPA tasks."
+    }
+   ],
+   "evidence": [
+    "55292c56b06c"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "techniques",
+   "capability": "reporting",
+   "rationale": "Frontier LLMs produce editable SVGs and PDFs through text output, which could improve financial charts and investor reporting deliverables. Needs evaluation on DPA tasks.",
+   "updated": "2026-11-29",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -2213,6 +2259,7 @@
   "53f2a14376dd",
   "54555716425b",
   "549a77347d5e",
+  "55292c56b06c",
   "583b7a1c7413",
   "5862fe6cf17f",
   "5881b795a6bf",
@@ -2231,6 +2278,7 @@
   "6da8ea47d40e",
   "6f6a6b07f17a",
   "71615ee1ebfd",
+  "722fe69ea0ce",
   "74e3f2b1316b",
   "76dbab81d73b",
   "76fe28fdc54d",
@@ -2297,7 +2345,7 @@
   "fa0e89bac09a",
   "fa5252ed6842"
  ],
- "updated_at": "2026-11-28T17:20:48+00:00",
+ "updated_at": "2026-11-29T05:20:52+00:00",
  "takeaways": {
   "written_at": "2026-11-28T17:20:48+00:00",
   "sig": "claude-fable-5-2:assess|dante-security:assess|gpt-6-2-astra:assess|le-chonk:assess|mai-code-2:trial|microsoft-agent-framework:hold|minimax:hold|muse-personal-ai-agent:assess|shellbench-benchmark:assess|tool-retrieval:trial",
