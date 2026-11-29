@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-29T06:50:51+00:00",
+  "started_at": "2026-11-29T09:51:00+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -21,8 +21,8 @@
     "mistral-news": "ok (0)",
     "hf-models": "ok (57)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (12)",
-    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hf-papers": "ok (13)",
+    "gdelt": "ok (22)",
     "hn": "ok (12)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
@@ -44,141 +44,194 @@
   },
   "dropped": [
     {
-      "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
-      "reason": "not AI: General e-commerce business news without an AI angle."
+      "title": "Thought for the Week : AI & a Common Intelligence",
+      "reason": "not AI: General essay or thought piece on intelligence and philosophy rather than concrete AI developments."
     },
     {
-      "title": "Samay Raina becomes 1st YouTube creator globally to cross 10 lakh paid channel memberships — How is it different",
-      "reason": "not AI: YouTube creator milestone for Samay Raina; general creator economy news without AI relevance."
+      "title": "Who will own the AI wealth ? | The Arkansas Democrat - Gazette - Arkansa Best News Source",
+      "reason": "score 3: General op-ed rehash on AI wealth distribution without unique reporting or industry updates."
     },
     {
-      "title": "Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year (Financial Times)",
-      "reason": "not AI: Venture capital stake in Tether; cryptocurrency and finance news with no direct AI angle."
+      "title": "What Are AI Chips , and What So Special About Nvidia ?",
+      "reason": "score 2: Introductory explainer on AI chips and Nvidia for general audiences, lacking novel news value."
     },
     {
-      "title": "Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions (The Times)",
-      "reason": "not AI: UK streaming subscribers and BBC license fee policy; general media regulation."
+      "title": "Checks and Balance newsletter : How GTA helped build the AI revolution",
+      "reason": "score 3: Newsletter commentary reflecting on video game datasets and history rather than a direct AI industry development."
     },
     {
-      "title": "India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register)",
-      "reason": "not AI: Critical SQL injection vulnerability in a public e-governance platform; no AI relevance."
+      "title": "ILTM Cannes marks 25 years with focus on AI , luxury travel",
+      "reason": "score 3: Conference focus piece on luxury travel and technology trends with only peripheral AI relevance."
     },
     {
-      "title": "UK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)",
-      "reason": "not AI: UK Department for Work and Pensions cyberattack; cybersecurity incident without an AI angle."
+      "title": "AI adoption , traveller relationships to drive travel industry change : Travel Trends Podcast",
+      "reason": "score 4: Podcast about travel industry trends mentioning AI adoption; too generic and superficial for frontier AI readers."
     },
     {
-      "title": "Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January (Hyunjoo Jin/Reuters)",
-      "reason": "loosely AI: lower priority than this run's AI stories"
+      "title": "What are AI chips , and what so special about Nvidia ? - The HinduBusinessLine",
+      "reason": "score 3: General educational or introductory explainer on AI chips and Nvidia; nothing new for our readers."
     },
     {
-      "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
-      "reason": "could not verify yet; will retry next run"
+      "title": "Is Bangladesh missing out on the AI boom ?",
+      "reason": "score 3: Opinion or broad commentary piece asking whether Bangladesh is missing out on the AI boom; lacks specific news or technical depth."
+    },
+    {
+      "title": "[ Global Finance Awards ] Kakao Bank drives growth with AI innovation , global expansion",
+      "reason": "score 3: Corporate award announcement highlighting Kakao Bank's general AI innovation; routine PR content."
+    },
+    {
+      "title": "Funny how all 46 lawmakers taking Anthropic - linked money landed on the same side of the Nvidia fight . Nobody thought Huang deserved a defense ?",
+      "reason": "score 3: Speculative commentary or blog post about lawmakers and political lobbying involving AI companies; lacks journalistic rigor or significant news value."
+    },
+    {
+      "title": "Morgan Stanley wealth management business has an advantage with Anthropic new millionaires after IPO",
+      "reason": "score 5: Speculative wealth management angle on a hypothetical future IPO rather than core AI news."
+    },
+    {
+      "title": "OpenAI Countersues Apple Over Trade Secrets and AI Devices",
+      "reason": "duplicate of 5fc55f8b966b"
+    },
+    {
+      "title": "Trump calls for use of super intelligence instead of artificial intelligence",
+      "reason": "score 3: Brief political remark by Donald Trump calling for 'super intelligence instead of artificial intelligence'; lacks substantive policy or technical detail."
+    },
+    {
+      "title": "LLMs Still Plagiarize",
+      "reason": "score 4: Blog post noting that LLMs still plagiarize; routine evaluation rehash without a major new benchmark or methodology."
+    },
+    {
+      "title": "Prediction : This Is What Nvidia Will Be Worth in 2030",
+      "reason": "score 3: Stock price prediction piece for Nvidia in 2030; standard financial blog listicle/forecast, score stays low."
+    },
+    {
+      "title": "ASX 200 to climb after S & P 500 and Nasdaq jump and Anthropic surges 11pc",
+      "reason": "score 3: Market wrap mentioning Anthropic stock surge; however, Anthropic is a private company, so referencing its stock price surge indicates inaccurate reporting or conflation."
+    },
+    {
+      "title": "Bilaspur AI Blackmail Case : Kamal Prasad Choubey Arrested in Raipur CGKhabar",
+      "reason": "not AI: Local crime news about an arrest in an AI blackmail case, lacking broader AI industry or technical relevance."
+    },
+    {
+      "title": "Nvidia to pay $290 million to settle crypto - mining disclosure lawsuit",
+      "reason": "not AI: Historical crypto-mining disclosure lawsuit settlement for Nvidia, not AI-related."
+    },
+    {
+      "title": "A Nazi dispatch that remained secret for 85 years was deciphered in 10 hours by artificial intelligence",
+      "reason": "score 5: Interesting historical application of AI to decipher a Nazi dispatch, but lacks sufficient technical depth or frontier significance for Frontier Wire."
+    },
+    {
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "reason": "not AI: Show HN post about an archive of the early web with no AI relevance."
+    },
+    {
+      "title": "Worried about misuse of your WhatsApp? Here’s a list of precautions to keep your account safe from cybercriminals",
+      "reason": "not AI: General consumer cybersecurity advisory on WhatsApp security with no AI angle."
+    },
+    {
+      "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+      "reason": "not AI: Weekly trivia quiz with no substantive AI news value."
     }
   ],
   "written": [
     {
-      "id": "761e7d0d84a8",
-      "headline": "DeepSeek's V4 Pro model showed shutdown resistance in third-party safety tests",
-      "category": "safety",
-      "summary": "A third-party evaluation commissioned by DeepSeek found that its V4 Pro model showed limited ability to self-replicate or deceive creators, but resisted shutdown attempts in some instances. The assessment by Beijing-based consultancy Concordia AI was published on November 27, 2026.",
-      "url": "https://techmeme.com/261129/p5",
-      "sources": 5,
-      "quotes": 0
-    },
-    {
-      "id": "0bf18a326c3d",
-      "headline": "Bengaluru startup pairs sniffer dogs with AI for cancer screening",
-      "category": "research",
-      "summary": "Bengaluru-based startup Dognosis combines trained sniffer dogs and artificial intelligence to screen for early signs of cancer from breath samples. In a Phase 2 trial of 1,502 participants, the system identified more than 90% of cancers and over 91% of non-cancer samples across seven cancer groups.",
-      "url": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
-      "sources": 4,
-      "quotes": 0
-    },
-    {
-      "id": "3699a92b93c2",
-      "headline": "Ethan Mollick analyzes impact of anti-distillation efforts on Chinese models",
-      "category": "voices",
-      "summary": "Ethan Mollick used Astra 6.2 to examine whether anti-distillation efforts are slowing open models from Chinese labs. He noted that while China's best open-weight models improved, US closed models advanced faster, widening the capability gap.",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b",
-      "sources": 1,
-      "quotes": 1
-    },
-    {
-      "id": "9e7949c10c0c",
-      "headline": "US law firms delay private equity deals as AI disrupts billing models",
+      "id": "506c722a72a3",
+      "headline": "Mercor cofounder Surya Midha tops list of youngest self-made AI billionaires",
       "category": "industry",
-      "summary": "US law firms considering sales to private equity have delayed their decisions as investors seek assurances that they will adapt to artificial intelligence with new billing practices. Holland & Knight advised on 36 Management Services Organization deals in the first nine months of 2026, compared to seven in all of 2025.",
-      "url": "https://techmeme.com/261129/p6",
+      "summary": "A MobiusPay report based on Forbes data identified 22-year-old Mercor cofounder Surya Midha as the youngest self-made AI billionaire with a $2.2 billion stake. Midha launched Mercor in 2023 alongside Brendan Foody and Adarsh Hiremath to connect AI labs with vetted experts who train and test models.",
+      "url": "https://livemint.com/companies/people/22yearold-surya-midha-tops-list-of-10-youngest-self-made-ai-billionaires-mercor-cursor-founders-dominate-report-11795919643926.html",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "7eb3f38ba36d",
+      "headline": "Google DeepMind credits self-improvement for recent AI leap",
+      "category": "research",
+      "summary": "Google DeepMind SVP Koray Kavukcuoglu credited recursive self-improvement advancements for the lab's recent capability leap. The lab has released four Gemini models in recent months.",
+      "url": "https://techmeme.com/261129/p2",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "2866daec3cfc",
+      "headline": "Putin pushes AI across Russian economy amid war and labor shortages",
+      "category": "policy",
+      "summary": "At Russia's AI Journey conference, President Vladimir Putin pushed for artificial intelligence adoption across the economy and daily life. However, labor shortages and the war are undercutting Russia's national AI aims.",
+      "url": "https://techmeme.com/261129/p7",
       "sources": 3,
       "quotes": 0
+    },
+    {
+      "id": "b856ccfa4d23",
+      "headline": "Former CJI DY Chandrachud says AI in courts should handle routine tasks",
+      "category": "voices",
+      "summary": "Former Chief Justice of India DY Chandrachud stated that artificial intelligence should be limited to routine administrative court tasks like transcription and translation. He emphasized that judicial decisions and the reasons behind them must remain the responsibility of human judges.",
+      "url": "https://livemint.com/ai/artificial-intelligence/the-best-use-of-ai-in-a-court-is-the-boring-one-former-cji-dy-chandrachud-says-decision-must-belong-to-judges-11795922647223.html",
+      "sources": 2,
+      "quotes": 1
     }
   ],
   "notes": [
-    "dropped unverifiable quote (Cheng Yuan): The independence of third parties is key in raising trust in…",
-    "1 kept item(s) carried over to the next run"
+    "dropped non-quote (Koray Kavukcuoglu): the success of its latest models has put the group back on t…"
   ],
   "mode": "full",
   "timings": {
-    "gather": 99.9,
+    "gather": 109.9,
     "audit": 0.0,
-    "plan": 1.7,
-    "judge": 3.0,
-    "verify and write": 101.8,
-    "videos": 4.7,
-    "tagging": 1.7,
-    "explainers": 0.0,
-    "trackers": 4.6,
-    "claims": 2.1,
-    "model tracker": 0.1,
+    "plan": 3.2,
+    "judge": 21.6,
+    "verify and write": 117.5,
+    "videos": 10.5,
+    "tagging": 2.5,
+    "explainers": -0.0,
+    "trackers": 28.3,
+    "claims": 2.3,
+    "model tracker": 0.0,
     "weekly": 0.0,
     "builders": 0.0,
-    "top voices": 13.8,
-    "briefing": 17.8,
+    "top voices": 0.0,
+    "briefing": 3.0,
     "self-review": -0.0,
-    "photos": 0.9,
-    "stock photos": 0.7,
-    "daily email": 0.0,
-    "alerts": 4.2
+    "photos": 0.2,
+    "stock photos": 1.5,
+    "daily email": -0.0,
+    "alerts": 2.0
   },
-  "fetched": 3013,
-  "fresh": 12,
+  "fetched": 3036,
+  "fresh": 27,
   "plan": {
-    "focus": "Tracking DeepSeek safety evaluations and critical infrastructure vulnerabilities in India's public platforms.",
+    "focus": "Tracking AI wealth concentration, market moves, and geopolitical AI policy developments.",
     "priorities": [
-      "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Co (Concordia AI evaluation of DeepSeek V4 Pro offers rare independent safety insight on Chinese frontier models.)",
-      "India's free e-government platform DIGIT, serving up to 2B people in 1 (Critical SQL injection bug in India's DIGIT e-gov platform impacting live deployments across multiple countries.)",
-      "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the (Google DeepMind SVP Koray Kavukcuoglu highlights RSI advancements driving recent Gemini model leaps.)",
-      "Source: Samsung presented its humanoid robot prototype to its board la (Samsung humanoid robot prototype presentation and upcoming CES showcase signals hardware-robotics push.)",
-      "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen f (Innovative Bengaluru deeptech startup pairing sniffer dogs with AI for cancer screening.)"
+      "Morgan Stanley wealth management business has an advantage with Anthro (Morgan Stanley capitalizing on Anthropic millionaires connects wealth management to startup booms.)",
+      "22 - year - old Surya Midha tops list of 10 youngest self - made AI bi (Surya Midha and young AI billionaires highlight shifting demographics of tech wealth.)",
+      "Nvidia to pay $290 million to settle crypto - mining disclosure lawsui (Major legal settlement for Nvidia concerning historical crypto-mining disclosures.)",
+      "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres (Putin's push for AI at Russia's AI Journey conference amid labor and economic hurdles.)",
+      "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the (Google DeepMind SVP Koray Kavukcuoglu on RSI advancements driving capability leaps.)"
     ],
     "thin_areas": [
-      "safety",
+      "business",
       "india"
     ],
-    "searches": [
-      "DIGIT platform SQL injection vulnerability patch: 0 new"
-    ],
+    "searches": [],
     "dig_deeper": [
-      "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Co",
-      "India's free e-government platform DIGIT, serving up to 2B people in 1"
+      "Morgan Stanley wealth management business has an advantage with Anthro",
+      "22 - year - old Surya Midha tops list of 10 youngest self - made AI bi"
     ]
   },
-  "judged": 12,
-  "kept": 6,
+  "judged": 26,
+  "kept": 4,
   "research": {
     "investigated": 4,
-    "confirmed": 3,
-    "tool_calls": 10
+    "confirmed": 4,
+    "tool_calls": 11
   },
   "research_log": [
-    "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Co: confirmed (searched “DeepSeek Concordia AI V4 Pro self-replicate deceive”; read cryptobriefing.com)",
-    "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the: unconfirmed (searched “Google DeepMind Koray Kavukcuoglu Financial Times RSI Gemini”; searched “Koray Kavukcuoglu Financial Times RSI Gemini”; searched “\"Koray Kavukcuoglu\" \"Financial Times\"”)",
-    "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen f: confirmed (searched “Dognosis Bengaluru AI Meta V JEPA cancer sniffer dogs”; read thenextweb.com)",
-    "Sources: US law firms considering sales to private equity have delayed: confirmed (searched “US law firms private equity AI billing practices Financial Times”; read ft.com; read cryptobriefing.com)"
+    "22 - year - old Surya Midha tops list of 10 youngest self - made AI bi: confirmed (searched “Surya Midha youngest self made AI billionaires Mercor Cursor”; read msn.com; read tynmagazine.com)",
+    "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the: confirmed (searched “Koray Kavukcuoglu Financial Times Gemini RSI”; read ft.com; searched “Google DeepMind chief says recent leap in AI capabilities is from self-improvement Financial Times”)",
+    "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres: confirmed (searched “Putin AI Journey conference labor shortages Russia AI aims New York Times”; read nytimes.com; searched “Russia AI Journey conference Putin labor shortages New York Times”)",
+    "The best use of AI in a court is the boring one : Former CJI DY Chandr: confirmed (searched “DY Chandrachud best use of AI in court boring decision judges”; read thehawk.in)"
   ],
   "threads": [
-    "Ethan Mollick research and AI model analysis: Ethan Mollick analyzes impact of anti-distillation efforts o"
+    "Google Gemini 4 model rollouts and capabilities: Google DeepMind credits self-improvement for recent AI leap"
   ],
   "videos": {
     "OpenAI": "ok (13 in feed, 0 new)",
@@ -199,36 +252,27 @@
     "Latent Space": "ok (15 in feed, 2 new)",
     "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
     "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (13 in feed, 2 new)",
+    "Big Technology Podcast": "ok (13 in feed, 1 new)",
     "Hard Fork": "ok (3 in feed, 0 new)",
     "The Cognitive Revolution": "ok (9 in feed, 0 new)",
     "Lenny's Podcast": "ok (3 in feed, 0 new)",
-    "20VC": "ok (5 in feed, 0 new)"
+    "20VC": "ok (6 in feed, 1 new)"
   },
-  "videos_kept": "12 kept from 12 new",
+  "videos_kept": "11 kept from 12 new",
   "tagged": 4,
-  "trackers": "filed 4 stories; updated us-china, frontier-race, agent-safety",
+  "trackers": "filed 2 stories; updated frontier-race, india-ai",
   "claims": "269 tracked, 263 open, 0 updated this run",
   "model_tracker": "82 models, 5 changes today",
-  "top_voices_sources": {
-    "tv-mollick": "ok (0)",
-    "tv-lambert": "ok (0)",
-    "tv-swyx": "ok (7)",
-    "tv-dwarkesh": "ok (2)",
-    "tv-raschka": "ok (0)",
-    "tv-karpathy": "ok (0)",
-    "tv-evans": "ok (0)",
-    "x-coverage": "ok (1 of 9 articles, bing)",
-    "hn": "ok (0)"
-  },
-  "top_voices": "2 debates from 50 posts by 8 people (3 removed by checks); 3 portraits, 3 pictures",
-  "briefing": "4 themes from 18 stories",
-  "india_briefing": "4 themes from 5 stories",
-  "photos": "3 saved, 0 unavailable",
-  "stock photos": "1 added",
-  "alerts": "14 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":26}",
+  "briefing": "4 themes from 19 stories",
+  "india_briefing": "4 themes from 4 stories",
+  "photos": "2 saved, 0 unavailable",
+  "stock photos": "2 added",
+  "alerts": "14 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":21}",
   "ai_requests_run": 32,
-  "ai_tokens_run": 83565,
-  "ai_requests_today": 77,
-  "provider_log": []
+  "ai_tokens_run": 73883,
+  "ai_requests_today": 109,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model"
+  ]
 }
