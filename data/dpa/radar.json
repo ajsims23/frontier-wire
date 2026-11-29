@@ -913,6 +913,7 @@
     }
    ],
    "evidence": [
+    "b2561d377de6",
     "68ff5ed661ee",
     "5186d80b7eef"
    ],
@@ -920,9 +921,9 @@
    "proposed": "",
    "quadrant": "tools",
    "capability": "productivity",
-   "rationale": "Could boost engineering output, but requires strict access tiering and careful management of local credential files to prevent secret leakage into version control. Sits in assess.",
-   "updated": "2026-11-21",
-   "model": "gemini/gemini-flash-lite-latest"
+   "rationale": "Credential leaks in local settings and strict engineering access needs mean Claude Code remains on assess while we evaluate security guardrails for internal prototype development.",
+   "updated": "2026-11-29",
+   "model": "gemini/gemini-3.5-flash-lite"
   },
   "cert-in-ai-security-auditing-guidelines": {
    "key": "cert-in-ai-security-auditing-guidelines",
@@ -2315,6 +2316,7 @@
   "b00f82b6db94",
   "b0ded74e06b0",
   "b2485c91dd17",
+  "b2561d377de6",
   "b5d702d24285",
   "b607b0928983",
   "b61856a48aba",
@@ -2345,16 +2347,16 @@
   "fa0e89bac09a",
   "fa5252ed6842"
  ],
- "updated_at": "2026-11-29T05:20:52+00:00",
+ "updated_at": "2026-11-29T22:56:00+00:00",
  "takeaways": {
-  "written_at": "2026-11-28T17:20:48+00:00",
-  "sig": "claude-fable-5-2:assess|dante-security:assess|gpt-6-2-astra:assess|le-chonk:assess|mai-code-2:trial|microsoft-agent-framework:hold|minimax:hold|muse-personal-ai-agent:assess|shellbench-benchmark:assess|tool-retrieval:trial",
-  "headline": "New models and agent tools arrive as security policies face urgent audits",
+  "written_at": "2026-11-29T22:56:00+00:00",
+  "sig": "claude-code:assess|claude-fable-5-2:assess|dante-security:assess|gpt-6-2-astra:assess|le-chonk:assess|mai-code-2:trial|microsoft-agent-framework:hold|minimax:hold|muse-personal-ai-agent:assess|shellbench-benchmark:assess",
+  "headline": "New models and security risks shape data extraction, engineering, and agent governance",
   "items": [
    {
-    "title": "New models target document extraction and research",
-    "meaning": "New models could improve accuracy, speed, and cost efficiency in document extraction, financial reporting, and alternative-investment research pipelines, while open weights offer a local hosting option for sensitive data.",
-    "use": "Run GPT-6.2 Astra on 30 complex private equity fund reports and compare extraction accuracy and latency against current production models.",
+    "title": "Testing new models for extraction and research",
+    "meaning": "New models with lower pricing and self-hosted options could improve cost efficiency and extraction accuracy across document and financial research pipelines.",
+    "use": "Run GPT-6.2 Astra and Claude Fable 5.2 on 30 complex fund reports and PDF statements to compare accuracy and token costs against production models.",
     "items": [
      "gpt-6-2-astra",
      "claude-fable-5-2",
@@ -2362,18 +2364,18 @@
     ]
    },
    {
-    "title": "Tools and models boost engineering productivity",
-    "meaning": "New developer models and API features could improve team productivity in data pipeline engineering and help scale agentic data pipelines by managing large tool libraries efficiently.",
-    "use": "Integrate Tool Retrieval into an existing Gemini-based agent workflow with 50+ tools and compare input token costs and latency against static loading.",
+    "title": "Boosting developer productivity with guardrails",
+    "meaning": "New coding assistants and tools could help engineers build pipeline visualisers and prototypes, but require strict local security rules to prevent credential leaks.",
+    "use": "Test MAI Code 2 on GitHub Copilot for data pipeline engineering tasks while ensuring local settings exclude sensitive approval files from version control.",
     "items": [
-     "mai-code-2",
-     "tool-retrieval"
+     "claude-code",
+     "mai-code-2"
     ]
    },
    {
-    "title": "Security and governance for agentic workflows",
-    "meaning": "Emerging regulations and security incidents highlight the need for strict client-data boundaries, governance policies, and dependency audits across agentic workflow development and autonomous tools.",
-    "use": "Immediately audit and lock down all dependencies used in agentic workflow development following the compromised package incident.",
+    "title": "Securing agents and governing data flows",
+    "meaning": "Compromised packages and data leakage risks highlight the need for strict dependency audits, client data boundaries, and reliable monitoring in agentic workflows.",
+    "use": "Audit and lock down all dependencies used in agentic workflow development, and restrict unvetted foreign cloud models to protect client data.",
     "items": [
      "muse-personal-ai-agent",
      "minimax",
