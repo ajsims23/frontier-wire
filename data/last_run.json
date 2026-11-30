@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-30T20:40:40+00:00",
+  "started_at": "2026-11-30T21:50:54+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,36 +17,236 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (1)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (9)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (20)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (27)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "How agents are reshaping software engineering",
-      "reason": "score 4: General leadership profile and high-level commentary on agents rather than a concrete model release or technical breakthrough."
+      "title": "Microsoft publishes vermeer-L-esm6B-multiscale on Hugging Face",
+      "reason": "score 3: Minor/unremarkable Hugging Face model upload with zero likes and no major accompanying release notes."
+    },
+    {
+      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "reason": "not AI: Airlines IT outage due to an expired SSL certificate has no AI angle."
+    },
+    {
+      "title": "AI is now smarter than me",
+      "reason": "score 4: Personal blog post/opinion piece by George Hotz on AI surpassing his intelligence."
+    },
+    {
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "reason": "score 3: Trivia piece comparing transistor counts without direct AI research or business news."
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "reason": "score 4: Data breach involving AI tools used by attackers is security/breach news rather than core AI development or policy."
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "reason": "duplicate of efe65f6724d1"
+    },
+    {
+      "title": "Melanie Mitchell: Anyone else getting interview requests (purportedly from a well-known journalist) that sound real but (on closer reading) are almost…",
+      "reason": "not AI: Social post about phishing/fake interview emails, not AI research or industry news."
+    },
+    {
+      "title": "We Must Pace the Frontier, Part 2",
+      "reason": "duplicate of bf71e8030c04 (same news, reworded)"
+    },
+    {
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "reason": "already covered (story 5fc55f8b966b)"
+    },
+    {
+      "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models (Grok)",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "written": [],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "182e989d750a",
+      "headline": "Anthropic plans announcement on quantum algorithm targeting ML-KEM encryption",
+      "category": "research",
+      "summary": "Anthropic plans to announce a quantum algorithm that can break ML-KEM, a widely used NIST post-quantum encryption standard. Sources expect the findings to be published, focusing on lattice-based cryptography systems in a hypothetical quantum computing scenario.",
+      "url": "https://techmeme.com/261130/p45",
+      "sources": 9,
+      "quotes": 1
+    },
+    {
+      "id": "ea47e956c546",
+      "headline": "Crux AI seeks to expand $22B AI chip loan to $29B",
+      "category": "industry",
+      "summary": "Blackstone and Alphabet-backed cloud venture Crux AI has approached banks about increasing its existing $22 billion loan to as much as $29 billion. The company uses the debt to purchase artificial intelligence chips to lease out computing power.",
+      "url": "https://techmeme.com/261130/p44",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "972cf290d2eb",
+      "headline": "GPU server sellers offer discounts and faster delivery as rental rates fall",
+      "category": "industry",
+      "summary": "GPU server sellers are offering faster delivery, discounts, and rental rate drops of over 20% for multiyear Nvidia GPU rentals amid rising inventories and U.S. curbs. Major players such as SpaceX and CoreWeave have slashed prices for small Blackwell clusters by up to 35%.",
+      "url": "https://techmeme.com/261130/p43",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "42e75c4eeacc",
+      "headline": "OpenAI proposes limits on superintelligence capabilities and shared safety rules",
+      "category": "safety",
+      "summary": "OpenAI leaders Sam Altman and Greg Brockman proposed that AI labs agree on evolving limits for superintelligence and shared safety standards requiring proof of safeguards. The proposal suggests using perplexity as a measure of model capabilities and focuses the first threshold on monitorability.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "74bd35bb1a96",
+      "headline": "Claude Mythos 5.2 available in AWS GovCloud for U.S. public sector",
+      "category": "models",
+      "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense via Amazon Bedrock in AWS GovCloud (US). Organizations in an earlier limited-access program reported uncovering at least 129,000 verified software vulnerabilities between April and July 2026.",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "sources": 1,
+      "quotes": 1
+    }
+  ],
+  "notes": [
+    "dropped unverifiable quote (Dario Amodei): We remain committed to a future of abundance, empowerment, a…",
+    "dropped non-quote (Sam Altman and Greg Brockman): We would rather never build superintelligence than build it …",
+    "dropped non-quote (Sam Altman and Greg Brockman): This is a commitment every frontier lab should be willing to…",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "dropped non-quote (Alex Martinez): Government security teams have told us they want frontier AI…",
+    "8 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 8.2,
-    "judge": 0.8,
-    "verify and write": 0.0,
-    "tagging": 0.0,
-    "trackers": 0.0,
-    "photos": 0.0,
-    "stock photos": 0.0,
-    "alerts": 2.0
+    "gather": 99.2,
+    "audit": -0.0,
+    "plan": 1.9,
+    "judge": 7.3,
+    "verify and write": 94.6,
+    "videos": 4.4,
+    "tagging": 1.8,
+    "explainers": -0.0,
+    "trackers": 38.9,
+    "claims": 2.2,
+    "model tracker": 0.2,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 1.3,
+    "self-review": 0.0,
+    "photos": 0.8,
+    "stock photos": 2.2,
+    "daily email": -0.0,
+    "alerts": 7.4
   },
-  "fetched": 2526,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "25 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 3763,
-  "ai_requests_today": 285,
+  "fetched": 3024,
+  "fresh": 25,
+  "plan": {
+    "focus": "Tracing the convergence of safety pacing debates, cryptographic security shocks, and major infrastructure financing.",
+    "priorities": [
+      "Source: Anthropic plans to announce a quantum algorithm that can break (Anthropic cryptanalytic quantum breakthrough breaking ML-KEM is a massive security story.)",
+      "We Must Pace the Frontier, Part 2 (Dario Amodei's Part 2 manifesto on pacing the frontier directly shapes AI governance policy.)",
+      "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips  (Blackstone and Crux AI approaching banks for a massive $29B neocloud loan signals huge infrastructure bets.)",
+      "Sources: GPU server sellers offer faster delivery and discounts, and s (Falling GPU rental rates and rental drops highlight shifting dynamics in compute economics.)"
+    ],
+    "thin_areas": [
+      "safety",
+      "business"
+    ],
+    "searches": [
+      "Anthropic quantum algorithm ML-KEM Kyber Guardian: 5 new",
+      "Blackstone Crux AI neocloud loan Bloomberg: 1 new"
+    ],
+    "dig_deeper": [
+      "Source: Anthropic plans to announce a quantum algorithm that can break",
+      "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips "
+    ]
+  },
+  "judged": 28,
+  "kept": 15,
+  "research": {
+    "investigated": 5,
+    "confirmed": 5,
+    "tool_calls": 13
+  },
+  "research_log": [
+    "We Must Pace the Frontier, Part 2: confirmed (searched “Dario Amodei We Must Pace the Frontier Part 2”; read techcrunch.com)",
+    "Source: Anthropic plans to announce a quantum algorithm that can break: confirmed (searched “Anthropic ML KEM Kyber quantum algorithm Guardian”; searched “Anthropic quantum algorithm ML KEM Kyber”; searched “Anthropic post quantum encryption Reuters Guardian”)",
+    "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips : confirmed (searched “Crux AI Blackstone Alphabet loan 29B”; searched “Crux AI Blackstone Bloomberg loan”; searched “Crux AI Blackstone 22B loan”)",
+    "Sources: GPU server sellers offer faster delivery and discounts, and s: confirmed (searched “Nvidia GPU rental rates fell US curbs Chinese remote access The Information”; searched “Nvidia chip demand tested by unsold servers falling rental rates The Information”; read cryptobriefing.com)",
+    "People must remain in control of the future: confirmed (searched “OpenAI people must remain in control of the future AI safety standards”; read thenextweb.com)"
+  ],
+  "threads": [
+    "AI cryptanalysis breakthrough and security response: Anthropic plans announcement on quantum algorithm targeting ",
+    "US tightens AI chip export rules and ASML restrictions: GPU server sellers offer discounts and faster delivery as re"
+  ],
+  "videos": {
+    "OpenAI": "ok (13 in feed, 1 new)",
+    "Anthropic": "ok (13 in feed, 0 new)",
+    "Google DeepMind": "ok (14 in feed, 1 new)",
+    "Google for Developers": "ok (11 in feed, 1 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (12 in feed, 0 new)",
+    "NVIDIA": "ok (4 in feed, 1 new)",
+    "Hugging Face": "ok (14 in feed, 3 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 2 new)",
+    "AI Explained": "ok (15 in feed, 2 new)",
+    "Lex Fridman": "ok (14 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
+    "No Priors": "ok (2 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (4 in feed, 1 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "7 kept from 15 new",
+  "tagged": 5,
+  "trackers": "filed 3 stories; updated ai-infrastructure, ai-money",
+  "claims": "285 tracked, 279 open, 0 updated this run",
+  "model_tracker": "81 models, 20 changes today",
+  "briefing": "3 themes from 20 stories",
+  "photos": "4 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "33 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":31}",
+  "ai_requests_run": 36,
+  "ai_tokens_run": 90099,
+  "ai_requests_today": 321,
   "provider_log": []
 }
