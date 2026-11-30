@@ -1,127 +1,523 @@
 {
-  "updated_at": "2026-11-30T11:20:44+00:00",
+  "updated_at": "2026-11-30T12:51:00+00:00",
   "lead": {
     "explainer": {
-      "what_it_means": "Amazon is expanding beyond renting out cloud access to its hardware by preparing to sell its Trainium artificial intelligence systems directly for installation in other companies' data centers. This shifts Amazon from a cloud service provider into a hardware vendor competing more directly with established chipmakers like Nvidia and Google.",
+      "what_it_means": "Bel-0 is an AI chatbot that processes user prompts and generates answers while keeping all data encrypted on the server. Because the server never decodes the queries or responses, neither the host nor any eavesdropper can read the sensitive information. However, this encryption method is currently very slow, running at about two words per second.",
       "terms": [
         {
-          "term": "Trainium",
-          "meaning": "Amazon's custom-built artificial intelligence accelerator chips designed to train large models."
+          "term": "Fully homomorphic encryption (FHE)",
+          "meaning": "A method that allows computers to process and compute data while it remains encrypted, without needing to decrypt it first."
         },
         {
-          "term": "TPU",
-          "meaning": "Google's custom-designed application-specific integrated circuit for machine learning."
+          "term": "Ciphertext",
+          "meaning": "A message or data that has been encrypted into an unreadable format using a cipher."
         },
         {
-          "term": "FP8",
-          "meaning": "A numerical format often used to speed up machine learning calculations with lower precision."
+          "term": "Bootstrapping",
+          "meaning": "A cryptographic process that refreshes encrypted data during computation to prevent noise buildup from degrading the data."
         }
       ],
       "watch_next": [
-        "Amazon plans to begin shipping chips to customers' data centers in late 2027.",
-        "Trainium4 is expected in 2027."
+        "Anyone can test the public preview online on Belfort Labs' website for three days from launch."
       ]
     },
-    "benchmarks": [
+    "audiences": {
+      "builders": "Developers can use Belfort's eML platform to run PyTorch models on encrypted data and the Velox accelerator via AWS Marketplace.",
+      "business": "Enterprise customers seeking strong privacy guarantees may eventually adopt encrypted LLMs as performance improves.",
+      "investors": "Belfort Labs launched Bel-0, bringing fully homomorphic encryption to conversational AI as a research preview."
+    },
+    "id": "51bb88159030",
+    "headline": "Belfort Labs launches Bel-0, an end-to-end encrypted LLM preview",
+    "summary": "Belfort Labs released Bel-0, a research preview of the first large language model powered by fully homomorphic encryption to enable end-to-end encrypted queries. The prototype runs Meta's Llama 3.1 8B Instruct entirely on encrypted data at a speed of about two words per second.",
+    "why_it_matters": "While mainstream AI tools require users to send plaintext data to remote data centers where it can be inspected or stored, FHE keeps data scrambled throughout computation to protect user privacy.",
+    "category": "models",
+    "lab": "Belfort Labs",
+    "model_name": "Bel-0",
+    "model_type": "Language",
+    "tags": [
+      "Encryption",
+      "Privacy",
+      "FHE",
+      "LLM"
+    ],
+    "quotes": [
       {
-        "model": "Trainium3",
-        "benchmark": "Trainium3 FP8 computing power",
-        "score": "2.52 petaflops"
-      },
-      {
-        "model": "Ironwood TPU",
-        "benchmark": "Ironwood TPU peak FP8 performance",
-        "score": "4.614 petaflops"
-      },
-      {
-        "model": "Blackwell Ultra B300",
-        "benchmark": "Blackwell Ultra B300 dense FP8 performance",
-        "score": "9 petaflops"
+        "text": "What we can prove today is we have the most confidential LLM in the c",
+        "speaker": "Belfort Labs",
+        "speaker_role": "Co-founders",
+        "source_url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview"
       }
     ],
-    "audiences": {
-      "builders": "Developers using Trainium systems need to adapt to Amazon's shift from renting processors to selling ready-to-use systems directly to customer data centers by late 2027.",
-      "business": "Amazon is intensifying direct competition with Nvidia and Google by preparing to sell Trainium systems externally, a move projected to scale its chip business toward $100 billion.",
-      "investors": "Amazon's potential external chip sales could propel its AI chip business toward a $100 billion valuation, with existing revenue growing over 100% year-over-year."
-    },
-    "id": "f19ae5dd7335",
-    "headline": "Amazon prepares to sell AI chips directly to customers by late 2027",
-    "summary": "Amazon is preparing to sell its artificial intelligence chips directly to external customers by late 2027, moving into direct competition with Nvidia and Google. Executives estimate the chip business could reach $100 billion as external sales begin, building on growth exceeding 100% year-over-year.",
-    "why_it_matters": "By transitioning from renting cloud infrastructure to selling physical hardware systems, Amazon risks friction with developers accustomed to rival ecosystems while opening a vast new revenue stream.",
-    "category": "industry",
-    "lab": "Amazon",
-    "model_name": "",
-    "model_type": "",
-    "tags": [
-      "Amazon",
-      "Trainium",
-      "Nvidia",
-      "Google",
-      "AI chips"
-    ],
-    "quotes": [],
     "score": 9,
-    "url": "https://techmeme.com/261130/p7",
+    "url": "https://techmeme.com/261130/p13",
     "source_id": "auto-techmeme.com",
     "desk": "",
     "ai_relevance": "core",
-    "image": "https://s.yimg.com/lo/mysterio/api/819da7da25a937f27d434ff0972721db5f9ea406010716dc9b90473795969b1f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fe4afb127310d674e1c13ef3d7e0f7a56",
+    "image": "https://media.wired.com/photos/6b05f7925ff01881436fe211/191:100/w_1280,c_limit/Security_The%20First%20End-to-End%20Encrypted%20AI%20Chatbot%20Has%20Arrived_v1.jpg",
     "sources": [
       {
-        "url": "https://techmeme.com/261130/p7",
+        "url": "https://techmeme.com/261130/p13",
         "publisher": "techmeme.com",
-        "title": "A look at Amazon's decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100B (Matt Day/Bloomberg)"
+        "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)"
       },
       {
-        "url": "https://msn.com/en-us/news/other/amazon-wants-to-take-on-nvidia-s-ai-chip-empire-with-trainium-but-there-s-one-big-problem-developers-are-hooked-on-cuda/ar-AA2iwnvW",
-        "publisher": "Benzinga on MSN",
-        "title": "Amazon wants to take on Nvidia’s AI chip empire with Trainium, but there’s one big problem: developers are hooked on CUDA"
+        "url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+        "publisher": "Wired",
+        "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of"
       },
       {
-        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-prepares-sell-ai-chips-031419537.html",
-        "publisher": "Yahoo Finance",
-        "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins"
-      },
-      {
-        "url": "https://financefeeds.com/amazon-trainium-nvidia-ai-chips-bloomberg",
-        "publisher": "FinanceFeeds",
-        "title": "Amazon Wants to Take On Nvidia’s AI Chip Empire With Trainium, Bloomberg Reports"
-      },
-      {
-        "url": "https://cryptobriefing.com/amazon-trainium-chips-third-party-data-centers",
+        "url": "https://cryptobriefing.com/belfort-labs-bel-0-fhe-ai-chatbot",
         "publisher": "Crypto Briefing",
-        "title": "Amazon tests Trainium chips outside AWS, targets AI systems rollout by late 2027"
+        "title": "Belfort Labs’ Bel-0 chatbot aims to run AI on data it can’t read"
+      },
+      {
+        "url": "https://unite.ai/belfort-labs-releases-bel-0-an-llm-running-entirely-on-encrypted-data",
+        "publisher": "Unite.AI",
+        "title": "Belfort Labs Releases Bel-0, an LLM Running Entirely on Encrypted Data"
       }
     ],
     "research": {
-      "steps": 2,
+      "steps": 3,
       "read": 1,
       "decision": "confirmed"
     },
-    "published_at": "2026-11-30T09:45:01+00:00",
-    "created_at": "2026-11-30T09:50:58+00:00",
-    "thread": "t-41cb5dbed21d",
+    "published_at": "2026-11-30T11:40:01+00:00",
+    "created_at": "2026-11-30T12:51:00+00:00",
     "sectors": [
-      "manufacturing",
-      "software"
+      "cybersecurity"
     ],
     "regions": [
-      "us",
       "global"
     ],
     "deal": null,
     "relevance": {
-      "builders": 2,
-      "business": 3,
-      "investors": 3
+      "builders": 3,
+      "business": 2,
+      "investors": 1
     },
-    "cover": "$100 billion",
-    "trackers": [
-      "ai-infrastructure"
-    ],
+    "cover": "Bel-0",
+    "trackers": [],
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Cars24 has overhauled its internal operations using artificial intelligence over the past two years, replacing traditional software platforms with in-house systems. The company has now launched a portfolio of 32 AI tools across consumer, enterprise, and vertical use cases, and plans to offer these capabilities to other businesses through a group company called Deployment Inc.",
+        "terms": [
+          {
+            "term": "AI agents",
+            "meaning": "Software that uses artificial intelligence to autonomously execute multi-step tasks and workflows on behalf of users or businesses."
+          },
+          {
+            "term": "Vertical AI models",
+            "meaning": "The model category developed by Cars24 for specific industry domains like credit risk, insurance, and Indian-language speech."
+          },
+          {
+            "term": "AI-native enterprise",
+            "meaning": "An enterprise software category where operations, decision-making, and customer interactions are rebuilt around artificial intelligence from the ground up."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Cars24’s engineering team ships three times more code and built in-house software (Leadverse, Axis, LogStore, Comet, Cosmos) to replace platforms like Salesforce and Zendesk, while Deployment Inc offers APIs and tools to build and deploy AI",
+        "business": "Cars24 unveiled 32 AI systems—including 8 consumer, 18 enterprise, and 6 vertical models—driving automation across customer negotiations, lending volume, and test-drive bookings, while commercialising these capabilities via Deployment Inc.",
+        "investors": "Deployment Inc raised $5 Mn in seed funding from Cars24, with business models that can charge enterprises to build, deploy, and maintain AI systems, including outcome-linked payments."
+      },
+      "id": "856bd96076a9",
+      "headline": "Cars24 unveils 32 AI systems as it pushes to become AI-native",
+      "summary": "Cars24 and its group company Deployment Inc unveiled 32 AI systems—comprising eight consumer, 18 enterprise, and six vertical products—at the Frontier ’26 summit in New Delhi. The portfolio includes tools for customer support, vehicle negotiations, credit risk assessment, insurance prediction, and Indian-language speech.",
+      "why_it_matters": "The rollout demonstrates how a scaled used-car marketplace is attempting to commercialize its internal AI infrastructure and replace commercial software vendors with in-house agentic tools.",
+      "category": "industry",
+      "lab": "Cars24",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "Cars24",
+        "Deployment Inc",
+        "Enterprise AI",
+        "AI Agents",
+        "India"
+      ],
+      "quotes": [
+        {
+          "text": "Two years ago we asked ourselves how we turn Cars24 into an agentic business",
+          "speaker": "Vikram Chopra",
+          "speaker_role": "co-founder and CEO of Cars24",
+          "source_url": "https://yourstory.com/2026/11/cars24-unveils-32-ai-systems-as-it-pushes-to-become-ai-native"
+        },
+        {
+          "text": "Today we showed the work: agents that serve our customers, software we built instead of renting, and models that carry our own judgment.",
+          "speaker": "Vikram Chopra",
+          "speaker_role": "co-founder and CEO of Cars24",
+          "source_url": "https://yourstory.com/2026/11/cars24-unveils-32-ai-systems-as-it-pushes-to-become-ai-native"
+        }
+      ],
+      "score": 7,
+      "url": "https://yourstory.com/2026/11/cars24-unveils-32-ai-systems-as-it-pushes-to-become-ai-native",
+      "source_id": "yourstory",
+      "desk": "india",
+      "ai_relevance": "core",
+      "image": "https://images.yourstory.com/cs/2/f4c8dc30b73511f197be7d10bec6c83f/cars24-2-1796040098339.jpg",
+      "sources": [
+        {
+          "url": "https://yourstory.com/2026/11/cars24-unveils-32-ai-systems-as-it-pushes-to-become-ai-native",
+          "publisher": "YourStory",
+          "title": "Cars24 unveils 32 AI systems as it pushes to become AI-native"
+        },
+        {
+          "url": "https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised",
+          "publisher": "Inc42",
+          "title": "Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models"
+        }
+      ],
+      "research": null,
+      "published_at": "2026-11-30T12:36:25+00:00",
+      "created_at": "2026-11-30T12:51:00+00:00",
+      "sectors": [
+        "retail"
+      ],
+      "regions": [
+        "india"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 3,
+        "investors": 2
+      },
+      "cover": "32 AI systems",
+      "trackers": [
+        "india-ai"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Bodhan AI builds foundational artificial intelligence models tailored for Indian languages to support multilingual education. The organisation provides these models through APIs and as open-weight systems at low per-unit costs for speech recognition, text-to-speech, optical character recognition, and machine translation.",
+        "terms": [
+          {
+            "term": "Section 8 non-profit",
+            "meaning": "A non-profit company formed in India for charitable or educational purposes without profit distribution."
+          },
+          {
+            "term": "Open-weight systems",
+            "meaning": "Foundational AI models whose weights are freely released for developers and organisations to adapt."
+          },
+          {
+            "term": "DPI",
+            "meaning": "Digital public infrastructure, referring to foundational digital systems built for public scale and interoperability."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Bodhan AI offers open-weight foundational models and APIs including STT at ₹0.10 per minute, machine translation at ₹0.20 per 10,000 tokens, and OCR at ₹0.20 per image.",
+        "business": "Bodhan AI operates as a Section 8 non-profit company incubated at IIT Madras to build educational digital public infrastructure at scale."
+      },
+      "id": "0c4b1d191aa4",
+      "headline": "Bodhan AI launches four Indian language AI models and API pricing",
+      "summary": "Bodhan AI, an IIT Madras-incubated non-profit, released four foundational models for Indian languages covering speech recognition, text-to-speech, optical character recognition, and machine translation. The organisation prices its speech-to-text API at ₹0.10 per minute and offers open-weight models to support multilingual education.",
+      "why_it_matters": "The initiative provides affordable, open-weight foundational models designed specifically for Indian languages to address the linguistic diversity emphasized by the National Education Policy.",
+      "category": "models",
+      "lab": "Bodhan AI",
+      "model_name": "",
+      "model_type": "Language",
+      "tags": [
+        "Bodhan AI",
+        "IIT Madras",
+        "AI4Bharat",
+        "Multilingual AI",
+        "Education DPI"
+      ],
+      "quotes": [
+        {
+          "text": "We want to work towards building an educational DPI for solutions so that we can reach the widest masses, ensure interoperability among solutions and get AI to work at scale",
+          "speaker": "Anoop Kunchukuttan",
+          "speaker_role": "Vice President of Research at Bodhan AI",
+          "source_url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale"
+        },
+        {
+          "text": "These are, we believe, the most fundamental things that you need to build on top of, on which you can build the rest of the education learning solutions",
+          "speaker": "Anoop Kunchukuttan",
+          "speaker_role": "Vice President of Research at Bodhan AI",
+          "source_url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale"
+        }
+      ],
+      "score": 7,
+      "url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
+      "source_id": "aim",
+      "desk": "india",
+      "ai_relevance": "core",
+      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1796035436989-bhj0nv.webp&v=2",
+      "sources": [
+        {
+          "url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
+          "publisher": "Analytics India Magazine",
+          "title": "​​At 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale"
+        },
+        {
+          "url": "https://msn.com/en-in/news/other/iit-madras-bodhan-ai-launches-four-ai-models-for-indian-languages-in-partnership-with-ai4bharat/ar-AA2bxRun",
+          "publisher": "MSN",
+          "title": "IIT Madras' Bodhan AI launches four AI models for Indian languages in partnership with AI4Bharat"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed"
+      },
+      "published_at": "2026-11-30T12:06:23+00:00",
+      "created_at": "2026-11-30T12:51:00+00:00",
+      "sectors": [
+        "education"
+      ],
+      "regions": [
+        "india"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "₹0.10 per minute",
+      "trackers": [
+        "india-ai"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Bel-0 is an AI chatbot that processes user prompts and generates answers while keeping all data encrypted on the server. Because the server never decodes the queries or responses, neither the host nor any eavesdropper can read the sensitive information. However, this encryption method is currently very slow, running at about two words per second.",
+        "terms": [
+          {
+            "term": "Fully homomorphic encryption (FHE)",
+            "meaning": "A method that allows computers to process and compute data while it remains encrypted, without needing to decrypt it first."
+          },
+          {
+            "term": "Ciphertext",
+            "meaning": "A message or data that has been encrypted into an unreadable format using a cipher."
+          },
+          {
+            "term": "Bootstrapping",
+            "meaning": "A cryptographic process that refreshes encrypted data during computation to prevent noise buildup from degrading the data."
+          }
+        ],
+        "watch_next": [
+          "Anyone can test the public preview online on Belfort Labs' website for three days from launch."
+        ]
+      },
+      "audiences": {
+        "builders": "Developers can use Belfort's eML platform to run PyTorch models on encrypted data and the Velox accelerator via AWS Marketplace.",
+        "business": "Enterprise customers seeking strong privacy guarantees may eventually adopt encrypted LLMs as performance improves.",
+        "investors": "Belfort Labs launched Bel-0, bringing fully homomorphic encryption to conversational AI as a research preview."
+      },
+      "id": "51bb88159030",
+      "headline": "Belfort Labs launches Bel-0, an end-to-end encrypted LLM preview",
+      "summary": "Belfort Labs released Bel-0, a research preview of the first large language model powered by fully homomorphic encryption to enable end-to-end encrypted queries. The prototype runs Meta's Llama 3.1 8B Instruct entirely on encrypted data at a speed of about two words per second.",
+      "why_it_matters": "While mainstream AI tools require users to send plaintext data to remote data centers where it can be inspected or stored, FHE keeps data scrambled throughout computation to protect user privacy.",
+      "category": "models",
+      "lab": "Belfort Labs",
+      "model_name": "Bel-0",
+      "model_type": "Language",
+      "tags": [
+        "Encryption",
+        "Privacy",
+        "FHE",
+        "LLM"
+      ],
+      "quotes": [
+        {
+          "text": "What we can prove today is we have the most confidential LLM in the c",
+          "speaker": "Belfort Labs",
+          "speaker_role": "Co-founders",
+          "source_url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview"
+        }
+      ],
+      "score": 9,
+      "url": "https://techmeme.com/261130/p13",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://media.wired.com/photos/6b05f7925ff01881436fe211/191:100/w_1280,c_limit/Security_The%20First%20End-to-End%20Encrypted%20AI%20Chatbot%20Has%20Arrived_v1.jpg",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261130/p13",
+          "publisher": "techmeme.com",
+          "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)"
+        },
+        {
+          "url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+          "publisher": "Wired",
+          "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of"
+        },
+        {
+          "url": "https://cryptobriefing.com/belfort-labs-bel-0-fhe-ai-chatbot",
+          "publisher": "Crypto Briefing",
+          "title": "Belfort Labs’ Bel-0 chatbot aims to run AI on data it can’t read"
+        },
+        {
+          "url": "https://unite.ai/belfort-labs-releases-bel-0-an-llm-running-entirely-on-encrypted-data",
+          "publisher": "Unite.AI",
+          "title": "Belfort Labs Releases Bel-0, an LLM Running Entirely on Encrypted Data"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 1,
+        "decision": "confirmed"
+      },
+      "published_at": "2026-11-30T11:40:01+00:00",
+      "created_at": "2026-11-30T12:51:00+00:00",
+      "sectors": [
+        "cybersecurity"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "Bel-0",
+      "trackers": [],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Amazon Web Services announced three new cloud productivity apps—Quick Docs, Quick Sheets, and Quick Slides—designed to compete with Microsoft Word, Excel, and PowerPoint. The applications are built around AI agents that work inside documents to manage, reorganize, and update data automatically. Subscriptions are priced at $20 per user per month for the Professional plan and $40 per user per month for the Enterprise plan.",
+        "terms": [
+          {
+            "term": "AI agent",
+            "meaning": "Software that can perform tasks and make decisions autonomously rather than just responding to prompts."
+          },
+          {
+            "term": "preview",
+            "meaning": "A trial version of software released to users before the official general release."
+          },
+          {
+            "term": "AI-native",
+            "meaning": "Software designed from the ground up to incorporate artificial intelligence capabilities."
+          }
+        ],
+        "watch_next": [
+          "Quick Docs preview in December 2026",
+          "Quick Sheets and Quick Slides preview in January 2027"
+        ]
+      },
+      "audiences": {
+        "builders": "AWS Quick offers APIs and integrations for developers building workplace tools.",
+        "business": "Enterprises can choose between AWS Quick Professional ($20/user/month) and Enterprise ($40/user/month) to replace or supplement Microsoft 365 and Google Workspace.",
+        "investors": "AWS is entering the desktop productivity market to compete directly with Microsoft 365 and Google Workspace."
+      },
+      "id": "efe65f6724d1",
+      "headline": "AWS unveils AI-native document, spreadsheet, and presentation apps",
+      "summary": "Amazon Web Services unveiled Quick Docs, Quick Sheets, and Quick Slides inside the AWS Quick platform to compete with Microsoft Office and Google Workspace. Quick Docs enters preview in December 2026, followed by Quick Sheets and Quick Slides in January 2027.",
+      "why_it_matters": "The launch expands Amazon's cloud business into desktop office software, directly challenging long-standing market leaders Microsoft and Google with agent-driven productivity tools.",
+      "category": "models",
+      "lab": "Amazon Web Services",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "AWS Quick",
+        "AWS",
+        "Microsoft Office",
+        "Google Workspace",
+        "AI agents"
+      ],
+      "quotes": [],
+      "score": 8,
+      "url": "https://techmeme.com/261130/p8",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30031653/library-amazon-unveils-ai-powered-productivity-apps-to-rival-mic-800x450.jpg",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261130/p8",
+          "publisher": "techmeme.com",
+          "title": "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google (Todd Bishop/GeekWire)"
+        },
+        {
+          "url": "https://cryptobriefing.com/amazon-aws-quick-ai-productivity-apps-microsoft",
+          "publisher": "Crypto Briefing",
+          "title": "Amazon unveils AI-powered productivity apps to rival Microsoft Office"
+        },
+        {
+          "url": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+          "publisher": "CNBC",
+          "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft"
+        },
+        {
+          "url": "https://coincentral.com/amazon-amzn-stock-rises-as-aws-takes-on-microsoft-office-with-ai-quick-apps",
+          "publisher": "CoinCentral",
+          "title": "Amazon (AMZN) Stock Rises as AWS Takes On Microsoft Office With AI Quick Apps"
+        },
+        {
+          "url": "https://msn.com/en-us/technology/software/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-slides-and-spreadsheets/ar-AA2iwIht",
+          "publisher": "GeekWire on MSN",
+          "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets"
+        },
+        {
+          "url": "https://analyticsinsight.net/news/amazon-aws-launches-ai-office-apps-to-challenge-microsoft-google",
+          "publisher": "Analytics Insight",
+          "title": "Amazon AWS Launches AI Office Apps to Challenge Microsoft & Google"
+        },
+        {
+          "url": "https://livemint.com/technology/amazon-takes-on-microsoft-with-ai-powered-word-excel-and-powerpoint-rivals-what-can-its-new-apps-do-11796035907817.html",
+          "publisher": "Mint Technology",
+          "title": "Amazon takes on Microsoft with AI-powered Word, Excel and PowerPoint rivals: What can its new apps do?"
+        },
+        {
+          "url": "https://msn.com/en-in/news/other/amazon-takes-on-microsoft-with-ai-powered-word-excel-and-powerpoint-rivals-what-can-its-new-apps-do/ar-AA2ix0Yd",
+          "publisher": "Mint on MSN",
+          "title": "Amazon takes on Microsoft with AI-powered Word, Excel and PowerPoint rivals: What can its new apps do?"
+        },
+        {
+          "url": "https://analyticsindiamag.com/ai-news/amazon-takes-on-microsoft-office-with-new-ai-powered-workplace-apps",
+          "publisher": "Analytics India Magazine",
+          "title": "Amazon Takes On Microsoft Office With New AI-Powered Workplace Apps"
+        },
+        {
+          "url": "https://thenextweb.com/news/aws-quick-docs-sheets-slides-microsoft-365-google-workspace",
+          "publisher": "The Next Web",
+          "title": "AWS launches Quick Docs, Sheets and Slides to rival Microsoft and Google"
+        },
+        {
+          "url": "https://digitaltrends.com/computing/amazon-is-the-latest-to-build-its-own-docs-sheets-and-slides-to-take-on-microsoft-and-google",
+          "publisher": "Digital Trends",
+          "title": "Amazon is the latest to build its own Docs, Sheets, and Slides to take on Microsoft and Google"
+        },
+        {
+          "url": "https://neowin.net/news/amazon-introduces-quick-docs-sheets-and-slides-to-rival-microsoft-and-google",
+          "publisher": "Neowin",
+          "title": "Amazon introduces Quick Docs, Sheets, and Slides to rival Microsoft and Google"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed"
+      },
+      "published_at": "2026-11-30T10:45:01+00:00",
+      "created_at": "2026-11-30T12:51:00+00:00",
+      "sectors": [],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 2,
+        "business": 3,
+        "investors": 2
+      },
+      "cover": "Quick Docs",
+      "trackers": [],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Amazon is expanding beyond renting out cloud access to its hardware by preparing to sell its Trainium artificial intelligence systems directly for installation in other companies' data centers. This shifts Amazon from a cloud service provider into a hardware vendor competing more directly with established chipmakers like Nvidia and Google.",
@@ -413,6 +809,99 @@
       "trackers": [
         "ai-money"
       ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "The Delhi High Court ruled that a person cannot file a single blanket lawsuit to protect their identity against different issues like deepfakes, fake news, and unauthorized merchandise. Instead, each distinct complaint—such as defamation, privacy violations, or commercial misuse—must be argued separately under the specific laws that govern it.",
+        "terms": [
+          {
+            "term": "Omnibus injunction",
+            "meaning": "A legal order that prevents a party from doing a specific act across the board without requiring individualised proof for every distinct complaint."
+          },
+          {
+            "term": "Right of publicity",
+            "meaning": "The right of an individual to control the commercial use of their name, image, likeness, and other identifying aspects of persona."
+          },
+          {
+            "term": "Passing off",
+            "meaning": "A legal claim used to prevent someone from misrepresenting their goods or services as those of another."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers and AI builders must specify distinct legal grounds such as privacy or defamation rather than relying on blanket personality rights claims when dealing with AI-generated content.",
+        "business": "Businesses and online platforms operating in India face tighter judicial scrutiny regarding unauthorized AI-generated content, deepfakes, and merchandise, as courts require specific claims for each grievance rather than blanket injunctions.",
+        "investors": "Investors should note that Indian courts are restricting broad legal claims over celebrity identity, requiring distinct actions for commercial exploitation, privacy, and defamation."
+      },
+      "id": "aed11613238c",
+      "headline": "Delhi HC rejects omnibus personality rights in Abhishek Sharma suit",
+      "summary": "The Delhi High Court refused to treat personality rights as a single collective concept while ruling on cricketer Abhishek Sharma's suit. The court granted Sharma permanent protection against deepfakes, morphed images, and unauthorised merchandise while requiring separate legal bases for distinct grievances.",
+      "why_it_matters": "This ruling sets a precedent in India requiring plaintiffs to navigate separate legal thresholds for defamation, privacy, and commercial rights rather than securing blanket protections for their identity.",
+      "category": "policy",
+      "lab": "",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "personality rights",
+        "delhi high court",
+        "deepfakes",
+        "artificial intelligence",
+        "india"
+      ],
+      "quotes": [
+        {
+          "text": "This Court, therefore, does not subscribe to the idea of ‘personality rights’ as a collective concept, under which all such claims are gathered into one cause of action and met with an omnibus injunction.",
+          "speaker": "Purushaindra Kumar Kaurav",
+          "speaker_role": "Justice",
+          "source_url": "https://medianama.com/2026/11/223-delhi-hc-rejects-omnibus-personality-rights-abhishek-sharma"
+        }
+      ],
+      "score": 6,
+      "url": "https://medianama.com/2026/11/223-delhi-hc-rejects-omnibus-personality-rights-abhishek-sharma",
+      "source_id": "medianama",
+      "desk": "india",
+      "ai_relevance": "core",
+      "image": "https://www.medianama.com/wp-content/uploads/2025/09/Personality-rights.jpeg",
+      "sources": [
+        {
+          "url": "https://medianama.com/2026/11/223-delhi-hc-rejects-omnibus-personality-rights-abhishek-sharma",
+          "publisher": "MediaNama",
+          "title": "“Personality rights” not a collective concept, Delhi HC says in Abhishek Sharma case"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/news/new-updates/abhishek-sharma-seeks-rs-2-crore-over-the-use-of-his-face-on-unauthorised-t-shirts-delhi-hc-says-fame-alone-does-not-establish-personality-rights/articleshow/136281530.cms",
+          "publisher": "The Economic Times",
+          "title": "Abhishek Sharma seeks Rs 2 crore over the use of his face on unauthorised T-shirts, Delhi HC says fame alone does not establish personality rights"
+        },
+        {
+          "url": "https://msn.com/en-in/news/other/abhishek-sharma-personality-rights-case-delhi-hc-cites-cricketers-matter-to-flag-challenges-in-adjudicating-suits/ar-AA2isPIs",
+          "publisher": "Mint on MSN",
+          "title": "Abhishek Sharma personality rights case: Delhi HC cites cricketer's matter to flag challenges in adjudicating suits"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed"
+      },
+      "published_at": "2026-11-30T07:38:35+00:00",
+      "created_at": "2026-11-30T12:51:00+00:00",
+      "sectors": [
+        "legal"
+      ],
+      "regions": [
+        "india"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 0,
+        "business": 3,
+        "investors": 1
+      },
+      "cover": "Abhishek Sharma",
+      "trackers": [],
       "photo_local": true
     },
     {
@@ -796,6 +1285,109 @@
         "page": "https://commons.wikimedia.org/w/index.php?curid=27730214",
         "via": "Wikimedia"
       }
+    },
+    {
+      "explainer": {
+        "what_it_means": "US President Donald Trump stated that Nvidia is developing two new chips that will surpass its current Blackwell technology, while rejecting the idea of China accessing Blackwell chips. His remarks follow reports that a Shanghai data centre operated high-end Blackwell hardware despite export restrictions. Nvidia CEO Jensen Huang is scheduled to appear before congressional committees in December to address export controls and questions regarding an alleged relationship with a suspected Chinese spy.",
+        "terms": [
+          {
+            "term": "Blackwell",
+            "meaning": "Nvidia's advanced high-end artificial intelligence chip technology subject to US export controls."
+          },
+          {
+            "term": "Export controls",
+            "meaning": "Government regulations restricting the shipment of specific advanced technologies and chips to designated countries like China."
+          },
+          {
+            "term": "Data centre",
+            "meaning": "A facility housing computer systems and associated components, such as telecommunications and storage systems."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Nvidia is developing two new chips that are more advanced than Blackwell, according to US President Donald Trump.",
+        "business": "Nvidia CEO Jensen Huang faces upcoming congressional scrutiny and Senate testimony regarding export controls and a suspected Chinese spy, while US export restrictions on Blackwell chips face enforcement challenges following reports of the t",
+        "investors": "US President Donald Trump stated that Nvidia is developing two new chips surpassing Blackwell and defended Jensen Huang's leadership amid ongoing political and regulatory scrutiny."
+      },
+      "id": "7f905000f0e4",
+      "headline": "Trump defends Nvidia CEO Jensen Huang and touts chips beyond Blackwell",
+      "summary": "US President Donald Trump stated that Nvidia CEO Jensen Huang is developing two new chips that will surpass Blackwell, while ruling out China accessing Blackwell products. The remarks follow reports that a Shanghai data centre operated high-end Blackwell chips despite US export controls.",
+      "why_it_matters": "The comments highlight ongoing tensions between US export enforcement and hardware deployment in China just as Nvidia's leadership prepares for high-stakes congressional hearings on Capitol Hill.",
+      "category": "industry",
+      "lab": "NVIDIA",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Donald Trump",
+        "Blackwell",
+        "China export controls"
+      ],
+      "quotes": [
+        {
+          "text": "Without Jensen, it wouldn't be the same company. Jensen has new chips coming out that I don't believe anybody else could even produce--chips that are far more advanced than even Blackwell, which we should protect and which we want to protect. But he has new ones coming out--I understand two new ones fairly soon--that will make Blackwell obsolete",
+          "speaker": "Donald Trump",
+          "speaker_role": "US President",
+          "source_url": "https://economictimes.indiatimes.com/news/international/world-news/trump-rules-out-china-getting-blackwell-chips-says-nvidia-wouldnt-be-the-same-without-jensen-huang-ceo/articleshow/136278788.cms"
+        },
+        {
+          "text": "No, they shouldn't have. No, not to Blackwell",
+          "speaker": "Donald Trump",
+          "speaker_role": "US President",
+          "source_url": "https://economictimes.indiatimes.com/news/international/world-news/trump-rules-out-china-getting-blackwell-chips-says-nvidia-wouldnt-be-the-same-without-jensen-huang-ceo/articleshow/136278788.cms"
+        }
+      ],
+      "score": 7,
+      "url": "https://orissapost.com/trump-defends-nvidia-ceo-jensen-huang-touts-new-ai-chips-beyond-blackwell",
+      "source_id": "gdelt-india",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://www.orissapost.com/wp-content/uploads/2026/11/Trump-backs-Nvidia-chief-e1796007079433.png",
+      "sources": [
+        {
+          "url": "https://orissapost.com/trump-defends-nvidia-ceo-jensen-huang-touts-new-ai-chips-beyond-blackwell",
+          "publisher": "orissapost.com",
+          "title": "Trump defends Nvidia CEO Jensen Huang , touts new AI chips beyond Blackwell"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/news/new-updates/trump-says-nvidia-ceo-jensen-huang-to-launch-2-new-chips-that-will-make-advanced-blackwell-obsolete-2-days-after-chinese-data-centre-was-found-using-the-banned-chips/articleshow/136281184.cms",
+          "publisher": "economictimes.indiatimes.com",
+          "title": "Trump says Nvidia CEO Jensen Huang to launch 2 new chips that will make advanced Blackwell obsolete , 2 days after Chinese data centre was found using the banned chips"
+        },
+        {
+          "url": "https://business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html",
+          "publisher": "business-standard.com",
+          "title": "Without Jensen , it wouldnt be the same company : Trump praises Nvidia CEO"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-rules-out-china-getting-blackwell-chips-says-nvidia-wouldnt-be-the-same-without-jensen-huang-ceo/articleshow/136278788.cms",
+          "publisher": "economictimes.indiatimes.com",
+          "title": "Trump rules out China getting Blackwell chips , says Nvidia wouldnt be the same without Jensen"
+        }
+      ],
+      "research": null,
+      "published_at": "2026-11-30T03:30:00+00:00",
+      "created_at": "2026-11-30T12:51:00+00:00",
+      "thread": "t-6b101564ddbb",
+      "sectors": [],
+      "regions": [
+        "us",
+        "china"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 1,
+        "business": 3,
+        "investors": 3
+      },
+      "cover": "Blackwell",
+      "trackers": [
+        "us-china",
+        "ai-infrastructure"
+      ],
+      "photo_local": true
     },
     {
       "audiences": {
@@ -4972,508 +5564,18 @@
         "agent-safety"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Ethan Mollick noted that Google's Gemini 4 Neon model can generate a complete role-playing game rulebook in a single attempt, complete with layout, illustrations, and unique game mechanics. However, he observed that its creative output shares common thematic elements with other AI models, focusing on drowned bell towers, echoes, an ancient cataclysm, and strange resonances.",
-        "terms": [],
-        "watch_next": []
-      },
-      "audiences": {
-        "investors": "Google released Gemini 4 Neon for complex workflows, software engineering, knowledge work, and science."
-      },
-      "id": "1562c1e929f4",
-      "headline": "Ethan Mollick tests Gemini 4 Neon on RPG rulebook generation",
-      "summary": "Ethan Mollick reported that Google's Gemini 4 Neon model can generate a complete role-playing game rulebook in a single attempt. The output featured a layout, illustrations, and a unique game mechanic, while sharing common thematic elements with other AI models.",
-      "why_it_matters": "The observation highlights both the capability of newer AI models to handle complex creative outputs in a single prompt and the persistent thematic similarities in AI-generated fiction and games.",
-      "category": "voices",
-      "lab": "Google DeepMind",
-      "model_name": "Gemini 4 Neon",
-      "model_type": "Language",
-      "tags": [
-        "Gemini 4 Neon",
-        "Ethan Mollick",
-        "Google DeepMind",
-        "RPG rulebook"
-      ],
-      "quotes": [
-        {
-          "text": "Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic...",
-          "speaker": "Ethan Mollick",
-          "speaker_role": "Author",
-          "source_url": "https://bsky.app/profile/emollick.bsky.social/post/3n3djifx6fk2b"
-        }
-      ],
-      "score": 7,
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3djifx6fk2b",
-      "source_id": "bluesky",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3djifx6fk2b",
-          "publisher": "Ethan Mollick on Bluesky",
-          "title": "Ethan Mollick: Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic... ...but it is…"
-        }
-      ],
-      "research": null,
-      "published_at": "2026-11-28T01:11:54.182000+00:00",
-      "created_at": "2026-11-28T03:50:49+00:00",
-      "thread": "t-9e3e3ddacb24",
-      "sectors": [
-        "media"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 2,
-        "investors": 1
-      },
-      "cover": "Gemini 4 Neon",
-      "trackers": [
-        "frontier-race"
-      ],
-      "stock_tried": "2026-11-28T03:50:49+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:c6bc24a4-bd39-485c-9525-ddeba71595d7",
-        "by": "Crisco 1492",
-        "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/w/index.php?curid=41983332",
-        "via": "Wikimedia"
-      }
-    },
-    {
-      "explainer": {
-        "what_it_means": "AI researchers Ege Erdil and Daniel Kokotajlo discussed the timeline for advanced artificial intelligence on a podcast episode. They debated whether a rapid intelligence explosion could happen before 2029 and whether markets are adequately pricing in the transition.",
-        "terms": [
-          {
-            "term": "Intelligence explosion",
-            "meaning": "A rapid, recursive self-improvement of AI leading to superintelligence."
-          },
-          {
-            "term": "Superintelligence",
-            "meaning": "AI systems that exceed human capabilities across all economically valuable tasks."
-          }
-        ],
-        "watch_next": [
-          "Track whether 2027 capability milestones land on Daniel Kokotajlo's schedule."
-        ]
-      },
-      "audiences": {
-        "builders": "Research timelines and intelligence explosion odds affect how developers plan compute and infrastructure needs.",
-        "business": "Markets and the public are still largely in denial about how transformative AI will be, according to the researchers.",
-        "investors": "Erdil's median forecast for full automation of human work sits around 2040, giving the hardware buildout thesis a long tail."
-      },
-      "id": "a89708bcc2c1",
-      "headline": "AI researchers debate odds of intelligence explosion before 2029",
-      "summary": "AI researchers Ege Erdil of Google DeepMind and Daniel Kokotajlo of the AI Futures Project discussed their timelines for an intelligence explosion on the Dwarkesh Podcast. Erdil put the odds of a software-only intelligence explosion before 2029 at 10 to 20 percent, while Kokotajlo placed them above 50 percent.",
-      "why_it_matters": "Unlike standard capability benchmarks, the debate highlights a fundamental disagreement among researchers over whether runaway AI capabilities are years or decades away.",
-      "category": "research",
-      "lab": "Google DeepMind",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "AI research",
-        "intelligence explosion",
-        "superintelligence"
-      ],
-      "quotes": [
-        {
-          "text": "If we pause now, people still won't understand what's at stake.",
-          "speaker": "Ege Erdil or Daniel Kokotajlo",
-          "speaker_role": "AI researcher",
-          "source_url": "https://techmeme.com/261127/p13"
-        }
-      ],
-      "score": 8,
-      "url": "https://techmeme.com/261127/p13",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://247wallst.com/og/card/01m8fbbdgbey3wwqgf914nb4d4.png",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261127/p13",
-          "publisher": "techmeme.com",
-          "title": "Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing China, and more (Dwarkesh Patel/Dwarkesh Podcast)"
-        },
-        {
-          "url": "https://247wallst.com/cards/the-gap-between-a-20-and-a-50-chance-of-runaway-ai-capabil-nvda-podcast-episode-01m8fbbdgbey3wwqgf914nb4d4",
-          "publisher": "24/7 Wall St.",
-          "title": "Two AI researchers set a 2029 deadline that markets aren't pricing in"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-11-27T20:15:01+00:00",
-      "created_at": "2026-11-27T21:51:01+00:00",
-      "sectors": [],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 2,
-        "investors": 2
-      },
-      "cover": "2029",
-      "trackers": [
-        "frontier-race"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "OpenAI has filed a countersuit against Apple in a California court, accusing Apple of stealing trade secrets and threatening suppliers that work with both companies. This legal escalation follows an earlier lawsuit filed by Apple against OpenAI regarding trade secrets and former employees.",
-        "terms": [
-          {
-            "term": "Trade secrets",
-            "meaning": "Proprietary practices, designs, or information that give a business a competitive advantage and are legally protected."
-          },
-          {
-            "term": "Countersuit",
-            "meaning": "A legal claim filed by a defendant against a plaintiff in response to an existing lawsuit."
-          },
-          {
-            "term": "Preliminary injunction",
-            "meaning": "A court order compelling a party to do or cease a specific action while a lawsuit is pending."
-          }
-        ],
-        "watch_next": [
-          "Apple's original case trial scheduled for July 19, 2027"
-        ]
-      },
-      "audiences": {
-        "builders": "OpenAI's legal filing reveals disputes involving hardware suppliers, product plans, and engineering specifications for unreleased devices.",
-        "business": "OpenAI and Apple are engaged in escalating litigation in a California court over trade secrets, supplier relationships, and employee hiring, following prior partnerships.",
-        "investors": "OpenAI is advancing its hardware ambitions following its acquisition of Jony Ive's io firm, while facing legal actions and trial dates set for July 2027."
-      },
-      "id": "5fc55f8b966b",
-      "headline": "OpenAI countersues Apple over trade secrets and supplier threats",
-      "summary": "OpenAI filed a countersuit against Apple in a California court, accusing the iPhone maker of stealing trade secrets and coercing shared suppliers. The legal action escalates an ongoing dispute between the two companies over former employees and hardware development.",
-      "why_it_matters": "The legal conflict marks a sharp deterioration in the relationship between OpenAI and Apple, who previously partnered to integrate ChatGPT into iPhones before OpenAI began developing competing consumer hardware.",
-      "category": "industry",
-      "lab": "OpenAI",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "OpenAI",
-        "Apple",
-        "lawsuit",
-        "trade secrets",
-        "hardware"
-      ],
-      "quotes": [],
-      "score": 10,
-      "url": "https://techmeme.com/261127/p12",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://www.engadget.com/img/gallery/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/l-intro-1795808637.jpg",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261127/p12",
-          "publisher": "techmeme.com",
-          "title": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both (Financial Times)"
-        },
-        {
-          "url": "https://gizmodo.com/openai-files-counterclaim-against-apple-in-ongoing-trade-secrets-fight-2000846263",
-          "publisher": "Gizmodo",
-          "title": "OpenAI Files Counterclaim Against Apple in Ongoing Trade Secrets Fight"
-        },
-        {
-          "url": "https://engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets",
-          "publisher": "Engadget",
-          "title": "OpenAI countersues Apple and accuses it of stealing trade secrets"
-        },
-        {
-          "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats",
-          "publisher": "9to5Mac",
-          "title": "OpenAI countersues Apple, alleging trade secret theft and supplier threats"
-        },
-        {
-          "url": "https://msn.com/en-us/news/other/openai-countersues-apple-over-allegations-of-stealing-trade-secrets/ar-AA2inkmN",
-          "publisher": "CBS News on MSN",
-          "title": "OpenAI countersues Apple over allegations of stealing trade secrets"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-11-27T18:57:47+00:00",
-      "created_at": "2026-11-27T21:51:01+00:00",
-      "sectors": [
-        "software"
-      ],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 1,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "Apple",
-      "trackers": [],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "A survey by the European Central Bank found that 44% of employed EU consumers used artificial intelligence weekly at work in August. This matches the usage rate reported by US peers, while 18% of EU workers used it daily, exceeding US levels.",
-        "terms": [],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Adoption rates for AI tools among European workers now match US levels, indicating similar end-user demand patterns.",
-        "business": "European central bank data shows 44% of employed consumers used AI weekly at work in August, matching US peers and indicating rising workplace integration.",
-        "investors": "Workplace AI adoption in the Euro area reached parity with the US for weekly use at 44%, with daily use exceeding US levels at 18%."
-      },
-      "id": "bb30bb98f305",
-      "headline": "European Central Bank survey shows EU workplace AI use matches US levels",
-      "summary": "A European Central Bank survey found that 44% of employed EU consumers used AI weekly at work in August, matching US peers. Additionally, 18% reported using it daily, which is above US levels.",
-      "why_it_matters": "The findings demonstrate that European adoption of artificial intelligence in the workplace has caught up to the United States in weekly use and surpassed it in daily frequency.",
-      "category": "research",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "European Central Bank",
-        "workplace AI",
-        "EU consumers",
-        "US peers"
-      ],
-      "quotes": [],
-      "score": 8,
-      "url": "https://techmeme.com/261127/p10",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://techmeme.com/261127/p10",
-          "publisher": "techmeme.com",
-          "title": "European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels (Alexander Weber/Bloomberg)"
-        },
-        {
-          "url": "https://bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
-          "publisher": "Bloomberg",
-          "title": "European Workers’ AI Use on Par With That of US Peers, ECB Says"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-11-27T18:15:00+00:00",
-      "created_at": "2026-11-27T18:50:59+00:00",
-      "sectors": [],
-      "regions": [
-        "europe",
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 1,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "44%",
-      "trackers": [],
-      "stock_tried": "2026-11-27T18:50:59+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:773c3038-8876-4d8f-975d-9a4a967e04e6",
-        "by": "S.aderogba",
-        "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/w/index.php?curid=82528018",
-        "via": "Wikimedia"
-      }
-    },
-    {
-      "explainer": {
-        "what_it_means": "Meta updated the terms of service for its Muse AI agent in the UK following engagement with the Competition and Markets Authority. Unlike in the US, where liability is capped at $250, the UK terms have no financial cap and hold Meta to higher standards of professional diligence under local consumer law.",
-        "terms": [
-          {
-            "term": "Personal AI agent",
-            "meaning": "An artificial intelligence system that can take independent actions and make transactions on behalf of a user."
-          },
-          {
-            "term": "Liability",
-            "meaning": "The legal responsibility a company holds for errors, losses, or damages caused by its products or services."
-          }
-        ],
-        "watch_next": [
-          "The CMA invited users to report any issues they experience with personal AI agents."
-        ]
-      },
-      "audiences": {
-        "builders": "Developers deploying agentic AI in the UK must navigate strict consumer protection standards and higher liability obligations than in the US.",
-        "business": "Companies launching personal AI agents face different liability rules across markets, with the UK requiring adherence to consumer law and higher standards of professional diligence.",
-        "investors": "Tech companies rolling out autonomous AI tools globally face varying financial liability caps and regulatory scrutiny that could impact operational costs."
-      },
-      "id": "cf2fed8b96e6",
-      "headline": "Meta changes UK Muse terms of service to reflect consumer law",
-      "summary": "Meta updated the terms of service for its Muse personal AI agent in the UK to reflect the country's consumer law following engagement with the Competition and Markets Authority. The UK terms provide users with higher liability standards and more scope to seek redress for mistakes compared to the US.",
-      "why_it_matters": "The rollout highlights how differing regional legal frameworks force tech companies to accept higher liability standards in some markets than others when deploying autonomous AI tools.",
-      "category": "policy",
-      "lab": "Meta",
-      "model_name": "Muse",
-      "model_type": "Agent",
-      "tags": [
-        "AI agents",
-        "UK consumer law",
-        "CMA",
-        "liability",
-        "Meta Muse"
-      ],
-      "quotes": [],
-      "score": 8,
-      "url": "https://techmeme.com/261127/p8",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/27/GettyImages-2256533371.jpg",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261127/p8",
-          "publisher": "techmeme.com",
-          "title": "The CMA says Meta made changes to Muse's ToS in the UK to reflect the country's consumer law; the terms give users far more protections than in the US (Joseph Bambridge/Politico)"
-        },
-        {
-          "url": "https://politico.eu/article/metas-uk-rollout-for-muse-ai-agent-exposes-it-to-more-liability",
-          "publisher": "Politico Europe",
-          "title": "Meta’s UK rollout for Muse AI agent exposes it to more liability"
-        },
-        {
-          "url": "https://medianama.com/2026/11/223-uk-cma-ai-agent-user-control-meta-muse-launch",
-          "publisher": "MediaNama",
-          "title": "UK regulator warns AI agents must give users control over data access and autonomy as Meta Muse launches"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-11-27T15:25:00+00:00",
-      "created_at": "2026-11-27T15:50:57+00:00",
-      "thread": "t-534eeb0b56be",
-      "sectors": [],
-      "regions": [
-        "uk"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "Muse",
-      "trackers": [
-        "ai-regulation"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "U.S. restrictions on advanced chips have reduced China's access to Nvidia's technology. In response, Huawei has become more central to China's artificial intelligence development despite facing a technological gap compared to its American competitor.",
-        "terms": [],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Huawei's growing role in China's AI ecosystem reflects shifts in hardware availability for domestic developers.",
-        "business": "Restrictions on advanced chips are altering market dynamics as Huawei becomes central to China's AI push.",
-        "investors": "Capital and market power are shifting as sanctions drive domestic alternatives amid shrinking access to Nvidia chips."
-      },
-      "id": "0a62c7b680e9",
-      "headline": "How Huawei became central to China's AI push after U.S. restrictions",
-      "summary": "U.S. restrictions have pushed Huawei toward self-reliance, making the company central to China's AI ambitions as access to Nvidia's advanced chips shrinks. Despite this growing role, a wide technological gap remains between Huawei and its American rival.",
-      "why_it_matters": "This highlights how trade restrictions can accelerate domestic technology efforts rather than completely halt them, reshaping global AI infrastructure development.",
-      "category": "industry",
-      "lab": "Huawei",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Huawei",
-        "China AI",
-        "Nvidia",
-        "semiconductors"
-      ],
-      "quotes": [],
-      "score": 8,
-      "url": "https://techmeme.com/261127/p7",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://techmeme.com/261127/p7",
-          "publisher": "techmeme.com",
-          "title": "Interviews with Huawei CEO Ren Zhengfei and others on how Trump's restrictions pushed Huawei toward self-reliance, making it central to China's AI ambitions (New York Times)"
-        },
-        {
-          "url": "https://nytimes.com/2026/11/26/business/huawei-trump-china-ai.html",
-          "publisher": "The New York Times",
-          "title": "Trump Tried to Cripple Huawei. Now It Is Central to China’s A.I. Push."
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-11-27T14:20:01+00:00",
-      "created_at": "2026-11-27T15:50:57+00:00",
-      "thread": "t-1b80f30c0254",
-      "sectors": [
-        "telecom",
-        "science"
-      ],
-      "regions": [
-        "china",
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 1,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "Huawei",
-      "trackers": [
-        "us-china",
-        "ai-infrastructure"
-      ],
-      "stock_tried": "2026-11-27T15:50:57+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:76fd706e-d066-4c3e-aa10-cea5f1fd481b",
-        "by": "Lenharth Systems",
-        "license": "CC0",
-        "page": "https://stocksnap.io/photo/computer-chip-UXPJM6WZA7",
-        "via": "Stocksnap"
-      }
     }
   ],
   "voices": [
+    {
+      "text": "What we can prove today is we have the most confidential LLM in the c",
+      "speaker": "Belfort Labs",
+      "speaker_role": "Co-founders",
+      "source_url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "story_id": "51bb88159030",
+      "headline": "Belfort Labs launches Bel-0, an end-to-end encrypted LLM preview",
+      "published_at": "2026-11-30T11:40:01+00:00"
+    },
     {
       "text": "The future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.",
       "speaker": "Vinod Vaikuntanathan",
@@ -5493,6 +5595,15 @@
       "published_at": "2026-11-29T18:49:35.067000+00:00"
     },
     {
+      "text": "These are, we believe, the most fundamental things that you need to build on top of, on which you can build the rest of the education learning solutions",
+      "speaker": "Anoop Kunchukuttan",
+      "speaker_role": "Vice President of Research at Bodhan AI",
+      "source_url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
+      "story_id": "0c4b1d191aa4",
+      "headline": "Bodhan AI launches four Indian language AI models and API pricing",
+      "published_at": "2026-11-30T12:06:23+00:00"
+    },
+    {
       "text": "We can’t survive in the global economy unless governments step up.",
       "speaker": "Lee Jae Myung",
       "speaker_role": "President of South Korea",
@@ -5509,24 +5620,6 @@
       "story_id": "a89708bcc2c1",
       "headline": "AI researchers debate odds of intelligence explosion before 2029",
       "published_at": "2026-11-27T20:15:01+00:00"
-    },
-    {
-      "text": "In 2027, the AI conversation will shift from experimentation and adoption to control, accountability, and measurable value",
-      "speaker": "Ashutosh Sharma",
-      "speaker_role": "VP and Principal Analyst at Forrester",
-      "source_url": "https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester",
-      "story_id": "ad08cd7af030",
-      "headline": "More than half of CIOs to miss AI ROI targets in 2027: Forrester",
-      "published_at": "2026-11-30T03:25:00+00:00"
-    },
-    {
-      "text": "Our focus is on making sure that the MATCH act will not be passed",
-      "speaker": "Tom Berendsen",
-      "speaker_role": "Dutch Foreign Minister",
-      "source_url": "https://theepochtimes.com/china/netherlands-seeks-to-block-us-bill-restricting-chinas-access-to-chipmaking-tools-6129410",
-      "story_id": "56c6dd81b640",
-      "headline": "Netherlands seeks to block US MATCH Act restricting ASML China sales",
-      "published_at": "2026-11-26T12:50:19+00:00"
     }
   ],
   "videos": [
@@ -5614,14 +5707,6 @@
   ],
   "podcasts": [
     {
-      "id": "rNUzos_yRek",
-      "title": "Atlassian CEO (Loom, Trello, Jira) on Whether AI Will Take Your Job",
-      "channel": "Big Technology Podcast",
-      "published": "2026-11-29T04:56:23+00:00",
-      "blurb": "Atlassian CEO Mike Cannon-Brooks joins the Big Technology Podcast to discuss how AI will transform jobs rather than simply replace them.",
-      "guest": "Mike Cannon-Brooks, Atlassian CEO"
-    },
-    {
       "id": "yoSvuJKmKsI",
       "title": "Why Superintelligence Will Learn Any Job in Days – Paul Christiano",
       "channel": "Dwarkesh Patel",
@@ -5660,15 +5745,23 @@
       "published": "2026-11-28T20:00:45+00:00",
       "blurb": "Dwarkesh Patel discusses AI takeover dynamics in a podcast conversation.",
       "guest": ""
+    },
+    {
+      "id": "eirWZPxpUIs",
+      "title": "Why Superintelligence Next Year Shouldn't Surprise Anyone – Paul Christiano",
+      "channel": "Dwarkesh Patel",
+      "published": "2026-11-26T18:06:16+00:00",
+      "blurb": "Paul Christiano discusses the timeline and probabilities of superintelligence on the Dwarkesh Patel podcast.",
+      "guest": "Paul Christiano, AI Safety Researcher"
     }
   ],
   "briefing": {
-    "written_at": "2026-11-30T09:50:58+00:00",
-    "one_line": "Cryptographers form a review group following theoretical cryptanalysis reports, while Nvidia faces congressional hearings and hardware supply restrictions.",
+    "written_at": "2026-11-30T12:51:00+00:00",
+    "one_line": "Anthropic cryptanalysis discussions spark a review group, Nvidia faces congressional testimony and chip supply restrictions, and Amazon plans direct AI chip sales.",
     "themes": [
       {
-        "title": "Cryptographers form review group over AI encryption advances",
-        "text": "Prominent cryptographers formed a review group following theoretical cryptanalysis research presented by Anthropic at an MIT workshop. Platforms and companies reported no immediate threats to deployed systems as experts advised on potential disclosure procedures.",
+        "title": "Cryptographers form review group amid AI rumors",
+        "text": "Cryptographers formed a 21-member review group following Anthropic's cryptanalysis presentation at an MIT workshop and online rumors of AI encryption advances. Meanwhile, Belfort Labs released Bel-0, an encrypted LLM prototype running on fully homomorphic encryption.",
         "stories": [
           {
             "id": "f85e2047fdfb",
@@ -5684,12 +5777,17 @@
             "id": "fe12681a1ac6",
             "headline": "21 cryptographers form review group amid rumors of AI encryption advances",
             "url": "https://techmeme.com/261129/p15"
+          },
+          {
+            "id": "51bb88159030",
+            "headline": "Belfort Labs launches Bel-0, an end-to-end encrypted LLM preview",
+            "url": "https://techmeme.com/261130/p13"
           }
         ]
       },
       {
-        "title": "Nvidia CEO faces congressional testimony and chip supply res",
-        "text": "Nvidia CEO Jensen Huang is scheduled to testify before Congress regarding chip sales and intermediaries, while chip sellers restrict hardware to neoclouds renting to China under new U.S. rules.",
+        "title": "Nvidia faces congressional testimony and chip restrictions",
+        "text": "Nvidia CEO Jensen Huang is scheduled to testify before Congress regarding chip sales and intermediaries, while chip sellers withhold hardware from neoclouds renting to China to comply with U.S. remote access rules. Nvidia has also reportedly cut gaming GPU supply for the fourth quarter by 20% to 30%.",
         "stories": [
           {
             "id": "18511427310c",
@@ -5705,12 +5803,17 @@
             "id": "19811d593c26",
             "headline": "White House downplays security risk of Jensen Huang affair",
             "url": "https://winnipegfreepress.com/arts-and-life/life/sci-tech/2026/11/29/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill"
+          },
+          {
+            "id": "bff1c51cc215",
+            "headline": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+            "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
           }
         ]
       },
       {
-        "title": "Amazon plans direct chip sales and Samsung readies humanoid ",
-        "text": "Amazon prepares to sell artificial intelligence chips directly to external customers by late 2027, and Samsung plans to debut its first humanoid robot prototype in January.",
+        "title": "Amazon prepares direct AI chip sales",
+        "text": "Amazon plans to sell its artificial intelligence chips directly to external customers by late 2027 in a bid to compete with Nvidia and Google. Additionally, AWS unveiled AI-native document, spreadsheet, and presentation applications to compete with Microsoft Office and Google Workspace.",
         "stories": [
           {
             "id": "f19ae5dd7335",
@@ -5718,14 +5821,9 @@
             "url": "https://techmeme.com/261130/p7"
           },
           {
-            "id": "6d8591f12719",
-            "headline": "Samsung Electronics prepares public debut for its first humanoid robot",
-            "url": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms"
-          },
-          {
-            "id": "0885ca0e2532",
-            "headline": "Ripik.ai raises $14 Mn Series B to bring AI to factory floors",
-            "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors"
+            "id": "efe65f6724d1",
+            "headline": "AWS unveils AI-native document, spreadsheet, and presentation apps",
+            "url": "https://techmeme.com/261130/p8"
           }
         ]
       }
@@ -5733,80 +5831,67 @@
     "from_stories": 20
   },
   "plan": {
-    "focus": "Chasing infrastructure economics and hardware scale as Amazon targets 2027 for direct chip sales.",
-    "updated_at": "2026-11-30T09:50:58+00:00",
+    "focus": "Chasing the fallout from Nvidia hearings and AWS office tools while monitoring enterprise AI shifts.",
+    "updated_at": "2026-11-30T12:51:00+00:00",
     "thin_areas": [
       "AI in India",
-      "deals and business"
+      "model releases"
     ],
     "searches": [
-      "Amazon AI chip sales 2027",
-      "Ripik ai funding Gaja Capital"
+      "Jensen Huang testimony Congress Nvidia China",
+      "AWS Quick AI office apps Amazon"
     ]
   },
   "builders": {
-    "written_at": "2026-11-29T15:50:57+00:00",
-    "intro": "Today's top builder picks highlight advanced local model deployment, agent infrastructure, and specialized developer tools.",
+    "written_at": "2026-11-30T12:51:00+00:00",
+    "intro": "Here are the most interesting AI projects and tools for builders, businesses, and investors today.",
     "picks": [
       {
-        "name": "WebBrain",
-        "what": "Open-source browser agent for local LLMs (Ollama, llama.cpp).",
-        "why": "Essential for developers experimenting with autonomous browser tasks on local hardware.",
-        "kind": "open-source",
-        "for": "builders",
-        "url": "https://github.com/webbrain-one/webbrain",
-        "discussion": "https://news.ycombinator.com/item?id=50684551",
-        "source": "Show HN",
-        "signal": "28 points, 13 comments on Hacker News",
-        "image": "img/builders/407b7ee41633.jpg",
-        "video": null
-      },
-      {
-        "name": "LoopedWSP",
-        "what": "LLM-written transformers for long algorithmic reasoning using looped weight-space programming.",
-        "why": "Fascinating architecture exploration for researchers pushing the limits of transformer reasoning.",
-        "kind": "open-source",
-        "for": "builders",
-        "url": "https://github.com/mbzuai-oryx/LoopedWSP",
-        "discussion": "",
-        "source": "GitHub",
-        "signal": "133 stars since 23 Nov, written in Python",
-        "image": "img/builders/5c30da3ec882.jpg",
-        "video": null
-      },
-      {
-        "name": "Pippin",
-        "what": "End-to-end encrypted messaging interface to chat with your agents from any mobile device via QR codes.",
-        "why": "Solves the annoying problem of monitoring and interacting with local agents while away from your desk.",
-        "kind": "demo",
-        "for": "builders",
-        "url": "https://pippin.chat/",
-        "discussion": "https://news.ycombinator.com/item?id=50680411",
-        "source": "Show HN",
-        "signal": "46 points, 30 comments on Hacker News",
-        "image": null,
-        "video": null
-      },
-      {
-        "name": "Open Intelligent UI",
-        "what": "Intelligent generative UI that builds pages directly on UI SDK and DESIGN.md without a component catalog.",
-        "why": "A novel approach to frontend generation that skips traditional component libraries entirely.",
+        "name": "agent-desktop-fleet",
+        "what": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer using microVMs and MCP tools.",
+        "why": "Essential infrastructure for anyone building and testing multi-agent workflows locally without risking host security.",
         "kind": "tool",
         "for": "builders",
-        "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+        "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
         "discussion": "",
         "source": "GitHub",
-        "signal": "79 stars since 22 Nov, written in TypeScript",
-        "image": "img/builders/c164ca9c0c72.jpg",
+        "signal": "218 stars since 27 Nov, written in Go",
+        "image": "img/builders/5214d849054a.jpg",
         "video": null
       },
       {
-        "name": "Stacktrace",
-        "what": "Real-time steering and guardrails for AI agents.",
-        "why": "Crucial tooling for production environments needing strict safety and active control over agent behavior.",
-        "kind": "app",
+        "name": "GameAnything",
+        "what": "Turns photos, videos, novels, or memories into playable game worlds using coding agents that build, playtest, and refine mods through chat.",
+        "why": "A fantastic demonstration of combining coding agents with generative content for rapid interactive prototyping.",
+        "kind": "agent",
         "for": "builders",
-        "url": "https://producthunt.com/products/stacktrace",
+        "url": "https://github.com/AetherLabsAI/GameAnything",
+        "discussion": "",
+        "source": "GitHub",
+        "signal": "58 stars since 23 Nov, written in Python",
+        "image": "img/builders/85f80ad7170e.jpg",
+        "video": null
+      },
+      {
+        "name": "SourceBook",
+        "what": "Provides source-grounded research notebooks with hybrid retrieval, a Claim Ledger, and an 8-format interactive Studio for Hermes Desktop.",
+        "why": "A robust open-source toolkit for building verifiable, citation-backed RAG and research workflows.",
+        "kind": "open-source",
+        "for": "builders",
+        "url": "https://github.com/abundantbeing/sourcebook",
+        "discussion": "",
+        "source": "GitHub",
+        "signal": "70 stars since 24 Nov, written in JavaScript",
+        "image": "img/builders/799988a3f41a.jpg",
+        "video": null
+      },
+      {
+        "name": "Parallel AI for Google Ads",
+        "what": "Audits, builds, and runs Google Ads campaigns safely to stop wasted ad spend.",
+        "why": "Directly targets ROI leakage in paid acquisition for businesses looking to automate campaign management.",
+        "kind": "app",
+        "for": "business",
+        "url": "https://producthunt.com/products/parallel-4",
         "discussion": "",
         "source": "Product Hunt",
         "signal": "launched on Product Hunt",
@@ -6015,35 +6100,59 @@
       ]
     },
     {
-      "id": "t-c77639b7f766",
-      "title": "Simon Willison coding tools and agent outputs",
-      "updated_at": "2026-11-29T23:58:09+00:00",
+      "id": "t-6b101564ddbb",
+      "title": "Jensen Huang returns as Nvidia CEO",
+      "updated_at": "2026-11-30T03:30:00+00:00",
       "stories": [
         {
-          "id": "bac68c4c09ff",
-          "headline": "Simon Willison discusses coding agents on Lenny's Podcast",
-          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-          "published_at": "2026-11-29T23:58:09+00:00",
+          "id": "7f905000f0e4",
+          "headline": "Trump defends Nvidia CEO Jensen Huang and touts chips beyond Blackwell",
+          "url": "https://orissapost.com/trump-defends-nvidia-ceo-jensen-huang-touts-new-ai-chips-beyond-blackwell",
+          "published_at": "2026-11-30T03:30:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "f4178b521806",
+          "headline": "Profile highlights Jensen Huang as he returns as Nvidia CEO",
+          "url": "https://techmeme.com/261128/p4",
+          "published_at": "2026-11-28T07:40:01+00:00",
           "category": "voices"
         },
         {
-          "id": "55292c56b06c",
-          "headline": "Frontier LLMs show improved code-driven AI illustration capabilities",
-          "url": "https://techmeme.com/261128/p11",
-          "published_at": "2026-11-29T02:40:09+00:00",
-          "category": "research"
-        },
-        {
-          "id": "c60558e98558",
-          "headline": "Simon Willison releases external sandboxes for coding agents",
-          "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents",
-          "published_at": "2026-11-17T22:52:29+00:00",
-          "category": "safety"
+          "id": "995fd2b8bd33",
+          "headline": "Jensen Huang returns as Nvidia CEO after intervention by Trump and tech allies",
+          "url": "https://techmeme.com/261125/p3",
+          "published_at": "2026-11-25T06:05:01+00:00",
+          "category": "policy"
         }
       ]
     }
   ],
   "labs": [
+    {
+      "lab": "Bodhan AI",
+      "model": "Bodhan AI launches four Indian language AI models and API pricing",
+      "type": "Language",
+      "date": "2026-11-30T12:06:23+00:00",
+      "story_id": "0c4b1d191aa4",
+      "url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale"
+    },
+    {
+      "lab": "Belfort Labs",
+      "model": "Bel-0",
+      "type": "Language",
+      "date": "2026-11-30T11:40:01+00:00",
+      "story_id": "51bb88159030",
+      "url": "https://techmeme.com/261130/p13"
+    },
+    {
+      "lab": "Amazon Web Services",
+      "model": "AWS unveils AI-native document, spreadsheet, and presentation apps",
+      "type": "Other",
+      "date": "2026-11-30T10:45:01+00:00",
+      "story_id": "efe65f6724d1",
+      "url": "https://techmeme.com/261130/p8"
+    },
     {
       "lab": "Mistral AI",
       "model": "Mistral Large 4 (Le Chonk)",
@@ -6364,8 +6473,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 785,
-    "model_releases_this_month": 98,
-    "labs_tracked": 40
+    "stories_this_month": 791,
+    "model_releases_this_month": 101,
+    "labs_tracked": 43
   }
 }
