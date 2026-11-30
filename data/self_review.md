@@ -1,52 +1,52 @@
-## Newsroom self-review, 2026-11-29
+## Newsroom self-review, 2026-11-30
 
-Looked at 29 runs over the last 3 days (68 stories written).
+Looked at 26 runs over the last 3 days (66 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **remove source** · `mistral-news`: Remove mistral-news from sources as it is consistently returning nothing.  
-  _Why:_ Failed to return content in 25 out of 29 runs.
-- [ ] **remove source** · `gdelt-india`: Remove gdelt-india from sources due to high failure rate.  
-  _Why:_ Failed to return content in 22 out of 29 runs.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
-  _Why:_ 100 stories were dropped with a score of 4, while only 25 met the current publish threshold of 5. Lowering the minimum score threshold to 4 will help increase story volume and alleviate under-coverage for tracked labs.
-- [ ] **coverage gap** · `xAI, DeepSeek, Alibaba (Qwen)`: Add dedicated query terms or sources for xAI, DeepSeek, and Alibaba (Qwen) to capture missing coverage.  
-  _Why:_ xAI, DeepSeek, and Alibaba (Qwen) had no stories this week despite being tracked labs.
+- [ ] **remove source** · `mistral-news`: Remove mistral-news source as it is consistently returning nothing.  
+  _Why:_ mistral-news failed to return content in 25 out of 26 runs.
+- [ ] **remove source** · `gdelt-india`: Remove gdelt-india source due to high failure rate.  
+  _Why:_ gdelt-india failed to return content in 23 out of 26 runs.
+- [ ] **remove source** · `gdelt`: Remove gdelt source due to frequent empty returns.  
+  _Why:_ gdelt failed to return content in 14 out of 26 runs.
+- [ ] **coverage gap** · `xAI`: Add or adjust tracking/sources for xAI and Alibaba (Qwen) to address the coverage gap.  
+  _Why:_ xAI and Alibaba (Qwen) have tracked labs without stories this week.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 29,
- "stories_written": 68,
+ "runs": 26,
+ "stories_written": 66,
  "source_failures": {},
  "sources_returning_nothing": {
-  "mistral-news": "25/29 runs",
-  "gdelt-india": "22/29 runs"
+  "mistral-news": "25/26 runs",
+  "gdelt": "14/26 runs",
+  "gdelt-india": "23/26 runs"
  },
  "drop_reasons": {
-  "not AI": 179,
-  "score 4": 100,
-  "score 3": 62,
-  "could not verify yet": 28,
-  "score 5": 25,
-  "duplicate of 5fc55f8b966b": 21,
+  "not AI": 128,
+  "score 4": 66,
+  "score 3": 46,
+  "duplicate of 5fc55f8b966b": 28,
+  "could not verify yet": 22,
+  "score 5": 21,
   "duplicate of 9794db2730fe": 16,
-  "duplicate of 5d94a8a52956": 15
+  "duplicate of 8e7a06808520": 8
  },
  "tracked_labs_without_stories_this_week": [
   "xAI",
-  "DeepSeek",
   "Alibaba (Qwen)"
  ],
  "provider_notes": [
-  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
-  "groq: 429 after retry (rate_limit_exceeded tokens Rate limit reached for model `openai/gpt-oss-120b` in); moving to next provider for this run",
-  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room",
+  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
   "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
   "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
   "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-  "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model"
+  "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini/gemini-3.5-flash-lite: answer cut off; retrying with more room"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,
