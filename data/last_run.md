@@ -1,61 +1,81 @@
-## Frontier Wire newsroom run — 2026-11-30T03:51:02+00:00
+## Frontier Wire newsroom run — 2026-11-30T06:50:59+00:00
 
-Fetched 3014 items · fresh 13 · judged 13 · kept 5 · **written 3**
-AI: 36 requests, 75,049 tokens this run · 75 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracking enterprise ROI realities, startup closures, and frontier AI use cases across global markets.
-  Priorities: Indian vibe-coding startup Rocket.new will shut down on Dec. 31, sayin (Details the shutdown of Rocket.new and broader vibe-coding startup pressures in India.); Claude and I found a dwarf planet candidate (Fascinating real-world research application of Claude discovering a dwarf planet candidate.); More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester (Forrester report on CIOs missing AI ROI targets provides critical enterprise strategy context.); Sources: Mercor has been in talks with Chinese AI companies to gauge d (Mercor engaging Chinese AI companies for training data highlights cross-border compliance and market dynamics.); Lovable’s Indian rival to shut down; IKEA plans to double India produc (Covers local startup closure alongside major hardware/supply shifts in the Indian tech ecosystem.)
+Fetched 3019 items · fresh 21 · judged 27 · kept 7 · **written 4**
+AI: 34 requests, 90,035 tokens this run · 109 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking the fallout from AI cryptanalysis rumors, chip supply constraints, and venture funding movements.
+  Priorities: Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryp (Connects international AI cryptography rumors to Indian/global commentary and the newly formed review group.); Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4 (Nvidia gaming GPU supply cuts highlight ongoing hardware redirection toward enterprise and data centers.); Astrobase Raises $75 Million in Series A Funding Led by Peak XV (Major Series A funding for Astrobase led by Peak XV points to deep-tech momentum.); More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester (Forrester report on CIOs missing AI ROI targets provides essential business realism.); South Korea's President Lee defends state support for the chip industr (South Korea chip policy clash with US tariff warnings impacts global semiconductor supply chains.)
   Thin areas: india, business
-  Dig deeper: Indian vibe-coding startup Rocket.new will shut down on Dec. 31, sayin; Claude and I found a dwarf planet candidate
-Research agent: investigated 5 stories with 15 tool calls, confirmed 3
+  Searches: cryptanalysis breakthrough AI review group: 5 new; Nvidia GPU supply cuts Q4: 1 new
+  Dig deeper: Astrobase Raises $75 Million in Series A Funding Led by Peak XV; Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryp
+Research agent: investigated 5 stories with 12 tool calls, confirmed 4
 Daily briefing: 3 themes from 20 stories
-Videos: 10 kept from 10 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 0 new), Google DeepMind ok (14 in feed, 1 new), Google for Developers ok (11 in feed, 0 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (12 in feed, 0 new), NVIDIA ok (4 in feed, 0 new), Hugging Face ok (13 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 2 new), Lex Fridman ok (14 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (2 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 2 new), Hard Fork ok (3 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (6 in feed, 0 new)
-Top Voices: skipped: only 1 debates passed the checks
-Photos: 2 saved, 0 unavailable
-Alerts: 12 events sent: {"subscribers":5,"sent":0,"queued":20}
-Claims: 275 tracked, 269 open, 0 updated this run
-Trackers: filed 2 stories; updated agent-safety, ai-money
+Threads updated: New US chip export rules threaten Southeast Asia data center: Gigabyte traces AI servers found in Shanghai to Malaysian cu
+Videos: 9 kept from 10 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 0 new), Google DeepMind ok (14 in feed, 1 new), Google for Developers ok (11 in feed, 0 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (12 in feed, 0 new), NVIDIA ok (4 in feed, 0 new), Hugging Face ok (13 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 2 new), Lex Fridman ok (14 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (2 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 1 new), Hard Fork ok (3 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (6 in feed, 0 new)
+Top Voices: 2 debates from 50 posts by 7 people (3 removed by checks); 3 portraits, 4 pictures
+Photos: 4 saved, 0 unavailable
+Alerts: 14 events sent: {"subscribers":5,"sent":0,"queued":22}
+Claims: 276 tracked, 270 open, 0 updated this run
+Trackers: filed 3 stories; updated us-china, ai-infrastructure
 Model tracker: 81 models, 6 changes today
-Tagged 3 stories by sector, region and deal
-India briefing: 4 themes from 5 stories
-Time: gather 106s, plan 2s, judge 4s, verify and write 75s, videos 6s, tagging 2s, trackers 4s, claims 2s, top voices 12s, briefing 28s, photos 1s, stock photos 1s, alerts 4s
+Explainers: 1 added to earlier stories
+Tagged 4 stories by sector, region and deal
+Time: gather 95s, plan 2s, judge 6s, verify and write 92s, videos 3s, tagging 2s, explainers 4s, trackers 4s, claims 2s, top voices 13s, briefing 1s, photos 1s, alerts 2s
 
 ### New stories
-- **research** — [Amateur astronomers and AI find potential dwarf planet in public archives](https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)  
-  Software engineer Joshua Wolk and colleagues used AI models including Claude to identify a potential dwarf planet candidate in data from the Vera C. Rubin Observatory and older public archives. The object is estimated to be roughly 590 kilometers wide and ranks as approximately the 50th largest known object in the solar system.  
-  _2 source(s), 0 verified quote(s)_
-- **industry** — [Mercor talks to Chinese AI companies ahead of Asia office plans](https://techmeme.com/261129/p19)  
-  AI data startup Mercor has held discussions with Chinese AI companies to gauge demand for its AI training data and services. The talks precede the company's plans to open an office in Asia.  
-  _2 source(s), 0 verified quote(s)_
-- **safety** — [Australia's financial system faces rising risks from AI, central banker says](https://economictimes.indiatimes.com/tech/artificial-intelligence/australias-financial-system-faces-rising-risks-from-ai-central-banker-says/articleshow/136279939.cms)  
-  Australia's financial system faces rising operational risks as advances in AI enable more cyberattacks that could trigger broader financial stress, according to Reserve Bank of Australia official Clare Noone. The warning highlights vulnerabilities as banks and other financial firms move critical operations onto shared digital infrastructure and adopt AI.  
+- **industry** — [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)  
+  Nvidia has reportedly notified its graphics card partners of a 20% to 30% reduction in gaming GPU supply for its fourth quarter, running from November 2026 through January 2027. The reported cuts follow earlier stock shortages and price increases for high-end consumer graphics cards in markets like China.  
+  _4 source(s), 0 verified quote(s)_
+- **policy** — [South Korea president defends state chip support amid US tariff threat](https://techmeme.com/261129/p20)  
+  South Korean President Lee Jae Myung defended state support for the national semiconductor industry after the U.S. proposed raising tariffs from 15% to 25%. The U.S. cited concerns that state-backed chip clusters and tax breaks could cause global oversupply.  
+  _4 source(s), 2 verified quote(s)_
+- **industry** — [Gigabyte traces AI servers found in Shanghai to Malaysian customer](https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms)  
+  Taiwan's Gigabyte Technology stated that AI servers containing restricted Nvidia chips found in Shanghai were traced back to a late 2025 shipment sent to an unnamed Malaysian customer. The company said it obtained required export licenses for the equipment and does not know how it reached China.  
+  _6 source(s), 0 verified quote(s)_
+- **industry** — [More than half of CIOs to miss AI ROI targets in 2027: Forrester](https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester)  
+  More than half of chief information officers are projected to miss their AI return-on-investment targets in 2027, according to Forrester's latest predictions. As AI adoption reaches mass scale, business leaders will face increasing pressure to prove its value while controlling costs.  
   _3 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- The Agentic Commerce Catch-22, Weekly Funding Rundown & More — score 4: General weekly funding roundup and broad commentary on agentic commerce without specific landmark news.
-- IRDAI’s Bitter Pill For Insurtechs — score 3: General insurtech policy discussion with no primary focus on AI developments or core AI technology.
-- Samsung Galaxy S25, S25+ and S25 Ultra could be banned from US market over patent infringement — not AI: Consumer smartphone patent dispute with no AI relevance.
-- European opposition mounts to AI data centre boom — score 4: Global data center opposition piece reporting on local protests in Ireland, not relevant to Indian readers despite the Indian publication desk.
-- Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years — duplicate of 17de7fdab5d2
-- Simon Willison: I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts… — duplicate of bac68c4c09ff
-- Arizona-based chipmaker Microchip Technology will spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO (Kelcee Griffis/Bloomberg) — score 5: Chip manufacturer spin-off and IPO plans for data center business unit lacks a direct AI-specific focus in the snippet.
-- Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch) — duplicate of 17de7fdab5d2
-- More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester — could not verify yet; will retry next run
-- AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times) — could not verify yet; will retry next run
+- Astrobase Raises $75 Million in Series A Funding Led by Peak XV — not AI: Space technology startup funding round; no AI angle.
+- Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback — duplicate of 17de7fdab5d2
+- Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Review Group — duplicate of fe12681a1ac6
+- Gujarat Police Book Comedian Bhuvan Bam Over Alleged Obscenity At University Show — not AI: Comedian police case; no AI relevance.
+- Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31 — duplicate of 17de7fdab5d2
+- CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets — not AI: Duplicate of Astrobase space tech funding round with no AI angle.
+- Former CJI DY Chandrachud says AI must not decide bail, lays down 5 tests for its use in courts — duplicate of b856ccfa4d23
+- UPI technical decline rate nearly doubles across top 20 remitter banks in October 2026 — not AI: UPI banking technical decline rates; no AI angle.
+- European, Asian banks to boost spending on data repatriation to loosen dependence on US providers — score 4: General banking data repatriation spending without a primary AI focus.
+- Account disabling was mistake, not linked to Gemini and Antigravity: Google — score 4: Routine customer support / security system account disabling clarification; minor news.
+- Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts — not AI: Cybersecurity and social media manipulation case involving Taiwan and China without an AI focus in the snippet.
+- Astrobase Space Technologies raises $75M in Series A led by Peak XV — not AI: Space technology funding round with no AI angle.
+- UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches (Matthew Martin/Semafor) — not AI: Fintech funding round with no specific AI angle.
+- A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns (Wall Street Journal) — not AI: SpaceX-Tesla merger speculation is general business/aerospace news without a core AI focus.
+- Could new AI breakthroughs weaken internet's encryption? 21 cryptographers come together to assess risks — duplicate of fe12681a1ac6
+- Top cryptographers form group amid rumors AI could crack encryption — duplicate of fe12681a1ac6
+- AI Cryptography Rumors Stir Security Concerns as Experts Form Review Group — duplicate of fe12681a1ac6
+- Anthropic engineer, 21 cryptography experts warn AI could expose internet security flaws — duplicate of fe12681a1ac6
+- Bitcoin in Focus as Cryptographers Unite Amid AI Breakthrough Rumors — duplicate of fe12681a1ac6
+- Nvidia may cut gaming GPU supply by another 20–30% — score 3: Duplicate of existing story covering Nvidia gaming GPU supply cuts.
+- AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times) — could not verify yet after a second try; dropped
+- Report: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's office market is on track for its strongest year since 2000 (Jane Margolies/New York Times) — could not verify yet; will retry next run
+- How Agentic AI is Changing the Way Data Centres Work — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Claude and I found a dwarf planet candidate: confirmed (searched “Claude and I found a dwarf planet candidate joshuawolk”; searched “joshuawolk claude dwarf planet”; read scientificamerican.com)
-- Sources: Mercor has been in talks with Chinese AI companies to gauge d: confirmed (searched “Mercor Chinese AI companies Asia office 2027 Juro Osawa”; read theinformation.com; searched “Mercor Asia office Chinese AI companies Information”)
-- More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester: unconfirmed (searched “Forrester More Than Half of CIOs to Miss AI ROI Targets in 2027”; searched “Forrester CIOs miss AI ROI targets 2027”; read businesswire.com)
-- AI-driven corporate spending on software, alongside data center constr: unconfirmed (searched “AI corporate spending software data center UK business investment Financial Times”; searched “Financial Times UK business investment AI software data center Brexit”; searched “"AI-driven corporate spending on software" UK investment”)
-- Australia's financial system faces rising risks from AI, central banke: confirmed (searched “Australia financial system rising risks from AI central banker Clare Noone”; read msn.com; read yahoo.com)
+- Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4: confirmed (searched “Nvidia cuts gaming GPU supply Q4”; read tweaktown.com)
+- South Korea's President Lee defends state support for the chip industr: confirmed (searched “South Korea President Lee chip industry tariffs oversupply Korea Times”; read koreatimes.co.kr)
+- Taiwan's Gigabyte traces AI servers reportedly found in China to Malay: confirmed (searched “Gigabyte traces AI servers found in China to Malaysian customer”; read tweaktown.com)
+- AI-driven corporate spending on software, alongside data center constr: unconfirmed (searched “AI corporate spending software data center UK business investment Financial Times Brexit”; searched “AI software data center boosting UK business investment Financial Times”; searched “"AI-driven corporate spending" UK business investment Financial Times”)
+- More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester: confirmed (searched “More Than Half of CIOs to Miss AI ROI Targets in 2027 Forrester”; read itvoice.in; read dqindia.com)
 
 </details>
 
 ### Notes
-- not India desk: 'Australia's financial system faces rising risks fr'
-- dropped non-quote (Mario Jurić): shows that there’s people out there who can find things that…
+- ignored made-up duplicate id 201f2aeab003 for 'CoinDCX Cofounder’s Astrobase Raises $75 Mn To Bui'
+- not India desk: 'Taiwan's Gigabyte traces AI servers reportedly fou'
+- ignored made-up duplicate id bff1c51cc215 for 'Nvidia may cut gaming GPU supply by another 20–30%'
+- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
 - 2 kept item(s) carried over to the next run
