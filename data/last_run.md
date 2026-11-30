@@ -1,21 +1,20 @@
-## Frontier Wire breaking-news check — 2026-11-30T14:10:43+00:00
+## Frontier Wire breaking-news check — 2026-11-30T15:10:45+00:00
 
-Fetched 2522 items · fresh 2 · judged 2 · kept 1 · **written 1**
-AI: 6 requests, 13,548 tokens this run · 194 requests today · providers: gemini, groq, nvidia, cerebras
-Threads updated: Mistral AI international expansion and research rollout: Mistral launches Clipstral 1.2B multimodal embedding model
+Fetched 2523 items · fresh 2 · judged 2 · kept 1 · **written 1**
+AI: 5 requests, 8,763 tokens this run · 199 requests today · providers: gemini, groq, nvidia, cerebras
 Photos: 1 saved, 0 unavailable
-Alerts: 18 events sent: {"subscribers":5,"sent":0,"queued":7}
-Trackers: filed 1 stories; updated frontier-race
+Alerts: 18 events sent: {"subscribers":5,"sent":0,"queued":5}
+Trackers: filed 0 stories; no tracker changed
 Tagged 1 stories by sector, region and deal
-Time: gather 13s, judge 1s, verify and write 3s, trackers 2s, alerts 2s
+Time: gather 10s, verify and write 2s, alerts 1s
 
 ### New stories
-- **models** — [Mistral launches Clipstral 1.2B multimodal embedding model](https://mistral.ai/news/mistral-multimodal-embed)  
-  Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.2-billion-parameter open-weight multimodal embedding model for images, videos, and multilingual text. The model is available on Hugging Face under the Apache 2.0 licence alongside its technical report.  
+- **models** — [IBM releases Granite Docling V2 compact vision-language models](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)  
+  IBM released Granite Docling V2, featuring two compact open models (2B and 500M) designed to convert pages into structured documents in a single step. The models are available under the Apache 2.0 license and maintain element types and reading order.  
   _1 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- AutoFA: Towards Targeted AI Improvement — score 4: Minor research blog post about an automated alignment or improvement method, lacking the landmark significance needed for Frontier Wire.
+- We're rolling out a new model training control for Search Services History. — score 4: Routine privacy setting update allowing users to opt out of AI training for search history.
 
 </details>

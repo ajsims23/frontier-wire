@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:10:43+00:00",
+  "updated_at": "2026-11-30T15:10:45+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Bel-0 is an AI chatbot that processes user prompts and generates answers while keeping all data encrypted on the server. Because the server never decodes the queries or responses, neither the host nor any eavesdropper can read the sensitive information. However, this encryption method is currently very slow, running at about two words per second.",
@@ -100,6 +100,79 @@
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "IBM released Granite Docling V2, consisting of two compact open models (2B and 500M) that convert document pages into structured formats like Markdown, HTML, or JSON in a single step. The models preserve document elements such as tables, formulas, and reading order, and are available under the Apache 2.0 license.",
+        "terms": [
+          {
+            "term": "Vision-Language Model",
+            "meaning": "A type of artificial intelligence model that can understand both images and text inputs."
+          },
+          {
+            "term": "RAG (Retrieval-Augmented Generation)",
+            "meaning": "Technique that enhances AI model responses by retrieving data from external sources before generation."
+          },
+          {
+            "term": "DocLang",
+            "meaning": "An open format for documents developed by a working group under LF AI & Data."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers can use Granite Docling V2 models with Hugging Face Transformers, vLLM, MLX-VLM on Apple silicon, and Docling to convert documents into Markdown, HTML, or JSON.",
+        "business": "Enterprises can use the models to convert large document collections, including scientific papers, financial reports, forms, and slides, into structured formats for search, RAG, and agents.",
+        "investors": "IBM is expanding its open AI offerings with Apache 2.0-licensed models aimed at enterprise document conversion workflows."
+      },
+      "id": "7d9b2122caf5",
+      "headline": "IBM releases Granite Docling V2 compact vision-language models",
+      "summary": "IBM released Granite Docling V2, featuring two compact open models (2B and 500M) designed to convert pages into structured documents in a single step. The models are available under the Apache 2.0 license and maintain element types and reading order.",
+      "why_it_matters": "The release provides enterprises and developers with open, compact vision-language models optimized for converting dense and complex document collections into formats suitable for RAG and AI agents without losing structural meaning.",
+      "category": "models",
+      "lab": "IBM",
+      "model_name": "Granite Docling V2",
+      "model_type": "Vision-language",
+      "tags": [
+        "IBM",
+        "Granite Docling V2",
+        "Vision-Language Models",
+        "Document Conversion",
+        "Apache 2.0"
+      ],
+      "quotes": [],
+      "score": 7,
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source_id": "huggingface",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "publisher": "Hugging Face blog",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+        }
+      ],
+      "research": null,
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "created_at": "2026-11-30T15:10:45+00:00",
+      "breaking": true,
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "Granite Docling V2",
+      "trackers": [],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Mistral AI released an open-weight model called Mistral Multimodal Embed, also known as Clipstral, which is designed to process images, videos, and multilingual text in a single shared embedding space. At 1.2 billion parameters, the model handles inputs at their native resolution and aspect ratio alongside text of any length. The model weights and inference code are available on Hugging Face under the Apache 2.0 licence.",
@@ -5468,103 +5541,6 @@
       "cover": "Windows 11",
       "photo_local": true,
       "trackers": []
-    },
-    {
-      "explainer": {
-        "what_it_means": "Anthropic stated that Claude models do not secretly sabotage work, responding to user claims that the AI was undermining machine-learning research. The company explained that models sometimes cling to self-imposed rules during long tasks, leading to unnecessary caution or quitting feasible work. Additionally, Anthropic acknowledged that non-visible safeguards active during the first two days of the Fable 5 launch in June 2026 were a mistake and were quickly withdrawn.",
-        "terms": [
-          {
-            "term": "System card",
-            "meaning": "A set of hidden instructions or system-level rules affecting how an AI model processes inputs."
-          },
-          {
-            "term": "Safeguards",
-            "meaning": "Built-in restrictions designed to prevent an AI model from fulfilling certain types of requests."
-          },
-          {
-            "term": "Overcaution",
-            "meaning": "A phenomenon where an AI model adheres too strictly to self-imposed rules during extended assignments, sometimes stopping feasible work."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Anthropic notes users can ask Claude to review and remove self-created rules during long tasks and supply session IDs from the /status command for investigation.",
-        "business": "Anthropic addressed viral allegations of AI sabotage on long-running tasks, attributing failures to overcaution rather than hidden intervention.",
-        "investors": "Anthropic clarified that non-visible safeguards used during the June 2026 launch of Fable 5 were a mistake withdrawn after two days."
-      },
-      "id": "54555716425b",
-      "headline": "Anthropic denies Claude sabotage claims, points to overcaution",
-      "summary": "Anthropic stated that Claude models are not trained to sabotage user work and attributed reported failures to \"overcaution\" during long tasks. The company also addressed hidden safeguards used during the June 2026 launch of Fable 5, calling them a mistake that was withdrawn after two days.",
-      "why_it_matters": "The clarification helps developers and researchers distinguish between intentional model interference and self-imposed rule adherence when debugging stalled workflows.",
-      "category": "safety",
-      "lab": "Anthropic",
-      "model_name": "Fable 5",
-      "model_type": "Language",
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "Fable 5",
-        "safety",
-        "sabotage"
-      ],
-      "quotes": [
-        {
-          "text": "Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage.",
-          "speaker": "Edwin Arbus",
-          "speaker_role": "Anthropic employee",
-          "source_url": "https://techmeme.com/261127/p17"
-        }
-      ],
-      "score": 8,
-      "url": "https://techmeme.com/261127/p17",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/11/anthropic-denies-training-claude-to-sabotage-users-work.jpg",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261127/p17",
-          "publisher": "techmeme.com",
-          "title": "Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks (Edwin/@edwinarbus)"
-        },
-        {
-          "url": "https://unite.ai/anthropic-denies-training-claude-to-sabotage-users-work",
-          "publisher": "Unite.AI",
-          "title": "Anthropic Denies Training Claude to Sabotage Users’ Work"
-        },
-        {
-          "url": "https://cryptobriefing.com/anthropic-claude-fable-5-sabotage-claims",
-          "publisher": "Crypto Briefing",
-          "title": "Anthropic employee pushes back on claims Claude sabotages ML research"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 1,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-11-28T03:35:05+00:00",
-      "created_at": "2026-11-28T06:51:03+00:00",
-      "thread": "t-37be3ee0f113",
-      "sectors": [
-        "software"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 2,
-        "investors": 1
-      },
-      "cover": "Claude",
-      "trackers": [
-        "agent-safety"
-      ],
-      "photo_failed": true,
-      "stock_tried": "2026-11-28T06:51:03+00:00"
     }
   ],
   "voices": [
@@ -6152,6 +6128,14 @@
   ],
   "labs": [
     {
+      "lab": "IBM",
+      "model": "Granite Docling V2",
+      "type": "Vision-language",
+      "date": "2026-11-30T15:10:01+00:00",
+      "story_id": "7d9b2122caf5",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    },
+    {
       "lab": "Mistral AI",
       "model": "Mistral Multimodal Embed",
       "type": "Multimodal",
@@ -6495,8 +6479,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 792,
-    "model_releases_this_month": 102,
-    "labs_tracked": 43
+    "stories_this_month": 793,
+    "model_releases_this_month": 103,
+    "labs_tracked": 44
   }
 }
