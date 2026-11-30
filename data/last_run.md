@@ -1,81 +1,93 @@
-## Frontier Wire newsroom run — 2026-11-30T06:50:59+00:00
+## Frontier Wire newsroom run — 2026-11-30T09:50:58+00:00
 
-Fetched 3019 items · fresh 21 · judged 27 · kept 7 · **written 4**
-AI: 34 requests, 90,035 tokens this run · 109 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracking the fallout from AI cryptanalysis rumors, chip supply constraints, and venture funding movements.
-  Priorities: Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryp (Connects international AI cryptography rumors to Indian/global commentary and the newly formed review group.); Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4 (Nvidia gaming GPU supply cuts highlight ongoing hardware redirection toward enterprise and data centers.); Astrobase Raises $75 Million in Series A Funding Led by Peak XV (Major Series A funding for Astrobase led by Peak XV points to deep-tech momentum.); More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester (Forrester report on CIOs missing AI ROI targets provides essential business realism.); South Korea's President Lee defends state support for the chip industr (South Korea chip policy clash with US tariff warnings impacts global semiconductor supply chains.)
+Fetched 3028 items · fresh 34 · judged 39 · kept 7 · **written 4**
+AI: 36 requests, 87,017 tokens this run · 145 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing infrastructure economics and hardware scale as Amazon targets 2027 for direct chip sales.
+  Priorities: A look at Amazon's decade-long push to develop and rent out its AI chi (Amazon planning to sell custom AI chips directly by 2027 with a massive potential market size.); Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors (Ripik.ai's $14M raise highlights physical AI and factory-floor intelligence in India.); Google AI models are improving themselves , says DeepMind chief as Gem (DeepMind chief commentary on self-improving AI models narrowing the gap.); Analysis: Japan overtakes the US in cyberattacks per capita amid a sur (Japan overtaking the US in cyberattacks per capita amid AI-assisted attack surge.); The AI data center boom in Abilene, Texas, has drawn thousands of cons (Local labor and construction pressures in the Abilene, Texas AI data center boom.)
   Thin areas: india, business
-  Searches: cryptanalysis breakthrough AI review group: 5 new; Nvidia GPU supply cuts Q4: 1 new
-  Dig deeper: Astrobase Raises $75 Million in Series A Funding Led by Peak XV; Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryp
+  Searches: Amazon AI chip sales 2027: 6 new; Ripik ai funding Gaja Capital: 1 new
+  Dig deeper: A look at Amazon's decade-long push to develop and rent out its AI chi; Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors
 Research agent: investigated 5 stories with 12 tool calls, confirmed 4
 Daily briefing: 3 themes from 20 stories
-Threads updated: New US chip export rules threaten Southeast Asia data center: Gigabyte traces AI servers found in Shanghai to Malaysian cu
-Videos: 9 kept from 10 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 0 new), Google DeepMind ok (14 in feed, 1 new), Google for Developers ok (11 in feed, 0 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (12 in feed, 0 new), NVIDIA ok (4 in feed, 0 new), Hugging Face ok (13 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 2 new), Lex Fridman ok (14 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (2 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 1 new), Hard Fork ok (3 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (6 in feed, 0 new)
-Top Voices: 2 debates from 50 posts by 7 people (3 removed by checks); 3 portraits, 4 pictures
+Threads updated: Amazon Trainium chips and Decart acquisition strategy: Amazon prepares to sell AI chips directly to customers by la; Trump policy and data center expansion clash: AI data center boom in Abilene, Texas draws construction wor
+Videos: 9 kept from 9 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 0 new), Google DeepMind ok (14 in feed, 1 new), Google for Developers ok (11 in feed, 0 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (12 in feed, 0 new), NVIDIA ok (4 in feed, 0 new), Hugging Face ok (13 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 2 new), Lex Fridman ok (14 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (2 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (3 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (6 in feed, 0 new)
 Photos: 4 saved, 0 unavailable
-Alerts: 14 events sent: {"subscribers":5,"sent":0,"queued":22}
-Claims: 276 tracked, 270 open, 0 updated this run
-Trackers: filed 3 stories; updated us-china, ai-infrastructure
-Model tracker: 81 models, 6 changes today
-Explainers: 1 added to earlier stories
+Alerts: 16 events sent: {"subscribers":5,"sent":0,"queued":24}
+Claims: 278 tracked, 272 open, 0 updated this run
+Trackers: filed 6 stories; updated ai-infrastructure, ai-money
+Model tracker: 81 models, 8 changes today
 Tagged 4 stories by sector, region and deal
-Time: gather 95s, plan 2s, judge 6s, verify and write 92s, videos 3s, tagging 2s, explainers 4s, trackers 4s, claims 2s, top voices 13s, briefing 1s, photos 1s, alerts 2s
+India briefing: 2 themes from 4 stories
+Time: gather 114s, plan 2s, judge 84s, verify and write 62s, videos 10s, tagging 2s, trackers 31s, claims 2s, briefing 3s, photos 1s, alerts 4s
 
 ### New stories
-- **industry** — [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)  
-  Nvidia has reportedly notified its graphics card partners of a 20% to 30% reduction in gaming GPU supply for its fourth quarter, running from November 2026 through January 2027. The reported cuts follow earlier stock shortages and price increases for high-end consumer graphics cards in markets like China.  
-  _4 source(s), 0 verified quote(s)_
-- **policy** — [South Korea president defends state chip support amid US tariff threat](https://techmeme.com/261129/p20)  
-  South Korean President Lee Jae Myung defended state support for the national semiconductor industry after the U.S. proposed raising tariffs from 15% to 25%. The U.S. cited concerns that state-backed chip clusters and tax breaks could cause global oversupply.  
-  _4 source(s), 2 verified quote(s)_
-- **industry** — [Gigabyte traces AI servers found in Shanghai to Malaysian customer](https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms)  
-  Taiwan's Gigabyte Technology stated that AI servers containing restricted Nvidia chips found in Shanghai were traced back to a late 2025 shipment sent to an unnamed Malaysian customer. The company said it obtained required export licenses for the equipment and does not know how it reached China.  
-  _6 source(s), 0 verified quote(s)_
-- **industry** — [More than half of CIOs to miss AI ROI targets in 2027: Forrester](https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester)  
-  More than half of chief information officers are projected to miss their AI return-on-investment targets in 2027, according to Forrester's latest predictions. As AI adoption reaches mass scale, business leaders will face increasing pressure to prove its value while controlling costs.  
-  _3 source(s), 1 verified quote(s)_
+- **industry** — [Amazon prepares to sell AI chips directly to customers by late 2027](https://techmeme.com/261130/p7)  
+  Amazon is preparing to sell its artificial intelligence chips directly to external customers by late 2027, moving into direct competition with Nvidia and Google. Executives estimate the chip business could reach $100 billion as external sales begin, building on growth exceeding 100% year-over-year.  
+  _5 source(s), 0 verified quote(s)_
+- **industry** — [AI data center boom in Abilene, Texas draws construction workers away from local contractors](https://techmeme.com/261130/p6)  
+  The AI data center boom in Abilene, Texas, has drawn thousands of construction workers, leaving local homebuilders and contractors struggling to retain skilled labor. Associated Builders and Contractors estimates the U.S. construction industry needs 349,000 net new workers in 2026 to keep pace with demand.  
+  _3 source(s), 0 verified quote(s)_
+- **industry** — [Ripik.ai raises $14 Mn Series B to bring AI to factory floors](https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors)  
+  Physical AI startup Ripik.ai raised $14 million in a Series B funding round led by Gaja Capital, with participation from Accel and Force Ventures. The company develops Vision AI agents used by over 40 global customers to monitor manufacturing operations.  
+  _2 source(s), 0 verified quote(s)_
+- **research** — [Agentic AI shifts data centre focus back to CPUs](https://analyticsindiamag.com/ai-features/how-agentic-ai-is-changing-the-way-data-centres-work)  
+  Autonomous AI agents are increasing demand for server CPUs in data centers to handle orchestration, tool execution, and coordination tasks alongside GPUs. TrendForce estimates that CPU core requirements could increase from 30 million to 120 million cores per gigawatt of data center capacity.  
+  _3 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Astrobase Raises $75 Million in Series A Funding Led by Peak XV — not AI: Space technology startup funding round; no AI angle.
-- Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback — duplicate of 17de7fdab5d2
-- Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Review Group — duplicate of fe12681a1ac6
-- Gujarat Police Book Comedian Bhuvan Bam Over Alleged Obscenity At University Show — not AI: Comedian police case; no AI relevance.
-- Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31 — duplicate of 17de7fdab5d2
-- CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets — not AI: Duplicate of Astrobase space tech funding round with no AI angle.
-- Former CJI DY Chandrachud says AI must not decide bail, lays down 5 tests for its use in courts — duplicate of b856ccfa4d23
-- UPI technical decline rate nearly doubles across top 20 remitter banks in October 2026 — not AI: UPI banking technical decline rates; no AI angle.
-- European, Asian banks to boost spending on data repatriation to loosen dependence on US providers — score 4: General banking data repatriation spending without a primary AI focus.
-- Account disabling was mistake, not linked to Gemini and Antigravity: Google — score 4: Routine customer support / security system account disabling clarification; minor news.
-- Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts — not AI: Cybersecurity and social media manipulation case involving Taiwan and China without an AI focus in the snippet.
-- Astrobase Space Technologies raises $75M in Series A led by Peak XV — not AI: Space technology funding round with no AI angle.
-- UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches (Matthew Martin/Semafor) — not AI: Fintech funding round with no specific AI angle.
-- A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns (Wall Street Journal) — not AI: SpaceX-Tesla merger speculation is general business/aerospace news without a core AI focus.
-- Could new AI breakthroughs weaken internet's encryption? 21 cryptographers come together to assess risks — duplicate of fe12681a1ac6
-- Top cryptographers form group amid rumors AI could crack encryption — duplicate of fe12681a1ac6
-- AI Cryptography Rumors Stir Security Concerns as Experts Form Review Group — duplicate of fe12681a1ac6
-- Anthropic engineer, 21 cryptography experts warn AI could expose internet security flaws — duplicate of fe12681a1ac6
-- Bitcoin in Focus as Cryptographers Unite Amid AI Breakthrough Rumors — duplicate of fe12681a1ac6
-- Nvidia may cut gaming GPU supply by another 20–30% — score 3: Duplicate of existing story covering Nvidia gaming GPU supply cuts.
-- AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times) — could not verify yet after a second try; dropped
-- Report: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's office market is on track for its strongest year since 2000 (Jane Margolies/New York Times) — could not verify yet; will retry next run
-- How Agentic AI is Changing the Way Data Centres Work — could not verify yet; will retry next run
+- Google AI models are improving themselves , says DeepMind chief as Gemini narrows gap with rivals — duplicate of 7eb3f38ba36d
+- Without Jensen , it wouldnt be the same : Trump praises Nvidia CEO , teases 2 new chips — score 4: Rehash of political commentary on Nvidia and Jensen Huang without new substantive disclosures.
+- Anthropic Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang . Is That Reason Alone to Buy the Stock ? — score 3: Stock-picking and analyst commentary piece.
+- Follow the Smart Money : This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta — not AI: Stock-picking listicle.
+- Former Linklaters solicitor launches AI - assisted legal document review clinic — score 4: Routine small legal tech clinic launch.
+- White House downplays security risk of Jensen Huang affair as the Nvidia CEO heads to Capitol Hill - Boston News , Weather , Sports — duplicate of 19811d593c26
+- Universiti Teknologi Malaysia and UNESCO - ICHEI Partner on Responsible AI for Southeast Asian Universities — score 4: Routine academic partnership on responsible AI.
+- Artificial Intelligence , newspaper subscriptions help keep governments running — not AI: General local government operations and newspaper subscriptions, no meaningful AI angle.
+- ChatGPT Android update may bring phone calls , texts and Dots AI agents — score 4: Rumoured mobile app feature expansion for ChatGPT is a minor incremental update.
+- AI - made micro - dramas boom in China as industry turns to quality — score 4: Micro-dramas boom in China using AI tools, but lacks specific technical or market significance for frontier AI.
+- The fake news of Nvidia China spy scandal , by Shayne Heffernan — score 3: Opinion commentary on rumors and unverified stories, not substantive news.
+- Kroger Begins Layoffs in US, Builds Bengaluru Centre to Consolidate Corporate Work — not AI: Kroger layoffs and restructuring in Bengaluru is general retail and corporate news with no AI angle.
+- Peak XV’s Mohit Bhatnagar, Rohit Bhagat Resign From Meesho’s Board — not AI: Board resignations at an e-commerce company without an AI angle.
+- Marico Buys Additional 20% Stake In Cosmix Wellness For ₹114 Cr — not AI: Marico stake acquisition in a wellness startup is traditional consumer/FMCG business news.
+- RBI finalises bank-initiated mule-account hold rules, removes Rs 1,000 threshold — not AI: RBI mule-account rules are financial regulations without an AI angle.
+- Namma Yatri spent Rs 17 cr on ads to earn Rs 38 cr in revenue in FY26 — not AI: Namma Yatri financial results and revenue figures are general transport tech business news.
+- India added 1.40M credit cards in October 2026; HDFC Bank led with 27.43M — not AI: Credit card issuance and spending figures are general banking and financial sector news.
+- Samsung’s first humanoid robot could debut at CES 2027— can it challenge Tesla and Unitree? Here’s what we know — duplicate of 6d8591f12719
+- Villgro, Cisco join hands to deploy climate-tech solutions in Maharasthra — score 4: General climate-tech accelerator initiative without a primary AI focus.
+- Startup news and updates: daily roundup (November 30, 2026) — not AI: General startup funding roundup without a primary AI focus.
+- Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins — score 4: Duplicate coverage of Amazon's AI chip sales strategy and Trainium expansion.
+- Amazon tests Trainium chips outside AWS, targets AI systems rollout by late 2027 — score 4: Duplicate coverage of Amazon's AI chip sales strategy.
+- [News] Amazon Reportedly Pushes Direct AI Chip Sales to Rival NVIDIA; TSMC 3nm Capacity Could Pose a Challenge — score 4: Duplicate coverage of Amazon's direct AI chip sales.
+- Amazon Eyes Nvidia’s Chip Market With a Bold Trainium Expansion Strategy — score 4: Duplicate coverage of Amazon's Trainium expansion against Nvidia.
+- Amazon Wants to Take On Nvidia’s AI Chip Empire With Trainium, Bloomberg Reports — score 4: Duplicate coverage of Amazon's AI chip plans.
+- Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year (Financial Times) — could not verify yet; will retry next run
+- Ripik.ai Raises $14 Million Series B Led by Gaja Capital to Scale Industrial Vision AI Globally — duplicate of 0885ca0e2532 (same news, reworded)
+- “Personality rights” not a collective concept, Delhi HC says in Abhishek Sharma case — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4: confirmed (searched “Nvidia cuts gaming GPU supply Q4”; read tweaktown.com)
-- South Korea's President Lee defends state support for the chip industr: confirmed (searched “South Korea President Lee chip industry tariffs oversupply Korea Times”; read koreatimes.co.kr)
-- Taiwan's Gigabyte traces AI servers reportedly found in China to Malay: confirmed (searched “Gigabyte traces AI servers found in China to Malaysian customer”; read tweaktown.com)
-- AI-driven corporate spending on software, alongside data center constr: unconfirmed (searched “AI corporate spending software data center UK business investment Financial Times Brexit”; searched “AI software data center boosting UK business investment Financial Times”; searched “"AI-driven corporate spending" UK business investment Financial Times”)
-- More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester: confirmed (searched “More Than Half of CIOs to Miss AI ROI Targets in 2027 Forrester”; read itvoice.in; read dqindia.com)
+- A look at Amazon's decade-long push to develop and rent out its AI chi: confirmed (searched “Amazon AI chips Trainium Matt Day Bloomberg 100B”; read yahoo.com)
+- The AI data center boom in Abilene, Texas, has drawn thousands of cons: confirmed (searched “Abilene Texas AI data center construction workers CNBC Jonathan Vanian”; read cnbc.com)
+- Analysis: Japan overtakes the US in cyberattacks per capita amid a sur: unconfirmed (searched “Japan overtakes US cyberattacks Financial Times AI assisted attacks”; searched “Japan overtakes the US in cyberattacks per capita Financial Times”; searched “Japan overtakes US cyberattacks per capita”)
+- Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors: confirmed (searched “Ripik.ai raises 14 million Series B”; read yourstory.com; searched “"Ripik.ai" "Gaja Capital" 14 million YourStory”)
+- How Agentic AI is Changing the Way Data Centres Work: confirmed (searched “Agentic AI data centres CPU GPU Analytics India Magazine”; read networkworld.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 201f2aeab003 for 'CoinDCX Cofounder’s Astrobase Raises $75 Mn To Bui'
-- not India desk: 'Taiwan's Gigabyte traces AI servers reportedly fou'
-- ignored made-up duplicate id bff1c51cc215 for 'Nvidia may cut gaming GPU supply by another 20–30%'
+- ignored made-up duplicate id d61cfa2cd3d9 for 'Ripik.ai Raises $14 Mn To Bring AI Intelligence To'
+- ignored made-up duplicate id f19ae5dd7335 for 'Amazon Prepares To Sell Its AI Chips To External C'
+- ignored made-up duplicate id f19ae5dd7335 for 'Amazon tests Trainium chips outside AWS, targets A'
+- ignored made-up duplicate id f19ae5dd7335 for '[News] Amazon Reportedly Pushes Direct AI Chip Sal'
+- ignored made-up duplicate id f19ae5dd7335 for 'Amazon Eyes Nvidia’s Chip Market With a Bold Train'
+- ignored made-up duplicate id f19ae5dd7335 for 'Amazon Wants to Take On Nvidia’s AI Chip Empire Wi'
+- dropped non-quote (Gene Lantrip): a two-edged sword…
+- dropped unverifiable quote (Scotty Wristen): I know of one company that lost 42 guys in one day. They pay…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
 - 2 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: 503 (server busy); trying next model
+- gemini/gemini-3.5-flash: 503 (server busy); trying next model
