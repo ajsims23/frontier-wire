@@ -1,0 +1,479 @@
+{
+  "started_at": "2026-12-01T06:50:56+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1433)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (922)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (1)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (16)",
+    "gdelt": "ok (38)",
+    "hn": "ok (24)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (26)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (27)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Large Powers of Ginibre Matrices: Singular-Value Statistics via Eigenvalue Traces",
+      "reason": "score 3: Standard arXiv theory paper on matrix singular-values; not a landmark frontier breakthrough."
+    },
+    {
+      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+      "reason": "score 3: Incremental paper on generative recommenders and semantic identifiers."
+    },
+    {
+      "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+      "reason": "score 3: Theoretical paper on model selection audits."
+    },
+    {
+      "title": "Clustering-Friendly Image Representations via Fusion of Global Semantic and Local Relational Embeddings",
+      "reason": "score 3: Incremental paper on image clustering representations."
+    },
+    {
+      "title": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms",
+      "reason": "score 4: Empirical study on LLM bias training dynamics; standard academic research."
+    },
+    {
+      "title": "U-JEPA: A Predictive Framework for Multimodal Alignment and Pretraining",
+      "reason": "score 4: Routine incremental research paper on multimodal joint-embedding predictive architectures without significant breakthrough impact."
+    },
+    {
+      "title": "Honesty and Its Limits: Social Roles and AI Alignment",
+      "reason": "score 3: Philosophical and theoretical paper on honesty in AI alignment; too abstract for core engineering readers."
+    },
+    {
+      "title": "TAO: Tracking-Aware Optimization for Camera Placement in Urban Scenes",
+      "reason": "not AI: Paper focuses on traditional camera placement and surveillance optimisation rather than core AI model advances."
+    },
+    {
+      "title": "Reading Uncertainty from Frozen World Models for Visual Planning",
+      "reason": "score 4: Incremental paper on visual planning with frozen world models; lacks broader lab release or benchmark impact."
+    },
+    {
+      "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Failure",
+      "reason": "score 5: Theoretical paper introducing threat model for agent-operated infrastructure; interesting security angle but too academic for a high score."
+    },
+    {
+      "title": "Cautiously Adaptive Optimistic Hedge in General-Sum Games: Constant Regret and (Doubly) Exponential Improvement",
+      "reason": "not AI: Mathematical game theory paper on optimistic hedge algorithms without a direct AI focus."
+    },
+    {
+      "title": "Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models",
+      "reason": "score 4: Narrow academic paper combining vision-language models with latent world models for physical control."
+    },
+    {
+      "title": "Measuring the Planner in Latent World Model Evaluation",
+      "reason": "score 4: Academic evaluation methodology paper for latent world models; incremental contribution."
+    },
+    {
+      "title": "Abstractions for Scaling Reinforcement Learning in JAX",
+      "reason": "score 5: Release of an open-source distributed RL library in JAX (boonta); useful for builders but a standard library drop."
+    },
+    {
+      "title": "GlycoGen: Glycan Structure Prediction with Crystallizing Flows",
+      "reason": "score 4: Specialised biological application paper for glycan structure prediction using crystallizing flows; niche domain."
+    },
+    {
+      "title": "Temporal Graph Learning for Forecasting Invoice-Network Liquidity Exposure: An Explainable Machine Learning Framework Using Real-World SME Receivables",
+      "reason": "score 3: Routine application of temporal graph learning to SME invoice forecasting; not a significant frontier AI research breakthrough."
+    },
+    {
+      "title": "Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent",
+      "reason": "score 4: Interesting work on visual planning agents and world models, but incremental research paper."
+    },
+    {
+      "title": "BECOS: Consolidating Session Evidence for Coding Teams",
+      "reason": "score 4: Academic paper on consolidating session evidence for coding teams; incremental contribution."
+    },
+    {
+      "title": "Noise as Pruning: Quadratic-Form Minimization for Neural Networks on Noisy Hardware",
+      "reason": "score 3: Academic paper on neural network pruning on noisy hardware; standard research without broad frontier significance."
+    },
+    {
+      "title": "Non-nested least-squares model averaging: oracle improvement and adaptive candidate model construction",
+      "reason": "score 2: Econometric and statistical model averaging paper; off-topic for core AI/ML advances."
+    },
+    {
+      "title": "MLA-CoE: A Novel Co-Evolution Method for Label-Only Attacks in Multi-Label Classification Models",
+      "reason": "score 3: Academic paper on label-only attacks in multi-label classification; niche security paper."
+    },
+    {
+      "title": "CORA: Cognitive Representations for Recurrent Episodic Memory in Reinforcement Learning",
+      "reason": "score 4: Academic paper on episodic memory in reinforcement learning; incremental architecture exploration."
+    },
+    {
+      "title": "Do MLLMs Have Human-Like Spatial Commonsense?",
+      "reason": "score 4: Evaluation paper investigating spatial commonsense in MLLMs; standard evaluation benchmark study."
+    },
+    {
+      "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+      "reason": "score 4: Academic paper on research ideation and autonomous scientific discovery; interesting but incremental."
+    },
+    {
+      "title": "LACE: LLM-Anchored Compact Experts for Irregular Time-Series Forecasting",
+      "reason": "score 4: Academic paper proposing LLM-anchored compact experts for time-series forecasting; incremental application."
+    },
+    {
+      "title": "Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory",
+      "reason": "score 4: Incremental research paper on conversational memory retrieval."
+    },
+    {
+      "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+      "reason": "score 4: Routine research paper on on-policy distillation for multimodal agents."
+    },
+    {
+      "title": "Stochastic Dynamics of Long-Horizon Generative Model",
+      "reason": "score 3: Theoretical paper on generative model dynamics."
+    },
+    {
+      "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
+      "reason": "score 4: Standard research paper on text-to-video attention steering."
+    },
+    {
+      "title": "What Survives a Loop? A Shared Decision Model for Encoders and Decoders",
+      "reason": "score 3: Academic paper on looped transformers and encoders."
+    },
+    {
+      "title": "TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents",
+      "reason": "score 3: Incremental research paper on tool-attributed regularization."
+    },
+    {
+      "title": "Neural Quantum Embedding for Multiclass Classification",
+      "reason": "score 3: Niche academic paper on neural quantum embedding."
+    },
+    {
+      "title": "Local-First RSI: Deterministic-Verifier Self-Improvement Loops for LLM Agents on Apple Silicon",
+      "reason": "score 5: Interesting paper on local Apple Silicon self-improvement loops for agents, but sits below the high bar for daily arXiv picks."
+    },
+    {
+      "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+      "reason": "score 4: Routine paper on streaming vision-language models."
+    },
+    {
+      "title": "RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success",
+      "reason": "score 4: Academic paper on robotic manipulation evaluation metrics."
+    },
+    {
+      "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+      "reason": "not AI: routine multimodal model paper from a non-frontier source"
+    },
+    {
+      "title": "Adversarial Procedural Modeling: Learning Programs for Building Interiors",
+      "reason": "not AI: academic paper on procedural modeling, not significant enough for coverage"
+    },
+    {
+      "title": "State-Dependent Hybrid Computing for Robust and Efficient LLaMA 3.2-1B Inference Under Noisy Compute Models",
+      "reason": "not AI: incremental arXiv paper on inference efficiency"
+    },
+    {
+      "title": "ESPRESSO: Probabilistic Edge Strength under Triadic Pressure",
+      "reason": "not AI: social network analysis paper with no direct AI focus"
+    },
+    {
+      "title": "Access Control for Agentic AI: From Permissions to Effects",
+      "reason": "score 4: theoretical paper on access control for agentic AI, below threshold"
+    },
+    {
+      "title": "Canada says it was targeted by AI - enabled cyberattack",
+      "reason": "duplicate of 01c4dece22aa"
+    },
+    {
+      "title": "Wall Street posts third straight monthly loss as doubts over AI boom deepen",
+      "reason": "score 3: general market commentary without specific AI news"
+    },
+    {
+      "title": "OpenAI CEO Is Also Worried About Losing Human Control Over AI",
+      "reason": "score 3: rehash of general safety concerns voiced by OpenAI CEO"
+    },
+    {
+      "title": "Sen . Chuck Schumer demands answers on Nvidia - Trump ties and chip probe ahead of Huang congressional testimony",
+      "reason": "duplicate of bb44245f7f58"
+    },
+    {
+      "title": "Amazon takes on Microsoft Office with AI - powered docs , spreadsheets and slides",
+      "reason": "duplicate of efe65f6724d1"
+    },
+    {
+      "title": "Energy Minister Says Beijing Wants Canadian Energy to Help China Win AI Race",
+      "reason": "score 4: geopolitical report on energy and AI competition, lacks fresh industry news"
+    },
+    {
+      "title": "Anthropic delays next AI model for safety work",
+      "reason": "duplicate of bf71e8030c04"
+    },
+    {
+      "title": "Burnham warns AI could cause significant harm without new rules",
+      "reason": "duplicate of 4eb945abfb1f"
+    },
+    {
+      "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+      "reason": "score 3: Duplicate of existing story regarding Anthropic's research on lattice cryptography."
+    },
+    {
+      "title": "Federal government detects potential AI - powered cyberthreat - National",
+      "reason": "duplicate of 01c4dece22aa"
+    },
+    {
+      "title": "Canada detects a suspected AI - assisted cyberattack and warns some services may be taken offline",
+      "reason": "duplicate of 01c4dece22aa"
+    },
+    {
+      "title": "Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities",
+      "reason": "not AI: Home loan marketplace funding with no AI angle."
+    },
+    {
+      "title": "WhatsApp CEO Kunal Shah warns iPhone users of malware that can hack devices via malicious websites: How to stay safe",
+      "reason": "not AI: General cybersecurity warning about iOS malware; no AI angle."
+    },
+    {
+      "title": "Nothing Essential app teased ahead of 8 December launch: What to expect from its new AI-powered features",
+      "reason": "score 4: Consumer product teaser for Nothing's Essential AI app features."
+    },
+    {
+      "title": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+      "reason": "duplicate of bb44245f7f58"
+    },
+    {
+      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow",
+      "reason": "score 3: Duplicate of existing story on OpenAI struggling to close its $20B funding round at a $1.25T valuation."
+    },
+    {
+      "title": "From analytics to autonomy: How enterprises can let AI act without losing control",
+      "reason": "score 4: Routine commentary from EY GDS on enterprise AI autonomy at TechSparks 2026."
+    },
+    {
+      "title": "Ambak raises $15M in Series A led by Z47 and Quona Capital",
+      "reason": "score 4: Fintech Series A funding round where AI is mentioned as a minor operational component."
+    },
+    {
+      "title": "Anthropic delays next AI model by six weeks , calls for mandatory safety rules for AI firms",
+      "reason": "duplicate of bf71e8030c04"
+    },
+    {
+      "title": "I love people more : OpenAI CEO Sam Altman calls for limits on superintelligence",
+      "reason": "duplicate of 42e75c4eeacc"
+    },
+    {
+      "title": "Three - tier mechanism to oversee Gujarat plan to train five lakh youth in AI",
+      "reason": "score 4: Regional government training program rollout for youth in AI."
+    },
+    {
+      "title": "AI Enters Classrooms : How Institutions Are Preparing Students for the Future",
+      "reason": "score 3: General educational commentary on AI entering classrooms."
+    },
+    {
+      "title": "Jensen Huang faces US lawmakers : Nvidia CEO to answer questions on China spy links and chip exports",
+      "reason": "duplicate of bb44245f7f58"
+    },
+    {
+      "title": "Slopaganda : Oxfords Word of the Year 2026 captures the growing menace of AI - driven propaganda",
+      "reason": "score 5: Oxford Word of the Year announcement highlighting AI-driven propaganda."
+    },
+    {
+      "title": "World At AI Tipping Point , Warns united kingdom PM | 1650 AM ( Bollywood Hits )",
+      "reason": "duplicate of 4eb945abfb1f"
+    },
+    {
+      "title": "Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia (Financial Times)",
+      "reason": "variety: already 2 stories from financial times this run"
+    }
+  ],
+  "written": [
+    {
+      "id": "66ae3eb33164",
+      "headline": "OpenAI struggles to close $20B funding round amid investor concerns",
+      "category": "industry",
+      "summary": "OpenAI has struggled to close a $20 billion funding round and extended deadlines after cutting its initial $30 billion target and lowering its valuation. Investor caution has increased following valuation concerns and rival Anthropic's lower-than-expected IPO valuation.",
+      "url": "https://techmeme.com/261201/p1",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "a4714cbd84df",
+      "headline": "Anthropic says its cryptography research does not compromise current encryption standards",
+      "category": "safety",
+      "summary": "Anthropic stated that its recent cryptography research poses no immediate threat to existing digital security systems after speculation that it had compromised standards like RSA-2048. The Cryptography Incident Review Group confirmed that Anthropic's mathematical findings fall far short of compromising current NIST standards.",
+      "url": "https://thenorwester.ca/anthropic-says-its-ai-research-has-not-compromised-current-encryption-standards",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "1aca68ba75a2",
+      "headline": "South Korea's November exports double on AI chip demand",
+      "category": "industry",
+      "summary": "South Korea's November exports doubled year-over-year to $121.6 billion, driven by AI-driven chip demand with semiconductors making up 51.8% of the total. Year-to-date exports reached $1.05 trillion, with a forecast of $1.17 trillion for 2026.",
+      "url": "https://techmeme.com/261201/p3",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "41349593457f",
+      "headline": "Perplexity sued over alleged Comet browser tracking despite privacy opt-out",
+      "category": "industry",
+      "summary": "Two Comet browser users filed a class-action lawsuit against Perplexity AI, alleging that the browser transmitted full URLs to its servers despite users turning off a privacy setting. The complaint states that background extensions collected browsing data without user consent.",
+      "url": "https://medianama.com/2026/12/223-privacy-switch-suggestion-perplexity-comet-privacy",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "b7d576a96cda",
+      "headline": "Delhi HC protects surgeon Devi Shetty’s personality rights",
+      "category": "policy",
+      "summary": "The Delhi High Court permanently barred the unauthorized use of surgeon Dr Devi Prasad Shetty’s name, image, and likeness by several Facebook pages, YouTube channels, and unidentified individuals. The court ruled that Meta and Google must independently assess new complaints of infringing content rather than executing automatic takedowns.",
+      "url": "https://medianama.com/2026/12/223-delhi-hc-devi-prasad-shetty-personality-rights",
+      "sources": 2,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "ignored made-up duplicate id a4714cbd84df for 'Anthropic says it found a theoretical way to crack'",
+    "not India desk: '‘A privacy switch is not a suggestion’: Perplexity'",
+    "ignored made-up duplicate id 66ae3eb33164 for 'OpenAI struggles to close $20 billion fundraise as'"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 142.9,
+    "audit": 0.0,
+    "plan": 90.7,
+    "judge": 23.8,
+    "verify and write": 113.7,
+    "videos": 3.4,
+    "tagging": 1.8,
+    "explainers": 0.0,
+    "trackers": 3.6,
+    "claims": 2.2,
+    "model tracker": 0.1,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 9.1,
+    "briefing": 3.2,
+    "self-review": 0.0,
+    "photos": 14.8,
+    "stock photos": 2.4,
+    "daily email": -0.0,
+    "alerts": 4.3
+  },
+  "fetched": 3100,
+  "fresh": 116,
+  "plan": {
+    "focus": "Chasing the fallout from the Anthropic encryption breakthrough, OpenAI's funding headwinds, and global semiconductor policy shifts.",
+    "priorities": [
+      "Anthropic Says Its AI Research Has Not Compromised Current Encryption  (Clarifies Anthropic's stance that current encryption standards remain uncompromised after their mathematical discovery.)",
+      "Sources: OpenAI has been struggling to close a $20B round at a $1.25T  (Crucial financial update on OpenAI struggling to close its massive $20B fundraise amidst valuation pushback.)",
+      "South Korea's November exports doubled YoY to $121.6B on AI-driven chi (Macro data showing South Korea's November exports doubling on AI chip demand.)",
+      "Sources: Nscale has ~$3B in compute leasing deals with Chinese custome (Reports on Nscale's $3B compute leasing deals with Chinese customers and Tencent in Indonesia.)",
+      "Amazon takes on Microsoft Office with AI - powered docs , spreadsheets (Amazon launching AI-powered docs, spreadsheets, and slides to challenge Microsoft Office.)"
+    ],
+    "thin_areas": [
+      "business",
+      "india"
+    ],
+    "searches": [
+      "Anthropic lattice cryptography encryption standard impact: 6 new"
+    ],
+    "dig_deeper": [
+      "Sources: OpenAI has been struggling to close a $20B round at a $1.25T ",
+      "Anthropic Says Its AI Research Has Not Compromised Current Encryption "
+    ]
+  },
+  "judged": 80,
+  "kept": 6,
+  "research": {
+    "investigated": 5,
+    "confirmed": 5,
+    "tool_calls": 13
+  },
+  "research_log": [
+    "Sources: OpenAI has been struggling to close a $20B round at a $1.25T : confirmed (searched “OpenAI struggling to close funding round Financial Times $20B $1.25T valuation”; read indiatimes.com)",
+    "Anthropic Says Its AI Research Has Not Compromised Current Encryption : confirmed (searched “Anthropic AI research encryption standards”; read theverge.com)",
+    "South Korea's November exports doubled YoY to $121.6B on AI-driven chi: confirmed (searched “South Korea November exports doubled AI chip demand Financial Times Daniel Tudor”; read ft.com; read marketwatch.com)",
+    "‘A privacy switch is not a suggestion’: Perplexity sued over alleged C: confirmed (searched “Perplexity sued Comet browser tracking privacy switch”; read firstpost.com; read neowin.net)",
+    "Delhi HC protects surgeon Devi Shetty’s personality rights, but no aut: confirmed (searched “Delhi HC Devi Shetty personality rights deepfakes”; searched “Devi Shetty Delhi High Court personality rights deepfakes”; searched “\"Devi Shetty\" \"Delhi High Court\"”)"
+  ],
+  "threads": [
+    "AI cryptanalysis breakthrough and security response: Anthropic says its cryptography research does not compromise",
+    "South Korea chip exports and state support: South Korea's November exports double on AI chip demand",
+    "Delhi HC personality rights rulings: Delhi HC protects surgeon Devi Shetty’s personality rights"
+  ],
+  "videos": {
+    "OpenAI": "ok (13 in feed, 0 new)",
+    "Anthropic": "ok (13 in feed, 0 new)",
+    "Google DeepMind": "ok (14 in feed, 1 new)",
+    "Google for Developers": "ok (11 in feed, 0 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (12 in feed, 0 new)",
+    "NVIDIA": "ok (4 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "AI Explained": "ok (15 in feed, 2 new)",
+    "Lex Fridman": "ok (14 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
+    "No Priors": "ok (2 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (3 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "6 kept from 6 new",
+  "tagged": 5,
+  "trackers": "filed 3 stories; updated ai-infrastructure, ai-money",
+  "claims": "289 tracked, 283 open, 0 updated this run",
+  "model_tracker": "81 models, 8 changes today",
+  "top_voices_sources": {
+    "tv-mollick": "ok (1)",
+    "tv-lambert": "ok (1)",
+    "tv-swyx": "ok (8)",
+    "tv-dwarkesh": "ok (2)",
+    "tv-raschka": "ok (0)",
+    "tv-karpathy": "ok (0)",
+    "tv-evans": "ok (0)",
+    "x-coverage": "ok (1 of 6 articles, bing)",
+    "hn": "ok (0)"
+  },
+  "top_voices": "skipped: only 1 debates passed the checks",
+  "briefing": "4 themes from 20 stories",
+  "india_briefing": "4 themes from 7 stories",
+  "photos": "3 saved, 1 unavailable",
+  "stock photos": "2 added",
+  "alerts": "18 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":26}",
+  "ai_requests_run": 42,
+  "ai_tokens_run": 126633,
+  "ai_requests_today": 113,
+  "provider_log": []
+}
