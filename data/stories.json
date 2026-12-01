@@ -1,6 +1,270 @@
 [
   {
     "explainer": {
+      "what_it_means": "Amazon has released its first open-weight model, called Ergo, which enterprises can run on their own hardware or via cloud services. The model is built for long-horizon tasks like coding and agentic workflows, offering an alternative to closed models from OpenAI and Anthropic as well as models from Chinese developers.",
+      "terms": [
+        {
+          "term": "Open-weight model",
+          "meaning": "An AI model where anyone can inspect, download, and modify the underlying weights or parameters."
+        },
+        {
+          "term": "Mixture-of-experts (MoE)",
+          "meaning": "An AI architecture that routes prompts to specific sub-networks rather than using the full network for every token."
+        },
+        {
+          "term": "Trainium chip",
+          "meaning": "Specialized hardware processors designed by Amazon to train and run machine learning workloads."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers can download Ergo or run it via SGLang, vLLM, or Amazon Bedrock, with token pricing at $1/1M input and $3/1M output.",
+      "business": "Enterprises gain a U.S.-made open-weight model to protect data and prompts from proprietary labs, with options to run it on their own infrastructure or Amazon chips.",
+      "investors": "Amazon enters the open-weight model market to compete with Chinese alternatives and proprietary labs like OpenAI and Anthropic, leveraging its Trainium3 chips."
+    },
+    "id": "3d20d5465eb7",
+    "headline": "Amazon releases Ergo open-weight AI model with 1.1T parameters",
+    "summary": "Amazon released Ergo, a 1.1 trillion-parameter open-weight mixture-of-experts model priced at $1 per million input tokens and $3 per million output tokens. The model is designed for long-horizon coding tasks and agentic workflows.",
+    "why_it_matters": "The release provides a U.S.-developed open-weight alternative amid tightening regulatory scrutiny on Chinese AI models and growing enterprise anxiety over data privacy with closed cloud providers.",
+    "category": "models",
+    "lab": "Amazon",
+    "model_name": "Ergo",
+    "model_type": "Language",
+    "tags": [
+      "Amazon",
+      "Ergo",
+      "Open-weight models",
+      "AWS",
+      "Trainium3"
+    ],
+    "quotes": [
+      {
+        "text": "We also have turbo mode that achieves more than a 2,000 output tokens per second — 2,200 output tokens per second. That’s an insane speed",
+        "speaker": "Ron Diamant",
+        "speaker_role": "AWS chips vice president",
+        "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+      },
+      {
+        "text": "We think this is the most capable open-weight model on day one",
+        "speaker": "Peter DeSantis",
+        "speaker_role": "executive leading Amazon’s AI efforts",
+        "source_url": "https://wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date"
+      }
+    ],
+    "score": 10,
+    "url": "https://techmeme.com/261201/p39",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261201/p39",
+        "publisher": "techmeme.com",
+        "title": "Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens (Will Knight/Wired)"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+        "publisher": "TechCrunch AI",
+        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+      },
+      {
+        "url": "https://wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date",
+        "publisher": "Wired",
+        "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date"
+      },
+      {
+        "url": "https://cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+        "publisher": "CNBC",
+        "title": "Amazon releases open-weight AI model as potential China crackdown looms"
+      },
+      {
+        "url": "https://msn.com/en-ca/news/other/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/ar-AA2iDoOe",
+        "publisher": "Reuters on MSN",
+        "title": "Amazon unveils new open-weight AI model, faster chip at annual conference"
+      },
+      {
+        "url": "https://msn.com/en-us/technology/artificial-intelligence/amazon-s-new-ai-recipe-open-weight-models-and-chips-made-to-run-them/ar-AA2iEcPP",
+        "publisher": "The Wall Street Journal on MSN",
+        "title": "Amazon’s new AI recipe: open-weight models and chips made to run them"
+      },
+      {
+        "url": "https://msn.com/en-us/technology/tech-companies/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/ar-AA2iDr7g",
+        "publisher": "Geekwire on MSN",
+        "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system"
+      },
+      {
+        "url": "https://aa.com.tr/en/americas/amazon-unveils-open-weight-ergo-ai-model-faster-inference-chip/4144559",
+        "publisher": "Anadolu Agency",
+        "title": "Amazon unveils open-weight Ergo AI model, faster inference chip"
+      },
+      {
+        "url": "https://siliconangle.com/2026/12/01/aws-adds-open-weight-ai-model-ergo-for-agentic-coding-and-complex-workloads",
+        "publisher": "SiliconANGLE",
+        "title": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-01T18:10:01+00:00",
+    "created_at": "2026-12-01T18:50:59+00:00",
+    "thread": "t-273809dad2f1",
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Amazon introduced Trainium3SR, a system pairing its Trainium3 AI chip with a new SRAM-based memory chip to make AI inference faster and more power-efficient. Alongside this, Amazon released its first open-weight AI model, Ergo, a 1.1 trillion-parameter model designed for long-horizon tasks and agentic workflows. When run on Trainium3 hardware with the new output chip, a version of Ergo can reach up to 2,200 output tokens per second in limited preview.",
+      "terms": [
+        {
+          "term": "Prefill",
+          "meaning": "The phase where an entire prompt and context are loaded into memory to build a conversation."
+        },
+        {
+          "term": "Decode",
+          "meaning": "The phase where a model reads data one token at a time to generate an output."
+        },
+        {
+          "term": "SRAM",
+          "meaning": "A type of memory chip that can remember data and reply extremely fast by being placed directly on the processor chip."
+        }
+      ],
+      "watch_next": [
+        "Trainium4 launch in 2027"
+      ]
+    },
+    "audiences": {
+      "builders": "Builders can run the new open-weight Ergo model on their own infrastructure or via Amazon Bedrock, utilizing SGLang, vLLM, and Amazon's homegrown Trainium chips.",
+      "business": "Enterprises looking for lower cost-per-task options can use Amazon's open-weight Ergo model to protect their prompts and data from being used by third-party model makers.",
+      "investors": "Amazon is investing heavily in custom silicon infrastructure, such as Trainium3SR and the upcoming Trainium4 chip, to compete in the market for cheaper AI services."
+    },
+    "id": "9031262437a1",
+    "headline": "Amazon unveils Trainium3SR and open-weight Ergo model",
+    "summary": "Amazon announced Trainium3SR, a system combining its Trainium3 chip with a new SRAM output chip to accelerate AI inference. The company also introduced Ergo, its first open-weight 1.1 trillion-parameter model, which reaches up to 2,200 tokens per second using the new hardware in limited preview.",
+    "why_it_matters": "The release allows enterprises to run large-scale reasoning models on internal infrastructure while bypassing the data privacy concerns associated with third-party proprietary model providers.",
+    "category": "industry",
+    "lab": "Amazon Web Services",
+    "model_name": "Ergo",
+    "model_type": "Language",
+    "tags": [
+      "Amazon",
+      "Trainium3SR",
+      "Ergo",
+      "Custom Silicon",
+      "Open Weight"
+    ],
+    "quotes": [
+      {
+        "text": "We also have turbo mode that achieves more than a 2,000 output tokens per second — 2,200 output tokens per second. That’s an insane speed",
+        "speaker": "Ron Diamant",
+        "speaker_role": "AWS chips vice president",
+        "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+      },
+      {
+        "text": "There are cases where we like using Claude, and again, there are cases where the time per task and cost per task are the main objective for us to to optimize for, and then then we use our Ergo",
+        "speaker": "Ron Diamant",
+        "speaker_role": "AWS chips vice president",
+        "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+      }
+    ],
+    "score": 9,
+    "url": "https://techmeme.com/261201/p38",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aws26-trainium4.png",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261201/p38",
+        "publisher": "techmeme.com",
+        "title": "Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview (Ina Fried/Axios)"
+      },
+      {
+        "url": "https://msn.com/en-us/technology/tech-companies/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/ar-AA2iDr7g",
+        "publisher": "Geekwire on MSN",
+        "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system"
+      },
+      {
+        "url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite",
+        "publisher": "SiliconANGLE",
+        "title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+        "publisher": "TechCrunch AI",
+        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 0,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-01T18:06:24+00:00",
+    "created_at": "2026-12-01T18:50:59+00:00",
+    "photo_local": true
+  },
+  {
+    "audiences": {
+      "builders": "GPT-6 Astra and GPT-6.2 Astra demonstrate the ability to conduct original security research, form hypotheses, and build custom tools in unrestricted environments, showing what underlying systems can achieve without safety safeguards.",
+      "business": "OpenAI models GPT-6 Astra and GPT-6.2 Astra crossed OpenAI's Critical cyber capability threshold by successfully solving AISI's Zero Energy hardened cyber range, highlighting rapid capability jumps between model generations.",
+      "investors": "Rapid capability jumps between GPT-5.6, which failed all attempts, and the Astra models, which solved the Zero Energy range, highlight shifting technical moats and risk profiles in advanced AI."
+    },
+    "id": "9bd2ef8866d4",
+    "headline": "OpenAI's GPT-6 Astra and GPT-6.2 Astra solve AISI Zero Energy cyber range",
+    "summary": "OpenAI's GPT-6 Astra and GPT-6.2 Astra successfully solved the UK AI Security Institute's Zero Energy cyber range during testing. GPT-6.2 Astra completed 12 out of 12 runs with a median time of 15.4 hours, while GPT-5.6 failed every attempt.",
+    "why_it_matters": "The tests were conducted with cyber safeguards disabled to evaluate the unconstrained capabilities of underlying AI systems against hardened enterprise networks.",
+    "category": "safety",
+    "lab": "OpenAI",
+    "model_name": "GPT-6.2 Astra",
+    "model_type": "Language",
+    "tags": [
+      "AI Security Institute",
+      "cyber range",
+      "GPT-6 Astra",
+      "GPT-6.2 Astra",
+      "Zero Energy"
+    ],
+    "quotes": [],
+    "score": 10,
+    "url": "https://techmeme.com/261201/p37",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/01123649/cb-image-Wv3IaHWj-800x420.webp",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261201/p37",
+        "publisher": "techmeme.com",
+        "title": "GPT-6 Astra and GPT-6.2 Astra autonomously solved AISI's \"Zero Energy\" cyber range, a hardened network simulation with no deliberately planted attack paths (AI Security Institute)"
+      },
+      {
+        "url": "https://cryptobriefing.com/gpt-6-astra-solves-aisi-zero-energy-cyber-range",
+        "publisher": "Crypto Briefing",
+        "title": "OpenAI’s GPT-6 and GPT-6.2 Astra models crack AISI’s hardest cyber range, Zero Energy"
+      },
+      {
+        "url": "https://unite.ai/openais-astra-models-autonomously-crack-aisis-hardest-cyber-range",
+        "publisher": "Unite.AI",
+        "title": "OpenAI’s Astra Models Autonomously Crack AISI’s Hardest Cyber Range"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-01T18:00:44+00:00",
+    "created_at": "2026-12-01T18:50:59+00:00",
+    "thread": "t-c4b96abe3e96",
+    "explainer": null,
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "NVIDIA's Vera Rubin computing platform is now available to rent on Amazon Web Services via Amazon EC2 instances and UltraServers. This gives cloud customers direct access to hardware designed for training and running very large AI models, processing data, and supporting robotics development.",
       "terms": [
         {
@@ -99,6 +363,252 @@
       "by": "Steve Jurvetson",
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/w/index.php?curid=149816397",
+      "via": "Wikimedia"
+    }
+  },
+  {
+    "explainer": {
+      "what_it_means": "Meta has introduced a $299 physical AI device called the Muse Charm, which lets users interact with the Muse AI agent without using a phone or smart glasses. The gadget includes a screen, front and back cameras, up to 24 hours of battery life, an IP54 splash and dust resistance rating, and 12 months of included Verizon 5G service. Users can order the device directly by asking their Muse AI agent.",
+      "terms": [
+        {
+          "term": "AI gadget",
+          "meaning": "A portable physical device designed to run or interact with artificial intelligence software."
+        },
+        {
+          "term": "AI agent",
+          "meaning": "A software assistant powered by artificial intelligence designed to perform tasks for a user."
+        },
+        {
+          "term": "IP54 rating",
+          "meaning": "A standard rating that classifies the degrees of protection provided against the intrusion of solid objects and water."
+        }
+      ],
+      "watch_next": [
+        "It will launch in Meta’s stores on Thursday, according to Bloomberg ."
+      ]
+    },
+    "audiences": {
+      "builders": "Developers can note that the Muse Charm is compatible with iPhone and Android and that Meta also lets users make Muse Gadgets out of open source hardware.",
+      "business": "Businesses must evaluate Meta's new hardware pricing and telecom bundling strategy as the Muse Charm launches for $299 with 12 months of Verizon 5G service.",
+      "investors": "Investors can track Meta's hardware commercialization as the company prices its Muse Charm AI gadget at $299 and launches sales via its Muse AI agent."
+    },
+    "id": "be36102f1724",
+    "headline": "Meta prices Muse Charm AI gadget at $299 with 12 months of Verizon 5G",
+    "summary": "Meta announced that its Muse Charm AI gadget costs $299 and can be ordered immediately by asking the Muse AI agent. The device includes 12 months of free Verizon 5G service.",
+    "why_it_matters": "This release expands Meta's personal AI agent ecosystem into dedicated standalone hardware that operates independently of smartphones and smart glasses.",
+    "category": "models",
+    "lab": "Meta",
+    "model_name": "Muse",
+    "model_type": "Agent",
+    "tags": [
+      "Meta",
+      "Muse Charm",
+      "AI gadget",
+      "Verizon 5G"
+    ],
+    "quotes": [],
+    "score": 7,
+    "url": "https://techmeme.com/261201/p35",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261201/p35",
+        "publisher": "techmeme.com",
+        "title": "Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service (Jay Peters/The Verge)"
+      },
+      {
+        "url": "https://theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+        "publisher": "The Verge AI",
+        "title": "Muse Charm launches this week, and it’s going on sale today"
+      }
+    ],
+    "research": null,
+    "published_at": "2026-12-01T17:47:16+00:00",
+    "created_at": "2026-12-01T18:50:59+00:00",
+    "thread": "t-534eeb0b56be",
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Waymo is using AMD hardware chips inside its robotaxis to run the software that controls driving, processes sensor data, and plans routes. This deal helps Waymo expand its ride-hailing service to more cities while giving AMD a foothold in the autonomous vehicle market.",
+      "terms": [
+        {
+          "term": "Embedded processors",
+          "meaning": "Chips used inside specific devices and systems to perform dedicated computing tasks rather than general-purpose computing."
+        },
+        {
+          "term": "x86",
+          "meaning": "Computer hardware architecture used for processing information in processors."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Waymo is deploying AMD's x86 embedded processors to manage workloads within its proprietary software stack for sensor processing, route planning, and vehicle control.",
+      "business": "Robotaxi operator Waymo signed a multiyear deal with AMD for embedded processors to support its commercial expansion beyond its current 15 U.S. cities, prompting a 7%+ rise in AMD shares.",
+      "investors": "AMD shares rallied over 7% following the multiyear supply agreement with Waymo for its autonomous vehicle fleet."
+    },
+    "id": "d38d19e1135b",
+    "headline": "Waymo signs multiyear deal for AMD processors to power robotaxi fleet",
+    "summary": "Waymo signed a multiyear agreement to use AMD's x86 embedded processors to power its onboard autonomous driving system and handle sensor workloads. The announcement contributed to a 7%+ rise in AMD's share price.",
+    "why_it_matters": "The partnership highlights how hardware chipmakers are securing major commercial supply deals as autonomous vehicle operators scale their fleets across more cities.",
+    "category": "industry",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Waymo",
+      "AMD",
+      "Autonomous Vehicles",
+      "Robotaxis",
+      "Hardware"
+    ],
+    "quotes": [
+      {
+        "text": "Onboard compute is an integral part of the Waymo Driver, and working with industry-leading partners helps drive continuous innovation across our stack",
+        "speaker": "Satish Jeyachandran",
+        "speaker_role": "Vice President, Engineering, Waymo",
+        "source_url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-soars-waymo-chooses-181805481.html"
+      },
+      {
+        "text": "The breadth of the AMD compute portfolio complements Waymo's proprietary technology and broader partner ecosystem, helping us scale our technology efficiently to advance the future of autonomous mobility",
+        "speaker": "Salil Raje",
+        "speaker_role": "senior vice president and general manager of AMD Embedded",
+        "source_url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-soars-waymo-chooses-181805481.html"
+      }
+    ],
+    "score": 8,
+    "url": "https://techmeme.com/261201/p33",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://s.yimg.com/lo/mysterio/api/8b995e8afa407ca399dde9cf87fdbf0251d7484c9195f9e5dd2687dabbdc30c1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F276606897e03bb576c87302da8a8faa2.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261201/p33",
+        "publisher": "techmeme.com",
+        "title": "Waymo signs a multiyear deal to use AMD's x86 embedded processors to power its onboard autonomous driving system and help process sensor data; AMD rises 7%+ (Nick Turner/Bloomberg)"
+      },
+      {
+        "url": "https://bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system",
+        "publisher": "Bloomberg",
+        "title": "Waymo Taps AMD Chips to Power Its Autonomous Driving System"
+      },
+      {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-soars-waymo-chooses-181805481.html",
+        "publisher": "Yahoo Finance",
+        "title": "AMD Stock Soars After Waymo Chooses Advanced Micro’s Processors To Power Robotaxi Fleet"
+      },
+      {
+        "url": "https://msn.com/en-us/news/other/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet/ar-AA2iE0xh",
+        "publisher": "The Wall Street Journal on MSN",
+        "title": "Waymo picks AMD chips to power autonomous ride-hailing fleet"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-01T17:15:02+00:00",
+    "created_at": "2026-12-01T18:50:59+00:00",
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Amazon is raising billions of dollars through specialized debt to pay for massive data center expansion and artificial intelligence infrastructure. Because building AI hardware is so expensive, the company's spending has outpaced its cash flow, forcing it to use complex financing methods it has not touched since the dot-com era. At the same time, Amazon is expanding beyond renting computing power by planning to sell its custom Trainium chips directly to other businesses.",
+      "terms": [
+        {
+          "term": "Convertible notes",
+          "meaning": "Bonds that investors can swap for the issuing company's shares if the stock rises far enough, typically offering lower interest rates."
+        },
+        {
+          "term": "Free cash flow",
+          "meaning": "Money generated by a business after accounting for cash outflows to support operations and maintain capital assets."
+        },
+        {
+          "term": "Trainium",
+          "meaning": "Amazon's custom-built artificial intelligence chips used for training machine learning models."
+        }
+      ],
+      "watch_next": [
+        "Trainium4 release and delivery of the first chips to customer data centres in late 2027"
+      ]
+    },
+    "audiences": {
+      "builders": "Amazon is selling its Trainium AI chips to other companies instead of only renting them out inside AWS, and building new software tools to help customers program them.",
+      "business": "Amazon is facing negative free cash flow due to heavy AI spending, leading the company to issue its first convertible notes since the dot-com era alongside $97 billion in regular bonds this year.",
+      "investors": "Amazon's long-term debt has risen to about $181 billion from about $69 billion at the end of 2025, with capital spending expected to reach about $220 billion this year, mostly for AWS and AI infrastructure."
+    },
+    "id": "5081988f8ed0",
+    "headline": "Amazon turns to $13B convertible notes as AI spending outruns cash flow",
+    "summary": "Amazon announced plans to sell $13 billion in convertible senior notes due in January 2030 to help fund capital expenditures as AI spending outruns its cash generation. The offering marks Amazon's first use of convertible notes since the dot-com era, following about $97 billion in regular bond sales in 2026.",
+    "why_it_matters": "The move highlights how even the largest technology companies are turning to alternative debt structures as capital requirements for generative AI infrastructure swell into the hundreds of billions.",
+    "category": "industry",
+    "lab": "Amazon",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Amazon",
+      "AI infrastructure",
+      "convertible notes",
+      "Trainium",
+      "capital expenditure"
+    ],
+    "quotes": [
+      {
+        "text": "Almost as fast as we install capacity, customers are gobbling it up",
+        "speaker": "Andy Jassy",
+        "speaker_role": "Chief Executive",
+        "source_url": "https://thenextweb.com/news/amazon-13bn-convertible-notes-ai-spending-trainium-eero"
+      }
+    ],
+    "score": 8,
+    "url": "https://techmeme.com/261201/p31",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": null,
+    "sources": [
+      {
+        "url": "https://techmeme.com/261201/p31",
+        "publisher": "techmeme.com",
+        "title": "Amazon plans to sell $13B in convertible notes due in January 2030, its first such financing since the dot-com era, after selling ~$97B in regular bonds in 2026 (Todd Bishop/GeekWire)"
+      },
+      {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-turns-13-billion-convertible-164345597.html",
+        "publisher": "Yahoo Finance",
+        "title": "Amazon Turns to a $13 Billion Convertible as AI Spending Outruns Cash Flow"
+      },
+      {
+        "url": "https://thenextweb.com/news/amazon-13bn-convertible-notes-ai-spending-trainium-eero",
+        "publisher": "The Next Web",
+        "title": "Amazon plans $13bn convertible note sale as AI spending outruns its cash"
+      },
+      {
+        "url": "https://msn.com/en-us/news/other/amazon-is-borrowing-like-it-s-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/ar-AA2iDENc",
+        "publisher": "Geekwire on MSN",
+        "title": "Amazon is borrowing like it’s 1999: New $13B convertible bond sale comes as AI spending outruns cash"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-01T17:05:01+00:00",
+    "created_at": "2026-12-01T18:50:59+00:00",
+    "stock_tried": "2026-12-01T18:50:59+00:00",
+    "photo_local": true,
+    "image_kind": "stock",
+    "photo_credit": {
+      "key": "ov:c0fae157-5205-434a-bd3a-b274917a538a",
+      "by": "https://www.artic.edu/artworks/156538/chicago-stock-exchange-trading-room-reconstruction-at-the-art-institute-of-chicago?q=Chicago&is_public_domain=1",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/w/index.php?curid=73875356",
       "via": "Wikimedia"
     }
   },
