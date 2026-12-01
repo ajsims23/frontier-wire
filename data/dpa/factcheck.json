@@ -2931,15 +2931,56 @@
   },
   "ad89d062383c": {
    "date": "2026-12-01",
-   "outcome": "retry",
-   "attempts": 1,
-   "why": "ruling failed the checks"
+   "outcome": "corrected",
+   "note": "Reworded the essay claim to match sources; other claims confirmed.",
+   "edits": {
+    "summary": {
+     "from": "Anthropic delayed pretraining of its next AI model generation by at least six weeks to January and moved over 100 staff to safety projects. CEO Dario Amodei published an essay urging Congress to pass binding legislation for AI risk assessments and safeguards.",
+     "to": "Anthropic delayed pretraining of its next AI model generation by at least six weeks to January and moved over 100 staff to safety projects. CEO Dario Amodei published an essay urging Congress to pass laws on risk assessments and proposing binding AI legislation."
+    }
+   },
+   "rulings": [
+    {
+     "claim": "Anthropic delayed pretraining of its next AI model generation by at least six weeks to January.",
+     "ruling": "confirmed",
+     "evidence": "The company delayed pretraining for its next generation by at least six weeks, from November to January."
+    },
+    {
+     "claim": "Anthropic moved over 100 staff to safety projects.",
+     "ruling": "confirmed",
+     "evidence": "The company is pulling more than 100 staffers into safety projects to make it happen."
+    },
+    {
+     "claim": "CEO Dario Amodei published an essay urging Congress to pass binding legislation for AI risk assessments and safeguards.",
+     "ruling": "reword",
+     "evidence": "CEO Dario Amodei published an essay urging Congress to pass laws on risk assessments and proposing binding AI legislation."
+    }
+   ],
+   "sources_read": 3,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 2
   },
   "bff1c51cc215": {
    "date": "2026-12-01",
    "outcome": "retry",
-   "attempts": 1,
+   "attempts": 2,
    "why": "ruling failed the checks"
+  },
+  "466b90d33398": {
+   "date": "2026-12-01",
+   "outcome": "confirmed",
+   "note": "The flagged claim is confirmed; sources state Embo emerged from stealth with a $110M seed round led by a16z.",
+   "edits": {},
+   "rulings": [
+    {
+     "claim": "Embo emerged from stealth with a $110 million seed round",
+     "ruling": "confirmed",
+     "evidence": "Embo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with a $110M seed led by a16z"
+    }
+   ],
+   "sources_read": 1,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 1
   }
  }
 }
