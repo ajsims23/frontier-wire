@@ -1704,15 +1704,16 @@
     }
    ],
    "evidence": [
+    "7a06834cd28c",
     "ef3910f6a7af"
    ],
    "ring": "assess",
    "proposed": "",
    "quadrant": "models",
-   "capability": "productivity",
-   "rationale": "Loop‑transformer coding model may improve script generation cost‑effectively; assess for productivity/coding assistance.",
-   "updated": "2026-11-24",
-   "model": "groq/openai/gpt-oss-120b"
+   "capability": "doc_extraction",
+   "rationale": "Offers a 1M-token context window and loop transformer architecture for long-document extraction and coding. Remains in assess until tested on DPA-style fund annual reports.",
+   "updated": "2026-12-02",
+   "model": "gemini/gemini-3.5-flash-lite"
   },
   "grok-ai-image-tool": {
    "key": "grok-ai-image-tool",
@@ -2404,6 +2405,52 @@
    "rationale": "Provides structured governance for AI agents; could improve DPA's agentic automation reliability, but needs evaluation on DPA-style tasks.",
    "updated": "2026-12-02",
    "model": "groq/openai/gpt-oss-120b"
+  },
+  "claude-on-aws-on-premises": {
+   "key": "claude-on-aws-on-premises",
+   "name": "Claude on AWS (On-Premises)",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-12-02",
+     "from": "",
+     "to": "assess",
+     "why": "Allows running Claude models locally via AWS for confidential financial documents under strict client data residency rules. Needs evaluation on DPA-style deployment setup and latency before hands-on trials."
+    }
+   ],
+   "evidence": [
+    "8c5d30bc595d"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "governance",
+   "rationale": "Allows running Claude models locally via AWS for confidential financial documents under strict client data residency rules. Needs evaluation on DPA-style deployment setup and latency before hands-on trials.",
+   "updated": "2026-12-02",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "molmoweb-2": {
+   "key": "molmoweb-2",
+   "name": "MolmoWeb 2",
+   "first_seen": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-12-02",
+     "from": "",
+     "to": "assess",
+     "why": "Open visual web agents for multi-step web browsing tasks. Needs evaluation on DPA-style market research and competitor data retrieval before hands-on trials."
+    }
+   ],
+   "evidence": [
+    "622a06fa28d8"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "research",
+   "rationale": "Open visual web agents for multi-step web browsing tasks. Needs evaluation on DPA-style market research and competitor data retrieval before hands-on trials.",
+   "updated": "2026-12-02",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -2460,6 +2507,7 @@
   "5d27befedfa3",
   "5ea6f104b1e8",
   "60f45a639eb2",
+  "622a06fa28d8",
   "6373036a727f",
   "646e58946cb7",
   "68ff5ed661ee",
@@ -2476,6 +2524,7 @@
   "7737e173e31a",
   "77bf41c17995",
   "77d255b4e9ac",
+  "7a06834cd28c",
   "7a3f1296623a",
   "7c216e897ed3",
   "7d9b2122caf5",
@@ -2484,6 +2533,7 @@
   "84a41c24a3f1",
   "853b24ff0d6e",
   "88d7432c1d48",
+  "8c5d30bc595d",
   "8ccea7e89b70",
   "8ce253a3f85c",
   "9031262437a1",
@@ -2544,7 +2594,7 @@
   "fa5252ed6842",
   "fe7dc88f7aef"
  ],
- "updated_at": "2026-12-02T14:21:09+00:00",
+ "updated_at": "2026-12-02T17:20:53+00:00",
  "takeaways": {
   "written_at": "2026-12-01T20:20:55+00:00",
   "sig": "claude-code:assess|claude-fable-5-2:assess|dante-security:assess|ergo:assess|gpt-6-2-astra:assess|mai-code-2:trial|microsoft-agent-framework:hold|minimax:hold|muse-personal-ai-agent:assess|shellbench-benchmark:assess",
