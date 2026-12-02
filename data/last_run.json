@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-02T21:20:49+00:00",
+  "started_at": "2026-12-02T21:40:45+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -16,7 +16,7 @@
     "anthropic": "ok (6)",
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
-    "microsoft-ai": "ok (10)",
+    "microsoft-ai": "failed: HTTPStatusError: Server error '502 Bad Gateway' for url 'https://news.microsoft.com/source/feed/'\nFor more information check: https://dev",
     "mistral": "ok (6)"
   },
   "dropped": [],
@@ -28,14 +28,14 @@
   ],
   "mode": "breaking",
   "timings": {
-    "gather": 10.3,
+    "gather": 11.6,
     "judge": -0.0,
     "verify and write": -0.0,
     "photos": -0.0,
     "stock photos": -0.0,
-    "alerts": 2.1
+    "alerts": 1.7
   },
-  "fetched": 2531,
+  "fetched": 2521,
   "fresh": 1,
   "photos": "0 saved, 0 unavailable",
   "alerts": "28 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":0}",
