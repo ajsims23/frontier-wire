@@ -1,6 +1,20 @@
 {
   "models": [
     {
+      "id": "z-ai/glm-5.4",
+      "name": "GLM 5.4",
+      "lab": "Zhipu AI",
+      "released": "2026-12-02",
+      "context": 1048576,
+      "price_in": 1.4,
+      "price_out": 4.4,
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "lab": "Amazon",
@@ -622,18 +636,6 @@
       ]
     },
     {
-      "id": "z-ai/glm-5.2",
-      "name": "GLM 5.2",
-      "lab": "Zhipu AI",
-      "released": "2026-06-16",
-      "context": 1048576,
-      "price_in": 0.007,
-      "price_out": 5.8,
-      "inputs": [
-        "text"
-      ]
-    },
-    {
       "id": "moonshotai/kimi-k2.7-code",
       "name": "Kimi K2.7 Code",
       "lab": "Moonshot AI",
@@ -1095,13 +1097,6 @@
   "changes": [
     {
       "date": "2026-11-28",
-      "model": "DeepSeek V4 Flash 0731",
-      "lab": "DeepSeek",
-      "kind": "price_cut",
-      "text": "DeepSeek V4 Flash 0731 output price cut: $0.3 → $0.27 per 1M tokens"
-    },
-    {
-      "date": "2026-11-28",
       "model": "DeepSeek V4 Pro 0423",
       "lab": "DeepSeek",
       "kind": "price_rise",
@@ -1512,7 +1507,14 @@
       "lab": "DeepSeek",
       "kind": "price_cut",
       "text": "DeepSeek V4 Pro 0423 output price cut: $1.5099 → $1.5082 per 1M tokens"
+    },
+    {
+      "date": "2026-12-02",
+      "model": "GLM 5.4",
+      "lab": "Zhipu AI",
+      "kind": "new",
+      "text": "Now available: GLM 5.4 ($1.4 in / $4.4 out per 1M tokens)"
     }
   ],
-  "updated_at": "2026-12-02T03:51:02+00:00"
+  "updated_at": "2026-12-02T06:51:01+00:00"
 }
