@@ -1,75 +1,62 @@
-## Frontier Wire newsroom run — 2026-12-02T09:51:00+00:00
+## Frontier Wire newsroom run — 2026-12-02T12:51:05+00:00
 
-Fetched 3061 items · fresh 37 · judged 39 · kept 9 · **written 4**
-AI: 41 requests, 110,193 tokens this run · 190 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing the fallout from Jensen Huang's admissions and DeepSeek's massive funding while tracking enterprise AI metrics.
-  Priorities: After Months of Denials, Jensen Huang Admits NVIDIA Chips Were Funnell (Jensen Huang admits Nvidia chips were funnelled to China, directly impacting ongoing US export control storylines.); Why is DeepSeek , the low - cost AI challenger that shunned outside in (DeepSeek is reportedly raising nearly $23 billion, a massive capital move for the low-cost challenger.); Stripe: AI agent orders via Link totaled just ~$20M from Black Friday  (First real e-commerce data comparing Stripe AI agents and Shopify AI discovery over Black Friday/Cyber Monday.); Documents detail how malfunctioning Waymos strain city resources in Au (New documents reveal how malfunctioning Waymos strain city resources across major hubs.); Microsoft AI CEO Mustafa Suleyman slams Anthropic AI feeling approach  (Microsoft AI CEO Mustafa Suleyman publicly criticizes Anthropic's approach as dangerous.)
-  Thin areas: india, business
-  Searches: DeepSeek funding 23 billion: 0 new; Jensen Huang admits chips funneled China: 2 new
-  Dig deeper: After Months of Denials, Jensen Huang Admits NVIDIA Chips Were Funnell; Why is DeepSeek , the low - cost AI challenger that shunned outside in
-Research agent: investigated 5 stories with 14 tool calls, confirmed 4
+Fetched 2983 items · fresh 35 · judged 36 · kept 4 · **written 3**
+AI: 32 requests, 80,712 tokens this run · 222 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing the fallout from Nvidia congressional scrutiny while tracking new model releases and policy shifts.
+  Priorities: Nvidia's combative "fixer" Tim Teter is under heavy scrutiny in DC ove (Developments on Nvidia's Tim Teter and congressional scrutiny over China sales.); The Clay Mathematics Institute, which promised $1M to anyone who solve (Clay Mathematics Institute debating Riemann hypothesis award for Anthropic's Alpöge.); NVIDIA Unveils Nemotron 4, Vera Rubin Ramps to 1,000 Racks a Month (NVIDIA unveils Nemotron 4 and Vera Rubin manufacturing scale.); CellGemma – Model built to help accelerate discovery of new cancer the (Google DeepMind releases CellGemma for cancer therapy discovery.); Sources: Trump disbanded a Biden-era DOJ and Commerce Department strik (Trump administration disbands tech national security strike force amid AI lab espionage threats.)
+  Thin areas: india, models
+  Searches: Clay Mathematics Institute Anthropic Alpoge Riemann: 1 new
+  Dig deeper: The Clay Mathematics Institute, which promised $1M to anyone who solve; Nvidia's combative "fixer" Tim Teter is under heavy scrutiny in DC ove
+Research agent: investigated 4 stories with 11 tool calls, confirmed 3
 Daily briefing: 4 themes from 20 stories
-Threads updated: South Korea chip exports and state support: South Korea to introduce public AI service on Dec 15
-Videos: 9 kept from 9 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 0 new), Google DeepMind ok (14 in feed, 1 new), Google for Developers ok (11 in feed, 1 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (11 in feed, 2 new), NVIDIA ok (10 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 2 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (2 in feed, 0 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (4 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Top Voices: 2 debates from 50 posts by 8 people (3 removed by checks); 5 portraits, 4 pictures
-Photos: 3 saved, 0 unavailable
-Alerts: 22 events sent: {"subscribers":5,"sent":0,"queued":29}
+Threads updated: Clay Institute debates Riemann hypothesis prize for Alpöge: Clay Institute debates $1M prize for AI-assisted Riemann pro; US tech export controls and national security enforcement: Trump disbanded a tech national security strike force amid A
+Videos: 10 kept from 10 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 0 new), Google DeepMind ok (14 in feed, 1 new), Google for Developers ok (11 in feed, 1 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (11 in feed, 2 new), NVIDIA ok (10 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 2 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (2 in feed, 0 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (4 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 2 saved, 0 unavailable
+Alerts: 22 events sent: {"subscribers":5,"sent":0,"queued":14}
 Claims: 306 tracked, 299 open, 0 updated this run
-Trackers: filed 6 stories; updated us-china, ai-regulation, india-ai, ai-infrastructure
-Model tracker: 82 models, 10 changes today
-Tagged 4 stories by sector, region and deal
-India briefing: 4 themes from 7 stories
-Time: gather 111s, plan 24s, judge 8s, verify and write 157s, videos 3s, tagging 2s, trackers 6s, claims 3s, top voices 12s, briefing 3s, alerts 3s
+Trackers: filed 0 stories; no tracker changed
+Model tracker: 82 models, 11 changes today
+Tagged 3 stories by sector, region and deal
+India briefing: 2 themes from 6 stories
+Time: gather 103s, plan 2s, judge 8s, verify and write 73s, videos 4s, tagging 2s, trackers 14s, claims 2s, briefing 2s, stock photos 2s, alerts 6s
 
 ### New stories
-- **research** — [DeepSeek raises nearly $23 billion and targets early 2027 Shanghai IPO](https://thehindu.com/sci-tech/technology/why-is-deepseek-the-low-cost-ai-challenger-that-shunned-outside-investors-raising-nearly-23-billion-explained/article71766017.ece)  
-  Chinese AI startup DeepSeek raised about $15 billion in its second private funding round, following an initial $7.4 billion round, bringing its total recent fundraising to nearly $23 billion. The company reached a pre-round valuation of approximately $74 billion and is accelerating plans for a Shanghai IPO in early 2027.  
+- **research** — [Clay Institute debates $1M prize for AI-assisted Riemann proof](https://techmeme.com/261202/p9)  
+  The Clay Mathematics Institute is unsure whether to award its $1 million prize to Anthropic mathematician Levent Alpöge for an AI-assisted proof of the Riemann hypothesis. Institute President Martin Bridson stated that the rules were created before modern AI existed.  
   _4 source(s), 0 verified quote(s)_
-- **industry** — [AI agent shopping orders totaled ~$20M over Black Friday weekend](https://techmeme.com/261202/p5)  
-  Stripe reported that AI agent orders via Link totaled approximately $20 million from Black Friday to Cyber Monday. Meanwhile, Shopify stated that orders involving AI-assisted product discovery rose 560% year-over-year.  
-  _4 source(s), 0 verified quote(s)_
-- **industry** — [Neysa selects Nokia to scale AI infrastructure in India](https://dailyexcelsior.com/neysa-selects-nokia-to-scale-its-ai-infrastructure-in-india)  
-  Cloud service provider Neysa Networks selected Nokia to provide networking technology for AMD Instinct MI350X GPU clusters in India. The newly operational cluster in Mumbai uses Nokia's scale-out fabric and event-driven automation platform to support large-scale AI workloads.  
-  _4 source(s), 2 verified quote(s)_
-- **policy** — [South Korea to introduce public AI service on Dec 15](https://asiaone.com:443/asia/south-korea-introduce-public-ai-service-dec-15-minister-says)  
-  South Korea will launch a government-led public artificial intelligence service on December 15 under the AI for All initiative. Minister of Science and ICT Bae Kyung-hoon stated the service will feature a chatbot for government tasks and offer technology almost 90 per cent as good as paid foreign services.  
+- **policy** — [Trump disbanded a tech national security strike force amid AI espionage threats](https://techmeme.com/261202/p10)  
+  President Trump disbanded a Biden-era Department of Justice and Commerce Department strike force that had brought 25 tech national security cases. This action occurred as artificial intelligence laboratories faced growing espionage threats from foreign adversaries.  
+  _2 source(s), 0 verified quote(s)_
+- **models** — [Coforge launches Nuuron-powered Agent Development Lifecycle platform](https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production)  
+  Coforge launched a seven-stage Agent Development Lifecycle platform within its Nuuron enterprise AI suite to take AI agents from pilot to production. The platform requires defined artifacts, assigned owners, and governance checks at every stage before agents can operate autonomously.  
   _4 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Nvidia Jensen Huang wraps marathon 12 - hour interview , but leaves lawmakers frustrated — score 4: Routine rehash of Nvidia CEO Jensen Huang's congressional testimony already covered in multiple other items.
-- Jio Institute to host IDEA 2026 , an international conference on AI and data engineering — score 4: University conference announcement; minor academic event without substantial frontier news.
-- Tencent , Alibaba , and ByteDance shift Nvidia budgets to domestic chips after US curbs , sources say — duplicate of 858bc31807d3
-- OpenAI to offer USD 25 million in AWS credits to boost cybersecurity in essential services — duplicate of bfd301505ae0
-- TinyGo 0.45.0 — not AI: TinyGo 0.45.0 release has no AI relevance.
-- Pune-Based Unbox Robotics Partners with Germany's BUDDE Group to Expand in Europe — score 4: Unbox Robotics expanding warehouse automation in Europe features robotics and logistics, but the AI angle is secondary.
-- After Months of Denials, Jensen Huang Admits NVIDIA Chips Were Funnelled to China — duplicate of 991a25af0d4e
-- Building GenAI Apps and AI Agents? Intel Can Tell How to Do It On Your Laptop — score 4: Vendor promotional content / tutorial on running local GenAI apps on Intel hardware.
-- Waymo Taps AMD for Onboard Computing as Robotaxi Network Expands — score 4: Duplicate of already published story on Waymo signing multiyear deal for AMD processors.
-- Zoho Schools Halts New Software Training Due To “Poor” Job Prospects — score 4: Zoho altering its education program due to AI software disruption is an adjacent trend but lacks enough technical depth for a core story.
-- Kae Capital Offloads Zetwerk Shares Worth ₹250 Cr — not AI: Block deal in a B2B manufacturing company has no AI relevance.
-- Baaz Bikes Raises $5 Mn To Expand Into Mumbai, Bengaluru — not AI: EV startup funding; no AI angle.
-- Accel Sells 70 Lakh Swiggy Shares, Cuts Stake To 2.23% — not AI: Venture capital share sale in Swiggy; no AI angle.
-- Posts criticising the Delimitation Bill are being restricted. Here’s what the notices say and what they don’t — not AI: Social media restrictions on Delimitation Bill have no AI angle.
-- Amazon to shut Kindle e-book store in India: What changes for readers and authors? — not AI: Amazon shutting Kindle store in India has no AI angle.
-- India’s insurance regulator forms expert committee to review distribution reforms after receiving 2.18 lakh responses — not AI: Insurance regulation consultation review; no AI angle.
-- Noise Master Buds Open review: Are these Bose-tuned open-ear earbuds worth ₹9,999? — not AI: Review of consumer earbuds with no AI relevance.
-- Lack of AI-ready data biggest hurdle to AI adoption in Indias tax and finance functions: EY survey — score 6: EY survey highlights AI-ready data shortages and security concerns as key hurdles for AI adoption in Indian tax and finance functions.
-- Apple iPhone 18 may get manufacturing changes similar to iPhone 18e, leak suggests — not AI: General consumer electronics manufacturing leak lacks an AI focus.
-- These women researchers turned founders are taking their science to market — not AI: General roundup of women-led scientific startups without a specific AI focus.
-- India’s next productivity gap is on the court. A sports policy for the 35-to-60 workforce can help close it. — not AI: Opinion piece on workforce sports policy has no AI connection.
-- Building future-ready students: Why learning must go beyond textbooks. — score 3: General panel discussion on education and technology lacks specific AI breakthroughs or news.
-- Echoes of Earth gears up for 10th edition of its music festival this weekend — not AI: Music festival preview with no AI angle.
-- Actress Samantha Ruth Prabhu's perfume brand Secret Alchemist raises $6M in funding — not AI: D2C perfume brand funding has no AI relevance.
-- Google faces lawsuit from parents over AI in schools - The HinduBusinessLine — score 5: Parents file lawsuit against Google over AI in schools; same event as 1dc2f78eb965.
-- Microsoft AI CEO Mustafa Suleyman slams Anthropic AI feeling approach , says it is very dangerous and … — score 4: Indian publication reporting on Microsoft AI CEO Mustafa Suleyman's comments on Anthropic; general industry commentary.
-- Nvidia Chips Made It To China—Now Jensen Huang Must Answer This ‘Million Dollar Question’: AI Expert — score 4: Duplicate of coverage regarding Jensen Huang's congressional testimony on export controls and China chip distribution.
-- Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China — score 4: Duplicate of congressional hearing coverage on Nvidia chips reaching China.
-- AI power chip boom revives 8 - inch fabs as SK Keyfoundry , DB HiTek race to expand — could not verify yet; will retry next run
-- Northeastern to build AI computing facility in collaboration with Nvidia — could not verify yet; will retry next run
-- EY study says 74 pc of Indian tax leaders to prioritise data, GenAI over 2 yrs; flags readiness gaps — could not verify yet; will retry next run
-- 4baseCare uses cancer data to build diagnostic tests and an AI treatment platform — could not verify yet after a second try; dropped
-- Documents detail how malfunctioning Waymos strain city resources in Austin, Phoenix, and San Francisco, with police and other city officials bearing the burden (Rebecca Heilweil/Fast Company) — could not verify yet; will retry next run
+- CellGemma – Model built to help accelerate discovery of new cancer therapies — duplicate of 32f300015a90
+- Google makes it easier to find your favorite websites in Search, Discover, and AI Mode — score 4: Routine Google Search and AI feature updates rather than major frontier model or capability news.
+- Will Congress hunt Jensen Huang for sport? — not AI: Opinion commentary on the 'Great Man' theory of company value regarding Jensen Huang.
+- Rocket.new’s Fall Exposes How AI Startups Mistake a Good Month for a Trajectory — score 4: Opinion piece on AI startup metrics and trajectory rather than hard news.
+- AWS Turns to DuckDB to Speed Up Data Queries for AI Agents — score 5: AWS integration of DuckDB for Athena and data queries is a standard database/cloud update rather than a major AI breakthrough.
+- NVIDIA Unveils Nemotron 4, Vera Rubin Ramps to 1,000 Racks a Month — duplicate of 8b5c671d2ff0
+- Big Names, Fresh Bets: Inside India’s VC Leadership Churn In 2026 — not AI: General venture capital leadership churn in India, not specifically an AI story.
+- Anthropic’s CFO Krishna Rao Nets $75.2 Mn In Post-IPO Share Sale — score 3: Anthropic is not public (the IPO detail is inaccurate/unsupported), making a post-IPO share sale for the CFO incorrect context.
+- Swiggy Instamart Faces Regulatory Heat Over Stock Violations In Vizag: Report — not AI: General regulatory enforcement action regarding food stock violations by Swiggy Instamart; no AI angle.
+- SEBI extends cybersecurity rules to subsidiaries that handle market bodies’ data or shared systems — not AI: SEBI cybersecurity rules extension is general financial regulation, not specific to AI.
+- WhatsApp to log out iPhone users running outdated iOS versions amid growing malware threat — not AI: WhatsApp iOS security policy update is general mobile security, not AI.
+- HSBC rolls out Apple Pay in India; here is how to add your credit card to Apple Wallet — not AI: HSBC launching Apple Pay in India is consumer banking news, not AI.
+- EY study says 74 pc of Indian tax leaders to prioritise data, GenAI over 2 yrs; flags readiness gaps — score 4: General survey/study about tax leaders prioritizing GenAI with readiness gaps; routine survey reporting.
+- Beyond the founders: The making of Choice Group — not AI: Profile of Choice Group founders is general financial services news, not AI.
+- Why Gen Z turns to nostalgia for comfort in a changing world — not AI: Culture piece on Gen Z nostalgia, off-topic.
+- ICICI Foundation commits Rs 500 Cr to IISc for cancer treatment and research — score 4: General healthcare and hospital grant from ICICI Foundation to IISc with minor digital infrastructure mention; not primarily AI news.
+- Startup news and updates: Daily roundup (December 02, 2026) — not AI: General startup roundup with no specific major AI breakthrough.
+- The untold story of Warren Buffett's India connections — not AI: Biographical retrospectives on Warren Buffett have no AI relevance.
+- Biotech Megarounds Are On The Rise, Boosted By AI — score 4: General biotech funding trend report boosted by AI, but lacking specific frontier AI developments.
+- If Your Startup Can’t Survive Your Week Off, You Built A Job, Not A Company — not AI: General startup management advice piece without an AI angle.
+- Nvidia's combative "fixer" Tim Teter is under heavy scrutiny in DC over China sales; hours before Huang admitted his affair, Teter called it "salacious gossip" (Financial Times) — duplicate of 668398726c96
+- Jensen Huang's return is unlikely to help China overcome severe AI constraints, exacerbated by new US remote access rules, as Congress moves for tougher curbs (Chris Miller/New York Times) — score 5: Rehashes existing coverage on China export curbs and Jensen Huang's return.
+- The UK Supreme Court overturns a ruling requiring Apple to pay Texas-based Optis a $502M lump sum for a 4G patent license spanning 2013 to 2027 (Sam Tobin/Reuters) — not AI: Apple UK patent ruling involving 4G and Optis has no AI relevance.
+- Sources: LA-based Chaos Industries, which makes autonomous drones to intercept other unmanned aircraft, is raising $750M at an $8.25B post-money valuation (The Information) — could not verify yet; will retry next run
 
 </details>
 
@@ -78,15 +65,15 @@ Time: gather 111s, plan 24s, judge 8s, verify and write 157s, videos 3s, tagging
 
 <details><summary>Research agent's work</summary>
 
-- Why is DeepSeek , the low - cost AI challenger that shunned outside in: confirmed (searched “DeepSeek raising 23 billion dollars”; searched “DeepSeek 23 billion raising explained The Hindu”; read yahoo.com)
-- Stripe: AI agent orders via Link totaled just ~$20M from Black Friday : confirmed (searched “Stripe AI agent orders Link Black Friday Cyber Monday Shopify AI assisted product discovery New York Times”; read nytimes.com; read coindesk.com)
-- AI power chip boom revives 8 - inch fabs as SK Keyfoundry , DB HiTek r: unconfirmed (searched “AI power chip boom SK Keyfoundry DB HiTek 8 inch fabs”; searched “SK Keyfoundry DB HiTek 8 inch fabs AI power chip boom”; searched “"AI power chip boom revives"”)
-- Neysa selects Nokia to scale its AI infrastructure in India: confirmed (searched “Neysa selects Nokia to scale its AI infrastructure in India”; read thefastmode.com)
-- South Korea to introduce public AI service on Dec 15 , minister says: confirmed (searched “South Korea public AI service Dec 15 minister”; read koreaherald.com; read msn.com)
+- The Clay Mathematics Institute, which promised $1M to anyone who solve: confirmed (searched “Clay Mathematics Institute Alpoge Riemann hypothesis Anthropic Joe Tidy BBC”; read msn.com; searched “"Clay Mathematics Institute" "Alpoge" Riemann hypothesis BBC”)
+- Sources: Trump disbanded a Biden-era DOJ and Commerce Department strik: confirmed (searched “Trump disbanded DOJ Commerce Department strike force tech national security cases AI labs”; searched “Trump disbanded strike force tech national security cases New York Times”; read nytimes.com)
+- Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely: confirmed (searched “Coforge Nuuron seven stage ADLC AI agents”; read unite.ai)
+- Sources: LA-based Chaos Industries, which makes autonomous drones to i: unconfirmed (searched “Chaos Industries raising 750M 8.25B post money valuation”; searched “Chaos Industries 750M 8.25B”; searched “Chaos Industries funding The Information”)
 
 </details>
 
 ### Notes
-- not India desk: 'Why is DeepSeek , the low - cost AI challenger tha'
-- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 4 kept item(s) carried over to the next run
+- dropped non-quote (Martin Bridson): the prize rules were created before the emergence of modern …
+- 1 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: answer cut off; retrying with more room
+- gemini/gemini-3.5-flash-lite: answer cut off; retrying with more room
