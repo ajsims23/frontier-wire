@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:51:01+00:00",
+  "updated_at": "2026-12-02T16:10:43+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Nvidia CEO Jensen Huang attended the company's GTC conference in Washington D.C. on Wednesday after testifying before lawmakers on Capitol Hill. His appearance followed a 12-hour closed-door congressional interview regarding national security risks, export restrictions, and advanced AI chips.",
@@ -80,6 +80,99 @@
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Allenai released MolmoWeb 2, a family of open-source visual web agents in three sizes (from 4B to 27B parameters) that can handle complex multi-step web browsing tasks. Built on Qwen3.5, the models use reinforcement learning and safety training to navigate websites, click, type, and scroll like humans. Allenai made the model weights, training data, code, and evaluation tools publicly available.",
+        "terms": [
+          {
+            "term": "Visual web agent",
+            "meaning": "An artificial intelligence system designed to autonomously perform tasks on websites using a web browser."
+          },
+          {
+            "term": "Reinforcement learning (RL)",
+            "meaning": "A machine learning method where models learn by trial and error using rewards and penalties."
+          },
+          {
+            "term": "Multimodal model",
+            "meaning": "AI models that can process and understand multiple types of data, such as both text and images."
+          }
+        ],
+        "watch_next": []
+      },
+      "benchmarks": [
+        {
+          "model": "MolmoWeb 2 27B",
+          "benchmark": "Odysseys",
+          "score": "46.0%"
+        },
+        {
+          "model": "Claude Opus 4.6",
+          "benchmark": "Odysseys",
+          "score": "44.5%"
+        },
+        {
+          "model": "MolmoWeb 2 27B",
+          "benchmark": "WebTailBench-Refusals",
+          "score": "95.5%"
+        }
+      ],
+      "audiences": {
+        "builders": "Developers can use the released model weights, training data, data generation pipeline, training code, and evaluation harness for three model sizes ranging from 4B to 27B to build and adapt visual web agents.",
+        "business": "Organizations gain an open alternative to proprietary web agents, allowing them to adapt models to specific websites and workflows.",
+        "investors": "Allenai is advancing open-source AI capabilities in visual web agents, competing directly with proprietary models on performance benchmarks."
+      },
+      "id": "622a06fa28d8",
+      "headline": "Allenai releases MolmoWeb 2 open visual web agents",
+      "summary": "Allenai released MolmoWeb 2, a family of three open-source visual web agents ranging from 4B to 27B parameters for handling multi-step web browsing tasks. The 27B model completes 46.0% of complex tasks on Odysseys and refuses 95.5% of harmful requests on WebTailBench-Refusals.",
+      "why_it_matters": "The release provides researchers and developers with an open recipe and training data for web agents, challenging the dominance of proprietary systems in browser automation.",
+      "category": "models",
+      "lab": "Allenai",
+      "model_name": "MolmoWeb 2",
+      "model_type": "Multimodal",
+      "tags": [
+        "MolmoWeb 2",
+        "Allenai",
+        "web agents",
+        "reinforcement learning",
+        "open source"
+      ],
+      "quotes": [],
+      "score": 7,
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source_id": "huggingface",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "publisher": "Hugging Face blog",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+        }
+      ],
+      "research": null,
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "created_at": "2026-12-02T16:10:43+00:00",
+      "breaking": true,
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "MolmoWeb 2",
+      "trackers": [
+        "agent-safety",
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Nvidia CEO Jensen Huang attended the company's GTC conference in Washington D.C. on Wednesday after testifying before lawmakers on Capitol Hill. His appearance followed a 12-hour closed-door congressional interview regarding national security risks, export restrictions, and advanced AI chips.",
@@ -5613,84 +5706,6 @@
       "cover": "1.4x",
       "trackers": [],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "NVIDIA research shows that using Groq 3 LPX systems for quantum error-correction decoding delivers higher accuracy and faster performance. This reduction in physical qubits helps lower costs and accelerates progress toward building practical quantum supercomputers.",
-        "terms": [
-          {
-            "term": "Quantum error correction",
-            "meaning": "A process that fixes errors in quantum computers caused by noise and environmental disturbance."
-          },
-          {
-            "term": "Qubit",
-            "meaning": "The basic unit of quantum information, analogous to a classical bit."
-          },
-          {
-            "term": "NVIDIA MGX rack architecture",
-            "meaning": "A hardware architecture used to connect GPUs and other accelerated computing solutions."
-          }
-        ],
-        "watch_next": [
-          "U.S. government’s Quantum Genesis goal of building scientifically relevant quantum computers by 2028"
-        ]
-      },
-      "audiences": {
-        "builders": "Researchers can use Groq 3 LPX and CUDA-Q tools to build quantum error correction without hardware customization.",
-        "business": "NVIDIA is integrating its accelerated computing hardware into the U.S. quantum ecosystem through partnerships with Infleqtion and Quantum Machines.",
-        "investors": "Nvidia's hardware originally designed for inference is finding new applications in quantum error correction and supercomputing."
-      },
-      "id": "e16f5a575d89",
-      "headline": "NVIDIA reports quantum error-correction breakthrough using Groq 3 LPX systems",
-      "summary": "NVIDIA research shows that using Groq 3 LPX systems for quantum error-correction decoding delivers up to 5x higher accuracy and nearly 14x faster performance. The approach reduces the physical qubits needed to run impactful quantum applications by more than 20%.",
-      "why_it_matters": "Addressing the central bottleneck of low-latency decoding brings the industry closer to building fault-tolerant quantum computers that rely on thousands to millions of physical qubits.",
-      "category": "research",
-      "lab": "NVIDIA",
-      "model_name": "Groq 3 LPX",
-      "model_type": "Other",
-      "tags": [
-        "quantum computing",
-        "quantum error correction",
-        "Groq 3 LPX",
-        "NVIDIA"
-      ],
-      "quotes": [],
-      "score": 8,
-      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
-      "source_id": "nvidia",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/quantum-computing-groq-3-lpx.jpg",
-      "sources": [
-        {
-          "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
-          "publisher": "NVIDIA blog",
-          "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "unconfirmed"
-      },
-      "published_at": "2026-12-01T10:00:02+00:00",
-      "created_at": "2026-12-01T10:20:44+00:00",
-      "breaking": true,
-      "sectors": [
-        "science"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 2,
-        "investors": 2
-      },
-      "cover": "5x",
-      "trackers": [],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -6309,6 +6324,14 @@
   ],
   "labs": [
     {
+      "lab": "Allenai",
+      "model": "MolmoWeb 2",
+      "type": "Multimodal",
+      "date": "2026-12-02T15:59:23+00:00",
+      "story_id": "622a06fa28d8",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
       "lab": "Coforge",
       "model": "Coforge launches Nuuron-powered Agent Development Lifecycle platform",
       "type": "Other",
@@ -6684,8 +6707,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 74,
-    "model_releases_this_month": 11,
-    "labs_tracked": 47
+    "stories_this_month": 75,
+    "model_releases_this_month": 12,
+    "labs_tracked": 48
   }
 }
