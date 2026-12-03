@@ -1,0 +1,343 @@
+{
+  "started_at": "2026-12-03T00:51:03+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1438)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (924)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (6)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (24)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "failed: HTTPStatusError: Client error '403 Forbidden' for url 'https://news.crunchbase.com/feed/'\nFor more information check: https://developer.m",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (27)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "reason": "score 3: Incremental leaderboard update for speech recognition models."
+    },
+    {
+      "title": "NVIDIA publishes asenavln-4b on Hugging Face",
+      "reason": "score 3: Minor or unannounced model upload on Hugging Face without major lab context."
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "reason": "score 3: General technical mailing list post mentioning ongoing AI discoveries among other topics."
+    },
+    {
+      "title": "AI adoption is an org design problem",
+      "reason": "score 4: General commentary on organizational design and AI adoption."
+    },
+    {
+      "title": "The end of freelance web development",
+      "reason": "score 3: Opinion piece on freelance web development."
+    },
+    {
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "reason": "duplicate of f978ef85d4e8"
+    },
+    {
+      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "reason": "not AI: PDF viewer tool, no AI angle."
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "reason": "score 5: Opinion commentary on frontier lab internal models."
+    },
+    {
+      "title": "Zig gets improved float parser/formatter",
+      "reason": "not AI: Zig programming language update."
+    },
+    {
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "reason": "not AI: Game engine project, no AI angle."
+    },
+    {
+      "title": "Laravel Go",
+      "reason": "not AI: Laravel package for Go, no AI angle."
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "reason": "score 5: Duplicate of Bernie Sanders national emergency story (8a5adc17d518)."
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "reason": "score 5: Instagram cracks down on undisclosed AI content, a platform policy update rather than core AI model or infrastructure news."
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "reason": "score 5: Instagram bans unlabeled realistic AI content from feeds, an application-level policy change rather than core AI news."
+    },
+    {
+      "title": "After Axis Bank, HSBC Goes Live On Apple Pay India",
+      "reason": "not AI: Apple Pay expansion with HSBC India lacks an AI angle."
+    },
+    {
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "reason": "not AI: Software developer tools update without direct AI focus."
+    },
+    {
+      "title": "datasette 1.0a47",
+      "reason": "not AI: Datasette alpha release notes, routine software update."
+    },
+    {
+      "title": "Simon Willison: Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts…",
+      "reason": "score 4: Routine product demo and software update."
+    },
+    {
+      "title": "Snowflake reports Q3 revenue up 43% YoY to $1.74B, vs. $1.65B est., raises FY 2027 guidance, and expands its Azure partnership; SNOW jumps 7%+ after hours (Harshita Mary Varghese/Reuters)",
+      "reason": "score 5: Earnings report for Snowflake, with data warehousing and cloud partnership updates rather than core AI developments."
+    },
+    {
+      "title": "Salesforce reports Q3 revenue up 13% YoY to $11.6B, vs. $11.5B est., and forecasts Q4 revenue of $12.14B-$12.29B, vs. $12.3B est.; CRM falls 9%+ after hours (Brody Ford/Bloomberg)",
+      "reason": "score 5: Salesforce quarterly financial results and guidance update, primarily traditional enterprise software business news."
+    },
+    {
+      "title": "California sues Kalshi, saying it violates state penal law by engaging in illegal sports betting and bookmaking; Kalshi estimates it has ~3M users in the state (Jonathan Stempel/Reuters)",
+      "reason": "not AI: California lawsuit against Kalshi regarding sports betting and gambling laws, no AI angle."
+    },
+    {
+      "title": "Sources: Apple stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in; supply of new units for purchase has improved (Mark Gurman/Bloomberg)",
+      "reason": "not AI: Apple retail store hardware repair part shortages for iPhones, no AI relevance."
+    },
+    {
+      "title": "NSA urges a faster shift to post-quantum cryptography for national security systems, saying adversaries are already collecting encrypted data to decrypt later (David DiMolfetta/Nextgov/FCW)",
+      "reason": "score 5: NSA guidance on post-quantum cryptography transition for national security systems, standard cybersecurity policy update."
+    },
+    {
+      "title": "Jensen Huang surprises Nvidia’s D.C. conference as lawmakers grill company’s top lawyer",
+      "reason": "duplicate of 339667448542"
+    },
+    {
+      "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+      "reason": "duplicate of 668398726c96"
+    },
+    {
+      "title": "Key takeaways from Nvidia CEO Jensen Huang’s House testimony as Senate awaits",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "Live updates: House Republicans say Nvidia counsel was ‘beyond forthright’ in private testimony",
+      "reason": "duplicate of 668398726c96"
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "reason": "variety: already 2 stories from techcrunch.com this run"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "reason": "duplicate of dc4a81864d8b (same news, reworded)"
+    },
+    {
+      "title": "Google plans to invest $17B in a new data center campus in Columbia County, Georgia, with ~450 long-term jobs, a month after unveiling a $17B Wyoming project (Reuters)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Data infra is ‘second child’ of AI revolution: AWS agentic AI head",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "9bc6641a10ba",
+      "headline": "Nvidia General Counsel Tim Teter's testimony contradicts Jensen Huang's",
+      "category": "policy",
+      "summary": "Rep. Brian Mast stated that Nvidia General Counsel Tim Teter's testimony contradicted what House committee leaders heard from CEO Jensen Huang a day earlier. Huang had previously testified for nearly 12 hours behind closed doors before House lawmakers.",
+      "url": "https://techmeme.com/261202/p45",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "9daa3e97cc1e",
+      "headline": "OpenAI and SpaceX reach agreement to bring OpenAI models to Grok Build",
+      "category": "industry",
+      "summary": "OpenAI and SpaceX reached an agreement to make OpenAI models available in Grok Build, reversing OpenAI's earlier plan to cut off model access following SpaceX's acquisition of Cursor. The deal introduces stronger output protections around how models and their outputs can be used.",
+      "url": "https://techmeme.com/261202/p44",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "9423a56b1e88",
+      "headline": "Databricks in talks for $232B valuation in new funding round",
+      "category": "industry",
+      "summary": "Databricks Inc. is in discussions to raise between $2 billion and $3 billion in a funding round led by TPG. The deal would value the company at a $232 billion pre-money valuation, up from its $190 billion valuation in August.",
+      "url": "https://techmeme.com/261202/p40",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "cd917b50a37d",
+      "headline": "Meta nears multi-billion-dollar deals to lease Google TPUs and cloud capacity",
+      "category": "industry",
+      "summary": "Meta is nearing deals, each potentially worth tens of billions of dollars, to lease about 375 megawatts of Google TPUs from the Google-Blackstone venture Crux AI and to secure separate Google Cloud capacity. The agreements include a discussion for a five-year lease covering a major portion of the venture's planned 2026 capacity.",
+      "url": "https://techmeme.com/261202/p35",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "a7ba952ed867",
+      "headline": "OpenAI and Salesforce expand partnership to integrate workflows into ChatGPT",
+      "category": "industry",
+      "summary": "OpenAI and Salesforce expanded their partnership to bring Salesforce workflows, including Sales Cloud, Marketing Cloud, and Revenue Cloud, into ChatGPT and Codex. The integration features an enhanced plugin in beta and introduces dots, OpenAI's proactive AI agents designed to handle ongoing tasks.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "sources": 3,
+      "quotes": 1
+    },
+    {
+      "id": "1ca9ac49b078",
+      "headline": "FarMart raises $35 million in Series C to scale AI stack",
+      "category": "industry",
+      "summary": "Agritech startup FarMart raised $35 million in a Series C funding round led by Impact Fund Denmark, Orios Capital, and BIO. The company will use the capital to scale its AI stack, expand its supply network, and grow its branded food business.",
+      "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack",
+      "sources": 2,
+      "quotes": 2
+    }
+  ],
+  "notes": [
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "6 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 97.1,
+    "audit": 2.1,
+    "plan": 1.7,
+    "judge": 10.4,
+    "verify and write": 84.8,
+    "videos": 3.3,
+    "tagging": 38.3,
+    "explainers": 0.8,
+    "trackers": 5.3,
+    "claims": 2.0,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 2.7,
+    "self-review": 1.3,
+    "photos": 0.5,
+    "stock photos": 0.4,
+    "daily email": -0.0,
+    "alerts": 3.5
+  },
+  "fetched": 3022,
+  "fresh": 41,
+  "audit": "coverage 100% of 5 significant stories; 0 missed, 0 added to this run",
+  "plan": {
+    "focus": "Chasing the fallout from congressional scrutiny on Nvidia and massive AI infrastructure rounds while keeping tabs on enterprise agent rollouts.",
+    "priorities": [
+      "Sources: Databricks is in talks to raise between $2B and $3B in a roun (Databricks in talks for a massive $2B-$3B round at a $232B valuation highlights private market AI scale.)",
+      "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony \"abs (Contradictory testimony between Nvidia GC Tim Teter and Jensen Huang escalates Washington friction.)",
+      "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Bu (OpenAI and SpaceX agreement bringing models to Grok Build signals shifting alliances in developer tooling.)",
+      "Sources: Meta nears deals, each potentially worth tens of billions, to (Meta reportedly nearing multi-billion dollar TPU lease deals with Google-Blackstone JV Crux AI.)",
+      "OpenAI and Salesforce expand partnership to bring Salesforce workflows (OpenAI and Salesforce expanding partnership deepens enterprise workflow integration.)"
+    ],
+    "thin_areas": [
+      "safety",
+      "voices"
+    ],
+    "searches": [
+      "Nvidia House committee testimony Teter Huang: 6 new",
+      "Databricks funding TPG valuation: 0 new"
+    ],
+    "dig_deeper": [
+      "Sources: Databricks is in talks to raise between $2B and $3B in a roun",
+      "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony \"abs"
+    ]
+  },
+  "judged": 47,
+  "kept": 14,
+  "research": {
+    "investigated": 5,
+    "confirmed": 5,
+    "tool_calls": 13
+  },
+  "research_log": [
+    "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony \"abs: confirmed (searched “Brian Mast Nvidia Tim Teter Jensen Huang”; searched “\"Brian Mast\" Nvidia Tim Teter”; read msn.com)",
+    "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Bu: confirmed (searched “OpenAI SpaceX Grok Build Cursor”; read wkzo.com)",
+    "Sources: Databricks is in talks to raise between $2B and $3B in a roun: confirmed (searched “Databricks talks raise TPG $232B valuation Bloomberg”; read bloomberg.com)",
+    "Sources: Meta nears deals, each potentially worth tens of billions, to: confirmed (searched “Meta Google Blackstone Crux AI TPUs”; read moneycontrol.com; read moneycontrol.com)",
+    "OpenAI and Salesforce expand partnership to bring Salesforce workflows: confirmed (searched “OpenAI Salesforce expand partnership ChatGPT dots plugin”; searched “site:openai.com Salesforce partnership”; read blockchain.news)"
+  ],
+  "threads": [
+    "Jensen Huang testifies on Nvidia China exports: Nvidia General Counsel Tim Teter's testimony contradicts Jen",
+    "SpaceXSI renames Cursor app to Grok Build: OpenAI and SpaceX reach agreement to bring OpenAI models to ",
+    "Databricks in early talks for funding: Databricks in talks for $232B valuation in new funding round"
+  ],
+  "videos": {
+    "OpenAI": "ok (11 in feed, 8 new)",
+    "Anthropic": "ok (13 in feed, 0 new)",
+    "Google DeepMind": "ok (14 in feed, 1 new)",
+    "Google for Developers": "ok (11 in feed, 1 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (11 in feed, 3 new)",
+    "NVIDIA": "ok (9 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "AI Explained": "ok (15 in feed, 1 new)",
+    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (2 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (4 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "11 kept from 17 new",
+  "tagged": 6,
+  "explainers": "1 added to earlier stories",
+  "trackers": "filed 5 stories; updated frontier-race, india-ai, ai-infrastructure, ai-money",
+  "claims": "309 tracked, 302 open, 0 updated this run",
+  "model_tracker": "81 models, 4 changes today",
+  "briefing": "4 themes from 20 stories",
+  "india_briefing": "2 themes from 8 stories",
+  "self_review": "18 lines written to data/self_review.md",
+  "photos": "5 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "14 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":38}",
+  "ai_requests_run": 46,
+  "ai_tokens_run": 131210,
+  "ai_requests_today": 57,
+  "provider_log": []
+}
