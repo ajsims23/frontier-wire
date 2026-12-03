@@ -1,0 +1,446 @@
+{
+  "started_at": "2026-12-03T09:50:56+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1441)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (925)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (1)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (11)",
+    "gdelt": "ok (36)",
+    "hn": "ok (21)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "failed: HTTPStatusError: Client error '403 Forbidden' for url 'https://news.crunchbase.com/feed/'\nFor more information check: https://developer.m",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (27)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Employers want workers who can use AI but think for themselves : Lumina , Gallup survey",
+      "reason": "score 4: Survey on employer preferences for AI-literate workers is routine commentary rather than core news."
+    },
+    {
+      "title": "Samsung eyes AI market for 430 - layer NAND",
+      "reason": "score 4: Samsung's NAND memory plans are general semiconductor manufacturing news with only a tangential mention of AI."
+    },
+    {
+      "title": "Cybersecurity pros urge stronger defenses as AI threats increase",
+      "reason": "score 3: General cybersecurity commentary on rising threats is too routine."
+    },
+    {
+      "title": "Canada says 125 , 000 govt files affected in cyber breach , warns of AI threats",
+      "reason": "score 4: Government cyber breach report mentioning AI threats is primarily a traditional security incident."
+    },
+    {
+      "title": "Nvidia lawyer contradicts Jensen Huang on China chip controls , lawmakers say",
+      "reason": "duplicate of 668398726c96"
+    },
+    {
+      "title": "Nvidia boss joins lawyer for unexpected grilling return",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "Amazon Ergo : The PR Stakes for Brands in AI Answers",
+      "reason": "score 4: Generic PR commentary about Amazon's Ergo model rather than a substantive product or research update."
+    },
+    {
+      "title": "Report details potential labor market impact of AI in Washington state",
+      "reason": "score 3: Broad labor market impact report for a single US state, too regional and macro."
+    },
+    {
+      "title": "Tech Forum 2027 : In China , even budget cars need AI",
+      "reason": "score 3: General automotive trends in China rather than frontier AI developments."
+    },
+    {
+      "title": "Why Albanese must not roll over in the fight against AI giants helping themselves to Australia creative content",
+      "reason": "score 3: Opinion piece on copyright and creative content policy in Australia."
+    },
+    {
+      "title": "Taylor Swift speaks out against AI and the internet ?",
+      "reason": "not AI: Celebrity comment piece with no specific technical or business AI news."
+    },
+    {
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "reason": "score 4: Routine lawsuit regarding educational software and AI use."
+    },
+    {
+      "title": "OpenAI and SpaceX strike deal to bring GPT - 6 models to Grok Build",
+      "reason": "duplicate of 9daa3e97cc1e"
+    },
+    {
+      "title": "The AI race must not derail a just green transition - Academia",
+      "reason": "score 4: General academic commentary on energy transition and data centers."
+    },
+    {
+      "title": "FarMart bags $35 million to scale AI capabilities , strengthen farmer network",
+      "reason": "duplicate of 1ca9ac49b078"
+    },
+    {
+      "title": "AI helps hardware startups cut costs , build with leaner teams",
+      "reason": "score 4: General commentary on hardware startups and AI without specific news value."
+    },
+    {
+      "title": "Physical AI Is Here . How It Works and What Coming Next",
+      "reason": "score 4: General introductory overview of physical AI and robotics, lacks specific frontier news."
+    },
+    {
+      "title": "Taiwan targets 50 % AI adoption across industries by 2028",
+      "reason": "score 6: Taiwan government industry adoption target for AI by 2028."
+    },
+    {
+      "title": "How to protect yourself from cybergeddon : Warnings of AI apocalypse are nothing new ... but now experts reveal were months away from the end of encryption - and ALL of your bank accounts , emails…",
+      "reason": "score 3: Sensationalist tabloid framing of post-quantum cryptography concerns."
+    },
+    {
+      "title": "AI cuts startup R & D costs ; Investors trim tech stakes",
+      "reason": "score 3: General commentary on startup R&D and tech investments."
+    },
+    {
+      "title": "CNA Now : Nvidia CEO faces mounting scrutiny over AI chips reaching China , plus other news as it happens",
+      "reason": "score 4: General broadcast catch-up covering ongoing Nvidia export control scrutiny."
+    },
+    {
+      "title": "Agent harnesses need their eBPF",
+      "reason": "score 5: Technical discussion on eBPF for agent harnesses."
+    },
+    {
+      "title": "Truss: A programming language optimized for agent-written software",
+      "reason": "score 6: Truss programming language optimized for agent-written software."
+    },
+    {
+      "title": "Foxconn Hit by Cyberattack as Hackers Threaten to Leak 55GB of Stolen Data",
+      "reason": "not AI: Standard cybersecurity ransomware incident affecting Foxconn, no AI angle."
+    },
+    {
+      "title": "Xbox Cuts 14-Day Approvals Red Tape to Woo Indie Game Developers",
+      "reason": "not AI: Gaming platform UI and CLI updates, no AI relevance."
+    },
+    {
+      "title": "Micron Looks to Hire HBM Engineers From Samsung and SK Hynix in South Korea: Reports",
+      "reason": "score 5: Hiring competition in memory chips (HBM) between Micron, Samsung, and SK Hynix, peripheral to AI hardware."
+    },
+    {
+      "title": "From Robot Dogs to Humanoids, China Tightens Export Controls on Robotics",
+      "reason": "score 4: Export controls on robotics and hardware components with only tangential automation relevance."
+    },
+    {
+      "title": "Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D",
+      "reason": "not AI: Early-stage funding for nuclear fusion R&D, not AI."
+    },
+    {
+      "title": "InCred Holdings’ IPO To Open On December 9, KKR To Offload 4 Cr Shares",
+      "reason": "not AI: Financial services IPO news with no AI relevance."
+    },
+    {
+      "title": "Report: Govt considering mechanism to authenticate court orders after forged orders led to website blocks",
+      "reason": "not AI: General legal and administrative governance news regarding forged court orders, with no AI angle."
+    },
+    {
+      "title": "Flipkart appoints former BlackRock exec Rohit Bhagat as new CEO",
+      "reason": "not AI: Executive leadership change at an e-commerce firm, not an AI news story."
+    },
+    {
+      "title": "Razorpay files updated IPO papers, flags Rs 76 cr cyber fraud losses in Oct-Nov 2026",
+      "reason": "not AI: Fintech IPO and cyber fraud filing with no AI focus."
+    },
+    {
+      "title": "Issue Brief: Technical Issues with SIM Binding #NAMA",
+      "reason": "not AI: Telecom policy and SIM binding discussion without an AI focus."
+    },
+    {
+      "title": "Allahabad HC initiates criminal contempt proceedings against man over social media post calling judiciary corrupt",
+      "reason": "not AI: Legal and judicial contempt proceedings with no AI angle."
+    },
+    {
+      "title": "Do not ignore this — Big Tech warns world to adopt advanced encryption as AI advances",
+      "reason": "score 4: Vague headline about encryption and AI, lacking concrete announcements or substantive reporting."
+    },
+    {
+      "title": "Samsung's ‘The First Look’ ahead of CES: Date, time, how to watch live in India and what to expect",
+      "reason": "score 4: Routine consumer electronics preview ahead of a trade show, featuring minor AI appliance mentions."
+    },
+    {
+      "title": "Mint Explainer: What the ED crackdown on Aspora and Dodo means for India’s cross-border fintechs",
+      "reason": "not AI: Fintech regulatory enforcement in India concerning cross-border payments and stablecoins, lacking an AI angle."
+    },
+    {
+      "title": "Meet Rohit Bhagat, the former financier and consultant who will now run Flipkart",
+      "reason": "not AI: Executive appointment at Flipkart with no AI connection in the source."
+    },
+    {
+      "title": "Telegram unveils liquid staking, a voice-controlled AI agent called Dictator, a TON-based prediction market Telemarket and forms the Gram Foundation (Kyle Baird/The Block)",
+      "reason": "score 4: Telegram's feature additions are primarily crypto and TON ecosystem updates with minor AI features, making it largely adjacent and low-scoring."
+    },
+    {
+      "title": "Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos (Samantha Kelly/Bloomberg)",
+      "reason": "score 4: Routine consumer app updates for Facebook Dating with minor AI matchmaking tweaks are incremental feature additions."
+    },
+    {
+      "title": "Prepared statement to the Senate Banking Committee: Jensen Huang vows to \"get to the bottom of\" the Megaspeed scandal and cooperate on any investigations (Nikole Killion/CBS News)",
+      "reason": "duplicate of 991a25af0d4e"
+    },
+    {
+      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography (Anthropic)",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "3 takeaways about Jensen Huang's affair and China's access to Nvidia chips from his Congress testimony",
+      "reason": "score 5: This article is a routine rehash and analysis of Jensen Huang's recent congressional testimony, already covered by multiple primary news pieces."
+    },
+    {
+      "title": "Nvidia’s top lawyer contradicted Jensen Huang’s testimony, lawmakers say—as China probe widens",
+      "reason": "score 5: This report covers the contradiction between Nvidia's top lawyer and Jensen Huang's testimony, which is already captured in existing published stories."
+    },
+    {
+      "title": "Jensen Huang will double down on belief Nvidia chips weren’t diverted to China at congressional hearing",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "Nvidia lawyer 'absolutely' contradicted Jensen Huang: House panel chair",
+      "reason": "duplicate of 9bc6641a10ba"
+    },
+    {
+      "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate Thursday",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "Jensen Huang surprises Nvidia’s GTC conference in DC after grueling 12-hour testimony on Chinese spy scandal",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "What Is Post-Quantum Cryptography? Why Google, OpenAI and Apple Want a New Internet Security Standard",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "Big Tech backs US call for post-quantum cryptography as soon as possible amid AI-driven cyber threat",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "Big Tech joins the NSA in pushing post-quantum encryption after AI math breakthroughs",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "Anthropic, others support US post-quantum encryption guidance",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "Anthropic, OpenAI, Google and other AI companies endorse US post-quantum encryption guidance",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "Filing: an investment arm of Chinese memory chipmaker CXMT plans to invest ~$135M for a 20% stake in ASR Microelectronics' custom edge AI chip design subsidiary (Howard Liu/South China Morning Post)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Chip sector lobbyists concede they are unlikely to block new US export controls and seek concessions, as the Nvidia saga erodes their influence on Capitol Hill (Ari Hawkins/Politico)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Celonis Builds Teams in Mumbai and Delhi, Looks to Hire Applied AI Engineers in India",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "AI agents may enable one-person startups in 6-12 months; businesses must focus on value creation: Industry leaders",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Fix the data first: Elastic’s Ajay Nair on taking AI from pilot to production",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "bc27c73720fa",
+      "headline": "Mistral rolls out AI output marking and detection across products",
+      "category": "models",
+      "summary": "Mistral AI introduced generative output marking and detection across its products and inference layer using a two-layer system of watermarks and C2PA metadata. The system is enabled by default in the consumer product Vibe and available as an opt-in for Studio and API users.",
+      "url": "https://cryptobriefing.com/mistral-ai-output-marking-detection",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "ea7fa6433499",
+      "headline": "Anthropic details methods for using LLMs to identify logic bugs",
+      "category": "research",
+      "summary": "Anthropic published research showing that agentic code reviews can find logic bugs without human guidance or tools. In tests on historical software bugs, agentic review outperformed traditional fuzzing and symbolic execution methods.",
+      "url": "https://techmeme.com/261203/p10",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "c276edcd540c",
+      "headline": "$3.1 billion Nvidia-backed loan for Indonesia's Zankore stalls",
+      "category": "industry",
+      "summary": "Syndication of a $3.1 billion Nvidia-backed loan for Indonesian AI infrastructure firm Zankore has stalled while being marketed to lenders. The delay is driven by unfinalized backstop terms and stricter US export controls on advanced chips.",
+      "url": "https://techmeme.com/261203/p9",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "a5ac1e9b8fa7",
+      "headline": "NSA cites AI discoveries in encryption warning",
+      "category": "safety",
+      "summary": "The NSA published an advisory recommending an immediate transition to post-quantum cryptography citing AI discoveries. An analysis by Filippo Valsorda states that 256-bit elliptic curves are likely broken.",
+      "url": "https://techmeme.com/261203/p8",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "f857d778645c",
+      "headline": "Cloudflare CEO urges immediate move off RSA and elliptic-curve encryption",
+      "category": "safety",
+      "summary": "Cloudflare CEO Matthew Prince urged organizations to immediately move away from RSA and elliptic-curve encryption following a joint statement from major tech companies and NSA guidance. Prince stated that users should assume any system relying on RSA or elliptic curve cryptography is impacted.",
+      "url": "https://techmeme.com/261203/p7",
+      "sources": 3,
+      "quotes": 1
+    }
+  ],
+  "notes": [
+    "ignored made-up duplicate id ,id: for 'Amazon Ergo : The PR Stakes for Brands in AI Answe'",
+    "ignored made-up duplicate id ,id: for 'Report details potential labor market impact of AI'",
+    "ignored made-up duplicate id ,id: for 'Tech Forum 2027 : In China , even budget cars need'",
+    "ignored made-up duplicate id ,id: for 'Why Albanese must not roll over in the fight again'",
+    "ignored made-up duplicate id ,id: for 'Taylor Swift speaks out against AI and the interne'",
+    "ignored made-up duplicate id ,id: for 'Google faces lawsuit from parents over AI in schoo'",
+    "ignored made-up duplicate id ,id: for 'India must bet on affordable , population - scale '",
+    "ignored made-up duplicate id ,id: for 'The AI race must not derail a just green transitio'",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "9 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 152.0,
+    "audit": 0.0,
+    "plan": 8.3,
+    "judge": 23.5,
+    "verify and write": 188.4,
+    "videos": 2.8,
+    "tagging": 2.5,
+    "explainers": -0.0,
+    "trackers": 46.2,
+    "claims": 2.7,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 1.7,
+    "self-review": 0.0,
+    "photos": 0.4,
+    "stock photos": 0.7,
+    "daily email": -0.0,
+    "alerts": 4.3
+  },
+  "fetched": 3065,
+  "fresh": 66,
+  "plan": {
+    "focus": "Tracking the fallout from the Jensen Huang hearings and big tech's coordinated rush toward post-quantum cryptography.",
+    "priorities": [
+      "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and O (Major joint industry backing for US post-quantum cryptography guidance highlights urgent enterprise security shifts.)",
+      "Prepared statement to the Senate Banking Committee: Jensen Huang vows  (Jensen Huang's return testimony on the Megaspeed scandal is the central geopolitical/industry storyline right now.)",
+      "Sources: syndication of a $3.1B Nvidia-backed loan for Indonesia's Zan (Stalled Nvidia-backed Indonesian loan signals tightening financing and friction on chip distribution.)",
+      "Anthropic details methods for using LLMs to identify logic bugs, sayin (Anthropic's new benchmarks on agentic code reviews for bug identification mark a step forward in LLM reliability.)",
+      "Mistral rolls out AI output marking and detection across its products (Mistral's deployment of AI output marking and detection addresses watermarking and provenance head-on.)"
+    ],
+    "thin_areas": [
+      "policy",
+      "safety"
+    ],
+    "searches": [
+      "Jensen Huang testimony Megaspeed scandal: 6 new",
+      "NIST post quantum cryptography tech guidance: 5 new"
+    ],
+    "dig_deeper": [
+      "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and O",
+      "Prepared statement to the Senate Banking Committee: Jensen Huang vows "
+    ]
+  },
+  "judged": 68,
+  "kept": 14,
+  "research": {
+    "investigated": 5,
+    "confirmed": 5,
+    "tool_calls": 13
+  },
+  "research_log": [
+    "Mistral rolls out AI output marking and detection across its products: confirmed (searched “Mistral AI output marking and detection”; searched “Mistral content authenticity detection marking”; read mistral.ai)",
+    "Anthropic details methods for using LLMs to identify logic bugs, sayin: confirmed (searched “Anthropic LLMs logic bugs agentic code reviews invariants”; searched “Anthropic logic bugs agentic code reviews invariants”; searched “site:anthropic.com logic bugs code review”)",
+    "Sources: syndication of a $3.1B Nvidia-backed loan for Indonesia's Zan: confirmed (searched “Zankore Nvidia loan Bloomberg”; read yahoo.com)",
+    "An analysis of the NSA's advisory: 256-bit elliptic curves are likely : confirmed (searched “Filippo Valsorda NSA advisory 256-bit elliptic curves post-quantum cryptography”; searched “Filippo Valsorda NSA advisory 256-bit elliptic curves”; read venturebeat.com)",
+    "Cloudflare CEO Matthew Prince says \"assume anything that uses RSA or E: confirmed (searched “Matthew Prince assume anything that uses RSA or Elliptic Curve cryptography Cloudflare”; read notebookcheck.net)"
+  ],
+  "threads": [
+    "AI cryptanalysis breakthrough and security response: Anthropic details methods for using LLMs to identify logic b",
+    "US tech export controls and national security enforcement: $3.1 billion Nvidia-backed loan for Indonesia's Zankore stal",
+    "AI cryptanalysis breakthrough and security response: Cloudflare CEO urges immediate move off RSA and elliptic-cur"
+  ],
+  "videos": {
+    "OpenAI": "ok (11 in feed, 0 new)",
+    "Anthropic": "ok (13 in feed, 0 new)",
+    "Google DeepMind": "ok (14 in feed, 2 new)",
+    "Google for Developers": "ok (11 in feed, 1 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (11 in feed, 1 new)",
+    "NVIDIA": "ok (9 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "AI Explained": "ok (15 in feed, 1 new)",
+    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (2 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (4 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "8 kept from 8 new",
+  "tagged": 5,
+  "trackers": "filed 3 stories; updated us-china, agent-safety, ai-infrastructure",
+  "claims": "310 tracked, 303 open, 0 updated this run",
+  "model_tracker": "81 models, 7 changes today",
+  "briefing": "4 themes from 20 stories",
+  "photos": "4 saved, 0 unavailable",
+  "stock photos": "0 added",
+  "alerts": "19 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":29}",
+  "ai_requests_run": 41,
+  "ai_tokens_run": 123377,
+  "ai_requests_today": 192,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash: 503 (server busy); trying next model"
+  ]
+}

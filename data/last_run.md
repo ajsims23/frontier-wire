@@ -1,110 +1,101 @@
-## Frontier Wire newsroom run — 2026-12-03T06:51:07+00:00
+## Frontier Wire newsroom run — 2026-12-03T09:50:56+00:00
 
-Fetched 3101 items · fresh 132 · judged 80 · kept 7 · **written 7**
-AI: 46 requests, 154,705 tokens this run · 151 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracing corporate executive drama at Nvidia and massive new funding rounds while monitoring quantum-crypto transition guidance.
-  Priorities: Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House co (Provides crucial follow-up on Nvidia General Counsel testimony and leadership friction before Congress.); Jeff Dean’s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Res (Jeff Dean's Discovery Loop raising $1.2B is a major milestone for AI-accelerated scientific research.); Joint statement on transition to post-quantum cryptography (Joint statement on transition to post-quantum cryptography addresses pressing security needs.); Belgium-based Aikido Security raised $370M led by PSG, quadrupling its (Aikido Security raising $370M to hit $4B valuation highlights massive capital inflow into AI-era security.); After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Enc (US urging tech firms to speed up encryption shifts following quantum warnings links security and policy.)
-  Thin areas: safety, policy
-  Searches: Cloudflare cryptoanalysis AI breakthrough Simon Willison: 0 new
-  Dig deeper: Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House co; Jeff Dean’s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Res
-Research agent: investigated 5 stories with 14 tool calls, confirmed 5
-Daily briefing: 3 themes from 20 stories
-Threads updated: Jensen Huang testifies on Nvidia China exports: Nvidia General Counsel Tim Teter expressed reservations abou; US tech export controls and national security enforcement: US Commerce Secretary Lutnick to sit for transcribed intervi; Memory chip shortages and AI spending: Tesla scraps AI4.5 chip over memory bandwidth issues
+Fetched 3065 items · fresh 66 · judged 68 · kept 14 · **written 5**
+AI: 41 requests, 123,377 tokens this run · 192 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking the fallout from the Jensen Huang hearings and big tech's coordinated rush toward post-quantum cryptography.
+  Priorities: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and O (Major joint industry backing for US post-quantum cryptography guidance highlights urgent enterprise security shifts.); Prepared statement to the Senate Banking Committee: Jensen Huang vows  (Jensen Huang's return testimony on the Megaspeed scandal is the central geopolitical/industry storyline right now.); Sources: syndication of a $3.1B Nvidia-backed loan for Indonesia's Zan (Stalled Nvidia-backed Indonesian loan signals tightening financing and friction on chip distribution.); Anthropic details methods for using LLMs to identify logic bugs, sayin (Anthropic's new benchmarks on agentic code reviews for bug identification mark a step forward in LLM reliability.); Mistral rolls out AI output marking and detection across its products (Mistral's deployment of AI output marking and detection addresses watermarking and provenance head-on.)
+  Thin areas: policy, safety
+  Searches: Jensen Huang testimony Megaspeed scandal: 6 new; NIST post quantum cryptography tech guidance: 5 new
+  Dig deeper: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and O; Prepared statement to the Senate Banking Committee: Jensen Huang vows 
+Research agent: investigated 5 stories with 13 tool calls, confirmed 5
+Daily briefing: 4 themes from 20 stories
+Threads updated: AI cryptanalysis breakthrough and security response: Anthropic details methods for using LLMs to identify logic b; US tech export controls and national security enforcement: $3.1 billion Nvidia-backed loan for Indonesia's Zankore stal; AI cryptanalysis breakthrough and security response: Cloudflare CEO urges immediate move off RSA and elliptic-cur
 Videos: 8 kept from 8 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 0 new), Google DeepMind ok (14 in feed, 2 new), Google for Developers ok (11 in feed, 1 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (11 in feed, 1 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (2 in feed, 0 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (4 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (4 in feed, 0 new)
-Top Voices: 2 debates from 50 posts by 7 people; 3 portraits, 3 pictures
-Photos: 5 saved, 0 unavailable
-Alerts: 20 events sent: {"subscribers":5,"sent":0,"queued":43}
+Photos: 4 saved, 0 unavailable
+Alerts: 19 events sent: {"subscribers":5,"sent":0,"queued":29}
 Claims: 310 tracked, 303 open, 0 updated this run
-Trackers: filed 7 stories; updated us-china, frontier-race, ai-regulation, agent-safety
-Model tracker: 81 models, 6 changes today
-Tagged 7 stories by sector, region and deal
-Time: gather 126s, plan 78s, judge 20s, verify and write 95s, videos 7s, tagging 3s, trackers 6s, claims 2s, top voices 78s, briefing 2s, photos 1s, stock photos 1s, alerts 10s
+Trackers: filed 3 stories; updated us-china, agent-safety, ai-infrastructure
+Model tracker: 81 models, 7 changes today
+Tagged 5 stories by sector, region and deal
+Time: gather 152s, plan 8s, judge 24s, verify and write 188s, videos 3s, tagging 2s, trackers 46s, claims 3s, briefing 2s, alerts 4s
 
 ### New stories
-- **policy** — [Tech and AI firms back US post-quantum cryptography guidance](https://openai.com/index/joint-statement-post-quantum-cryptography)  
-  Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting U.S. government guidance on post-quantum cryptography. The companies endorsed adopting NIST encryption standards to protect data against future quantum computing threats.  
-  _5 source(s), 0 verified quote(s)_
-- **voices** — [Nvidia General Counsel Tim Teter expressed reservations about Jensen Huang's return as CEO](https://techmeme.com/261203/p3)  
-  Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang's return as CEO. Teter's 9-hour interview followed an 11-hour session with Huang, with lawmakers stating that Teter's testimony contradicted the CEO's accounts.  
-  _2 source(s), 2 verified quote(s)_
-- **industry** — [Aikido Security raises $370M and reaches $4B valuation](https://techmeme.com/261203/p2)  
-  Belgium-based Aikido Security raised $370 million in a funding round led by PSG. The investment quadrupled its valuation to $4 billion, making it Europe's most valuable private cybersecurity company.  
+- **models** — [Mistral rolls out AI output marking and detection across products](https://cryptobriefing.com/mistral-ai-output-marking-detection)  
+  Mistral AI introduced generative output marking and detection across its products and inference layer using a two-layer system of watermarks and C2PA metadata. The system is enabled by default in the consumer product Vibe and available as an opt-in for Studio and API users.  
   _2 source(s), 0 verified quote(s)_
-- **policy** — [US Commerce Secretary Lutnick to sit for transcribed interview on Nvidia](https://economictimes.indiatimes.com/tech/artificial-intelligence/us-commerce-secretary-lutnick-to-sit-for-transcribed-interview-about-nvidia-before-senate-banking/articleshow/136400921.cms)  
-  US Commerce Secretary Howard Lutnick agreed to a closed-door, sworn transcribed interview with the Senate Banking Committee on December 17 regarding Nvidia chip exports to China. The decision follows subpoena threats from Committee Chair Tim Scott after Lutnick withdrew from a scheduled public hearing.  
+- **research** — [Anthropic details methods for using LLMs to identify logic bugs](https://techmeme.com/261203/p10)  
+  Anthropic published research showing that agentic code reviews can find logic bugs without human guidance or tools. In tests on historical software bugs, agentic review outperformed traditional fuzzing and symbolic execution methods.  
+  _2 source(s), 0 verified quote(s)_
+- **industry** — [$3.1 billion Nvidia-backed loan for Indonesia's Zankore stalls](https://techmeme.com/261203/p9)  
+  Syndication of a $3.1 billion Nvidia-backed loan for Indonesian AI infrastructure firm Zankore has stalled while being marketed to lenders. The delay is driven by unfinalized backstop terms and stricter US export controls on advanced chips.  
+  _3 source(s), 0 verified quote(s)_
+- **safety** — [NSA cites AI discoveries in encryption warning](https://techmeme.com/261203/p8)  
+  The NSA published an advisory recommending an immediate transition to post-quantum cryptography citing AI discoveries. An analysis by Filippo Valsorda states that 256-bit elliptic curves are likely broken.  
+  _2 source(s), 0 verified quote(s)_
+- **safety** — [Cloudflare CEO urges immediate move off RSA and elliptic-curve encryption](https://techmeme.com/261203/p7)  
+  Cloudflare CEO Matthew Prince urged organizations to immediately move away from RSA and elliptic-curve encryption following a joint statement from major tech companies and NSA guidance. Prince stated that users should assume any system relying on RSA or elliptic curve cryptography is impacted.  
   _3 source(s), 1 verified quote(s)_
-- **models** — [Tesla scraps AI4.5 chip over memory bandwidth issues](https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms)  
-  Tesla has cancelled its AI4.5 chip after encountering memory-bandwidth issues during development. Chief Executive Elon Musk cited memory costs and bandwidth constraints as factors in reducing the chip's design from 32GB to 24GB.  
-  _4 source(s), 0 verified quote(s)_
-- **research** — [Study examines defects in software built by AI coding agents](https://arxiv.org/abs/2612.04234)  
-  Researchers examined 95 defects across 57 agent commits in a deployed software system built by AI coding agents. They found that only a minority of these defects were caught by automated tests, while many fell outside existing error taxonomies.  
-  _1 source(s), 0 verified quote(s)_
-- **research** — [Synchro unifies single and multi-view video generation in world models](https://arxiv.org/abs/2612.04228)  
-  Researchers introduced Synchro, a video world model that uses view-time autoregression to handle single- and multi-player world exploration. The 1.3B-parameter model generates up to four views in real time and sustains 60-second single-view rollouts.  
-  _1 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying — not AI: Incremental robotics navigation paper.
-- Grounded Policy Learning for Computer Use Agents — score 4: Standard pre-print paper on computer use agents.
-- FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks — not AI: Mathematical optimization paper for neural networks.
-- Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts — not AI: Standard demand forecasting paper.
-- SpatialDarwin: Harness Evolution for Spatial Reasoning — score 3: Incremental research paper on spatial reasoning.
-- Inferring cognitive profiles with cognition-conditioned deep inverse planning — not AI: Cognitive science paper.
-- AfterMath: Predicting 3D World Motion from Human and Robot Actions — score 3: Point trajectory prediction paper.
-- Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks — score 3: Incremental academic paper on neural control barrier functions.
-- Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching — score 3: Niche academic paper on image-text matching.
-- Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition — score 4: Academic paper on RL training dynamics and trait selection decomposition; too specialized for general frontier readers.
-- What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA — score 3: Academic paper examining LLM judges on financial QA.
-- Unwrite: Deleting Records from Linear Attention Memory without Replay — score 3: Academic paper on linear attention memory unwriting.
-- Generative Curriculum Learning — score 4: Academic paper on generative curriculum learning for LLMs.
-- AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics — score 2: Niche paper on neural aerodynamics evaluation.
-- Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind — score 3: Theoretical/sociological paper on counterfeit agency in generative AI.
-- Grab, Drop, Glue: Formalizing Deep Learning's Data Flows — score 3: Academic paper formalizing deep learning data flows.
-- Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface — score 4: Academic security paper on multi-surface attacks on LLM agents.
-- Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction — score 3: Standard academic preprint on protein variant effect prediction using evolutionary tuning; not a major breakthrough or frontier lab announcement.
-- Cadence: Regulating the Speculation Externality in LLM Serving — score 4: Academic paper on speculative decoding inference optimization; incremental research.
-- Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning — score 2: Standard academic paper on transaction fraud detection thresholds using ML.
-- PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale — score 2: Academic paper on biomolecular force fields and simulation accuracy.
-- Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula — score 2: Theoretical paper on the free energy of single-layer neural networks.
-- Catalytic P systems with one catalyst are computationally complete — not AI: Theoretical computer science paper on catalytic P systems without a direct AI focus.
-- What Survives Preregistered Testing in Multi-Agent Handoffs? — score 3: Academic paper evaluating multi-agent handoffs and constraint violations.
-- PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks — score 2: Academic paper on power outage forecasting using sensor networks.
-- This Is Not a Competition: Modeling Interactions Between Word Senses in a Diachronic Polysemy Dataset Using Replicator Dynamics — score 1: Academic paper on diachronic polysemy and word sense interaction.
-- Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU — score 3: Academic paper presenting Superlog Photon 1.0 for log anomaly detection on CPU.
-- Crashtral: A Foundation Model for Full-Vehicle Crash Simulation — not AI: routine academic preprint on physics simulation
-- Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering — not AI: specialised signal processing paper without broader AI relevance
-- Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility — not AI: standard ML application paper on transportation availability
-- An Empirical Comparison of Pretraining Objectives for EEG Foundation Models — score 4: incremental study on pretraining objectives for EEG models
-- Object persistence under correlated RGB-D misses: a matched-count study of evidence accumulation — not AI: robotics perception paper on object persistence
-- Additive write-time verification corrects early-committed visual errors — score 4: academic paper on text generation errors and decoding commitment
-- DoomShift: How Much Adaptation Do World Models Need Under Domain Shift? — score 4: academic study on world model domain adaptation
-- Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations — score 4: domain-specific application of terminal agents to aviation safety
-- StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL — score 4: Routine research paper on chain-of-thought overthinking.
-- Preserving Regularity in Finite-Precision Transformer Approximation — score 3: Incremental quantization transformer approximation paper.
-- Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use — score 4: Standard personal assistant agent benchmarking paper.
-- Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding — score 4: Standard academic research paper on MLLM motion understanding.
-- WAMderer: Spatially Grounded World-Action Model for Coherent Traversals — score 4: Standard academic research paper on world-action models.
-- DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory — score 4: Standard academic research paper on video generation.
-- DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models — score 4: Standard academic research paper on diffusion models.
-- Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model — score 4: Standard academic research paper on vision-language models.
-- China central bank to assess AI impact , keep policy supportive , governor says — score 4: Brief mention of China central bank assessing AI impact without substantive policy details.
-- Jensen Huang contradicts own statement , now admits Nvidia chips were diverted to China — score 3: Rehash of Jensen Huang's congressional testimony regarding chip diversions to China, already covered extensively.
-- Missed Nvidia for Like 2 Weeks : Jensen Huang Jokes About 11 - Day Ouster — score 3: Humorous remark by Jensen Huang about his temporary ouster; light commentary rather than core industry news.
-- Microsoft Copilot boss Charles Lamanna says computer coding language has changed , it is now called … — score 4: General commentary by Microsoft's Charles Lamanna on programming languages changing, too high-level for core readers.
-- Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers — score 6: Zomato's Deepinder Goyal launches Ether, an internal enterprise AI platform built by engineers for building agents and workflows.
-- Vertage Opens Hyderabad GCC to Blend Specialist Talent and AI Work Orchestration — score 5: Opening of a global capability center in Hyderabad focused on AI work orchestration and specialist engineering talent.
-- Azim Premji's Investment Firm Goes Big on Hardware, AI With New $1.5 Bn Fund V — duplicate of e3b270727f20
-- Big Tech's AI Reset: The Products It Retired in 2026 — score 4: Routine year-end review of discontinued AI products.
-- After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift — score 6: Duplicate of 97eeb16efc6f.
-- OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide — score 5: Minor product rollout feature update for ChatGPT personal agents.
-- Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth — score 5: Salesforce quarterly results and Agentforce bookings commentary.
-- Jeff Dean’s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Research — duplicate of a9cb4f18de0c
-- A Rare Truce Between OpenAI and Elon Musk as It Brings Its Models to Grok Build — duplicate of 9daa3e97cc1e
-- Web Developers, Software Testers To Be Among Fastest-Declining Jobs By 2032: WEF — score 3: General labor market forecast by the WEF.
-- Flipkart Picks PhonePe Chair Rohit Bhagat To Succeed Kalyan Krishnamurthy — not AI: Leadership change at Flipkart with no AI angle.
-- Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026 — not AI: General Indian startup employee stock option payouts overview.
-- Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO — not AI: Fintech IPO filing by Razorpay without any AI focus.
+- Employers want workers who can use AI but think for themselves : Lumina , Gallup survey — score 4: Survey on employer preferences for AI-literate workers is routine commentary rather than core news.
+- Samsung eyes AI market for 430 - layer NAND — score 4: Samsung's NAND memory plans are general semiconductor manufacturing news with only a tangential mention of AI.
+- Cybersecurity pros urge stronger defenses as AI threats increase — score 3: General cybersecurity commentary on rising threats is too routine.
+- Canada says 125 , 000 govt files affected in cyber breach , warns of AI threats — score 4: Government cyber breach report mentioning AI threats is primarily a traditional security incident.
+- Nvidia lawyer contradicts Jensen Huang on China chip controls , lawmakers say — duplicate of 668398726c96
+- Nvidia boss joins lawyer for unexpected grilling return — duplicate of dc4a81864d8b
+- Amazon Ergo : The PR Stakes for Brands in AI Answers — score 4: Generic PR commentary about Amazon's Ergo model rather than a substantive product or research update.
+- Report details potential labor market impact of AI in Washington state — score 3: Broad labor market impact report for a single US state, too regional and macro.
+- Tech Forum 2027 : In China , even budget cars need AI — score 3: General automotive trends in China rather than frontier AI developments.
+- Why Albanese must not roll over in the fight against AI giants helping themselves to Australia creative content — score 3: Opinion piece on copyright and creative content policy in Australia.
+- Taylor Swift speaks out against AI and the internet ? — not AI: Celebrity comment piece with no specific technical or business AI news.
+- Google faces lawsuit from parents over AI in schools — score 4: Routine lawsuit regarding educational software and AI use.
+- OpenAI and SpaceX strike deal to bring GPT - 6 models to Grok Build — duplicate of 9daa3e97cc1e
+- The AI race must not derail a just green transition - Academia — score 4: General academic commentary on energy transition and data centers.
+- FarMart bags $35 million to scale AI capabilities , strengthen farmer network — duplicate of 1ca9ac49b078
+- AI helps hardware startups cut costs , build with leaner teams — score 4: General commentary on hardware startups and AI without specific news value.
+- Physical AI Is Here . How It Works and What Coming Next — score 4: General introductory overview of physical AI and robotics, lacks specific frontier news.
+- Taiwan targets 50 % AI adoption across industries by 2028 — score 6: Taiwan government industry adoption target for AI by 2028.
+- How to protect yourself from cybergeddon : Warnings of AI apocalypse are nothing new ... but now experts reveal were months away from the end of encryption - and ALL of your bank accounts , emails… — score 3: Sensationalist tabloid framing of post-quantum cryptography concerns.
+- AI cuts startup R & D costs ; Investors trim tech stakes — score 3: General commentary on startup R&D and tech investments.
+- CNA Now : Nvidia CEO faces mounting scrutiny over AI chips reaching China , plus other news as it happens — score 4: General broadcast catch-up covering ongoing Nvidia export control scrutiny.
+- Agent harnesses need their eBPF — score 5: Technical discussion on eBPF for agent harnesses.
+- Truss: A programming language optimized for agent-written software — score 6: Truss programming language optimized for agent-written software.
+- Foxconn Hit by Cyberattack as Hackers Threaten to Leak 55GB of Stolen Data — not AI: Standard cybersecurity ransomware incident affecting Foxconn, no AI angle.
+- Xbox Cuts 14-Day Approvals Red Tape to Woo Indie Game Developers — not AI: Gaming platform UI and CLI updates, no AI relevance.
+- Micron Looks to Hire HBM Engineers From Samsung and SK Hynix in South Korea: Reports — score 5: Hiring competition in memory chips (HBM) between Micron, Samsung, and SK Hynix, peripheral to AI hardware.
+- From Robot Dogs to Humanoids, China Tightens Export Controls on Robotics — score 4: Export controls on robotics and hardware components with only tangential automation relevance.
+- Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D — not AI: Early-stage funding for nuclear fusion R&D, not AI.
+- InCred Holdings’ IPO To Open On December 9, KKR To Offload 4 Cr Shares — not AI: Financial services IPO news with no AI relevance.
+- Report: Govt considering mechanism to authenticate court orders after forged orders led to website blocks — not AI: General legal and administrative governance news regarding forged court orders, with no AI angle.
+- Flipkart appoints former BlackRock exec Rohit Bhagat as new CEO — not AI: Executive leadership change at an e-commerce firm, not an AI news story.
+- Razorpay files updated IPO papers, flags Rs 76 cr cyber fraud losses in Oct-Nov 2026 — not AI: Fintech IPO and cyber fraud filing with no AI focus.
+- Issue Brief: Technical Issues with SIM Binding #NAMA — not AI: Telecom policy and SIM binding discussion without an AI focus.
+- Allahabad HC initiates criminal contempt proceedings against man over social media post calling judiciary corrupt — not AI: Legal and judicial contempt proceedings with no AI angle.
+- Do not ignore this — Big Tech warns world to adopt advanced encryption as AI advances — score 4: Vague headline about encryption and AI, lacking concrete announcements or substantive reporting.
+- Samsung's ‘The First Look’ ahead of CES: Date, time, how to watch live in India and what to expect — score 4: Routine consumer electronics preview ahead of a trade show, featuring minor AI appliance mentions.
+- Mint Explainer: What the ED crackdown on Aspora and Dodo means for India’s cross-border fintechs — not AI: Fintech regulatory enforcement in India concerning cross-border payments and stablecoins, lacking an AI angle.
+- Meet Rohit Bhagat, the former financier and consultant who will now run Flipkart — not AI: Executive appointment at Flipkart with no AI connection in the source.
+- Telegram unveils liquid staking, a voice-controlled AI agent called Dictator, a TON-based prediction market Telemarket and forms the Gram Foundation (Kyle Baird/The Block) — score 4: Telegram's feature additions are primarily crypto and TON ecosystem updates with minor AI features, making it largely adjacent and low-scoring.
+- Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos (Samantha Kelly/Bloomberg) — score 4: Routine consumer app updates for Facebook Dating with minor AI matchmaking tweaks are incremental feature additions.
+- Prepared statement to the Senate Banking Committee: Jensen Huang vows to "get to the bottom of" the Megaspeed scandal and cooperate on any investigations (Nikole Killion/CBS News) — duplicate of 991a25af0d4e
+- Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography (Anthropic) — duplicate of 97eeb16efc6f
+- 3 takeaways about Jensen Huang's affair and China's access to Nvidia chips from his Congress testimony — score 5: This article is a routine rehash and analysis of Jensen Huang's recent congressional testimony, already covered by multiple primary news pieces.
+- Nvidia’s top lawyer contradicted Jensen Huang’s testimony, lawmakers say—as China probe widens — score 5: This report covers the contradiction between Nvidia's top lawyer and Jensen Huang's testimony, which is already captured in existing published stories.
+- Jensen Huang will double down on belief Nvidia chips weren’t diverted to China at congressional hearing — duplicate of dc4a81864d8b
+- Nvidia lawyer 'absolutely' contradicted Jensen Huang: House panel chair — duplicate of 9bc6641a10ba
+- Read Nvidia CEO Jensen Huang's opening statement to the Senate Thursday — duplicate of dc4a81864d8b
+- Jensen Huang surprises Nvidia’s GTC conference in DC after grueling 12-hour testimony on Chinese spy scandal — duplicate of dc4a81864d8b
+- What Is Post-Quantum Cryptography? Why Google, OpenAI and Apple Want a New Internet Security Standard — duplicate of 97eeb16efc6f
+- Big Tech backs US call for post-quantum cryptography as soon as possible amid AI-driven cyber threat — duplicate of 97eeb16efc6f
+- Big Tech joins the NSA in pushing post-quantum encryption after AI math breakthroughs — duplicate of 97eeb16efc6f
+- Anthropic, others support US post-quantum encryption guidance — duplicate of 97eeb16efc6f
+- Anthropic, OpenAI, Google and other AI companies endorse US post-quantum encryption guidance — duplicate of 97eeb16efc6f
+- Filing: an investment arm of Chinese memory chipmaker CXMT plans to invest ~$135M for a 20% stake in ASR Microelectronics' custom edge AI chip design subsidiary (Howard Liu/South China Morning Post) — could not verify yet; will retry next run
+- Chip sector lobbyists concede they are unlikely to block new US export controls and seek concessions, as the Nvidia saga erodes their influence on Capitol Hill (Ari Hawkins/Politico) — could not verify yet; will retry next run
+- Celonis Builds Teams in Mumbai and Delhi, Looks to Hire Applied AI Engineers in India — could not verify yet; will retry next run
+- AI agents may enable one-person startups in 6-12 months; businesses must focus on value creation: Industry leaders — could not verify yet; will retry next run
+- Fix the data first: Elastic’s Ajay Nair on taking AI from pilot to production — could not verify yet; will retry next run
 
 </details>
 
@@ -114,20 +105,25 @@ For more information check: https://developer.m
 
 <details><summary>Research agent's work</summary>
 
-- Joint statement on transition to post-quantum cryptography: confirmed (searched “Amazon Anthropic Apple Cloudflare Google Microsoft OpenAI Oracle post quantum cryptography NIST”; searched “Anthropic joint statement post quantum cryptography NIST”; read anthropic.com)
-- Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House co: confirmed (searched “Greg Meeks Nvidia Tim Teter Jensen Huang”; searched “"Tim Teter" "reservations" "Jensen Huang" Bloomberg”; searched “"Tim Teter" "reservations" Jensen Huang return CEO”)
-- Belgium-based Aikido Security raised $370M led by PSG, quadrupling its: confirmed (searched “Aikido Security raised 370M PSG valuation 4B Financial Times”; searched “Aikido Security 370 million PSG 4 billion”; searched “Aikido Security funding PSG”)
-- US Commerce Secretary Lutnick to sit for 'transcribed interview' about: confirmed (searched “Lutnick transcribed interview Senate Banking Nvidia China”; read foxnews.com)
-- Tesla scraps AI4.5 chip over memory bandwidth issues: confirmed (searched “Tesla scraps AI4.5 chip memory bandwidth issues AI5 AI6”; read msn.com; read msn.com)
+- Mistral rolls out AI output marking and detection across its products: confirmed (searched “Mistral AI output marking and detection”; searched “Mistral content authenticity detection marking”; read mistral.ai)
+- Anthropic details methods for using LLMs to identify logic bugs, sayin: confirmed (searched “Anthropic LLMs logic bugs agentic code reviews invariants”; searched “Anthropic logic bugs agentic code reviews invariants”; searched “site:anthropic.com logic bugs code review”)
+- Sources: syndication of a $3.1B Nvidia-backed loan for Indonesia's Zan: confirmed (searched “Zankore Nvidia loan Bloomberg”; read yahoo.com)
+- An analysis of the NSA's advisory: 256-bit elliptic curves are likely : confirmed (searched “Filippo Valsorda NSA advisory 256-bit elliptic curves post-quantum cryptography”; searched “Filippo Valsorda NSA advisory 256-bit elliptic curves”; read venturebeat.com)
+- Cloudflare CEO Matthew Prince says "assume anything that uses RSA or E: confirmed (searched “Matthew Prince assume anything that uses RSA or Elliptic Curve cryptography Cloudflare”; read notebookcheck.net)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 97eeb16efc6f for 'After Anthropic’s Quantum Warning, US Urges Tech F'
-- not India desk: 'US Commerce Secretary Lutnick to sit for 'transcri'
-- not India desk: 'Tesla scraps AI4.5 chip over memory bandwidth issu'
-- dropped unverifiable quote (Tim Scott): Thankful that multiple conversations and my subpoena threats…
-- dropped non-quote (Elon Musk): reduced AI4.5 from 32GB to 24GB…
-- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
+- ignored made-up duplicate id ,id: for 'Amazon Ergo : The PR Stakes for Brands in AI Answe'
+- ignored made-up duplicate id ,id: for 'Report details potential labor market impact of AI'
+- ignored made-up duplicate id ,id: for 'Tech Forum 2027 : In China , even budget cars need'
+- ignored made-up duplicate id ,id: for 'Why Albanese must not roll over in the fight again'
+- ignored made-up duplicate id ,id: for 'Taylor Swift speaks out against AI and the interne'
+- ignored made-up duplicate id ,id: for 'Google faces lawsuit from parents over AI in schoo'
+- ignored made-up duplicate id ,id: for 'India must bet on affordable , population - scale '
+- ignored made-up duplicate id ,id: for 'The AI race must not derail a just green transitio'
+- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
+- 9 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
 - gemini/gemini-3.6-flash: 503 (server busy); trying next model
 - gemini/gemini-3.5-flash: 503 (server busy); trying next model
