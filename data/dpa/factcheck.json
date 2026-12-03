@@ -3403,15 +3403,45 @@
   },
   "c11f905d83fe": {
    "date": "2026-12-03",
-   "outcome": "retry",
-   "attempts": 1,
-   "why": "ruling failed the checks"
+   "outcome": "corrected",
+   "note": "Reworded the summary and why it matters: the testimony's primary subject was a Chinese spy scandal, not national security and AI chips.",
+   "edits": {
+    "summary": {
+     "from": "Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC conference in Washington D.C. on Wednesday. The appearance followed a 12-hour closed-door testimony before Congress regarding national security and advanced AI chips.",
+     "to": "Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC conference in Washington D.C. on Wednesday. The appearance followed a 12-hour closed-door testimony before Congress regarding a Chinese spy scandal."
+    }
+   },
+   "rulings": [
+    {
+     "claim": "The appearance followed a 12-hour closed-door testimony before Congress regarding national security and advanced AI chips.",
+     "ruling": "reword",
+     "evidence": ""
+    },
+    {
+     "claim": "The testimony was about national security and advanced AI chips.",
+     "ruling": "reword",
+     "evidence": ""
+    }
+   ],
+   "sources_read": 1,
+   "model": "groq/qwen/qwen3.8-27b",
+   "attempts": 2
   },
   "8c5d30bc595d": {
    "date": "2026-12-03",
-   "outcome": "retry",
-   "attempts": 1,
-   "why": "ruling failed the checks"
+   "outcome": "confirmed",
+   "note": "the why it matters field confirmed; sources cite finance, legal, and government sectors benefiting from on‑premises Claude.",
+   "edits": {},
+   "rulings": [
+    {
+     "claim": "This addresses data sovereignty and regulatory barriers that previously prevented banks, law firms, and government agencies from adopting proprietary frontier AI models.",
+     "ruling": "confirmed",
+     "evidence": "This solution is particularly suited for industries such as finance, legal, and government, where data sovereignty and confidentiality are critical."
+    }
+   ],
+   "sources_read": 5,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 2
   },
   "5550d1a6714e": {
    "date": "2026-12-03",

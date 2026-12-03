@@ -2497,6 +2497,29 @@
    "rationale": "OpenAI's proactive agents for Salesforce workflows could help DPA evaluate automated investor reporting data pulls, but needs hands-on testing first.",
    "updated": "2026-12-03",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "narrative": {
+   "key": "narrative",
+   "name": "Narrative",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "from": "",
+     "to": "assess",
+     "why": "Narrative's compliance agents demonstrate human-in-the-loop audit trails, which could inform DPA's financial-services reporting and verification workflows; needs evaluation."
+    }
+   ],
+   "evidence": [
+    "bfc58985ffa3"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "reporting",
+   "rationale": "Narrative's compliance agents demonstrate human-in-the-loop audit trails, which could inform DPA's financial-services reporting and verification workflows; needs evaluation.",
+   "updated": "2026-12-03",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -2617,6 +2640,7 @@
   "b898a1b2127c",
   "ba049826a989",
   "be55de3d45eb",
+  "bfc58985ffa3",
   "c397a7d16b54",
   "c3e82675d569",
   "c60558e98558",
@@ -2642,35 +2666,35 @@
   "fa5252ed6842",
   "fe7dc88f7aef"
  ],
- "updated_at": "2026-12-03T02:21:00+00:00",
+ "updated_at": "2026-12-03T05:20:52+00:00",
  "takeaways": {
-  "written_at": "2026-12-01T20:20:55+00:00",
-  "sig": "claude-code:assess|claude-fable-5-2:assess|dante-security:assess|ergo:assess|gpt-6-2-astra:assess|mai-code-2:trial|microsoft-agent-framework:hold|minimax:hold|muse-personal-ai-agent:assess|shellbench-benchmark:assess",
-  "headline": "New models and tools offer efficiency gains while governance and dependency checks remain vital",
+  "written_at": "2026-12-03T05:20:52+00:00",
+  "sig": "claude-code:assess|claude-fable-5-2:assess|dante-security:assess|ergo:assess|gpt-6-2-astra:assess|mai-code-2:trial|microsoft-agent-framework:hold|minimax:hold|muse-personal-ai-agent:assess|narrative:assess",
+  "headline": "Assessing new models and agent tools while securing data pipelines against supply-chain risks",
   "items": [
    {
-    "title": "Evaluating advanced foundation and open-weight models",
-    "meaning": "New high-performing foundation models and open-weight architectures could improve cost-efficiency, speed, and accuracy across complex fund document extraction, financial reporting, and credit research tasks.",
-    "use": "Run GPT-6.2 Astra and Claude Fable 5.2 on 30 complex private equity fund reports or PDF financial statements on public data to compare extraction accuracy, speed, and token cost against current production models.",
+    "title": "Frontier models for document extraction and research",
+    "meaning": "New frontier models could improve cost-efficiency and extraction accuracy for document extraction, financial reporting, and complex credit research tasks.",
+    "use": "Run GPT-6.2 Astra and Claude Fable 5.2 on 30 complex private equity fund reports on public datasets to compare extraction accuracy, latency, and token costs against production models.",
     "items": [
      "gpt-6-2-astra",
-     "claude-fable-5-2",
-     "ergo"
+     "ergo",
+     "claude-fable-5-2"
     ]
    },
    {
-    "title": "Boosting engineering productivity with coding tools",
-    "meaning": "New coding assistants and tools could improve developer velocity and help engineers rapidly prototype data pipeline visualisers or internal automation dashboards.",
-    "use": "Test MAI Code 2 and MAI Code 2 Flash on GitHub Copilot to measure improvements in developer velocity for data pipeline engineering tasks using public repositories.",
+    "title": "Developer velocity and coding assistant security",
+    "meaning": "Coding assistants and developer tools can accelerate data pipeline engineering, but local approval settings risk exposing sensitive credentials if left unmonitored.",
+    "use": "Test MAI Code 2 on GitHub Copilot for data pipeline engineering while ensuring team members verify .gitignore rules before running local coding tools on public datasets.",
     "items": [
-     "mai-code-2",
-     "claude-code"
+     "claude-code",
+     "mai-code-2"
     ]
    },
    {
-    "title": "Securing agents and tightening dependency controls",
-    "meaning": "Security incidents, compromised packages, and emerging autonomy regulations highlight risks around data leakage and dependency safety in agentic workflow development.",
-    "use": "Immediately audit and lock down all dependencies used in agentic workflow development to check for compromised packages, and review internal policies regarding external API data retention.",
+    "title": "Agent governance, compliance, and dependency security",
+    "meaning": "Emerging agent tools, security incidents, and regulatory standards require strict governance on data boundaries, dependency audits, and human-in-the-loop oversight for multi-step agentic workflows.",
+    "use": "Pause the use of the Microsoft Agent Framework PyPI package immediately and audit all internal dependencies used in agentic workflow development for potential compromises.",
     "items": [
      "minimax",
      "microsoft-agent-framework",
