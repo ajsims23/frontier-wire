@@ -2589,6 +2589,29 @@
    "rationale": "DPA could evaluate NightFalcon or similar security-review frameworks to safeguard complex automated agent workflows handling client financial data in financial-services applications.",
    "updated": "2026-12-03",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "interactions-api": {
+   "key": "interactions-api",
+   "name": "Interactions API",
+   "first_seen": "2026-12-03",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "from": "",
+     "to": "assess",
+     "why": "May let DPA's multi-step agents update instructions mid-session without rebuilding context, cutting latency and token costs. Worth assessing on agent workflows."
+    }
+   ],
+   "evidence": [
+    "8c9d6e96813e"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "agents",
+   "rationale": "May let DPA's multi-step agents update instructions mid-session without rebuilding context, cutting latency and token costs. Worth assessing on agent workflows.",
+   "updated": "2026-12-03",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -2674,6 +2697,7 @@
   "853b24ff0d6e",
   "88d7432c1d48",
   "8c5d30bc595d",
+  "8c9d6e96813e",
   "8ccea7e89b70",
   "8ce253a3f85c",
   "9031262437a1",
@@ -2738,7 +2762,7 @@
   "fa5252ed6842",
   "fe7dc88f7aef"
  ],
- "updated_at": "2026-12-03T17:20:52+00:00",
+ "updated_at": "2026-12-03T20:20:53+00:00",
  "takeaways": {
   "written_at": "2026-12-03T05:20:52+00:00",
   "sig": "claude-code:assess|claude-fable-5-2:assess|dante-security:assess|ergo:assess|gpt-6-2-astra:assess|mai-code-2:trial|microsoft-agent-framework:hold|minimax:hold|muse-personal-ai-agent:assess|narrative:assess",
