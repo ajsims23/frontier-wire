@@ -1,29 +1,30 @@
 {
- "date": "2026-12-02",
- "written_at": "2026-12-02T02:21:00+00:00",
- "headline": "Local model testing and strict agent guardrails take priority as regulatory scrutiny mounts",
+ "date": "2026-12-03",
+ "written_at": "2026-12-03T02:21:00+00:00",
+ "headline": "Local 1T extraction tests, AWS Greenlight guardrail trials, and strict data leakage cautions",
  "calls": [
   {
-   "title": "Trial local Mistral model for secure extractions",
-   "text": "Deploy Mistral Large 4 locally to extract tables from 20 complex fund reports. Compare table extraction accuracy against our current cloud pipeline to check if self-hosted European models safely handle sensitive financial data without sending documents to US APIs.",
+   "title": "Test Mistral 1T local fund extraction",
+   "text": "Deploy Mistral Large 4 (Le Chonk) on local infrastructure to test PDF table extraction accuracy against our current cloud pipeline using 20 complex fund reports, ensuring sensitive financial data stays on secure local servers without sending documents to US APIs.",
    "move": "trial",
    "story_ids": [
     "8ccea7e89b70"
    ]
   },
   {
-   "title": "Assess AWS Greenlight for agent guardrails",
-   "text": "Review AWS Greenlight preview documentation and test how it translates DPA workflow compliance rules into formal logic checks. This will help govern our multi-step financial automation agents against rogue actions and enforce strict policy boundaries.",
+   "title": "Evaluate AWS Greenlight for agent guardrails",
+   "text": "Review AWS Greenlight preview documentation and test how it translates DPA workflow compliance rules into formal logic to block rogue agent actions in multi-step financial automation pipelines.",
    "move": "assess",
    "story_ids": [
     "0274bd5979e5"
    ]
   },
   {
-   "title": "Enforce strict approval gates on financial agents",
-   "text": "Implement strict human-in-the-loop approval gates before any automated agent executes financial commitments or document updates. This prevents costly errors similar to third-party AI assistants mistakenly approving unauthorised rent delays.",
+   "title": "Enforce strict oversight on APIs and agents",
+   "text": "Do not deploy unvetted foreign cloud APIs or autonomous agents without strict human approval gates. Recent data leaks and incorrect AI-driven rent delay approvals show we must protect client confidentiality and prevent unauthorized financial commitments.",
    "move": "caution",
    "story_ids": [
+    "4dde58438eb2",
     "4e825df2be8b"
    ]
   }
