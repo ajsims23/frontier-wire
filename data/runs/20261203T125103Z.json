@@ -1,0 +1,428 @@
+{
+  "started_at": "2026-12-03T12:51:03+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1441)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (925)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (2)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (14)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (24)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "failed: HTTPStatusError: Client error '403 Forbidden' for url 'https://news.crunchbase.com/feed/'\nFor more information check: https://developer.m",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (27)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "French minister points to Mistral AI as Europe’s answer in the AI race",
+      "reason": "score 3: Brief political statement reiterating Mistral as Europe's champion without new model or business details."
+    },
+    {
+      "title": "Anatomy of an AI Kill Chain",
+      "reason": "not AI: Discussion piece on military AI automation without concrete news or announcements."
+    },
+    {
+      "title": "Navigating Stanisław Lem",
+      "reason": "not AI: Literary discussion post on Hacker News, off-topic for AI builders and investors."
+    },
+    {
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "reason": "not AI: General software compression tool release, off-topic for AI news."
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "Airbus Taps Mumbai's Paras Defence to Bring 5 Unmanned Aircraft Systems to India",
+      "reason": "not AI: Defense manufacturing partnership with no AI relevance."
+    },
+    {
+      "title": "Jeff Bezos' Latest Space Bet is 120 Blue Origin Rockets Launching Amazon Satellites",
+      "reason": "not AI: Space launch agreement between Blue Origin and Amazon, no AI angle."
+    },
+    {
+      "title": "Anthropic Calls Quantum a Distant Threat—But India Isn’t Waiting Around to Find Out",
+      "reason": "score 5: Discussion of Anthropic's cryptography research and quantum threats in the Indian context, derivative of existing news."
+    },
+    {
+      "title": "Anthropic Now Wants to Solve India's Local Problems",
+      "reason": "score 8: Covers Anthropic setting up an applied frontier AI lab in India, duplicate of already published story 0bd8c2e74c9c."
+    },
+    {
+      "title": "Maharashtra's InspeCity Secures Taiwan Deal for 17 Satellite Propulsion Systems",
+      "reason": "not AI: Satellite propulsion manufacturing agreement, no AI angle."
+    },
+    {
+      "title": "TSMC Races Ahead With 1.4nm as Samsung Bets Big on 2nm in AI Chip War",
+      "reason": "score 4: TSMC and Samsung semiconductor news is general hardware reporting without a specific localized India tie or major AI breakthrough angle for global readers."
+    },
+    {
+      "title": "Celonis Can Now Map Indian Enterprises at a Scale It Couldn’t 5 Years Ago, Says Kerry Brown",
+      "reason": "score 4: Routine vendor commentary on Indian enterprise tech adoption trends, lacks significant AI news."
+    },
+    {
+      "title": "Celonis Builds Teams in Mumbai and Delhi, Looks to Hire Applied AI Engineers in India",
+      "reason": "score 4: Routine enterprise software office expansion and hiring update, minor significance."
+    },
+    {
+      "title": "Emversity Acquires DFLY International To Expand Into Aviation, Hospitality Skilling",
+      "reason": "not AI: Edtech acquisition in aviation and hospitality with no AI angle."
+    },
+    {
+      "title": "Exclusive: Pristyn Care’s Auditor Quits Over Proposed Fee Cut",
+      "reason": "not AI: Auditor resignation at a healthtech startup, routine corporate news with no AI relevance."
+    },
+    {
+      "title": "Actor Huma Qureshi Launches Premium Cosmetics Brand Riceē",
+      "reason": "not AI: General D2C cosmetics startup launch with no AI angle."
+    },
+    {
+      "title": "Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO",
+      "reason": "not AI: Fintech security incident and IPO filing report, lacks an AI focus."
+    },
+    {
+      "title": "Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn",
+      "reason": "not AI: Gaming startup funding round, not AI-focused."
+    },
+    {
+      "title": "SEBI says no grievance redressal for overseas trading losses after suspected data breach",
+      "reason": "not AI: Regulatory update on foreign securities trading and data breaches with no AI relevance."
+    },
+    {
+      "title": "Exclusive: Spinny to raise Rs 50 cr in Series G funding led by SageFund",
+      "reason": "not AI: Used-car marketplace funding round, no AI angle."
+    },
+    {
+      "title": "International talks on autonomous weapons fail to end in binding rules",
+      "reason": "score 4: Rehash of international UN talks on autonomous weapons with no binding rules adopted."
+    },
+    {
+      "title": "Spain, Portugal eye quantum-proof encryption to protect payments",
+      "reason": "score 4: Quantum-proof encryption for payments in Spain and Portugal, minor adjacent policy item."
+    },
+    {
+      "title": "Lava Bold N4 5G, Bold N4 Pro launching in India on December 9; Shark 3 5G, Virat V2 timelines revealed",
+      "reason": "not AI: General smartphone launch news with no AI relevance."
+    },
+    {
+      "title": "AI agents may enable one-person startups in 6-12 months; businesses must focus on value creation: Industry leaders",
+      "reason": "score 4: Routine industry commentary and predictions from a conference panel."
+    },
+    {
+      "title": "10 Life lessons from India's most loved fictional characters",
+      "reason": "not AI: Cultural and lifestyle listicle, completely off-topic."
+    },
+    {
+      "title": "Anthropic, OpenAI, Google, Microsoft and others make joint statement on higher digital security standards",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "Fix the data first: Elastic’s Ajay Nair on taking AI from pilot to production",
+      "reason": "score 4: Standard advice and commentary on taking AI models from pilot to production."
+    },
+    {
+      "title": "7 Psychological reasons people stop chasing relationships",
+      "reason": "not AI: General lifestyle and relationship advice piece, completely off-topic."
+    },
+    {
+      "title": "Anthropic to set up applied frontier AI lab in India",
+      "reason": "score 8: Anthropic setting up an applied frontier AI lab in India, duplicate of already published story 0bd8c2e74c9c."
+    },
+    {
+      "title": "India's Rs 15,000 Cr consulting market has a missing middle: Redseer",
+      "reason": "not AI: Consulting market overview with no AI relevance."
+    },
+    {
+      "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+      "reason": "not AI: Fintech IPO filing update with no AI angle."
+    },
+    {
+      "title": "Madras HC nudges TVS family towards mediation in Lakshmi Venu's asset dispute",
+      "reason": "not AI: Family asset dispute mediation news, completely unrelated to AI."
+    },
+    {
+      "title": "\"I will always be cheering for you\": Kalyan Krishnamurthy's farewell note to Flipkart",
+      "reason": "not AI: Executive departure note from Flipkart, no AI angle."
+    },
+    {
+      "title": "Roger Healthcare, whose app for nurses uses AI to record home visits, take notes, and flag issues a clinician might miss, raised a $30M Series A led by M13 (Morgan Chittum/Fortune)",
+      "reason": "score 6: Roger Healthcare raises $30M Series A for its AI-powered nursing visit app."
+    },
+    {
+      "title": "The UK plans new laws banning public sector organizations and critical infrastructure providers from paying ransomware demands and adding reporting rules (Sergiu Gatlan/BleepingComputer)",
+      "reason": "not AI: UK plans new laws banning ransomware payments; not primarily an AI story."
+    },
+    {
+      "title": "Cloudflare is accelerating its transition to be fully post-quantum, moving its target date from 2029 to 2027, after internal risk analyses and an NSA warning (Cloudflare)",
+      "reason": "duplicate of f857d778645c"
+    },
+    {
+      "title": "Independent secondhand booksellers globally are experiencing an influx of mass orders for obscure and overstocked inventory, suspected to be for AI training (Ali Watkins/New York Times)",
+      "reason": "score 6: Secondhand booksellers seeing mass orders suspected to be for AI training data."
+    },
+    {
+      "title": "Sources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest (Financial Times)",
+      "reason": "score 7: Rene Haas's new Arm CEO compensation package worth hundreds of millions, negotiated leveraging Nvidia's interest."
+    },
+    {
+      "title": "AI detection startup Pangram, which claims a 1 in 10,000 false positive rate for texts of 50+ words, raised a $50M Series A led by a16z, after its July $9M seed (Micah Barkley/Bloomberg)",
+      "reason": "score 6: AI detection startup Pangram raises $50M Series A led by a16z."
+    },
+    {
+      "title": "Whale Alert: four Satoshi-era Bitcoin wallets dormant since around 2010 moved 50 bitcoin each, worth ~$11M, to modern P2WSH SegWit addresses after the NSA alert (Omkar Godbole/CoinDesk)",
+      "reason": "not AI: Crypto transaction news unrelated to AI."
+    },
+    {
+      "title": "Filing: Trump Media & Technology Group secured $450M in Bitcoin-collateralized loans, with $250M from Coinbase and $200M from Blockchain.com, to repay investors (New York Times)",
+      "reason": "not AI: Trump Media Bitcoin loan filing is not AI news."
+    },
+    {
+      "title": "Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad (Bloomberg)",
+      "reason": "score 3: Blue Origin satellite launch contract with Amazon is space/satellite infrastructure, not AI infrastructure."
+    },
+    {
+      "title": "Palantir CEO Alex Karp is facing political scrutiny in Liechtenstein for benefiting from a \"lump sum\" tax regime; just 33 taxpayers fell under it in 2025 (Financial Times)",
+      "reason": "not AI: Political scrutiny of Palantir CEO's tax status is not AI-focused news."
+    },
+    {
+      "title": "China's MIIT releases draft rules to prevent emotional dependence on humanoid robots, including mandating limits on \"excessive emotional companionship\" (Financial Times)",
+      "reason": "score 5: China MIIT draft rules on humanoid robots and emotional companionship are robotics/consumer policy rather than core AI frontier news."
+    },
+    {
+      "title": "Anthropic's breakthroughs and the NSA's warnings spark crypto industry fears that AI could break cryptographic systems; Vitalik Buterin calls for new techniques (Alexander Osipovich/Wall Street…",
+      "reason": "duplicate of a5ac1e9b8fa7"
+    },
+    {
+      "title": "AI giants, tech companies urge organizations to adopt post-quantum cryptography 'as soon as possible'",
+      "reason": "duplicate of 97eeb16efc6f"
+    },
+    {
+      "title": "Britain says AI advances pose encryption threat but risk not immediate",
+      "reason": "duplicate of a5ac1e9b8fa7"
+    },
+    {
+      "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+      "reason": "duplicate of a5ac1e9b8fa7"
+    },
+    {
+      "title": "U.S. tech giants issue warning about AI cryptography threat",
+      "reason": "duplicate of a5ac1e9b8fa7"
+    },
+    {
+      "title": "Tech giants and NSA urge encryption overhaul following undisclosed AI discoveries",
+      "reason": "duplicate of a5ac1e9b8fa7"
+    },
+    {
+      "title": "NSA wants an urgent move to post-quantum encryption, and it seems AI is the big scare",
+      "reason": "duplicate of a5ac1e9b8fa7"
+    },
+    {
+      "title": "Anthropic plans an applied frontier AI lab in India focused on public benefit",
+      "reason": "score 7: Covered by 0bd8c2e74c9c."
+    },
+    {
+      "title": "Anthropic to set up applied frontier AI lab in India with a focus on public-benefit projects",
+      "reason": "score 7: Covered by 0bd8c2e74c9c."
+    },
+    {
+      "title": "Bengaluru’s Isomorph AI Grabs $3.5 Mn to Keep Vibe Coding From Breaking Production",
+      "reason": "variety: already 2 stories from analyticsindiamag.com this run"
+    },
+    {
+      "title": "An observational study of ~2,000 Claude users: 80% report net-positive views toward AI, with participants' life satisfaction levels matching the general public (Anthropic)",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "6b596a56fd72",
+      "headline": "Tech Mahindra rolls out Gemini Enterprise to 50,000 staff",
+      "category": "industry",
+      "summary": "Tech Mahindra expanded its partnership with Google Cloud to deploy Gemini Enterprise across 50,000 employees using a 'Client Zero' approach. The rollout targets internal operations, IT service management, and software engineering.",
+      "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+      "sources": 4,
+      "quotes": 2
+    },
+    {
+      "id": "230dd078a445",
+      "headline": "EU warns Meta over AI scam ads on Facebook and Instagram",
+      "category": "policy",
+      "summary": "The European Union Commission issued a preliminary Digital Services Act ruling warning Meta to overhaul safeguards for deceptive artificial intelligence scam ads on Facebook and Instagram or face penalties. EU officials stated the tech giant failed to properly address AI-generated financial scam ads.",
+      "url": "https://techmeme.com/261203/p16",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "9da7ca7c62cb",
+      "headline": "Gnani AI launches Evon v3.5 language model supporting 30 Indian languages",
+      "category": "models",
+      "summary": "Bengaluru-based Gnani AI launched Evon v3.5, a 31.6-billion-parameter language model supporting 30 Indian languages for live customer calls and automated workflows. The model achieved a response time of 148 milliseconds and scored 88.4% on the IndicSafe benchmark.",
+      "url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages",
+      "sources": 2,
+      "quotes": 1
+    },
+    {
+      "id": "eb6941e74788",
+      "headline": "GPTZero finds 41.6% of LinkedIn posts scanned June‑Oct 2026 are AI‑generated",
+      "category": "research",
+      "summary": "GPTZero’s AI Vision tool labeled 41.6% of 5.5 million LinkedIn posts from June to October 2026 as entirely AI‑generated, the highest share among five platforms studied. LinkedIn’s anti‑slop policy has not reduced the proportion, which plateaued after July.",
+      "url": "https://techmeme.com/261203/p15",
+      "sources": 3,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "ignored made-up duplicate id 0bd8c2e74c9c for 'Anthropic Now Wants to Solve India's Local Problem'",
+    "ignored made-up duplicate id 0bd8c2e74c9c for 'Anthropic to set up applied frontier AI lab in Ind'",
+    "not India desk: 'The EU Commission issues a preliminary DSA ruling '",
+    "ignored made-up duplicate id 0bd8c2e74c9c for 'Anthropic to set up applied frontier AI lab in Ind'",
+    "dropped non-quote (Jacob Reid): For James Noll, scrolling through LinkedIn with an AI-detect…",
+    "dropped non-quote (Alex Cui): highly confident that nine in ten of the flagged posts are e…",
+    "1 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 103.2,
+    "audit": 0.0,
+    "plan": 3.4,
+    "judge": 32.2,
+    "verify and write": 137.5,
+    "videos": 138.9,
+    "tagging": 2.4,
+    "explainers": -0.0,
+    "trackers": 18.5,
+    "claims": 7.2,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 159.9,
+    "self-review": -0.0,
+    "photos": 2.2,
+    "stock photos": 1.7,
+    "daily email": 0.0,
+    "alerts": 7.2
+  },
+  "fetched": 3036,
+  "fresh": 53,
+  "plan": {
+    "focus": "Chasing the post-quantum cryptography fallout driven by AI breakthroughs and NSA warnings while highlighting Indian AI ecosystem moves.",
+    "priorities": [
+      "Anthropic's breakthroughs and the NSA's warnings spark crypto industry (Connects Anthropic's cryptanalysis breakthroughs and NSA warnings to immediate crypto and security concerns.)",
+      "Anthropic, OpenAI, and others push for urgent upgrade to advanced encr (Major labs including Anthropic and OpenAI pushing for urgent encryption upgrades.)",
+      "Anthropic to set up applied frontier AI lab in India (Anthropic setting up an applied frontier AI lab in India represents a major regional expansion.)",
+      "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Z (Tech Mahindra deploying Gemini Enterprise to 50,000 staff marks a massive agentic AI enterprise rollout.)",
+      "Cloudflare is accelerating its transition to be fully post-quantum, mo (Cloudflare accelerates post-quantum timeline to 2027 following risk analyses and NSA warnings.)"
+    ],
+    "thin_areas": [
+      "india",
+      "safety"
+    ],
+    "searches": [
+      "post quantum encryption AI migration: 6 new",
+      "Anthropic India lab expansion: 4 new"
+    ],
+    "dig_deeper": [
+      "Anthropic's breakthroughs and the NSA's warnings spark crypto industry",
+      "Anthropic, OpenAI, and others push for urgent upgrade to advanced encr"
+    ]
+  },
+  "judged": 62,
+  "kept": 6,
+  "research": {
+    "investigated": 4,
+    "confirmed": 3,
+    "tool_calls": 12
+  },
+  "research_log": [
+    "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Z: confirmed (searched “Tech Mahindra Gemini Enterprise 50000 Google Cloud”; read yahoo.com)",
+    "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Langua: confirmed (searched “Gnani AI Evon v3.5 Language Model”; searched “\"Evon v3.5\" Gnani”; searched “\"Gnani AI\" Evon”)",
+    "GPTZero analysis of 10M+ LinkedIn posts: ~40% from May to October were: confirmed (searched “GPTZero LinkedIn AI generated posts Bloomberg Jacob Reid”; searched “Bloomberg GPTZero LinkedIn AI posts Jacob Reid”; read moneyweb.co.za)",
+    "An observational study of ~2,000 Claude users: 80% report net-positive: unconfirmed (searched “Anthropic observational study 2000 Claude users 80% net-positive”; searched “\"Claude users\" \"observational study\"”; searched “Anthropic study Claude users 2000”; read msn.com)"
+  ],
+  "videos": {
+    "OpenAI": "ok (11 in feed, 0 new)",
+    "Anthropic": "ok (13 in feed, 0 new)",
+    "Google DeepMind": "ok (14 in feed, 2 new)",
+    "Google for Developers": "ok (11 in feed, 1 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (11 in feed, 1 new)",
+    "NVIDIA": "ok (9 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 1 new)",
+    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (3 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (4 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (2 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "8 kept from 10 new",
+  "tagged": 4,
+  "trackers": "filed 3 stories; updated ai-regulation, india-ai",
+  "claims": "310 tracked, 303 open, 0 updated this run",
+  "model_tracker": "81 models, 11 changes today",
+  "briefing": "4 themes from 20 stories",
+  "india_briefing": "4 themes from 5 stories",
+  "photos": "3 saved, 1 unavailable",
+  "stock photos": "1 added",
+  "alerts": "22 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":28}",
+  "ai_requests_run": 36,
+  "ai_tokens_run": 113332,
+  "ai_requests_today": 228,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash: 503 (server busy); trying next model",
+    "gemini: 503 (server busy) on several tries; resting it for 2 minutes",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing",
+    "groq/qwen/qwen3.8-27b: garbled tool call",
+    "groq/qwen/qwen3.8-27b: garbled tool call",
+    "groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-20b: garbled tool call",
+    "groq/openai/gpt-oss-20b: garbled tool call",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes"
+  ]
+}
