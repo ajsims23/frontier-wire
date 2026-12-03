@@ -1,4 +1,4 @@
-## Frontier Wire breaking-news check — 2026-12-03T23:10:41+00:00
+## Frontier Wire breaking-news check — 2026-12-03T23:20:44+00:00
 
 Fetched 2542 items · fresh 5 · judged 0 · kept 0 · **written 0**
 AI: 0 requests, 0 tokens this run · 295 requests today · providers: gemini, groq, nvidia, cerebras
