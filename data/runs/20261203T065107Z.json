@@ -1,0 +1,522 @@
+{
+  "started_at": "2026-12-03T06:51:07+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1441)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (925)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (8)",
+    "gdelt": "ok (36)",
+    "hn": "ok (21)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (40)",
+    "crunchbase-news": "failed: HTTPStatusError: Client error '403 Forbidden' for url 'https://news.crunchbase.com/feed/'\nFor more information check: https://developer.m",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (27)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "reason": "not AI: Incremental robotics navigation paper."
+    },
+    {
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "reason": "score 4: Standard pre-print paper on computer use agents."
+    },
+    {
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "reason": "not AI: Mathematical optimization paper for neural networks."
+    },
+    {
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "reason": "not AI: Standard demand forecasting paper."
+    },
+    {
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "reason": "score 3: Incremental research paper on spatial reasoning."
+    },
+    {
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "reason": "not AI: Cognitive science paper."
+    },
+    {
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "reason": "score 3: Point trajectory prediction paper."
+    },
+    {
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "reason": "score 3: Incremental academic paper on neural control barrier functions."
+    },
+    {
+      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "reason": "score 3: Niche academic paper on image-text matching."
+    },
+    {
+      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "reason": "score 4: Academic paper on RL training dynamics and trait selection decomposition; too specialized for general frontier readers."
+    },
+    {
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "reason": "score 3: Academic paper examining LLM judges on financial QA."
+    },
+    {
+      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "reason": "score 3: Academic paper on linear attention memory unwriting."
+    },
+    {
+      "title": "Generative Curriculum Learning",
+      "reason": "score 4: Academic paper on generative curriculum learning for LLMs."
+    },
+    {
+      "title": "AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics",
+      "reason": "score 2: Niche paper on neural aerodynamics evaluation."
+    },
+    {
+      "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+      "reason": "score 3: Theoretical/sociological paper on counterfeit agency in generative AI."
+    },
+    {
+      "title": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "reason": "score 3: Academic paper formalizing deep learning data flows."
+    },
+    {
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "reason": "score 4: Academic security paper on multi-surface attacks on LLM agents."
+    },
+    {
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "reason": "score 3: Standard academic preprint on protein variant effect prediction using evolutionary tuning; not a major breakthrough or frontier lab announcement."
+    },
+    {
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "reason": "score 4: Academic paper on speculative decoding inference optimization; incremental research."
+    },
+    {
+      "title": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+      "reason": "score 2: Standard academic paper on transaction fraud detection thresholds using ML."
+    },
+    {
+      "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "reason": "score 2: Academic paper on biomolecular force fields and simulation accuracy."
+    },
+    {
+      "title": "Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula",
+      "reason": "score 2: Theoretical paper on the free energy of single-layer neural networks."
+    },
+    {
+      "title": "Catalytic P systems with one catalyst are computationally complete",
+      "reason": "not AI: Theoretical computer science paper on catalytic P systems without a direct AI focus."
+    },
+    {
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "reason": "score 3: Academic paper evaluating multi-agent handoffs and constraint violations."
+    },
+    {
+      "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+      "reason": "score 2: Academic paper on power outage forecasting using sensor networks."
+    },
+    {
+      "title": "This Is Not a Competition: Modeling Interactions Between Word Senses in a Diachronic Polysemy Dataset Using Replicator Dynamics",
+      "reason": "score 1: Academic paper on diachronic polysemy and word sense interaction."
+    },
+    {
+      "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "reason": "score 3: Academic paper presenting Superlog Photon 1.0 for log anomaly detection on CPU."
+    },
+    {
+      "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+      "reason": "not AI: routine academic preprint on physics simulation"
+    },
+    {
+      "title": "Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering",
+      "reason": "not AI: specialised signal processing paper without broader AI relevance"
+    },
+    {
+      "title": "Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility",
+      "reason": "not AI: standard ML application paper on transportation availability"
+    },
+    {
+      "title": "An Empirical Comparison of Pretraining Objectives for EEG Foundation Models",
+      "reason": "score 4: incremental study on pretraining objectives for EEG models"
+    },
+    {
+      "title": "Object persistence under correlated RGB-D misses: a matched-count study of evidence accumulation",
+      "reason": "not AI: robotics perception paper on object persistence"
+    },
+    {
+      "title": "Additive write-time verification corrects early-committed visual errors",
+      "reason": "score 4: academic paper on text generation errors and decoding commitment"
+    },
+    {
+      "title": "DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?",
+      "reason": "score 4: academic study on world model domain adaptation"
+    },
+    {
+      "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
+      "reason": "score 4: domain-specific application of terminal agents to aviation safety"
+    },
+    {
+      "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+      "reason": "score 4: Routine research paper on chain-of-thought overthinking."
+    },
+    {
+      "title": "Preserving Regularity in Finite-Precision Transformer Approximation",
+      "reason": "score 3: Incremental quantization transformer approximation paper."
+    },
+    {
+      "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+      "reason": "score 4: Standard personal assistant agent benchmarking paper."
+    },
+    {
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "reason": "score 4: Standard academic research paper on MLLM motion understanding."
+    },
+    {
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "reason": "score 4: Standard academic research paper on world-action models."
+    },
+    {
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "reason": "score 4: Standard academic research paper on video generation."
+    },
+    {
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "reason": "score 4: Standard academic research paper on diffusion models."
+    },
+    {
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "reason": "score 4: Standard academic research paper on vision-language models."
+    },
+    {
+      "title": "China central bank to assess AI impact , keep policy supportive , governor says",
+      "reason": "score 4: Brief mention of China central bank assessing AI impact without substantive policy details."
+    },
+    {
+      "title": "Jensen Huang contradicts own statement , now admits Nvidia chips were diverted to China",
+      "reason": "score 3: Rehash of Jensen Huang's congressional testimony regarding chip diversions to China, already covered extensively."
+    },
+    {
+      "title": "Missed Nvidia for Like 2 Weeks : Jensen Huang Jokes About 11 - Day Ouster",
+      "reason": "score 3: Humorous remark by Jensen Huang about his temporary ouster; light commentary rather than core industry news."
+    },
+    {
+      "title": "Microsoft Copilot boss Charles Lamanna says computer coding language has changed , it is now called …",
+      "reason": "score 4: General commentary by Microsoft's Charles Lamanna on programming languages changing, too high-level for core readers."
+    },
+    {
+      "title": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
+      "reason": "score 6: Zomato's Deepinder Goyal launches Ether, an internal enterprise AI platform built by engineers for building agents and workflows."
+    },
+    {
+      "title": "Vertage Opens Hyderabad GCC to Blend Specialist Talent and AI Work Orchestration",
+      "reason": "score 5: Opening of a global capability center in Hyderabad focused on AI work orchestration and specialist engineering talent."
+    },
+    {
+      "title": "Azim Premji's Investment Firm Goes Big on Hardware, AI With New $1.5 Bn Fund V",
+      "reason": "duplicate of e3b270727f20"
+    },
+    {
+      "title": "Big Tech's AI Reset: The Products It Retired in 2026",
+      "reason": "score 4: Routine year-end review of discontinued AI products."
+    },
+    {
+      "title": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
+      "reason": "score 6: Duplicate of 97eeb16efc6f."
+    },
+    {
+      "title": "OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide",
+      "reason": "score 5: Minor product rollout feature update for ChatGPT personal agents."
+    },
+    {
+      "title": "Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth",
+      "reason": "score 5: Salesforce quarterly results and Agentforce bookings commentary."
+    },
+    {
+      "title": "Jeff Dean’s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Research",
+      "reason": "duplicate of a9cb4f18de0c"
+    },
+    {
+      "title": "A Rare Truce Between OpenAI and Elon Musk as It Brings Its Models to Grok Build",
+      "reason": "duplicate of 9daa3e97cc1e"
+    },
+    {
+      "title": "Web Developers, Software Testers To Be Among Fastest-Declining Jobs By 2032: WEF",
+      "reason": "score 3: General labor market forecast by the WEF."
+    },
+    {
+      "title": "Flipkart Picks PhonePe Chair Rohit Bhagat To Succeed Kalyan Krishnamurthy",
+      "reason": "not AI: Leadership change at Flipkart with no AI angle."
+    },
+    {
+      "title": "Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
+      "reason": "not AI: General Indian startup employee stock option payouts overview."
+    },
+    {
+      "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+      "reason": "not AI: Fintech IPO filing by Razorpay without any AI focus."
+    },
+    {
+      "title": "NPCI may extend 30% UPI market share cap deadline for a third time amid MDR uncertainty",
+      "reason": "not AI: Regulatory update regarding UPI merchant transaction caps and MDR, not an AI story."
+    },
+    {
+      "title": "Samsung rolls out One UI 9.5 Beta 2 for Galaxy S26 with 10 bug fixes, December Android security patch",
+      "reason": "not AI: Standard OS beta and security patch release for a smartphone, entirely unrelated to AI."
+    },
+    {
+      "title": "Bought ₹3 lakh Apple iPhone Duo? A cracked screen could be hard to deal with, but getting it repaired may be harder",
+      "reason": "not AI: General consumer electronics repair story."
+    },
+    {
+      "title": "One Tech Tip: How to protect personal digital information as online outages mount",
+      "reason": "not AI: General tech security tip with no AI relevance."
+    },
+    {
+      "title": "AI to impact up to 75% of Indian IT business by FY27-end, growth recovery likely from FY29: HSBC",
+      "reason": "score 6: HSBC report projects AI will impact up to 75% of Indian IT business by FY27-end, providing a notable macro assessment for the sector."
+    },
+    {
+      "title": "Flipkart names Rohit Bhagat as executive chair and CEO",
+      "reason": "not AI: Executive leadership change at an e-commerce company without an AI focus."
+    },
+    {
+      "title": "How Warren Buffett turned patience into billions; Akasa Air lines up two new global investors",
+      "reason": "not AI: General financial commentary and airline investment news, not AI-focused."
+    },
+    {
+      "title": "Data infra is ‘second child’ of AI revolution: AWS agentic AI head",
+      "reason": "score 6: AWS head of agentic AI discusses data infrastructure as the foundation for autonomous agents."
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+      "reason": "score 4: Jensen Huang chip smuggling admission is a rehash of ongoing congressional testimony already covered extensively."
+    },
+    {
+      "title": "Technological confidence , perceived fairness shape acceptance of AI - assisted workplace conflict resolution : study",
+      "reason": "score 4: Academic study on workplace conflict resolution with AI, too academic and incremental for core readers."
+    },
+    {
+      "title": "Ethan Mollick: CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
+      "reason": "score 4: Ethan Mollick commenting on a rumored cryptoanalysis breakthrough lacks enough verified detail for a dedicated news story."
+    }
+  ],
+  "written": [
+    {
+      "id": "97eeb16efc6f",
+      "headline": "Tech and AI firms back US post-quantum cryptography guidance",
+      "category": "policy",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting U.S. government guidance on post-quantum cryptography. The companies endorsed adopting NIST encryption standards to protect data against future quantum computing threats.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "a1e4ce2b642e",
+      "headline": "Nvidia General Counsel Tim Teter expressed reservations about Jensen Huang's return as CEO",
+      "category": "voices",
+      "summary": "Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang's return as CEO. Teter's 9-hour interview followed an 11-hour session with Huang, with lawmakers stating that Teter's testimony contradicted the CEO's accounts.",
+      "url": "https://techmeme.com/261203/p3",
+      "sources": 2,
+      "quotes": 2
+    },
+    {
+      "id": "5da13f2b949c",
+      "headline": "Aikido Security raises $370M and reaches $4B valuation",
+      "category": "industry",
+      "summary": "Belgium-based Aikido Security raised $370 million in a funding round led by PSG. The investment quadrupled its valuation to $4 billion, making it Europe's most valuable private cybersecurity company.",
+      "url": "https://techmeme.com/261203/p2",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "44546d21b80e",
+      "headline": "US Commerce Secretary Lutnick to sit for transcribed interview on Nvidia",
+      "category": "policy",
+      "summary": "US Commerce Secretary Howard Lutnick agreed to a closed-door, sworn transcribed interview with the Senate Banking Committee on December 17 regarding Nvidia chip exports to China. The decision follows subpoena threats from Committee Chair Tim Scott after Lutnick withdrew from a scheduled public hearing.",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-commerce-secretary-lutnick-to-sit-for-transcribed-interview-about-nvidia-before-senate-banking/articleshow/136400921.cms",
+      "sources": 3,
+      "quotes": 1
+    },
+    {
+      "id": "2d40977b8585",
+      "headline": "Tesla scraps AI4.5 chip over memory bandwidth issues",
+      "category": "models",
+      "summary": "Tesla has cancelled its AI4.5 chip after encountering memory-bandwidth issues during development. Chief Executive Elon Musk cited memory costs and bandwidth constraints as factors in reducing the chip's design from 32GB to 24GB.",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "62ed2048ed0f",
+      "headline": "Study examines defects in software built by AI coding agents",
+      "category": "research",
+      "summary": "Researchers examined 95 defects across 57 agent commits in a deployed software system built by AI coding agents. They found that only a minority of these defects were caught by automated tests, while many fell outside existing error taxonomies.",
+      "url": "https://arxiv.org/abs/2612.04234",
+      "sources": 1,
+      "quotes": 0
+    },
+    {
+      "id": "bec590f67933",
+      "headline": "Synchro unifies single and multi-view video generation in world models",
+      "category": "research",
+      "summary": "Researchers introduced Synchro, a video world model that uses view-time autoregression to handle single- and multi-player world exploration. The 1.3B-parameter model generates up to four views in real time and sustains 60-second single-view rollouts.",
+      "url": "https://arxiv.org/abs/2612.04228",
+      "sources": 1,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "ignored made-up duplicate id 97eeb16efc6f for 'After Anthropic’s Quantum Warning, US Urges Tech F'",
+    "not India desk: 'US Commerce Secretary Lutnick to sit for 'transcri'",
+    "not India desk: 'Tesla scraps AI4.5 chip over memory bandwidth issu'",
+    "dropped unverifiable quote (Tim Scott): Thankful that multiple conversations and my subpoena threats…",
+    "dropped non-quote (Elon Musk): reduced AI4.5 from 32GB to 24GB…"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 126.5,
+    "audit": -0.0,
+    "plan": 78.2,
+    "judge": 20.0,
+    "verify and write": 95.1,
+    "videos": 6.9,
+    "tagging": 2.8,
+    "explainers": 0.0,
+    "trackers": 6.4,
+    "claims": 2.5,
+    "model tracker": 0.0,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 78.2,
+    "briefing": 1.5,
+    "self-review": 0.0,
+    "photos": 1.2,
+    "stock photos": 1.2,
+    "daily email": 0.0,
+    "alerts": 9.9
+  },
+  "fetched": 3101,
+  "fresh": 132,
+  "plan": {
+    "focus": "Tracing corporate executive drama at Nvidia and massive new funding rounds while monitoring quantum-crypto transition guidance.",
+    "priorities": [
+      "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House co (Provides crucial follow-up on Nvidia General Counsel testimony and leadership friction before Congress.)",
+      "Jeff Dean’s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Res (Jeff Dean's Discovery Loop raising $1.2B is a major milestone for AI-accelerated scientific research.)",
+      "Joint statement on transition to post-quantum cryptography (Joint statement on transition to post-quantum cryptography addresses pressing security needs.)",
+      "Belgium-based Aikido Security raised $370M led by PSG, quadrupling its (Aikido Security raising $370M to hit $4B valuation highlights massive capital inflow into AI-era security.)",
+      "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Enc (US urging tech firms to speed up encryption shifts following quantum warnings links security and policy.)"
+    ],
+    "thin_areas": [
+      "safety",
+      "policy"
+    ],
+    "searches": [
+      "Cloudflare cryptoanalysis AI breakthrough Simon Willison: 0 new"
+    ],
+    "dig_deeper": [
+      "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House co",
+      "Jeff Dean’s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Res"
+    ]
+  },
+  "judged": 80,
+  "kept": 7,
+  "research": {
+    "investigated": 5,
+    "confirmed": 5,
+    "tool_calls": 14
+  },
+  "research_log": [
+    "Joint statement on transition to post-quantum cryptography: confirmed (searched “Amazon Anthropic Apple Cloudflare Google Microsoft OpenAI Oracle post quantum cryptography NIST”; searched “Anthropic joint statement post quantum cryptography NIST”; read anthropic.com)",
+    "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House co: confirmed (searched “Greg Meeks Nvidia Tim Teter Jensen Huang”; searched “\"Tim Teter\" \"reservations\" \"Jensen Huang\" Bloomberg”; searched “\"Tim Teter\" \"reservations\" Jensen Huang return CEO”)",
+    "Belgium-based Aikido Security raised $370M led by PSG, quadrupling its: confirmed (searched “Aikido Security raised 370M PSG valuation 4B Financial Times”; searched “Aikido Security 370 million PSG 4 billion”; searched “Aikido Security funding PSG”)",
+    "US Commerce Secretary Lutnick to sit for 'transcribed interview' about: confirmed (searched “Lutnick transcribed interview Senate Banking Nvidia China”; read foxnews.com)",
+    "Tesla scraps AI4.5 chip over memory bandwidth issues: confirmed (searched “Tesla scraps AI4.5 chip memory bandwidth issues AI5 AI6”; read msn.com; read msn.com)"
+  ],
+  "threads": [
+    "Jensen Huang testifies on Nvidia China exports: Nvidia General Counsel Tim Teter expressed reservations abou",
+    "US tech export controls and national security enforcement: US Commerce Secretary Lutnick to sit for transcribed intervi",
+    "Memory chip shortages and AI spending: Tesla scraps AI4.5 chip over memory bandwidth issues"
+  ],
+  "videos": {
+    "OpenAI": "ok (11 in feed, 0 new)",
+    "Anthropic": "ok (13 in feed, 0 new)",
+    "Google DeepMind": "ok (14 in feed, 2 new)",
+    "Google for Developers": "ok (11 in feed, 1 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (11 in feed, 1 new)",
+    "NVIDIA": "ok (9 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "AI Explained": "ok (15 in feed, 1 new)",
+    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (2 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (4 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "8 kept from 8 new",
+  "tagged": 7,
+  "trackers": "filed 7 stories; updated us-china, frontier-race, ai-regulation, agent-safety",
+  "claims": "310 tracked, 303 open, 0 updated this run",
+  "model_tracker": "81 models, 6 changes today",
+  "top_voices_sources": {
+    "tv-mollick": "ok (1)",
+    "tv-lambert": "ok (2)",
+    "tv-swyx": "ok (8)",
+    "tv-dwarkesh": "ok (2)",
+    "tv-raschka": "ok (0)",
+    "tv-karpathy": "ok (0)",
+    "tv-evans": "ok (0)",
+    "x-coverage": "ok (4 of 8 articles, bing)",
+    "hn": "ok (0)"
+  },
+  "top_voices": "2 debates from 50 posts by 7 people; 3 portraits, 3 pictures",
+  "briefing": "3 themes from 20 stories",
+  "photos": "5 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "20 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":43}",
+  "ai_requests_run": 46,
+  "ai_tokens_run": 154705,
+  "ai_requests_today": 151,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
+    "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash: 503 (server busy); trying next model"
+  ]
+}
