@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-03T03:40:40+00:00",
+  "started_at": "2026-12-03T03:51:06+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,36 +17,448 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (4)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (24)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "failed: HTTPStatusError: Client error '403 Forbidden' for url 'https://news.crunchbase.com/feed/'\nFor more information check: https://developer.m",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (27)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "Security",
-      "reason": "not AI: Bare corporate landing page with no specific news or model launch."
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "reason": "score 4: Routine customer case study and product marketing post."
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "reason": "score 4: Vendor software test case study and product marketing."
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "reason": "score 4: Brief joint statement without substantive news or model release details."
+    },
+    {
+      "title": "Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning",
+      "reason": "score 3: Theoretical reinforcement learning paper, not a standout frontier research breakthrough."
+    },
+    {
+      "title": "PaRDi: Learning to Preserve and Revise with Discrete Diffusion",
+      "reason": "score 3: Routine paper on discrete diffusion for image editing."
+    },
+    {
+      "title": "Learning the Myopic Policy in Restless Bandits with Unknown Markovian Dynamics",
+      "reason": "not AI: Routine academic paper on restless multi-armed bandits, not a landmark result."
+    },
+    {
+      "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
+      "reason": "not AI: Specialized aerospace and orbital mechanics paper utilizing flow matching; not a core AI research breakthrough."
+    },
+    {
+      "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation",
+      "reason": "score 4: Academic paper on counterspeech generation conditioned on philosophical personas; interesting application but incremental."
+    },
+    {
+      "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
+      "reason": "score 4: Academic benchmark (VerioBench) for agentic bioinformatics workflows; minor interest for our audience."
+    },
+    {
+      "title": "KPG: Kalman Policy Gradient",
+      "reason": "score 4: Academic paper introducing Kalman Policy Gradient optimization; routine paper."
+    },
+    {
+      "title": "Gaia Data Release 4: A neural network's view on organising 100 million variable sources using photometry and spectroscopy",
+      "reason": "score 3: Astronomical data release (Gaia DR4) utilizing neural networks for variable sources; astronomy paper."
+    },
+    {
+      "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
+      "reason": "score 4: Academic paper comparing RAG pipelines for web-based table completion; incremental study."
+    },
+    {
+      "title": "Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models",
+      "reason": "score 4: Academic study on code-switching in small vision-language models; minor research paper."
+    },
+    {
+      "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+      "reason": "score 3: Academic paper on specification-driven AI integration for educational lifecycles; niche application."
+    },
+    {
+      "title": "Causal collapse in autoregressive AI emulators of the coupled Earth system",
+      "reason": "score 4: Academic study on causal collapse in AI emulators of Earth systems; niche geoscience/AI paper."
+    },
+    {
+      "title": "Neural Architecture Search for In-memory Computing-based Deep Learning Accelerators",
+      "reason": "not AI: Routine academic pre-print on neural architecture search for in-memory computing."
+    },
+    {
+      "title": "Not Intruders, but Over-Amplified Directions: Rethinking Forgetting in LoRA and Full Fine-Tuning",
+      "reason": "not AI: Standard academic paper on LoRA fine-tuning and forgetting."
+    },
+    {
+      "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
+      "reason": "not AI: Academic pre-print on exploratory decoding and generation diversity."
+    },
+    {
+      "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+      "reason": "score 4: Academic paper on Model Context Protocol tool authorization, a niche security topic."
+    },
+    {
+      "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+      "reason": "not AI: Standard pre-print on QLoRA fine-tuning memory efficiency."
+    },
+    {
+      "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+      "reason": "not AI: Academic paper analyzing long-context speculative decoding limits."
+    },
+    {
+      "title": "Loss Landscape Analysis library version 1.3: embedding distribution analysis metrics",
+      "reason": "not AI: Library release announcement for Loss Landscape Analysis v1.3."
+    },
+    {
+      "title": "Ad hoc proof automation via Monte Carlo tree search",
+      "reason": "not AI: Academic paper on automated proof construction using MCTS."
+    },
+    {
+      "title": "Diffusion on a Continuous Latent Space for Contextual Combinatorial Optimization",
+      "reason": "not AI: Academic paper on diffusion for contextual combinatorial optimization."
+    },
+    {
+      "title": "Universal Approximation by 1-Lipschitz Networks: The Vector-Valued Case",
+      "reason": "not AI: Theoretical mathematics paper on 1-Lipschitz networks."
+    },
+    {
+      "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+      "reason": "not AI: Routine arXiv preprint without major impact"
+    },
+    {
+      "title": "Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech",
+      "reason": "not AI: Routine arXiv paper on dysarthric speech ASR"
+    },
+    {
+      "title": "Real-to-Sim-to-Real Apple Picking: Targeted Domain Randomization via System Identification",
+      "reason": "not AI: Routine robotics simulation paper"
+    },
+    {
+      "title": "A privacy-assessed synthetic cohort of longitudinal laboratory and diabetes-clinic histories: generation, fidelity, usefulness and limits",
+      "reason": "not AI: Medical data synthesis paper"
+    },
+    {
+      "title": "The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation",
+      "reason": "not AI: Time series domain adaptation preprint"
+    },
+    {
+      "title": "From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making",
+      "reason": "not AI: Routine world models paper"
+    },
+    {
+      "title": "One Token Flips the Verdict: Hypergraph Propagation and State Readout Dissociate in Selective Belief Revision",
+      "reason": "not AI: Belief revision paper on language models"
+    },
+    {
+      "title": "Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision",
+      "reason": "not AI: Latent world models test-time adaptation paper"
+    },
+    {
+      "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+      "reason": "not AI: Conversational memory paper"
+    },
+    {
+      "title": "Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization",
+      "reason": "not AI: RAN optimization digital twins paper"
+    },
+    {
+      "title": "CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection",
+      "reason": "score 3: Standard ArXiv paper on time series anomaly detection; does not meet the high threshold for daily paper selection."
+    },
+    {
+      "title": "ZeroSphere: Multi-Evidence Open-Set Recognition for Wi-Fi Intrusion Detection",
+      "reason": "score 3: ArXiv paper on Wi-Fi intrusion detection using machine learning; incremental research."
+    },
+    {
+      "title": "Structure Preserving Neural Networks for Nambu-Poisson Dynamics",
+      "reason": "score 2: ArXiv paper on neural networks for Nambu-Poisson dynamics; niche physics/math application."
+    },
+    {
+      "title": "Query Budget and Feedback Reliability in Active Test-Time Adaptation Under Natural Domain Shift",
+      "reason": "score 3: ArXiv paper studying active test-time adaptation under natural domain shifts; routine evaluation study."
+    },
+    {
+      "title": "Guided Speaker Embedding Based Multiparty VAP",
+      "reason": "score 3: ArXiv paper on turn-taking prediction in multi-party conversations; incremental dialogue research."
+    },
+    {
+      "title": "Mixtillation: Few-Step Pixel Generation from Many Teachers in Any Space",
+      "reason": "score 6: ArXiv paper on distilling few-step image generators from heterogeneous teachers; notable pixel generation research."
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "reason": "duplicate of 9daa3e97cc1e"
+    },
+    {
+      "title": "2026: The Year India’s GCCs Evolved Into AICCs—and Shed ‘Back-Office’ Label Forever",
+      "reason": "score 4: Retrospective opinion piece about Global Capability Centers in India, too broad and high-level for core news."
+    },
+    {
+      "title": "Axis Bank To Target Deeptech Startups To Fuel Its Next Growth Chapter",
+      "reason": "score 3: Axis Bank targeting deeptech startups is general banking/tech strategy with only a loose venture angle."
+    },
+    {
+      "title": "Eternal And Jio’s Enterprise AI Bets, VC Exits In 2026 & More",
+      "reason": "score 4: Roundup of Indian enterprise AI bets and VC exits, lacks major original reporting or single-topic focus."
+    },
+    {
+      "title": "Twitch CEO Dan Clancy announces exit after 7 years; what he said about his departure",
+      "reason": "not AI: Twitch CEO departure is general tech leadership news without an AI angle."
+    },
+    {
+      "title": "AI math breakthroughs raise fears of cracking encryption",
+      "reason": "score 4: Rehash of Anthropic's cryptography research and training delays already published in multiple stories."
+    },
+    {
+      "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+      "reason": "duplicate of 9daa3e97cc1e"
+    },
+    {
+      "title": "Google launches Gemini 4 Live, Live Translate with support for over 70 languages",
+      "reason": "duplicate of f978ef85d4e8"
+    },
+    {
+      "title": "From connected mobility to battery intelligence: Ursaa's attempt to predict the health of EV batteries",
+      "reason": "not AI: EV battery analytics startup update without a primary AI focus."
+    },
+    {
+      "title": "Keralam CM asks entrepreneurs what’s holding them back. Founders have answers",
+      "reason": "not AI: General startup ecosystem feedback to a regional political leader, not specific to AI."
+    },
+    {
+      "title": "Rep. Gregory Meeks says Tim Teter testified Alice Huang asked Jensen Huang for a government relations job at Nvidia, which Huang didn't mention in his interview (Lynn Doan/Bloomberg)",
+      "reason": "duplicate of 9bc6641a10ba"
+    },
+    {
+      "title": "Watch Live: Nvidia CEO Jensen Huang Testifies Before Senate Banking Committee On U.S. Export Controls",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "Nvidia's Jensen Huang accused of 'willful blindness' after 12-hour US Congress hearing",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "‘Nothing to hide’: Lutnick agrees to public Senate hearing on Nvidia's China chip exports",
+      "reason": "duplicate of dc4a81864d8b"
+    },
+    {
+      "title": "Congress Just Grilled Nvidia’s CEO for Nearly 12 Hours. Should You Buy the Stock Before Thursday’s Senate Hearing?",
+      "reason": "not AI: Stock-price commentary and listicle-style advice."
+    },
+    {
+      "title": "Truss: A programming language optimized for agent-written software",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "Sources: DayOne told lenders last week it's cutting ties with Megaspeed's Malaysian unit, after Megaspeed and its subsidiaries were added to the US' Entity List (Kari Soo Lindberg/Bloomberg)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Rep. Brian Mast alleges Commerce's Jeff Kessler helped Nvidia evade export controls and says Jensen Huang has many problematic ties to Chinese research labs (Axios)",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "written": [],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "a2a9650a3342",
+      "headline": "Nvidia endangered US AI lead, says House China committee",
+      "category": "policy",
+      "summary": "US House Select Committee on China Chairman John Moolenaar accused Nvidia of showing a pattern of disregard for national security following testimonies from CEO Jensen Huang and General Counsel Tim Teter. Moolenaar stated that their testimonies raised serious concerns regarding export-control compliance and chip diversion to China.",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-showed-pattern-of-disregard-for-national-security-endangered-us-ai-lead-us-house-select-committee-on-china/articleshow/136398975.cms",
+      "sources": 3,
+      "quotes": 1
+    },
+    {
+      "id": "27ac21d6287d",
+      "headline": "Chinese AI companies distill Google's Gemini models after rival crackdowns",
+      "category": "research",
+      "summary": "Chinese AI companies are rushing to distill Google's Gemini 4 Carbon and Neon models following crackdowns by Anthropic and OpenAI. In response, Google is banning suspicious accounts.",
+      "url": "https://techmeme.com/261202/p47",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "3d92036c1449",
+      "headline": "Google announces $17 billion data center campus in Columbia County, Georgia",
+      "category": "industry",
+      "summary": "Google announced plans to invest $17 billion to build a new data center campus in Columbia County, Georgia. The project is expected to create approximately 450 long-term jobs.",
+      "url": "https://techmeme.com/261202/p37",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "bfc58985ffa3",
+      "headline": "Compliance startup Narrative launches with $30M in funding",
+      "category": "industry",
+      "summary": "New York startup Narrative has emerged from stealth with $30 million in total funding, including a $25 million Series A led by Threshold Ventures, to build AI agents for bank compliance reviews. Its software learns from past decisions and keeps a record for regulators while keeping human experts in charge of final calls.",
+      "url": "https://techmeme.com/261202/p42",
+      "sources": 4,
+      "quotes": 1
+    },
+    {
+      "id": "c46868bef1c8",
+      "headline": "AutoCache framework automates LLM prefix cache compression",
+      "category": "research",
+      "summary": "Researchers introduced AutoCache, an agent-driven framework that automatically discovers compression and reconstruction programs for LLM prefix caches. On the RULER benchmark with a 32K context, it achieved 291.1x KV-cache compression on Qwen3.5-9B.",
+      "url": "https://arxiv.org/abs/2612.03651",
+      "sources": 1,
+      "quotes": 0
+    },
+    {
+      "id": "39794f97db08",
+      "headline": "SnapAct proposes efficient visual-action memory for VLA models",
+      "category": "research",
+      "summary": "Researchers introduced SnapAct, an efficient visual-action memory framework for Vision-Language-Action models designed for long-horizon manipulation. The method uses visual-action tokens to achieve up to 12.8 times less computation and 49 times less storage than existing memory approaches.",
+      "url": "https://arxiv.org/abs/2612.03522",
+      "sources": 1,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "not India desk: 'Nvidia showed 'disregard' for national security, e'",
+    "not India desk: 'Data infra is ‘second child’ of AI revolution: AWS'",
+    "dropped non-quote (John Moolenaar): I found it shocking that Teter said he had never heard of th…",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "6 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 10.1,
-    "judge": 0.9,
-    "verify and write": -0.0,
-    "tagging": -0.0,
-    "trackers": 0.4,
-    "photos": 0.1,
-    "stock photos": -0.0,
-    "alerts": 0.6
+    "gather": 100.4,
+    "audit": -0.0,
+    "plan": 1.9,
+    "judge": 15.7,
+    "verify and write": 120.2,
+    "videos": 5.1,
+    "tagging": 2.1,
+    "explainers": -0.0,
+    "trackers": 5.0,
+    "claims": 2.3,
+    "model tracker": 0.1,
+    "weekly": 0.0,
+    "builders": 12.8,
+    "top voices": -0.0,
+    "briefing": 1.8,
+    "self-review": 0.0,
+    "photos": 0.9,
+    "stock photos": 3.8,
+    "daily email": 0.0,
+    "alerts": 9.5
   },
-  "fetched": 2536,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "8 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 2,
-  "ai_tokens_run": 5718,
-  "ai_requests_today": 59,
+  "fetched": 3022,
+  "fresh": 65,
+  "plan": {
+    "focus": "Chasing the fallout from Nvidia's export control hearings while tracking major AI infrastructure and policy developments.",
+    "priorities": [
+      "Rep. Gregory Meeks says Tim Teter testified Alice Huang asked Jensen H (Developments in the congressional hearings regarding Nvidia's export controls and testimony contradictions.)",
+      "Nvidia showed 'disregard' for national security, endangered US AI lead (US House Select Committee on China findings on Nvidia's national security disregard.)",
+      "Sources: Chinese AI companies rush to distill Google's Gemini 4 Carbon (Reports of Chinese AI companies rushing to distill Google's Gemini 4 models following crackdowns.)",
+      "Google plans to invest $17B in a new data center campus in Columbia Co (Google's massive $17B data center investment in Georgia signals ongoing infrastructure buildout acceleration.)",
+      "Narrative, which builds AI agents to help banks handle compliance revi (Narrative's $30M funding highlights vertical AI agents scaling into banking compliance.)"
+    ],
+    "thin_areas": [
+      "policy"
+    ],
+    "searches": [
+      "Nvidia congressional hearing export controls: 5 new"
+    ],
+    "dig_deeper": [
+      "Rep. Gregory Meeks says Tim Teter testified Alice Huang asked Jensen H",
+      "Nvidia showed 'disregard' for national security, endangered US AI lead"
+    ]
+  },
+  "judged": 70,
+  "kept": 13,
+  "research": {
+    "investigated": 5,
+    "confirmed": 4,
+    "tool_calls": 14
+  },
+  "research_log": [
+    "Nvidia showed 'disregard' for national security, endangered US AI lead: confirmed (searched “Nvidia US House Select Committee on China Moolenaar Jensen Huang”; searched “\"House Select Committee on China\" Nvidia Moolenaar disregard national security”; read usatoday.com)",
+    "Sources: Chinese AI companies rush to distill Google's Gemini 4 Carbon: confirmed (searched “Chinese AI companies distill Google Gemini Carbon Neon The Information”; searched “\"Google’s Gemini Becomes Hottest Distillation Target in China\"”; read theinformation.com)",
+    "Google plans to invest $17B in a new data center campus in Columbia Co: confirmed (searched “Google invest 17B Columbia County Georgia data center campus”; read cnbc.com; read cnbc.com)",
+    "Narrative, which builds AI agents to help banks handle compliance revi: confirmed (searched “Narrative AI agents compliance reviews Threshold $30M Series A”; read thenextweb.com)",
+    "Truss: A programming language optimized for agent-written software: unconfirmed (searched “Truss programming language agent written software”; searched “Truss programming language finiteloop”; searched “Truss programming language AI written software”)"
+  ],
+  "threads": [
+    "US tech export controls and national security enforcement: Nvidia endangered US AI lead, says House China committee",
+    "Google Gemini 4 model rollouts and capabilities: Chinese AI companies distill Google's Gemini models after ri"
+  ],
+  "videos": {
+    "OpenAI": "ok (11 in feed, 1 new)",
+    "Anthropic": "ok (13 in feed, 0 new)",
+    "Google DeepMind": "ok (14 in feed, 1 new)",
+    "Google for Developers": "ok (11 in feed, 1 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (11 in feed, 4 new)",
+    "NVIDIA": "ok (9 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "AI Explained": "ok (15 in feed, 1 new)",
+    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (2 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (4 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "9 kept from 13 new",
+  "tagged": 6,
+  "trackers": "filed 4 stories; updated us-china, ai-infrastructure, ai-money",
+  "claims": "309 tracked, 302 open, 0 updated this run",
+  "model_tracker": "81 models, 6 changes today",
+  "builders_sources": {
+    "show-hn": "ok (6)",
+    "github-new": "ok (39)",
+    "hf-spaces": "ok (23)",
+    "product-hunt": "ok (15)",
+    "r-localllama": "failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more i",
+    "r-sideproject": "failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'\nF"
+  },
+  "builders": "picked 5 from 60 candidates; 4 with pictures, 0 with videos",
+  "briefing": "4 themes from 20 stories",
+  "photos": "4 saved, 1 unavailable",
+  "stock photos": "2 added",
+  "alerts": "17 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":39}",
+  "ai_requests_run": 44,
+  "ai_tokens_run": 137684,
+  "ai_requests_today": 103,
   "provider_log": []
 }
