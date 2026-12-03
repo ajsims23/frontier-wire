@@ -1,6 +1,161 @@
 [
   {
     "explainer": {
+      "what_it_means": "When an AI agent is handling a multi‑turn conversation, developers can now send a new system instruction or change the set of tools the model can use without resetting the cached prompt. The model treats this new instruction with the same authority as the original system prompt, so earlier turns stay cached. This reduces the amount of text the model must re‑process, cutting latency and cost.",
+      "terms": [
+        {
+          "term": "system instruction",
+          "meaning": "A top‑level directive that tells the model how to behave throughout a conversation."
+        },
+        {
+          "term": "prompt cache",
+          "meaning": "A stored representation of earlier conversation turns that the model reuses to avoid re‑processing the same text."
+        },
+        {
+          "term": "Interactions API",
+          "meaning": "A Gemini API endpoint that allows developers to send structured conversation steps, including mid‑conversation system_input steps."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers can update an agent’s rules or tools mid‑session without extra compute, making dynamic applications cheaper to run.",
+      "business": "Enterprises can deploy AI assistants that stay compliant with changing policies or operational constraints without downtime.",
+      "investors": "Google Cloud’s AI offering gains a feature that could attract more customers seeking cost‑effective, adaptable AI services."
+    },
+    "id": "8c9d6e96813e",
+    "headline": "Google adds mid‑conversation system instruction updates to Gemini API",
+    "summary": "Google’s Gemini API now supports mid‑conversation system instruction and tool updates via the Interactions API. The feature lets developers modify rules or tools during a session without invalidating the prompt cache, avoiding extra latency and cost.",
+    "why_it_matters": "Developers can keep long‑running AI agents responsive to new policies or toolsets without reprocessing prior dialogue, reducing compute expense and improving user experience.",
+    "category": "models",
+    "lab": "Google",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [],
+    "score": 6,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+    "source_id": "google-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+        "publisher": "Google AI blog",
+        "title": "Introducing mid-conversation instructions in the Gemini API"
+      }
+    ],
+    "research": null,
+    "published_at": "2026-12-03T18:00:00+00:00",
+    "created_at": "2026-12-03T18:10:45+00:00",
+    "breaking": true,
+    "thread": "t-9e3e3ddacb24",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Nvidia’s Groq 3 LPX chips can decode quantum error‑correction data in microseconds, letting quantum processors correct mistakes quickly enough to keep calculations running. This reduces the number of physical qubits needed for a reliable logical qubit, making quantum machines more practical for chemistry, materials and physics research.",
+      "terms": [
+        {
+          "term": "Quantum error correction",
+          "meaning": "A technique that spreads quantum information across many physical qubits to protect it from noise."
+        },
+        {
+          "term": "Decoding",
+          "meaning": "The fast computation that interprets quantum measurement results and determines the corrective actions needed."
+        },
+        {
+          "term": "Logical qubit",
+          "meaning": "A more stable qubit created from multiple physical qubits using error‑correction methods."
+        }
+      ],
+      "watch_next": [
+        "Atom Computing’s autonomous calibration system for quantum hardware",
+        "Infleqtion’s plan to install a quantum processor at Nvidia’s Accelerated Quantum Research Center"
+      ]
+    },
+    "audiences": {
+      "builders": "The Groq 3 LPX platform offers developers a low‑latency hardware option for implementing and updating quantum error‑correction decoders.",
+      "business": "Improved error correction shortens the path to useful quantum applications, influencing corporate quantum‑technology strategies.",
+      "investors": "Advances in hardware‑accelerated error correction could boost the commercial prospects of quantum computing, affecting investment outlooks."
+    },
+    "id": "1ae9b4efe7bd",
+    "headline": "Nvidia showcases Groq 3 LPX systems speeding quantum error correction at GTC 2026",
+    "summary": "At GTC Washington, D.C., Nvidia director Sam Stanwyck announced that Groq 3 LPX processors outperformed leading FPGAs on quantum error‑correction benchmarks, and highlighted plans for autonomous calibration and a new quantum processor at Nvidia’s research center.",
+    "why_it_matters": "Faster, more efficient error correction reduces the qubit overhead needed for reliable quantum calculations, bringing practical quantum computers closer to real‑world use.",
+    "category": "research",
+    "lab": "NVIDIA",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [
+      {
+        "text": "AI is going to be instrumental to the design, development, realization of quantum computers at every level — from the algorithm to the architecture to the hardware itself — and in fact, that’s already happening.",
+        "speaker": "Sam Stanwyck",
+        "speaker_role": "director of quantum product, Nvidia",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"
+      },
+      {
+        "text": "Errors in the quantum computer have to be fixed as fast as they’re made.",
+        "speaker": "Sam Stanwyck",
+        "speaker_role": "director of quantum product, Nvidia",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"
+      }
+    ],
+    "score": 7,
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+    "source_id": "nvidia",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080.png",
+    "sources": [
+      {
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+        "publisher": "NVIDIA blog",
+        "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline"
+      }
+    ],
+    "research": null,
+    "published_at": "2026-12-03T17:43:50+00:00",
+    "created_at": "2026-12-03T18:10:45+00:00",
+    "breaking": true,
+    "sectors": [
+      "science"
+    ],
+    "regions": [
+      "us"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "Groq 3 LPX",
+    "trackers": [
+      "ai-infrastructure"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Senators questioned reinstated Nvidia CEO Jensen Huang regarding advanced AI chip sales to China, export control compliance, and his relationship with an individual tied to a firm under federal investigation. Lawmakers from both parties criticized the executive over national security risks and chip routing.",
       "terms": [
         {

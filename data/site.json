@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:20:46+00:00",
+  "updated_at": "2026-12-03T18:10:45+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Google has released Gemini 4 Live and Gemini 4 Live Translate, which speed up real-time voice conversations and spoken translations across more than 70 languages. The models add adjustable reasoning levels for complex tasks, automated echo reduction, and proactive video capabilities that allow the system to speak when visual scenes change. Every audio stream carries an imperceptible SynthID watermark to keep AI-generated speech detectable.",
@@ -123,6 +123,161 @@
     ]
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "When an AI agent is handling a multi‑turn conversation, developers can now send a new system instruction or change the set of tools the model can use without resetting the cached prompt. The model treats this new instruction with the same authority as the original system prompt, so earlier turns stay cached. This reduces the amount of text the model must re‑process, cutting latency and cost.",
+        "terms": [
+          {
+            "term": "system instruction",
+            "meaning": "A top‑level directive that tells the model how to behave throughout a conversation."
+          },
+          {
+            "term": "prompt cache",
+            "meaning": "A stored representation of earlier conversation turns that the model reuses to avoid re‑processing the same text."
+          },
+          {
+            "term": "Interactions API",
+            "meaning": "A Gemini API endpoint that allows developers to send structured conversation steps, including mid‑conversation system_input steps."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers can update an agent’s rules or tools mid‑session without extra compute, making dynamic applications cheaper to run.",
+        "business": "Enterprises can deploy AI assistants that stay compliant with changing policies or operational constraints without downtime.",
+        "investors": "Google Cloud’s AI offering gains a feature that could attract more customers seeking cost‑effective, adaptable AI services."
+      },
+      "id": "8c9d6e96813e",
+      "headline": "Google adds mid‑conversation system instruction updates to Gemini API",
+      "summary": "Google’s Gemini API now supports mid‑conversation system instruction and tool updates via the Interactions API. The feature lets developers modify rules or tools during a session without invalidating the prompt cache, avoiding extra latency and cost.",
+      "why_it_matters": "Developers can keep long‑running AI agents responsive to new policies or toolsets without reprocessing prior dialogue, reducing compute expense and improving user experience.",
+      "category": "models",
+      "lab": "Google",
+      "model_name": "",
+      "model_type": "",
+      "tags": [],
+      "quotes": [],
+      "score": 6,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+      "source_id": "google-ai",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+          "publisher": "Google AI blog",
+          "title": "Introducing mid-conversation instructions in the Gemini API"
+        }
+      ],
+      "research": null,
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "created_at": "2026-12-03T18:10:45+00:00",
+      "breaking": true,
+      "thread": "t-9e3e3ddacb24",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "",
+      "trackers": [
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Nvidia’s Groq 3 LPX chips can decode quantum error‑correction data in microseconds, letting quantum processors correct mistakes quickly enough to keep calculations running. This reduces the number of physical qubits needed for a reliable logical qubit, making quantum machines more practical for chemistry, materials and physics research.",
+        "terms": [
+          {
+            "term": "Quantum error correction",
+            "meaning": "A technique that spreads quantum information across many physical qubits to protect it from noise."
+          },
+          {
+            "term": "Decoding",
+            "meaning": "The fast computation that interprets quantum measurement results and determines the corrective actions needed."
+          },
+          {
+            "term": "Logical qubit",
+            "meaning": "A more stable qubit created from multiple physical qubits using error‑correction methods."
+          }
+        ],
+        "watch_next": [
+          "Atom Computing’s autonomous calibration system for quantum hardware",
+          "Infleqtion’s plan to install a quantum processor at Nvidia’s Accelerated Quantum Research Center"
+        ]
+      },
+      "audiences": {
+        "builders": "The Groq 3 LPX platform offers developers a low‑latency hardware option for implementing and updating quantum error‑correction decoders.",
+        "business": "Improved error correction shortens the path to useful quantum applications, influencing corporate quantum‑technology strategies.",
+        "investors": "Advances in hardware‑accelerated error correction could boost the commercial prospects of quantum computing, affecting investment outlooks."
+      },
+      "id": "1ae9b4efe7bd",
+      "headline": "Nvidia showcases Groq 3 LPX systems speeding quantum error correction at GTC 2026",
+      "summary": "At GTC Washington, D.C., Nvidia director Sam Stanwyck announced that Groq 3 LPX processors outperformed leading FPGAs on quantum error‑correction benchmarks, and highlighted plans for autonomous calibration and a new quantum processor at Nvidia’s research center.",
+      "why_it_matters": "Faster, more efficient error correction reduces the qubit overhead needed for reliable quantum calculations, bringing practical quantum computers closer to real‑world use.",
+      "category": "research",
+      "lab": "NVIDIA",
+      "model_name": "",
+      "model_type": "",
+      "tags": [],
+      "quotes": [
+        {
+          "text": "AI is going to be instrumental to the design, development, realization of quantum computers at every level — from the algorithm to the architecture to the hardware itself — and in fact, that’s already happening.",
+          "speaker": "Sam Stanwyck",
+          "speaker_role": "director of quantum product, Nvidia",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"
+        },
+        {
+          "text": "Errors in the quantum computer have to be fixed as fast as they’re made.",
+          "speaker": "Sam Stanwyck",
+          "speaker_role": "director of quantum product, Nvidia",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"
+        }
+      ],
+      "score": 7,
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "source_id": "nvidia",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080.png",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+          "publisher": "NVIDIA blog",
+          "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline"
+        }
+      ],
+      "research": null,
+      "published_at": "2026-12-03T17:43:50+00:00",
+      "created_at": "2026-12-03T18:10:45+00:00",
+      "breaking": true,
+      "sectors": [
+        "science"
+      ],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 2,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "Groq 3 LPX",
+      "trackers": [
+        "ai-infrastructure"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Senators questioned reinstated Nvidia CEO Jensen Huang regarding advanced AI chip sales to China, export control compliance, and his relationship with an individual tied to a firm under federal investigation. Lawmakers from both parties criticized the executive over national security risks and chip routing.",
@@ -5297,182 +5452,6 @@
         "us-china"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Nvidia's top lawyer is facing congressional questioning regarding lobbying efforts and interactions with federal officials. Lawmakers are examining how the company handled export restrictions and federal investigations into chip shipments.",
-        "terms": [
-          {
-            "term": "Export controls",
-            "meaning": "Rules set by the government to restrict the export of sensitive technology to certain countries."
-          },
-          {
-            "term": "Lobbying",
-            "meaning": "The process of attempting to influence decisions made by government officials and lawmakers."
-          }
-        ],
-        "watch_next": [
-          "Tim Teter's closed-door interview before the House Foreign Affairs Committee and the House Select Committee on China at 9 a.m. Wednesday."
-        ]
-      },
-      "audiences": {
-        "builders": "Developers relying on hardware availability should monitor how congressional scrutiny affects regulatory policy and chip export rules.",
-        "business": "Corporate strategy and legal teams must account for heightened congressional scrutiny regarding lobbying efforts and export control compliance.",
-        "investors": "Investors are tracking regulatory pressures and congressional investigations concerning Nvidia's export practices and lobbying expenditures."
-      },
-      "id": "668398726c96",
-      "headline": "Nvidia lawyer Tim Teter faces congressional scrutiny over lobbying and export controls",
-      "summary": "Nvidia general counsel Tim Teter helped direct a roughly $10.5 million lobbying push for US chip sales to China and faces a congressional interview Wednesday. Lawmakers are examining his dealings with federal officials investigating suspected chip smuggling.",
-      "why_it_matters": "This investigation places direct scrutiny on how major chipmakers navigate federal export rules and engage with lawmakers regarding hardware sales to restricted markets.",
-      "category": "industry",
-      "lab": "NVIDIA",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Nvidia",
-        "Tim Teter",
-        "US export controls",
-        "China",
-        "Congress"
-      ],
-      "quotes": [],
-      "score": 8,
-      "url": "https://techmeme.com/261202/p2",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-1d383p1ir-1796147801079.jpg?quality=75&strip=all&1796129842&w=1200",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261202/p2",
-          "publisher": "techmeme.com",
-          "title": "Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China (Isabel Vincent/CBS News)"
-        },
-        {
-          "url": "https://msn.com/en-us/news/other/nvidia-lawyer-ran-10-million-lobbying-push-for-chip-sales-to-china/ar-AA2iEK3U",
-          "publisher": "CBS News on MSN",
-          "title": "Nvidia lawyer ran $10 million lobbying push for chip sales to China"
-        },
-        {
-          "url": "https://nypost.com/2026/12/01/business/who-is-jensen-huangs-top-nvidia-lawyer-tim-teter",
-          "publisher": "New York Post",
-          "title": "Meet Tim Teter: Jensen Huang’s $14M legal ‘pit bull’ facing scrutiny over his own DC dealings"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-02T06:00:12+00:00",
-      "created_at": "2026-12-02T06:51:01+00:00",
-      "thread": "t-dcf6c7046ef3",
-      "sectors": [
-        "defense"
-      ],
-      "regions": [
-        "us",
-        "china"
-      ],
-      "deal": null,
-      "relevance": {},
-      "cover": "$10.5 million",
-      "trackers": [
-        "us-china"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Tencent, Alibaba, and ByteDance are changing how they plan to spend their money on computing power for artificial intelligence. Because of new United States rules limiting remote access to advanced chips, these companies are moving some of their budgets away from Nvidia and toward local suppliers inside China.",
-        "terms": [
-          {
-            "term": "Nvidia chip",
-            "meaning": "A processor designed for heavy parallel computing workloads, widely used to train artificial intelligence models."
-          },
-          {
-            "term": "Overseas computing capacity",
-            "meaning": "A cloud computing service provider based outside a company's home region, used by Chinese firms to access advanced hardware abroad."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Chinese AI developers may face slower model development and must adjust their workflows to rely on domestic alternative chips instead of Nvidia hardware.",
-        "business": "Major Chinese tech companies are redirecting their 2027 Nvidia chip and computing budgets toward local suppliers following tightened US remote access restrictions.",
-        "investors": "Billions of dollars in planned overseas spending on Nvidia chips by major Chinese tech groups could be redirected toward domestic chipmakers."
-      },
-      "id": "858bc31807d3",
-      "headline": "Tencent, Alibaba, and ByteDance shift Nvidia chip budgets to local suppliers",
-      "summary": "Tencent, Alibaba, and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives. The spending shift comes as the US tightens restrictions on Chinese companies' remote access to advanced Nvidia computing at overseas data centers.",
-      "why_it_matters": "While the shift could advance Beijing's drive for technological self-sufficiency, industry executives and analysts say relying on Chinese alternatives could slow AI model development.",
-      "category": "industry",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Nvidia",
-        "Tencent",
-        "Alibaba",
-        "ByteDance",
-        "US export controls"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techmeme.com/261202/p1",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://etimg.etb2bimg.com/thumb/msid-136361497,imgsize-192160,width-1200,height=627,overlay-ettelecom,resizemode-75/devices/tencent-alibaba-bytedance-shift-nvidia-chip-budgets-to-chinese-suppliers-as-us-curbs-tighten.jpg",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261202/p1",
-          "publisher": "techmeme.com",
-          "title": "Sources: Tencent, Alibaba, and ByteDance shift some of their 2027 Nvidia chip lease and purchase budgets to local suppliers as US tightens remote access rules (Reuters)"
-        },
-        {
-          "url": "https://telecom.economictimes.indiatimes.com/news/devices/tencent-alibaba-bytedance-shift-nvidia-chip-budgets-to-chinese-suppliers-as-us-curbs-tighten/136361497",
-          "publisher": "telecom.economictimes.indiatimes.com",
-          "title": "Chinese Tech Giants Shift Focus to Domestic Chipmakers Amid US Restrictions on Nvidia , ETTelecom"
-        },
-        {
-          "url": "https://reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02",
-          "publisher": "Reuters",
-          "title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say"
-        },
-        {
-          "url": "https://firstpost.com/tech/as-us-curbs-chinas-access-to-nvidia-chips-tencent-alibaba-and-bytedance-go-for-domestic-shopping-14064037.html",
-          "publisher": "Firstpost",
-          "title": "As US curbs China’s access to Nvidia chips, Tencent, Alibaba and ByteDance go for domestic shopping"
-        },
-        {
-          "url": "https://moneycontrol.com/artificial-intelligence/tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-report-article-14093560.html",
-          "publisher": "Moneycontrol",
-          "title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs: Report"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-02T05:50:02+00:00",
-      "created_at": "2026-12-02T06:51:01+00:00",
-      "thread": "t-1b80f30c0254",
-      "sectors": [
-        "software"
-      ],
-      "regions": [
-        "china",
-        "us"
-      ],
-      "deal": null,
-      "relevance": {},
-      "cover": "2027 budgets",
-      "trackers": [
-        "us-china"
-      ],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -5928,6 +5907,139 @@
   },
   "threads": [
     {
+      "id": "t-9e3e3ddacb24",
+      "title": "Google Gemini 4 model rollouts and capabilities",
+      "updated_at": "2026-12-03T18:00:00+00:00",
+      "stories": [
+        {
+          "id": "8c9d6e96813e",
+          "headline": "Google adds mid‑conversation system instruction updates to Gemini API",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+          "published_at": "2026-12-03T18:00:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "27ac21d6287d",
+          "headline": "Chinese AI companies distill Google's Gemini models after rival crackdowns",
+          "url": "https://techmeme.com/261202/p47",
+          "published_at": "2026-12-03T01:55:01+00:00",
+          "category": "research"
+        },
+        {
+          "id": "f978ef85d4e8",
+          "headline": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://techmeme.com/261202/p30",
+          "published_at": "2026-12-02T17:25:01+00:00",
+          "category": "models"
+        },
+        {
+          "id": "14de2f53932d",
+          "headline": "George Hotz says AI models have outperformed him at programming tasks",
+          "url": "https://techmeme.com/261130/p39",
+          "published_at": "2026-11-30T18:55:08+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "7eb3f38ba36d",
+          "headline": "Google DeepMind credits self-improvement for recent AI leap",
+          "url": "https://techmeme.com/261129/p2",
+          "published_at": "2026-11-29T05:55:15+00:00",
+          "category": "research"
+        },
+        {
+          "id": "1562c1e929f4",
+          "headline": "Ethan Mollick tests Gemini 4 Neon on RPG rulebook generation",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3djifx6fk2b",
+          "published_at": "2026-11-28T01:11:54.182000+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "ae8cfecfa51e",
+          "headline": "Gemini 4 Hydrogen cost jumps with xhigh thinking effort mode",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n2tsb6pguk27",
+          "published_at": "2026-11-21T19:06:19.565000+00:00",
+          "category": "models"
+        },
+        {
+          "id": "84a41c24a3f1",
+          "headline": "Google adds computer use to Gemini for macOS",
+          "url": "https://techmeme.com/261119/p47",
+          "published_at": "2026-11-19T18:50:09+00:00",
+          "category": "models"
+        },
+        {
+          "id": "b00f82b6db94",
+          "headline": "Google introduces Tool Retrieval in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+          "published_at": "2026-11-19T18:00:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "dd0ead71d47c",
+          "headline": "Google releases Gemini 4 Neon model for complex workflows",
+          "url": "https://techmeme.com/261118/p58",
+          "published_at": "2026-11-19T03:35:01+00:00",
+          "category": "models"
+        },
+        {
+          "id": "b898a1b2127c",
+          "headline": "Google launches Gemini 4 Neon model for complex workflows",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
+          "published_at": "2026-11-18T21:35:43+00:00",
+          "category": "models"
+        },
+        {
+          "id": "a64bf86d357e",
+          "headline": "Google rolls out Gemini Tasks assistant for free in six markets",
+          "url": "https://inc42.com/buzz/google-begins-rolling-out-personal-ai-assistant-tasks-in-india",
+          "published_at": "2026-11-17T23:31:37+00:00",
+          "category": "models"
+        },
+        {
+          "id": "0508a8475458",
+          "headline": "Google DeepMind launches Gemini 4 Hydrogen, a fast low‑cost model for coding",
+          "url": "https://techmeme.com/261112/p60",
+          "published_at": "2026-11-12T22:15:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "a8d5fa7d24b3",
+          "headline": "Google launches Gemini 4 Hydrogen, a fast model for everyday coding and search",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
+          "published_at": "2026-11-12T18:00:50+00:00",
+          "category": "models"
+        },
+        {
+          "id": "cce714811b51",
+          "headline": "Google launches Gemini Decisions API for fast multimodal yes/no and choice scoring",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
+          "published_at": "2026-11-11T18:00:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "a468d4c7b355",
+          "headline": "Ethan Mollick tests Fable 5.2 and Gemini Carbon on the Fermi Paradox",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3mzyzlpr6lk2r",
+          "published_at": "2026-11-11T03:35:36.254000+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "28b27e2d175e",
+          "headline": "Google rolls out Gemini 4 Carbon to the public with agent swarm feature",
+          "url": "https://theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+          "published_at": "2026-11-10T16:00:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "41e0dc889e76",
+          "headline": "Google announces Gemini 4 Carbon, a more capable frontier AI model not yet released",
+          "url": "https://arstechnica.com/ai/2026/10/google-announces-gemini-4-carbon-its-latest-frontier-ai-model-that-you-cant-use",
+          "published_at": "2026-10-28T18:47:27+00:00",
+          "category": "models"
+        }
+      ]
+    },
+    {
       "id": "t-dcf6c7046ef3",
       "title": "Jensen Huang testifies on Nvidia China exports",
       "updated_at": "2026-12-03T15:48:02+00:00",
@@ -6143,51 +6255,17 @@
           "category": "research"
         }
       ]
-    },
-    {
-      "id": "t-fc227792bdc9",
-      "title": "Anthropic expands Claude product suite and India presence",
-      "updated_at": "2026-12-03T13:49:21+00:00",
-      "stories": [
-        {
-          "id": "73ed653eb368",
-          "headline": "Anthropic to establish an applied frontier AI lab in India by early 2027",
-          "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027",
-          "published_at": "2026-12-03T13:49:21+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "6b0e667a74b4",
-          "headline": "Anthropic expands Claude Duet AI agent research preview to India",
-          "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-claude-duet-ai-agent-to-india",
-          "published_at": "2026-11-25T10:44:11+00:00",
-          "category": "models"
-        },
-        {
-          "id": "cf5e5b069b85",
-          "headline": "Anthropic rolls out \"Install as app\" beta for Mac and Windows",
-          "url": "https://techmeme.com/261124/p40",
-          "published_at": "2026-11-24T22:05:01+00:00",
-          "category": "models"
-        },
-        {
-          "id": "ea45337e78bf",
-          "headline": "Anthropic launches Claude Sheets and workplace tools, Microsoft shares dip 2% on AI competition fears",
-          "url": "https://fool.com/investing/2026/11/24/could-anthropic-s-claude-sheets-really-threaten-microsoft-365",
-          "published_at": "2026-11-24T20:15:00+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "21ab7432dba4",
-          "headline": "Anthropic launches Claude Meetings to join video calls and take notes",
-          "url": "https://claude.com/resources/articles/claude-meetings",
-          "published_at": "2026-11-13T22:39:15+00:00",
-          "category": "models"
-        }
-      ]
     }
   ],
   "labs": [
+    {
+      "lab": "Google",
+      "model": "Google adds mid‑conversation system instruction updates to Gemini API",
+      "type": "Other",
+      "date": "2026-12-03T18:00:00+00:00",
+      "story_id": "8c9d6e96813e",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates"
+    },
     {
       "lab": "Mistral AI",
       "model": "Mistral Crash Dynamics (Crashtral)",
@@ -6219,14 +6297,6 @@
       "date": "2026-12-03T03:54:52+00:00",
       "story_id": "2d40977b8585",
       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms"
-    },
-    {
-      "lab": "Google",
-      "model": "Gemini 4 Live",
-      "type": "Voice",
-      "date": "2026-12-02T17:25:01+00:00",
-      "story_id": "f978ef85d4e8",
-      "url": "https://techmeme.com/261202/p30"
     },
     {
       "lab": "Allen Institute for AI",
@@ -6588,8 +6658,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 118,
-    "model_releases_this_month": 21,
+    "stories_this_month": 120,
+    "model_releases_this_month": 22,
     "labs_tracked": 50
   }
 }
