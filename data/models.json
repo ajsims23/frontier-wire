@@ -186,6 +186,20 @@
       ]
     },
     {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Claude Mythos 5.2",
+      "lab": "Anthropic",
+      "released": "2026-11-09",
+      "context": 1000000,
+      "price_in": 8.0,
+      "price_out": 40.0,
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ]
+    },
+    {
       "id": "google/gemini-omni-1.2-flash",
       "name": "Gemini Omni 1.2 Flash",
       "lab": "Google",
@@ -228,22 +242,49 @@
       ]
     },
     {
-      "id": "openai/gpt-6.1-terra-pro",
-      "name": "GPT-6.1 Terra Pro",
-      "lab": "OpenAI",
-      "released": "2026-10-26",
-      "context": 1050000,
-      "price_in": 1.0,
-      "price_out": 5.0,
+      "id": "anthropic/claude-mythos-5",
+      "name": "Claude Mythos 5",
+      "lab": "Anthropic",
+      "released": "2026-10-29",
+      "context": 1000000,
+      "price_in": 10.0,
+      "price_out": 50.0,
       "inputs": [
-        "file",
+        "text",
         "image",
-        "text"
+        "file"
       ]
     },
     {
-      "id": "openai/gpt-6.1-terra",
-      "name": "GPT-6.1 Terra",
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Claude Mythos 5.1",
+      "lab": "Anthropic",
+      "released": "2026-10-29",
+      "context": 1000000,
+      "price_in": 10.0,
+      "price_out": 50.0,
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ]
+    },
+    {
+      "id": "openai/gpt-5.6-cyber",
+      "name": "GPT-5.6 Cyber",
+      "lab": "OpenAI",
+      "released": "2026-10-29",
+      "context": 400000,
+      "price_in": 12.5,
+      "price_out": 75.0,
+      "inputs": [
+        "text",
+        "image"
+      ]
+    },
+    {
+      "id": "openai/gpt-6.1-terra-pro",
+      "name": "GPT-6.1 Terra Pro",
       "lab": "OpenAI",
       "released": "2026-10-26",
       "context": 1050000,
@@ -393,20 +434,6 @@
       ]
     },
     {
-      "id": "anthropic/claude-opus-5.5",
-      "name": "Claude Opus 5.5",
-      "lab": "Anthropic",
-      "released": "2026-09-22",
-      "context": 1000000,
-      "price_in": 4.0,
-      "price_out": 20.0,
-      "inputs": [
-        "text",
-        "image",
-        "file"
-      ]
-    },
-    {
       "id": "cohere/command-a-plus",
       "name": "Command A+",
       "lab": "Cohere",
@@ -487,20 +514,6 @@
         "text",
         "image",
         "video"
-      ]
-    },
-    {
-      "id": "anthropic/claude-fable-5.1",
-      "name": "Claude Fable 5.1",
-      "lab": "Anthropic",
-      "released": "2026-09-01",
-      "context": 1000000,
-      "price_in": 10.0,
-      "price_out": 50.0,
-      "inputs": [
-        "text",
-        "image",
-        "file"
       ]
     },
     {
@@ -609,27 +622,13 @@
       ]
     },
     {
-      "id": "anthropic/claude-opus-5",
-      "name": "Claude Opus 5",
-      "lab": "Anthropic",
-      "released": "2026-07-24",
-      "context": 1000000,
-      "price_in": 5.0,
-      "price_out": 25.0,
-      "inputs": [
-        "text",
-        "image",
-        "file"
-      ]
-    },
-    {
       "id": "moonshotai/kimi-k3",
       "name": "Kimi K3",
       "lab": "Moonshot AI",
       "released": "2026-07-16",
       "context": 1048576,
       "price_in": 0.192,
-      "price_out": 16.0,
+      "price_out": 15.9,
       "inputs": [
         "text",
         "image",
@@ -813,8 +812,8 @@
       "lab": "Amazon",
       "released": "2025-12-02",
       "context": 1000000,
-      "price_in": 0.3,
-      "price_out": 2.5,
+      "price_in": 0.33,
+      "price_out": 2.75,
       "inputs": [
         "text",
         "image",
@@ -1086,27 +1085,6 @@
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-01",
-      "model": "Gemini 4 Carbon",
-      "lab": "Google",
-      "kind": "price_rise",
-      "text": "Gemini 4 Carbon input price raised: $2 → $4 per 1M tokens"
-    },
-    {
-      "date": "2026-12-01",
-      "model": "Gemini 4 Carbon",
-      "lab": "Google",
-      "kind": "price_rise",
-      "text": "Gemini 4 Carbon output price raised: $10 → $20 per 1M tokens"
-    },
-    {
-      "date": "2026-12-01",
-      "model": "Gemini 4 Argon",
-      "lab": "Google",
-      "kind": "price_rise",
-      "text": "Gemini 4 Argon input price raised: $2 → $4 per 1M tokens"
-    },
     {
       "date": "2026-12-01",
       "model": "Gemini 4 Argon",
@@ -1505,7 +1483,28 @@
       "lab": "DeepSeek",
       "kind": "price_cut",
       "text": "DeepSeek V4 Pro 0813 input price cut: $0.1817 → $0.1307 per 1M tokens"
+    },
+    {
+      "date": "2026-12-04",
+      "model": "Kimi K3",
+      "lab": "Moonshot AI",
+      "kind": "price_cut",
+      "text": "Kimi K3 output price cut: $16 → $15.9 per 1M tokens"
+    },
+    {
+      "date": "2026-12-04",
+      "model": "Nova 2 Lite",
+      "lab": "Amazon",
+      "kind": "price_rise",
+      "text": "Nova 2 Lite input price raised: $0.3 → $0.33 per 1M tokens"
+    },
+    {
+      "date": "2026-12-04",
+      "model": "Nova 2 Lite",
+      "lab": "Amazon",
+      "kind": "price_rise",
+      "text": "Nova 2 Lite output price raised: $2.5 → $2.75 per 1M tokens"
     }
   ],
-  "updated_at": "2026-12-04T18:51:04+00:00"
+  "updated_at": "2026-12-04T21:51:01+00:00"
 }
