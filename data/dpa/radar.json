@@ -2635,6 +2635,29 @@
    "rationale": "Could improve long-document extraction and research for fund reports due to a 1-million-token context window and multimodal support; needs evaluation on DPA-style tasks.",
    "updated": "2026-12-04",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "medgemma-2": {
+   "key": "medgemma-2",
+   "name": "MedGemma 2",
+   "first_seen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "from": "",
+     "to": "assess",
+     "why": "MedGemma 2 features native tool calling and structured output, making it promising for document extraction and multi-step pipeline tasks. Needs evaluation on DPA's tabular extraction workflows."
+    }
+   ],
+   "evidence": [
+    "10ea7589f03e"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "doc_extraction",
+   "rationale": "MedGemma 2 features native tool calling and structured output, making it promising for document extraction and multi-step pipeline tasks. Needs evaluation on DPA's tabular extraction workflows.",
+   "updated": "2026-12-04",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -2642,6 +2665,7 @@
   "0c4b1d191aa4",
   "0cefd4c68688",
   "10e9675f3c04",
+  "10ea7589f03e",
   "1184d3a025fd",
   "1d0b49e9508f",
   "21ab7432dba4",
@@ -2786,7 +2810,7 @@
   "fa5252ed6842",
   "fe7dc88f7aef"
  ],
- "updated_at": "2026-12-04T05:20:58+00:00",
+ "updated_at": "2026-12-04T11:20:54+00:00",
  "takeaways": {
   "written_at": "2026-12-03T05:20:52+00:00",
   "sig": "claude-code:assess|claude-fable-5-2:assess|dante-security:assess|ergo:assess|gpt-6-2-astra:assess|mai-code-2:trial|microsoft-agent-framework:hold|minimax:hold|muse-personal-ai-agent:assess|narrative:assess",
