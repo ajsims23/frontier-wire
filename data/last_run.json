@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-04T02:20:49+00:00",
+  "started_at": "2026-12-04T03:51:03+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,50 +17,476 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (4)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (10)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (25)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "failed: HTTPStatusError: Client error '403 Forbidden' for url 'https://news.crunchbase.com/feed/'\nFor more information check: https://developer.m",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (26)",
+    "auto-techmeme.com": "ok (15)"
   },
-  "dropped": [],
+  "dropped": [
+    {
+      "title": "Mistral unveils new AI model for car crash simulation",
+      "reason": "duplicate of e6feb77fd1b3"
+    },
+    {
+      "title": "Alibaba (Qwen) publishes Qwen4-35B-A3B-FP8 on Hugging Face",
+      "reason": "duplicate of dbb2285f26a4"
+    },
+    {
+      "title": "Reading Orientation from Quantum Subspace Encodings",
+      "reason": "not AI: Quantum computing and physics theory paper without direct frontier AI relevance."
+    },
+    {
+      "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
+      "reason": "score 3: Incremental marketing research paper using synthetic audiences."
+    },
+    {
+      "title": "Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
+      "reason": "score 3: Education and assessment paper with minor AI component."
+    },
+    {
+      "title": "Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data",
+      "reason": "score 3: Clinical data and sepsis measurement variability study."
+    },
+    {
+      "title": "Beyond Character Accuracy: Rewarding Complete Text in Infographic Image Generation",
+      "reason": "score 5: Method for post-training infographic generation text fidelity."
+    },
+    {
+      "title": "Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot",
+      "reason": "not AI: Routine educational chatbot usage paper."
+    },
+    {
+      "title": "SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection",
+      "reason": "score 4: Incremental paper on LLM vulnerability detection heuristics."
+    },
+    {
+      "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
+      "reason": "score 4: Academic study on delegating expert work to AI agents."
+    },
+    {
+      "title": "Do Fandoms Have a Voice? Tracing Stylistic Conventions Across Fan Communities and Genre Norms",
+      "reason": "not AI: Stylistic analysis of fanfiction without core AI advancement."
+    },
+    {
+      "title": "SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design",
+      "reason": "score 4: Recursive self-improvement paper on spiking neural networks."
+    },
+    {
+      "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+      "reason": "score 4: Specialized biomedical RAG framework paper."
+    },
+    {
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "reason": "score 5: Sovereign Vietnamese language model paper."
+    },
+    {
+      "title": "Language Model Circuits Use Fewer Neurons at Higher Learning Rates",
+      "reason": "score 4: Mechanistic interpretability paper on language model circuits."
+    },
+    {
+      "title": "Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Interventions",
+      "reason": "not AI: Agricultural price forecasting paper."
+    },
+    {
+      "title": "Understanding the Role of Dropout in Deep Echo State Networks",
+      "reason": "score 3: Paper on dropout in deep echo state networks."
+    },
+    {
+      "title": "VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents",
+      "reason": "score 4: Incremental research paper on GRPO training for multi-turn LLM agents."
+    },
+    {
+      "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
+      "reason": "score 3: Standard academic thesis on optimal control with neural networks."
+    },
+    {
+      "title": "Learning to Understand In-Group Language through Simulation",
+      "reason": "score 3: Academic paper on in-group language simulation for LLMs."
+    },
+    {
+      "title": "Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning",
+      "reason": "score 3: Continual learning research paper for vision-language models."
+    },
+    {
+      "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+      "reason": "score 4: Academic research on autonomous safety control via weight space edits."
+    },
+    {
+      "title": "The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization",
+      "reason": "score 3: Theoretical research on time-series tokenization vocabulary laws."
+    },
+    {
+      "title": "Reading Point Tracks from Frozen Video Diffusion Transformers",
+      "reason": "score 3: Point tracking research paper using video diffusion transformers."
+    },
+    {
+      "title": "Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time",
+      "reason": "score 2: Theoretical paper on kernel two-sample testing."
+    },
+    {
+      "title": "Generation of Cryptography Algorithms Using AI Agents",
+      "reason": "score 5: Academic paper on generative cryptography using AI agents."
+    },
+    {
+      "title": "MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting",
+      "reason": "score 3: Academic paper on dynamic Gaussian Splatting and temporal consistency."
+    },
+    {
+      "title": "Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling",
+      "reason": "score 4: Incremental academic paper on long-context language modeling combining diffusion and RWKV-7 recurrence; does not represent a landmark frontier breakthrough."
+    },
+    {
+      "title": "Evaluating Enterprise Agents From the Traces They Leave",
+      "reason": "score 4: Academic benchmark paper on evaluating enterprise agents from traces; routine research publication."
+    },
+    {
+      "title": "Observable-Aligned Learning: Estimation Under Distributional and Dynamical Constraints",
+      "reason": "score 3: Standard theoretical machine learning paper on observable-aligned learning."
+    },
+    {
+      "title": "Gate-Level Implementation of the Quantum Pathwise Lasso",
+      "reason": "score 3: Quantum computing and pathwise Lasso algorithms, peripheral to frontier AI models."
+    },
+    {
+      "title": "Source-Free Cross-Domain Continual Learning via Orthogonal Sharpness-Aware Vision Language Models",
+      "reason": "score 3: Academic paper on cross-domain continual learning for vision-language models."
+    },
+    {
+      "title": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
+      "reason": "score 3: Academic paper on role-aware multimodal time-series forecasting."
+    },
+    {
+      "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+      "reason": "score 3: Academic paper on maintaining segmentation networks by weight editing via an LLM agent."
+    },
+    {
+      "title": "Causal Semantic Communications via Constructive Abstractions",
+      "reason": "score 3: Academic paper on causal semantic communications."
+    },
+    {
+      "title": "UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud Continuum",
+      "reason": "score 3: Academic paper on heterogeneous federated learning."
+    },
+    {
+      "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
+      "reason": "score 3: Academic paper on personalized LLM agent memory formation."
+    },
+    {
+      "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
+      "reason": "score 4: Incremental research paper on video generation, not a major breakthrough."
+    },
+    {
+      "title": "Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks",
+      "reason": "score 4: Standard academic paper on LLM evaluation rubrics."
+    },
+    {
+      "title": "SparseCheck: Sublinear Verification and Targeted Repair for Long Language-Model Reasoning Traces",
+      "reason": "score 4: Academic preprint on error verification for reasoning traces."
+    },
+    {
+      "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
+      "reason": "score 4: Academic paper on autonomous driving dynamics, specialized preprint."
+    },
+    {
+      "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+      "reason": "score 4: Academic paper on RAG indexing methods, minor advance."
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "reason": "not AI: Personal career essay, not general AI news."
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "reason": "score 7: Black Forest Labs product release (Flux 3.1 Image), notable model launch."
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "reason": "score 5: Routine market commentary on GPU rental prices holding steady."
+    },
+    {
+      "title": "Sarvam In 2026, Change Of Guard At Flipkart & More",
+      "reason": "score 5: Year-in-review summary of Sarvam's 2026 progress without distinct breaking news."
+    },
+    {
+      "title": "The Year AI Rewrote India’s Microdrama Script",
+      "reason": "score 2: Roundup on microdrama entertainment trends rather than core AI technology or company news."
+    },
+    {
+      "title": "Quantum Crisis: Why Are Big Tech Giants Panicking Over Encryption?",
+      "reason": "duplicate of f857d778645c"
+    },
+    {
+      "title": "When Sarvam Became The Poster Child Of Sovereign AI",
+      "reason": "score 5: Retrospective feature on Sarvam's role in sovereign AI without new announcements."
+    },
+    {
+      "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
+      "reason": "score 3: Broad World Economic Forum report on workplace skills rather than specific AI developments."
+    },
+    {
+      "title": "Britain urges firms to take action on AI encryption threat",
+      "reason": "duplicate of f857d778645c"
+    },
+    {
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "reason": "duplicate of c490834d8410"
+    },
+    {
+      "title": "Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue",
+      "reason": "not AI: General retail and executive appointment news without an AI focus."
+    },
+    {
+      "title": "Ethan Mollick: Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming. Lee Sedol, Go Ruslan Ponomariov, chess All are what I would call “John…",
+      "reason": "score 5: Reflective social media commentary by Ethan Mollick on human-AI milestones."
+    },
+    {
+      "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
+      "reason": "score 4: DoorDash security incident involving AI tools used by unauthorized actors; secondary cyber incident."
+    },
+    {
+      "title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
+      "reason": "score 5: Nvidia corporate statement defending Jensen Huang's testimony and national security commitment; PR statement."
+    },
+    {
+      "title": "Jensen Huang Returns: Timeline Of The Nvidia Scandal—As He Testifies To Senate Today",
+      "reason": "score 4: Rehash timeline of the Nvidia scandal surrounding Jensen Huang's return and testimony."
+    },
+    {
+      "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+      "reason": "score 4: Rehash of Jensen Huang's Senate testimony already covered extensively."
+    },
+    {
+      "title": "Jensen Huang’s Senate grilling puts Nvidia’s credibility on the line",
+      "reason": "score 4: Rehash of Jensen Huang's Senate testimony already covered."
+    },
+    {
+      "title": "Trump called Jensen Huang twice after his Nvidia resignation, CEO tells Senate",
+      "reason": "score 4: Rehash of Jensen Huang's Senate testimony and interactions."
+    },
+    {
+      "title": "Jensen Huang Says He Feels ‘Terribly’ About Nvidia Employee Being Put on Leave After Affair",
+      "reason": "score 3: Tangential personal/HR detail from the Senate hearing, not core AI or business news."
+    },
+    {
+      "title": "Sources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency (New York Times)",
+      "reason": "duplicate of b5c080b9f563 (same news, reworded)"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "reason": "could not verify yet after a second try; dropped"
+    }
+  ],
   "written": [
     {
-      "id": "dbb2285f26a4",
-      "headline": "Alibaba releases Qwen4-35B-A3B open model and Qwen4-Max API",
-      "category": "models",
-      "summary": "Alibaba released its Qwen4-35B-A3B open-source model on Hugging Face alongside the Qwen4-Max API. Both models feature a 1-million-token context window and support text, image, and video inputs.",
-      "url": "https://huggingface.co/blog/qwen4",
+      "id": "f52dcb720365",
+      "headline": "OpenAI ends November with $50B in annualized revenue, trailing targets",
+      "category": "industry",
+      "summary": "OpenAI ended November with $50 billion in annualized revenue, falling approximately 20% short of its internal fourth-quarter outlook. The flat revenue trend followed a weak reception to the GPT-6.2 model and slower spending increases from both consumer and enterprise customers.",
+      "url": "https://techmeme.com/261203/p70",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "c1d5f3853ce8",
+      "headline": "Nvidia CEO Jensen Huang testifies on board resignation pressure",
+      "category": "industry",
+      "summary": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee that he resigned voluntarily in November after violating the company's code of conduct. Reports indicate at least one Nvidia director urged him to resign or face possible firing, though Huang maintained the board did not ask him to leave.",
+      "url": "https://techmeme.com/261203/p66",
+      "sources": 4,
+      "quotes": 1
+    },
+    {
+      "id": "fe760d86b42b",
+      "headline": "White House AI task force and AI labs set safety and auditing deadlines",
+      "category": "policy",
+      "summary": "The White House AI task force and representatives from AI companies agreed on December 31 and January deadlines for safety milestones, including setting up safety teams and engaging external auditors. Administration officials met with representatives from SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic to discuss the implementation of the administration's AI accord.",
+      "url": "https://techmeme.com/261203/p65",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "51f3d0a4cbb6",
+      "headline": "Anthropic to join Nasdaq 100 at December annual review",
+      "category": "industry",
+      "summary": "Anthropic is poised to join the Nasdaq 100 Index before market open on December 21 during Nasdaq's annual reconstitution. The inclusion is made possible by new rules introduced in May that allow eligible large new listings to enter the index through an expedited process.",
+      "url": "https://techmeme.com/261203/p67",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "b8a185e774a3",
+      "headline": "CoreWeave lowers $4.3B loan cost after drawing $10B+ in orders",
+      "category": "industry",
+      "summary": "CoreWeave lowered the borrowing cost on a $4.3 billion, six-year investment-grade loan after receiving more than $10 billion in investor orders. The financing is backed by AI chips deployed for Meta Platforms.",
+      "url": "https://techmeme.com/261203/p60",
       "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "bbe99c9f60b5",
+      "headline": "Nvidia CEO Jensen Huang faces hostile Senate questioning over China chip sales",
+      "category": "policy",
+      "summary": "Nvidia CEO Jensen Huang endured more than three hours of hostile questioning by senators during a Senate Banking Committee hearing concerning advanced chip sales to China and export controls. Senator Elizabeth Warren stated after the hearing that Huang lied under oath and that she would discuss referring him to the Department of Justice for prosecution.",
+      "url": "https://techmeme.com/261203/p56",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "e4a60f519768",
+      "headline": "Google announces Pillowfort, an experimental AI game-making tool",
+      "category": "models",
+      "summary": "Google launched Pillowfort, an experimental AI-powered platform built on the Gemini 4 model family that enables users to create, edit, and share 2D and 3D games. The tool is initially available to users 18 and older in seven countries including the US and India.",
+      "url": "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "sources": 2,
       "quotes": 0
     }
   ],
-  "notes": [],
-  "mode": "breaking",
+  "notes": [
+    "not India desk: 'Google has a new game-making tool for ‘co-creation'",
+    "not India desk: 'Source: the White House's AI task force and AI com'",
+    "not India desk: 'Jensen Huang was visibly rattled by Elizabeth Warr'",
+    "ignored made-up duplicate id f122b14e6911 for 'Jensen Huang Returns: Timeline Of The Nvidia Scand'",
+    "dropped unverifiable quote (Elizabeth Warren): Jensen Huang, in my view, demonstrably lied to Congress. Tha…",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 13.6,
-    "judge": 0.9,
-    "verify and write": 103.9,
-    "tagging": 3.6,
-    "trackers": 2.1,
-    "photos": 0.1,
-    "stock photos": 0.0,
-    "alerts": 2.7
+    "gather": 103.5,
+    "audit": -0.0,
+    "plan": 19.1,
+    "judge": 48.2,
+    "verify and write": 140.3,
+    "videos": 7.0,
+    "tagging": 122.9,
+    "explainers": 0.3,
+    "trackers": 23.7,
+    "claims": 2.2,
+    "model tracker": 0.0,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 16.3,
+    "briefing": 19.1,
+    "self-review": 0.0,
+    "photos": 1.5,
+    "stock photos": -0.0,
+    "daily email": -0.0,
+    "alerts": 9.6
   },
-  "fetched": 2543,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 1,
+  "fetched": 3039,
+  "fresh": 71,
+  "plan": {
+    "focus": "Chasing the fallout from Jensen Huang's congressional testimony and OpenAI's revenue plateau while keeping our AI policy desk sharp.",
+    "priorities": [
+      "Sources: at least one Nvidia director urged Jensen Huang to resign in  (Major governance and leadership drama involving Nvidia director pressure on Jensen Huang.)",
+      "Sources: OpenAI ended November with $50B in annualized revenue, about  (New financial intelligence indicating OpenAI's revenue plateauing around $50B annualized.)",
+      "Sources: the NSA recently asked OpenAI and Anthropic to pause cryptogr (Direct reporting on NSA requesting OpenAI and Anthropic to pause cryptography research.)",
+      "Source: the White House's AI task force and AI companies agreed to a D (White House AI task force sets a firm December 31 deadline for frontier safety teams and audits.)",
+      "Alibaba (Qwen) publishes Qwen4-35B-A3B-FP8 on Hugging Face (Alibaba's Qwen4-35B-A3B-FP8 release continues open-model momentum.)"
+    ],
+    "thin_areas": [
+      "policy",
+      "safety"
+    ],
+    "searches": [
+      "Jensen Huang Nvidia board resignation pressure: 6 new",
+      "OpenAI revenue December 2026 WSJ: 2 new"
+    ],
+    "dig_deeper": [
+      "Sources: at least one Nvidia director urged Jensen Huang to resign in ",
+      "Sources: the NSA recently asked OpenAI and Anthropic to pause cryptogr"
+    ]
+  },
+  "judged": 78,
+  "kept": 9,
   "research": {
-    "investigated": 1,
-    "confirmed": 1,
-    "tool_calls": 3
+    "investigated": 5,
+    "confirmed": 5,
+    "tool_calls": 13
   },
   "research_log": [
-    "Welcome Qwen 4: Cutting-edge intelligence on-device: confirmed (searched “Qwen 4 Alibaba Hugging Face”; searched “\"Qwen 4\" Alibaba”; read cryptobriefing.com)"
+    "Sources: OpenAI ended November with $50B in annualized revenue, about : confirmed (searched “OpenAI ended November with $50B in annualized revenue”; read tipranks.com; read cryptobriefing.com)",
+    "Sources: at least one Nvidia director urged Jensen Huang to resign in : confirmed (searched “Nvidia Jensen Huang resign November board Semafor Rohan Goswami”; searched “Semafor Rohan Goswami Nvidia Jensen Huang resign November board”; read techcrunch.com)",
+    "Sources: the NSA recently asked OpenAI and Anthropic to pause cryptogr: confirmed (searched “NSA OpenAI Anthropic cryptography research pause New York Times”; searched “NSA OpenAI Anthropic pause cryptography research New York Times”; read gizmodo.com)",
+    "Anthropic will join the Nasdaq 100 before market open on December 21 a: confirmed (searched “Anthropic Nasdaq 100 Lu Wang Bloomberg”; read bloomberg.com)",
+    "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year: confirmed (searched “CoreWeave lowering borrowing cost 4.3 billion investment grade loan Meta Bloomberg”; read yahoo.com)"
   ],
-  "tagged": 1,
-  "trackers": "filed 1 stories; updated frontier-race",
-  "photos": "1 saved, 0 unavailable",
-  "alerts": "7 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":7}",
-  "ai_requests_run": 9,
-  "ai_tokens_run": 21215,
-  "ai_requests_today": 60,
-  "provider_log": []
+  "threads": [
+    "Jensen Huang testifies on Nvidia China exports: Nvidia CEO Jensen Huang testifies on board resignation press",
+    "Anthropic public debut and valuation milestones: Anthropic to join Nasdaq 100 at December annual review",
+    "Jensen Huang testifies on Nvidia China exports: Nvidia CEO Jensen Huang faces hostile Senate questioning ove"
+  ],
+  "videos": {
+    "OpenAI": "ok (11 in feed, 9 new)",
+    "Anthropic": "ok (13 in feed, 0 new)",
+    "Google DeepMind": "ok (15 in feed, 3 new)",
+    "Google for Developers": "ok (13 in feed, 2 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (11 in feed, 0 new)",
+    "NVIDIA": "ok (9 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "AI Explained": "ok (15 in feed, 1 new)",
+    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
+    "No Priors": "ok (3 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (3 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (2 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "18 kept from 18 new",
+  "tagged": 7,
+  "explainers": "0 added to earlier stories",
+  "trackers": "filed 8 stories; updated us-china, frontier-race, ai-regulation, ai-infrastructure",
+  "claims": "318 tracked, 311 open, 0 updated this run",
+  "model_tracker": "81 models, 5 changes today",
+  "top_voices_sources": {
+    "tv-mollick": "ok (1)",
+    "tv-lambert": "ok (2)",
+    "tv-swyx": "ok (8)",
+    "tv-dwarkesh": "ok (2)",
+    "tv-raschka": "ok (0)",
+    "tv-karpathy": "ok (0)",
+    "tv-evans": "ok (0)",
+    "x-coverage": "ok (1 of 5 articles, bing)",
+    "hn": "ok (0)"
+  },
+  "top_voices": "3 debates from 50 posts by 7 people; 3 portraits, 3 pictures",
+  "briefing": "4 themes from 20 stories",
+  "india_briefing": "3 themes from 4 stories",
+  "photos": "7 saved, 0 unavailable",
+  "alerts": "17 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":46}",
+  "ai_requests_run": 49,
+  "ai_tokens_run": 179934,
+  "ai_requests_today": 109,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+  ]
 }
