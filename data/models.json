@@ -1,6 +1,20 @@
 {
   "models": [
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "lab": "Alibaba (Qwen)",
+      "released": "2026-12-04",
+      "context": 1048576,
+      "price_in": 0.06,
+      "price_out": 0.36,
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
       "id": "z-ai/glm-5.4",
       "name": "GLM 5.4",
       "lab": "Zhipu AI",
@@ -454,7 +468,7 @@
       "lab": "DeepSeek",
       "released": "2026-09-10",
       "context": 1048576,
-      "price_in": 0.0505,
+      "price_in": 0.0503,
       "price_out": 0.48,
       "inputs": [
         "text",
@@ -545,26 +559,12 @@
       ]
     },
     {
-      "id": "qwen/qwen3.8-27b",
-      "name": "Qwen3.8 27B",
-      "lab": "Alibaba (Qwen)",
-      "released": "2026-08-14",
-      "context": 1024000,
-      "price_in": 0.06,
-      "price_out": 1.96,
-      "inputs": [
-        "text",
-        "image",
-        "video"
-      ]
-    },
-    {
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek V4 Pro 0813",
       "lab": "DeepSeek",
       "released": "2026-08-12",
       "context": 1048576,
-      "price_in": 0.2787,
+      "price_in": 0.1817,
       "price_out": 4.4,
       "inputs": [
         "text"
@@ -1088,27 +1088,6 @@
   "changes": [
     {
       "date": "2026-12-01",
-      "model": "GLM 5.2",
-      "lab": "Zhipu AI",
-      "kind": "price_cut",
-      "text": "GLM 5.2 output price cut: $6.3 → $5.8 per 1M tokens"
-    },
-    {
-      "date": "2026-12-01",
-      "model": "DeepSeek V4 Pro 0423",
-      "lab": "DeepSeek",
-      "kind": "price_rise",
-      "text": "DeepSeek V4 Pro 0423 input price raised: $0.6441 → $0.8882 per 1M tokens"
-    },
-    {
-      "date": "2026-12-01",
-      "model": "DeepSeek V4 Pro 0423",
-      "lab": "DeepSeek",
-      "kind": "price_cut",
-      "text": "DeepSeek V4 Pro 0423 output price cut: $1.578 → $1.5082 per 1M tokens"
-    },
-    {
-      "date": "2026-12-01",
       "model": "DeepSeek V4 Pro 0423",
       "lab": "DeepSeek",
       "kind": "price_cut",
@@ -1505,7 +1484,28 @@
       "lab": "DeepSeek",
       "kind": "price_cut",
       "text": "DeepSeek V4 Pro 0813 input price cut: $0.2954 → $0.2787 per 1M tokens"
+    },
+    {
+      "date": "2026-12-04",
+      "model": "Qwen4 35B A3B",
+      "lab": "Alibaba (Qwen)",
+      "kind": "new",
+      "text": "Now available: Qwen4 35B A3B ($0.06 in / $0.36 out per 1M tokens)"
+    },
+    {
+      "date": "2026-12-04",
+      "model": "DeepSeek V4.1 Flash",
+      "lab": "DeepSeek",
+      "kind": "price_cut",
+      "text": "DeepSeek V4.1 Flash input price cut: $0.0505 → $0.0503 per 1M tokens"
+    },
+    {
+      "date": "2026-12-04",
+      "model": "DeepSeek V4 Pro 0813",
+      "lab": "DeepSeek",
+      "kind": "price_cut",
+      "text": "DeepSeek V4 Pro 0813 input price cut: $0.2787 → $0.1817 per 1M tokens"
     }
   ],
-  "updated_at": "2026-12-04T12:51:04+00:00"
+  "updated_at": "2026-12-04T15:51:04+00:00"
 }
