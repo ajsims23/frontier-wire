@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:51:19+00:00",
+  "updated_at": "2026-12-04T02:20:49+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Cognition AI sells Devin, an AI‑powered programming assistant that helps engineers write, debug and optimise code. Companies such as NVIDIA, Citigroup and Gap use the tool to reduce downtime and speed up development. The new funding gives Cognition resources to expand the platform and add features like Devin Bots, which let users run multiple AI agents for tasks.",
@@ -108,6 +108,96 @@
     }
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Alibaba released the Qwen4-35B-A3B open-source model and the Qwen4-Max API, featuring a 1-million-token context window and multimodal capabilities for text, images, and video. The models use a Mixture-of-Experts architecture that activates only a fraction of their total parameters per token to keep computing costs lower.",
+        "terms": [
+          {
+            "term": "Mixture-of-Experts (MoE)",
+            "meaning": "A model design that combines multiple specialized sub-networks, activating only a small portion of its parameters for each token to reduce computing costs."
+          },
+          {
+            "term": "Context window",
+            "meaning": "The amount of data a model can process and remember at one time in a single interaction."
+          },
+          {
+            "term": "Qwen Sparse Attention (QSA)",
+            "meaning": "A technique that uses an external system to pass selected historical tokens to the attention layer for long-context processing."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers can access Qwen4-35B-A3B with day-0 support across major frameworks including transformers, llama.cpp, and vLLM.",
+        "business": "Enterprise users and corporate clients can access Qwen4-Max through Alibaba Cloud APIs with lower API usage costs.",
+        "investors": "Alibaba's heavy AI and cloud spending continues as the company positions Qwen4-Max against global AI providers and expands its cloud services."
+      },
+      "id": "dbb2285f26a4",
+      "headline": "Alibaba releases Qwen4-35B-A3B open model and Qwen4-Max API",
+      "summary": "Alibaba released its Qwen4-35B-A3B open-source model on Hugging Face alongside the Qwen4-Max API. Both models feature a 1-million-token context window and support text, image, and video inputs.",
+      "why_it_matters": "The release expands open-weight multimodal model availability while scaling up context window lengths for enterprise cloud users.",
+      "category": "models",
+      "lab": "Alibaba (Qwen)",
+      "model_name": "Qwen4-35B-A3B",
+      "model_type": "Multimodal",
+      "tags": [
+        "Alibaba",
+        "Qwen4",
+        "Hugging Face",
+        "Mixture-of-Experts",
+        "Multimodal AI"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://huggingface.co/blog/qwen4",
+      "source_id": "huggingface",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/qwen4",
+          "publisher": "Hugging Face blog",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+        },
+        {
+          "url": "https://cryptobriefing.com/alibaba-qwen4-27b-hugging-face-release",
+          "publisher": "Crypto Briefing",
+          "title": "Alibaba prepares to release Qwen4-27B model via Hugging Face"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-unveils-qwen4-max-101329268.html",
+          "publisher": "Yahoo Finance",
+          "title": "Alibaba (BABA) Unveils Qwen4 Max With 62% Lower API Costs"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 1,
+        "decision": "confirmed"
+      },
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "created_at": "2026-12-04T02:20:49+00:00",
+      "breaking": true,
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "china",
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "Qwen4-35B-A3B",
+      "trackers": [
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "NVIDIA senior vice president Gilad Shainer described how five different networking technologies are used to connect massive clusters of servers and GPUs into a single supercomputer for AI workloads. Tests at a Lambda data center showed that using co-packaged optics instead of pluggable modules reduced latency by 10% and lowered operating temperatures by 15 degrees Celsius while maintaining throughput and error rates.",
@@ -5321,99 +5411,6 @@
         "ai-money"
       ],
       "stock_tried": "2026-12-02T09:51:00+00:00"
-    },
-    {
-      "explainer": {
-        "what_it_means": "Technology companies and government agencies are pushing organizations to update their security systems to use new encryption algorithms. This migration is designed to protect sensitive data from future cyber threats posed by quantum computing.",
-        "terms": [
-          {
-            "term": "Post-Quantum Cryptography",
-            "meaning": "Encryption standards designed to remain secure against decryption by quantum computers."
-          },
-          {
-            "term": "National Security Systems",
-            "meaning": "Systems used by the U.S. government that involve sensitive or classified national security information."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers and engineers will need to implement new post-quantum cryptographic algorithms across internet systems and infrastructure.",
-        "business": "Executives and strategy teams face coordinated pressure to migrate data and systems to quantum-resistant encryption standards.",
-        "investors": "Capital allocation and market positioning will increasingly favor companies equipped to secure critical infrastructure against future quantum computing threats."
-      },
-      "id": "97eeb16efc6f",
-      "headline": "Tech and AI firms back US post-quantum cryptography guidance",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting U.S. government guidance on post-quantum cryptography. The companies endorsed adopting NIST encryption standards to protect data against future quantum computing threats.",
-      "why_it_matters": "The joint commitment by major technology competitors signals a unified industry shift toward securing global internet infrastructure against anticipated quantum computing capabilities.",
-      "category": "policy",
-      "lab": "OpenAI",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "post-quantum cryptography",
-        "NIST",
-        "security",
-        "encryption"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source_id": "openai",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-      "sources": [
-        {
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "publisher": "OpenAI",
-          "title": "Joint statement on transition to post-quantum cryptography"
-        },
-        {
-          "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
-          "publisher": "Anthropic",
-          "title": "Joint statement on transition to post-quantum cryptography"
-        },
-        {
-          "url": "https://techmeme.com/261202/p51",
-          "publisher": "techmeme.com",
-          "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography (Anthropic)"
-        },
-        {
-          "url": "https://cnbctv18.com/world/anthropic-openai-google-and-other-ai-companies-endorse-us-post-quantum-encryption-guidance-20047098.htm",
-          "publisher": "CNBCTV18",
-          "title": "Anthropic, OpenAI, Google and other AI companies endorse US post-quantum encryption guidance"
-        },
-        {
-          "url": "https://aa.com.tr/en/americas/major-us-tech-firms-back-government-push-for-post-quantum-encryption/4146103",
-          "publisher": "Anadolu Agency",
-          "title": "Major US tech firms back government push for post-quantum encryption"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 1,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "created_at": "2026-12-03T06:51:07+00:00",
-      "sectors": [
-        "cybersecurity"
-      ],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "OpenAI",
-      "trackers": [
-        "ai-regulation"
-      ],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -6198,6 +6195,14 @@
   ],
   "labs": [
     {
+      "lab": "Alibaba (Qwen)",
+      "model": "Qwen4-35B-A3B",
+      "type": "Multimodal",
+      "date": "2026-12-04T00:00:00+00:00",
+      "story_id": "dbb2285f26a4",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
       "lab": "Google",
       "model": "Google adds mid‑conversation system instruction updates to Gemini API",
       "type": "Other",
@@ -6470,14 +6475,6 @@
       "url": "https://huggingface.co/blog/rumble-2-flash"
     },
     {
-      "lab": "Alibaba (Qwen)",
-      "model": "Qwen4-Max",
-      "type": "Language",
-      "date": "2026-11-16T03:40:01+00:00",
-      "story_id": "48f1f10785df",
-      "url": "https://techmeme.com/261115/p25"
-    },
-    {
       "lab": "Chariot",
       "model": "Chariot-1-TTS-Multilingual",
       "type": "Language",
@@ -6597,8 +6594,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 124,
-    "model_releases_this_month": 22,
+    "stories_this_month": 125,
+    "model_releases_this_month": 23,
     "labs_tracked": 50
   }
 }
