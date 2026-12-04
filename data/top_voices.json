@@ -1,14 +1,5 @@
 {
   "posts": {
-    "00bb51c293be": {
-      "id": "00bb51c293be",
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
-      "person": "swyx",
-      "text": "How Clay Builds GTM Agents — Jeff Barg, Head of AI. Open video on YouTube ↗ Clay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg, Head of AI at Clay, about what it takes to build go-to-market infrastructure that any agent can use. Jeff joined Clay when it acquired Avenue , the ops alerting startup he cofounded. At the time, Clay had about 50 people, and Avenue had five. AI was already a big part of how Clay thought about its product, but nobody there worked on AI. Since then, the business has grown roughly 10x, and the…",
-      "published": "2026-11-26T23:02:48+00:00",
-      "via": "Latent Space",
-      "kind": "post"
-    },
     "c93a4bb6f8f5": {
       "id": "c93a4bb6f8f5",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3b62phpek2b",
@@ -33,15 +24,6 @@
       "person": "Simon Willison",
       "text": "datasette-charts 0.4a0. Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core cha",
       "published": "2026-11-27T23:57:17+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "a628d534a141": {
-      "id": "a628d534a141",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
-      "person": "Simon Willison",
-      "text": "datasette-mcp 0.4. Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "published": "2026-11-27T00:26:17+00:00",
       "via": "Simon Willison",
       "kind": "post"
     },
@@ -515,6 +497,33 @@
       "person": "Ethan Mollick",
       "text": "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
       "published": "2026-12-03T17:01:10.710Z",
+      "via": "Bluesky",
+      "kind": "post"
+    },
+    "fb701bc6c799": {
+      "id": "fb701bc6c799",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+      "person": "Simon Willison",
+      "text": "Creating tables and data entry in Datasette (Datasette Advent Day 3). Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the",
+      "published": "2026-12-03T23:59:21+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "5f7e4623a482": {
+      "id": "5f7e4623a482",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+      "person": "Simon Willison",
+      "text": "datasette-graphql 3.1a0. Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it mea",
+      "published": "2026-12-03T19:04:57+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "9ceddafcec44": {
+      "id": "9ceddafcec44",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o",
+      "person": "Simon Willison",
+      "text": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed simonwillison.net/2026/Dec/3/c...",
+      "published": "2026-12-04T00:49:49.948Z",
       "via": "Bluesky",
       "kind": "post"
     }
