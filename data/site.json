@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:50:55+00:00",
+  "updated_at": "2026-12-04T00:10:58+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Google has released Gemini 4 Live and Gemini 4 Live Translate, which speed up real-time voice conversations and spoken translations across more than 70 languages. The models add adjustable reasoning levels for complex tasks, automated echo reduction, and proactive video capabilities that allow the system to speak when visual scenes change. Every audio stream carries an imperceptible SynthID watermark to keep AI-generated speech detectable.",
@@ -123,6 +123,167 @@
     ]
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "NVIDIA senior vice president Gilad Shainer described how five different networking technologies are used to connect massive clusters of servers and GPUs into a single supercomputer for AI workloads. Tests at a Lambda data center showed that using co-packaged optics instead of pluggable modules reduced latency by 10% and lowered operating temperatures by 15 degrees Celsius while maintaining throughput and error rates.",
+        "terms": [
+          {
+            "term": "NIC",
+            "meaning": "A network interface controller that connects computers to a network."
+          },
+          {
+            "term": "DPU",
+            "meaning": "A data processing unit that offloads and accelerates networking and storage tasks."
+          },
+          {
+            "term": "co-packaged optics",
+            "meaning": "Optics placed inside the same package as the switch chip to reduce power usage."
+          }
+        ],
+        "watch_next": [
+          "Demonstration of a new optical module at the Optical Fiber Communication conference in March."
+        ]
+      },
+      "audiences": {
+        "builders": "Lambda's data center uses co-packaged optics with more than 10,000 NVIDIA Blackwell Ultra GPUs, which reduced latency by 10% and ran 15 degrees Celsius cooler than pluggable modules.",
+        "business": "Converting a switch to co-packaged optics is worth about $100,000 over three years from saved power that can run more GPUs, according to NVIDIA.",
+        "investors": "NVIDIA networking SVP Gilad Shainer stated at GTC Washington, D.C. that the company has developed five networks for super intelligence factories and may add a sixth."
+      },
+      "id": "ef6f5fe531be",
+      "headline": "NVIDIA networking chief outlines five-network approach for AI supercomputers",
+      "summary": "NVIDIA senior vice president of networking Gilad Shainer explained at GTC Washington, D.C. that five dedicated networks connect server components into a single supercomputer. A test at Lambda's data center running over 10,000 NVIDIA Blackwell Ultra GPUs showed that co-packaged optics reduced latency by 10% and ran 15 degrees Celsius cooler than pluggable modules.",
+      "why_it_matters": "For those tracking AI infrastructure costs, power efficiency directly translates to revenue capacity: NVIDIA calculates that each switch converted to co-packaged optics yields about $100,000 over three years by freeing up power to run additional GPUs.",
+      "category": "industry",
+      "lab": "NVIDIA",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "Nvidia",
+        "Networking",
+        "AI Infrastructure",
+        "Data Centers"
+      ],
+      "quotes": [],
+      "score": 7,
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+      "source_id": "nvidia",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+          "publisher": "NVIDIA blog",
+          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’"
+        }
+      ],
+      "research": null,
+      "published_at": "2026-12-03T23:53:06+00:00",
+      "created_at": "2026-12-04T00:10:58+00:00",
+      "breaking": true,
+      "sectors": [
+        "energy",
+        "telecom",
+        "manufacturing"
+      ],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "10,000",
+      "trackers": [
+        "ai-infrastructure"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "NVIDIA introduced technology that allows data centers to adjust their power consumption dynamically based on electricity grid conditions rather than running at a constant full capacity. By temporarily slowing or pausing non-urgent workloads, data centers can free up grid capacity and potentially secure higher power limits from local utilities.",
+        "terms": [
+          {
+            "term": "inference",
+            "meaning": "Hardware processing data to make predictions or run models after training."
+          },
+          {
+            "term": "training",
+            "meaning": "The process of teaching an AI model using large amounts of data."
+          },
+          {
+            "term": "NVIDIA DSX",
+            "meaning": "A hardware platform developed by NVIDIA for managing AI data center energy and workloads."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "NVIDIA DSX lets operators connect energy management systems with workload controls to respond to grid signals.",
+        "business": "Data centers can potentially unlock grid capacity and increase local power allocations through demand flexibility programs.",
+        "investors": "Collaboration with energy companies and infrastructure developers aims to address power constraints affecting data center operations."
+      },
+      "id": "cf0ab3901613",
+      "headline": "NVIDIA details DSX platform for data center grid flexibility",
+      "summary": "NVIDIA executives outlined how the NVIDIA DSX platform helps data centers adjust power demand to match electrical grid conditions. The approach could open up about 100 gigawatts of U.S. grid capacity if data centers curtail power 0.5% of the time.",
+      "why_it_matters": "Power constraints are a primary bottleneck for scaling AI compute, making grid integration technologies a critical factor for future data center deployment and expansion.",
+      "category": "industry",
+      "lab": "NVIDIA",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "NVIDIA",
+        "data centers",
+        "energy grid",
+        "NVIDIA DSX"
+      ],
+      "quotes": [
+        {
+          "text": "We had 1,000 GPUs in this data center that were just sitting idle because we didn’t have the power for them",
+          "speaker": "Warren Barkley",
+          "speaker_role": "vice president of super intelligence (SI) factories at NVIDIA",
+          "source_url": "https://blogs.nvidia.com/blog/grid-data-centers"
+        }
+      ],
+      "score": 7,
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
+      "source_id": "nvidia",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/grid-data-centers",
+          "publisher": "NVIDIA blog",
+          "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
+        }
+      ],
+      "research": null,
+      "published_at": "2026-12-03T23:41:53+00:00",
+      "created_at": "2026-12-04T00:10:58+00:00",
+      "breaking": true,
+      "sectors": [
+        "energy",
+        "science",
+        "telecom"
+      ],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 2,
+        "business": 3,
+        "investors": 2
+      },
+      "cover": "100 gigawatts",
+      "trackers": [
+        "ai-infrastructure"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "When an AI agent is handling a multi‑turn conversation, developers can now send a new system instruction or change the set of tools the model can use without resetting the cached prompt. The model treats this new instruction with the same authority as the original system prompt, so earlier turns stay cached. This reduces the amount of text the model must re‑process, cutting latency and cost.",
@@ -5257,201 +5418,6 @@
         "ai-regulation"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "The Karnataka government and AI company Anthropic are partnering to provide free hands-on AI training courses to students across districts like Bengaluru, Mysuru, and Udupi. The initiative will also explore embedding AI in government systems such as database management, traffic management, and citizen service delivery.",
-        "terms": [
-          {
-            "term": "Prompting",
-            "meaning": "The practice of giving text instructions to an AI model to get a desired output."
-          },
-          {
-            "term": "Digital forensics",
-            "meaning": "The use of computer science and analysis techniques to investigate digital devices and data, often for legal or law enforcement purposes."
-          },
-          {
-            "term": "AI University",
-            "meaning": "A proposed state-level university focused on artificial intelligence in Karnataka."
-          }
-        ],
-        "watch_next": [
-          "The Department of Higher Education will issue a notification to colleges to start the training programme after the legislature's winter session.",
-          "The initial eight-week programme will begin with 1,000 students and expand to more colleges and districts based on feedback."
-        ]
-      },
-      "audiences": {
-        "builders": "Anthropic and the Karnataka government are discussing upskilling programmes focused on developers alongside student training.",
-        "business": "The Karnataka government is exploring AI integration for government systems, traffic management, and citizen service delivery with Anthropic.",
-        "investors": "Anthropic is expanding its international public sector footprint and educational partnerships through a collaboration with the Karnataka government."
-      },
-      "id": "1afe1df88128",
-      "headline": "Karnataka government and Anthropic partner for student AI training and governance",
-      "summary": "The Karnataka government and Anthropic announced a partnership to train students in AI skills and explore integrating AI into government and law enforcement systems. The initial program will train 1,000 students across districts over eight weeks.",
-      "why_it_matters": "Unlike most corporate AI announcements focused purely on enterprise software, this partnership directly links a major AI lab with a regional government's public service delivery, law enforcement, and state-wide educational curriculum.",
-      "category": "industry",
-      "lab": "Anthropic",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Anthropic",
-        "Karnataka",
-        "AI training",
-        "Priyank Kharge",
-        "Tino Cuéllar"
-      ],
-      "quotes": [
-        {
-          "text": "Our discussion with the Anthropic team focused on advancing an outcome-driven AI partnership with Karnataka. We are looking at equipping 1,000 students with hands-on AI skills using Claude, enhancing career opportunities for women in the workforce through AI upskilling, and establishing AI labs at the proposed AI University to drive research and innovation",
-          "speaker": "Priyank Kharge",
-          "speaker_role": "Minister for Home, Electronics, IT and BT, and e-Governance",
-          "source_url": "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services"
-        }
-      ],
-      "score": 8,
-      "url": "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services",
-      "source_id": "yourstory",
-      "desk": "india",
-      "ai_relevance": "core",
-      "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Kharge-FINAL-1732028391535.png",
-      "sources": [
-        {
-          "url": "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services",
-          "publisher": "YourStory",
-          "title": "Anthropic, K'taka govt to partner to train students in AI skills, boost citizen services"
-        },
-        {
-          "url": "https://cnbctv18.com/education/anthropic-karnataka-to-partner-to-train-students-in-ai-skills-boost-citizen-services-20046264.htm",
-          "publisher": "CNBCTV18",
-          "title": "Anthropic, Karnataka to partner to train students in AI skills, boost citizen services"
-        },
-        {
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-karnataka-govt-discuss-ai-training-for-students-women-government-use-cases/articleshow/136345355.cms",
-          "publisher": "The Economic Times",
-          "title": "Anthropic, Karnataka govt discuss AI training for students & women, government use cases"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-02T06:29:38+00:00",
-      "created_at": "2026-12-02T06:51:01+00:00",
-      "sectors": [
-        "education",
-        "government"
-      ],
-      "regions": [
-        "india"
-      ],
-      "deal": {
-        "type": "partnership",
-        "company": "Anthropic",
-        "amount": "",
-        "usd": null
-      },
-      "relevance": {},
-      "cover": "1,000 students",
-      "trackers": [
-        "india-ai"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "New U.S. export controls have led to stricter compliance checks for advanced chips and servers. These checks have caused shipments to grind to a halt in places like Taiwan and Southeast Asia, impacting Nvidia's supply chain.",
-        "terms": [
-          {
-            "term": "export controls",
-            "meaning": "Rules set by a government on what products can be sold to other countries."
-          },
-          {
-            "term": "supply chain",
-            "meaning": "The network of companies and processes involved in producing and delivering goods."
-          }
-        ],
-        "watch_next": [
-          "Updates from Nvidia regarding adjustments to its supply chain strategy in response to the shipment freeze",
-          "The response of Taiwanese manufacturing partners to these disruptions"
-        ]
-      },
-      "audiences": {
-        "builders": "Server makers face tougher compliance checks and shipment halts for Nvidia products due to new US rules.",
-        "business": "Nvidia's supply chain and server shipments to Southeast Asia face worse-than-expected disruption from new US export controls and checks.",
-        "investors": "Market participants are watching Nvidia's market performance and supply chain risks amid tighter U.S. export controls."
-      },
-      "id": "97005f98ea7a",
-      "headline": "Nvidia supply chain hit by severe disruption from new US export controls",
-      "summary": "Nvidia's supply chain is suffering worse-than-expected disruption from new U.S. export controls as checks for China-bound chips and servers halt shipments. Server makers in Taiwan, such as Compal and AsusTek, face tougher compliance checks for Nvidia's advanced products.",
-      "why_it_matters": "The shipment freezes and compliance checks create bottlenecks for hardware manufacturers across Taiwan and Southeast Asia that rely on a steady flow of advanced semiconductor components.",
-      "category": "industry",
-      "lab": "NVIDIA",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Nvidia",
-        "supply chain",
-        "export controls",
-        "Taiwan",
-        "Southeast Asia"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techmeme.com/261202/p3",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F9%2F7%2F7%2F13517797-1-eng-GB%2Fe33e8601899c-1h.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261202/p3",
-          "publisher": "techmeme.com",
-          "title": "Sources: Nvidia's supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments (Nikkei Asia)"
-        },
-        {
-          "url": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls",
-          "publisher": "Nikkei Asia",
-          "title": "Nvidia's AI supply chain stretched to limit by latest US export controls"
-        },
-        {
-          "url": "https://thailand-business-news.com/tech/341627-southeast-asias-ai-data-centre-boom-faces-nvidia-supply-disruptions-as-us-tightens-export-controls",
-          "publisher": "Thailand Business News",
-          "title": "Southeast Asia’s AI Data Centre Boom Faces Nvidia Supply Disruptions as US Tightens Export Controls"
-        },
-        {
-          "url": "https://cryptobriefing.com/nvidia-halts-ai-server-shipments-to-southeast-asia-amid-us-export-controls",
-          "publisher": "Crypto Briefing",
-          "title": "Nvidia halts AI server shipments to Southeast Asia amid US export controls"
-        },
-        {
-          "url": "https://hypebeast.com/2026/11/nvidia-halts-ai-chip-shipments-to-four-nations",
-          "publisher": "Hypebeast",
-          "title": "Nvidia Freezes AI Server Shipments to Four Southeast Asian Countries Amid a US Crackdown on Remote Chip Access"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-02T06:15:03+00:00",
-      "created_at": "2026-12-02T06:51:01+00:00",
-      "thread": "t-1b80f30c0254",
-      "sectors": [
-        "manufacturing"
-      ],
-      "regions": [
-        "us",
-        "china"
-      ],
-      "deal": null,
-      "relevance": {},
-      "cover": "Compal",
-      "trackers": [
-        "us-china"
-      ],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -5595,14 +5561,6 @@
   ],
   "podcasts": [
     {
-      "id": "7umVf00Zbok",
-      "title": "Anthropic Bull Case vs. a Skeptic",
-      "channel": "Big Technology Podcast",
-      "published": "2026-11-28T21:47:19+00:00",
-      "blurb": "Gary Marcus joins the Big Technology Podcast to debate the bull and bear cases surrounding Anthropic's massive IPO.",
-      "guest": "Gary Marcus, NYU Professor Emeritus"
-    },
-    {
       "id": "wxGF8K5Yk-0",
       "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
       "channel": "Latent Space",
@@ -5641,6 +5599,14 @@
       "published": "2026-12-01T20:17:41+00:00",
       "blurb": "Melvin Johnson and Omar Sanseviero discuss how Google DeepMind built Gemini 4 for real engineering work.",
       "guest": "Melvin Johnson and Omar Sanseviero, Google DeepMind"
+    },
+    {
+      "id": "0IszY6UIRdE",
+      "title": "Will Superintelligence Be Our Children or Our Conquerors? – Daniel Kokotajlo & Ege Erdil",
+      "channel": "Dwarkesh Patel",
+      "published": "2026-12-02T19:39:13+00:00",
+      "blurb": "Daniel Kokotajlo and Ege Erdil discuss superintelligence on the Dwarkesh Patel podcast.",
+      "guest": "Daniel Kokotajlo & Ege Erdil"
     }
   ],
   "briefing": {
@@ -6658,7 +6624,7 @@
     }
   ],
   "stats": {
-    "stories_this_month": 120,
+    "stories_this_month": 122,
     "model_releases_this_month": 22,
     "labs_tracked": 50
   }
