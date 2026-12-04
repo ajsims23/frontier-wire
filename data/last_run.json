@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-04T09:51:14+00:00",
+  "started_at": "2026-12-04T12:51:04+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -18,12 +18,12 @@
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)",
-    "mistral-news": "ok (5)",
+    "mistral-news": "ok (4)",
     "hf-models": "ok (57)",
-    "arxiv": "ok (40)",
-    "hf-papers": "ok (15)",
+    "arxiv": "failed: ReadTimeout: The read operation timed out",
+    "hf-papers": "ok (11)",
     "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (17)",
+    "hn": "ok (21)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -44,208 +44,247 @@
   },
   "dropped": [
     {
-      "title": "Intellectual Debt After Generative AI",
-      "reason": "score 5: Intellectual debt after generative AI is a high-level essay rather than breaking news."
+      "title": "Microsoft publishes Sico-GUI-9B on Hugging Face",
+      "reason": "score 4: Routine model upload on Hugging Face without major lab announcement or landmark performance results."
     },
     {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "reason": "score 4: Rehash of OpenAI fundraising reports already covered in detail elsewhere."
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "reason": "not AI: Technical article about PKI and digital signature cryptography vulnerabilities with no AI relevance."
     },
     {
-      "title": "The Jensen Huang Tragicomedy ft the US Senate",
-      "reason": "score 4: Commentary on Jensen Huang's US Senate testimony is a rehash of ongoing global hearings."
+      "title": "Avoiding embarrassment is getting expensive",
+      "reason": "not AI: Personal blog post on software development practices with no connection to AI."
     },
     {
-      "title": "LTM Opens Gemini Experience Centre in Bengaluru",
-      "reason": "score 5: Opening a corporate demonstration experience center is routine enterprise marketing."
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "reason": "not AI: Memtest86+ tool update adding NUMA support; standard server hardware utility news with no AI relevance."
     },
     {
-      "title": "OYO Parent PRISM To File IPO Papers Next Week",
-      "reason": "not AI: OYO parent company IPO filing has no AI angle."
+      "title": "Honeypots that hack the hacking agent back",
+      "reason": "score 5: Niche open-source repository showcasing honeypots targeting hacking agents; interesting idea but lacks broad significance."
     },
     {
-      "title": "RBI To Expand Account Aggregator Framework To Joint, Legal-Entity Accounts",
-      "reason": "not AI: Expansion of financial account aggregator framework to joint accounts is general fintech policy with no AI component."
+      "title": "Reframing reality",
+      "reason": "score 4: General commentary essay on AI video generation techniques and reality perception."
     },
     {
-      "title": "Starlink Says It Meets India’s Security Norms, Awaits Approvals For Launch",
-      "reason": "not AI: Starlink satellite internet regulatory status; no AI angle."
+      "title": "Huawei Could Make NVIDIA Irrelevant in China",
+      "reason": "score 4: Opinion piece discussing Huawei and Nvidia in China, largely derivative of ongoing chip restriction coverage."
     },
     {
-      "title": "Inside Razorpay’s IPO: Major Shareholders, Stake Sales, And Leadership",
-      "reason": "not AI: Razorpay IPO filing details; standard fintech news with no AI angle."
+      "title": "Samsung Says It Has Land Secured for 11 US Chip Factories",
+      "reason": "not AI: Samsung securing land for US chip factories is general semiconductor manufacturing news without a specific AI focus."
     },
     {
-      "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
-      "reason": "not AI: FMCG acquisition of a wellness brand; no AI relevance."
+      "title": "Travelstack IPO Subscribed 15% On Day 1 Till Now",
+      "reason": "not AI: Travelstack's IPO subscription status is standard tech startup finance news with no AI angle."
     },
     {
-      "title": "From UPI MDR uncertainty to cyber heists and an SFIO case against founders: Key risks in Razorpay’s IPO",
-      "reason": "not AI: General fintech and IPO risk disclosures for Razorpay without an AI focus."
+      "title": "OYO Parent PRISM To Launch IPO Next Week",
+      "reason": "not AI: OYO parent PRISM IPO announcement is general corporate news without a primary AI angle."
     },
     {
-      "title": "Snap received a record 705,319 in-app reports in India in October; enforcements reached 279,066",
-      "reason": "not AI: Report on Snap user content enforcement in India has no AI connection."
+      "title": "Meta failed to protect users from scam ads: EU regulator preliminary finding",
+      "reason": "duplicate of 230dd078a445"
     },
     {
-      "title": "Supreme Court orders Meta to block man’s FB account, bar new account over posts against judges",
-      "reason": "not AI: Court order directing Meta to block a user account over matrimonial dispute posts is off-topic tech/legal news."
+      "title": "Supreme Court reserves verdict on app developers’ challenge to Google Play billing policy",
+      "reason": "not AI: Google Play billing policy dispute in Indian courts is general tech litigation with no AI angle."
     },
     {
-      "title": "Meta opposes Youth Congress’ plea over alleged Rahul Gandhi keyword blocking",
-      "reason": "not AI: Legal dispute regarding political social media posts; not about AI moderation or systems."
+      "title": "Razorpay takes Rs 77 cr hit from cyber breach in India, Malaysia",
+      "reason": "not AI: Razorpay's financial losses from cyber breaches involve fintech cybersecurity with no AI angle."
     },
     {
-      "title": "Razorpay cuts losses to Rs 392 cr in FY26, revenue at Rs 4,401 cr",
-      "reason": "not AI: Razorpay financial results and IPO plans; fintech business news with no AI angle."
+      "title": "India “has not done anything” on testing AI where it is used, IIT Madras’s Ravindran says at GTS",
+      "reason": "score 5: Conference remarks by an academic on the lack of contextual AI evaluation benchmarks in India represent routine commentary."
     },
     {
-      "title": "AI agents may reshape consumer internet as they move from answers to actions: Jefferies",
-      "reason": "score 4: Routine analyst report commentary on future adoption of AI agents."
+      "title": "US National Security Agency urges ‘immediate transition’ to post-quantum cryptography, tech giants back push",
+      "reason": "duplicate of 97eeb16efc6f"
     },
     {
-      "title": "The next generation of global businesses could come from India",
-      "reason": "not AI: Generic commentary on Indian startup global expansion and cross-border banking without AI relevance."
+      "title": "14 million Australians affected by Woolworths cyberattack, Everyday Rewards app access restricted",
+      "reason": "not AI: Woolworths customer data breach in Australia has no AI relevance."
     },
     {
-      "title": "One Rule, Many Roads: CAFE-III and the Race Between EVs, Hybrids and Efficient Engines",
-      "reason": "not AI: Automotive fleet emissions regulations in India have no AI relevance."
+      "title": "DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses",
+      "reason": "score 4: Hackers using AI tools in a DoorDash data breach is routine cybercrime news with only an adjacent AI connection."
     },
     {
-      "title": "Is Indian edtech doing some soul-searching?",
-      "reason": "score 4: General roundup/opinion piece on Indian edtech strategy mentioning AI as one of several tactics; too general and low significance."
+      "title": "Starlink India launch explained: SpaceX answers key questions on security clearance, pricing and availability",
+      "reason": "not AI: Starlink India commercial launch update lacks a direct AI focus."
     },
     {
-      "title": "Bean to bar: Chocopreneur opportunities at Indian Cacao & Craft Chocolate Festival",
-      "reason": "not AI: Photo essay on craft chocolate festival; off-topic."
+      "title": "Starlink complied with security requirements in India, says no pending reply to authorities",
+      "reason": "not AI: Starlink satellite licensing compliance in India has no AI relevance."
     },
     {
-      "title": "Startup news and updates: daily roundup (December 04, 2026)",
-      "reason": "not AI: General daily startup ecosystem news roundup digest."
+      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "reason": "not AI: OYO parent PRISM IPO filing, routine business news without an AI focus."
     },
     {
-      "title": "Five entrepreneurs who launched new ventures in 2026",
-      "reason": "not AI: General roundup of startup founders in various categories; not specifically or substantially about AI."
+      "title": "Zetwerk to acquire Ogo Energy India for Rs 8 Cr",
+      "reason": "not AI: Zetwerk's acquisition of Ogo Energy is a battery and energy supply chain deal with no AI involvement."
     },
     {
-      "title": "Filing: Elon Musk was the 2026 midterms' top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election (Bloomberg)",
-      "reason": "not AI: Political donation filing is off-topic general politics, not AI news."
+      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+      "reason": "score 4: Seed funding round for Isomorph, insufficient specific AI detail in the snippet."
+    },
+    {
+      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+      "reason": "not AI: InCred Holdings financial services IPO, not related to AI."
+    },
+    {
+      "title": "STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data center demand (Mauro Orru/Wall Street Journal)",
+      "reason": "score 5: STMicroelectronics acquisition of photonics firm PICadvanced for an undisclosed sum is routine component-level semiconductor M&A."
+    },
+    {
+      "title": "The US says it is \"concerned\" with the UK's proposal to extend the BBC license fee to streaming users, as it discriminates against US companies and hurts users (The Times)",
+      "reason": "not AI: General media policy dispute between the US and UK concerning streaming license fees, completely unrelated to AI."
+    },
+    {
+      "title": "Filing: NAND maker Kioxia says it plans to buy back up to ~$13.7B of shares to offset possible dilution from its forthcoming American depositary shares listing (Bloomberg)",
+      "reason": "not AI: Kioxia share buyback announcement for memory chips, not specific AI business news."
     },
     {
       "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
-      "reason": "could not verify yet; will retry next run"
-    },
-    {
-      "title": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)",
-      "reason": "could not verify yet; will retry next run"
-    },
-    {
-      "title": "Sources: Jensen Huang held the Energy Department's Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets (CNN)",
-      "reason": "could not verify yet; will retry next run"
+      "reason": "could not verify yet after a second try; dropped"
     },
     {
       "title": "RBI issues final model risk management guidelines, with specific safeguards for agentic AI",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "Sources: Jensen Huang held the Energy Department's Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets (CNN)",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "King Charles unveiling human-centered AI principles with tech giants",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Jensen Huang's grilling from US lawmakers drew sympathy from China, where it is seen as politically motivated punishment for doing business with the country (Reuters)",
       "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "9c94702bdfe1",
-      "headline": "AirTrunk to invest $20 billion in Japanese data centers, adding 900 MW capacity",
-      "category": "industry",
-      "summary": "Australian data‑centre operator AirTrunk announced a $19‑$20 billion investment to build new campuses in Greater Tokyo, Osaka and a regional cluster in Japan, delivering roughly 900 MW of compute capacity.",
-      "url": "https://techmeme.com/261204/p3",
-      "sources": 4,
-      "quotes": 1
+      "id": "cc2b21a39411",
+      "headline": "Bill Gates urges Congress to pass AI regulation and create new office",
+      "category": "policy",
+      "summary": "Bill Gates wrote an open letter to the incoming Congress outlining seven steps, including a law to incentivize hiring humans and establishing an executive‑branch office for AI policy. He warned AI will soon outperform humans at most tasks.",
+      "url": "https://techmeme.com/261204/p6",
+      "sources": 3,
+      "quotes": 2
     },
     {
-      "id": "f5cf5400d87d",
-      "headline": "Coinbase declares code red to accelerate post-quantum security upgrades",
-      "category": "safety",
-      "summary": "Coinbase CEO Brian Armstrong declared a code red in an internal memo to accelerate the exchange's transition to post-quantum cryptography through the end of the year. The move follows a National Security Agency advisory urging faster migration to post-quantum standards.",
-      "url": "https://techmeme.com/261203/p71",
+      "id": "c285d3aa8c38",
+      "headline": "Panthalassa raises $250M for wave-powered AI data centers",
+      "category": "industry",
+      "summary": "Oregon-based startup Panthalassa raised $250 million at a $1.95 billion valuation to fund the deployment of wave-powered, floating AI data centers. The company's autonomous ocean nodes combine power generation and onboard computing at sea.",
+      "url": "https://techmeme.com/261204/p1",
       "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "b7f60699dc42",
+      "headline": "AI deflation to weigh on Indian IT growth until FY29: HSBC",
+      "category": "industry",
+      "summary": "A report by HSBC states that artificial intelligence is expected to affect up to 75% of Indian IT services business by the end of FY27. Sector growth is projected to recover to mid-single digits starting in FY29 as AI-led deflation eases.",
+      "url": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "22cd9711f9ff",
+      "headline": "Bhashini expands dialect data collection as CEO discusses consent and guardrails",
+      "category": "policy",
+      "summary": "The Digital India Bhashini Division is expanding its language data collection into more Indian dialects through partnerships with state governments. CEO Amitabh Nag stated that formal consent mechanisms and guardrails for the data collection process will be established over time.",
+      "url": "https://medianama.com/2026/12/223-bhashini-dialect-data-collection-consent",
+      "sources": 2,
       "quotes": 2
     }
   ],
   "notes": [
     "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
-    "4 kept item(s) carried over to the next run"
+    "3 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 97.5,
-    "audit": -0.0,
-    "plan": 3.0,
-    "judge": 67.9,
-    "verify and write": 284.1,
-    "videos": 333.6,
-    "tagging": 7.2,
+    "gather": 119.5,
+    "audit": 0.0,
+    "plan": 21.4,
+    "judge": 106.8,
+    "verify and write": 225.4,
+    "videos": 16.5,
+    "tagging": 8.3,
     "explainers": -0.0,
-    "trackers": 2.1,
-    "claims": 28.6,
-    "model tracker": 0.0,
+    "trackers": 9.7,
+    "claims": 2.5,
+    "model tracker": 0.1,
     "weekly": 0.0,
     "builders": 0.0,
     "top voices": 0.0,
-    "briefing": 30.4,
+    "briefing": 9.0,
     "self-review": 0.0,
-    "photos": 0.6,
-    "stock photos": 2.4,
-    "daily email": 0.0,
-    "alerts": 4.2
+    "photos": 0.5,
+    "stock photos": 1.2,
+    "daily email": -0.0,
+    "alerts": 2.4
   },
-  "fetched": 3037,
-  "fresh": 28,
+  "fetched": 2996,
+  "fresh": 39,
   "plan": {
-    "focus": "Chasing US-China export controls and post-quantum security shifts while tracking RBI agentic AI rules in India.",
+    "focus": "Tracking congressional moves on AI chip export controls and regulation while addressing gaps in safety and commentary.",
     "priorities": [
-      "Sources: US Congress nears tighter AI chip and chipmaking tool export  (US Congress moving tighter AI chip and chipmaking tool export rules for China into defense package.)",
-      "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize po (Coinbase CEO Brian Armstrong code red for post-quantum security upgrades.)",
-      "RBI issues final model risk management guidelines, with specific safeg (RBI issues final model risk management guidelines with specific safeguards for agentic AI.)",
-      "A profile of Oregon-based Panthalassa, which is building a wave-powere (Panthalassa raises $250M at $1.95B valuation for wave-powered floating AI data center.)",
-      "Australia's AirTrunk plans to invest ~$19B in new data centers in Japa (AirTrunk plans ~$19B in new data centers in Japan targeting ~900MW.)"
+      "Sources: US Congress nears tighter AI chip and chipmaking tool export  (US Congress is nearing tighter AI chip export rules for China in a must-pass defense bill.)",
+      "In an open letter, Bill Gates asks Congress to regulate AI, calling fo (Bill Gates published an open letter calling on Congress to enact federal AI regulations and create an executive policy office.)",
+      "Sources: Jensen Huang held the Energy Department's Q-level security cl (Report reveals Jensen Huang held Q-level nuclear security clearance, adding critical context to Senate hearing scrutiny.)",
+      "US National Security Agency urges ‘immediate transition’ to post-quant (NSA issues an urgent call for immediate post-quantum cryptography transition as tech firms back standards.)",
+      "RBI issues final model risk management guidelines, with specific safeg (India's central bank issues binding risk management guidelines specifically targeting agentic AI systems.)"
     ],
     "thin_areas": [
       "safety",
-      "india"
+      "voices"
     ],
     "searches": [],
     "dig_deeper": [
       "Sources: US Congress nears tighter AI chip and chipmaking tool export ",
-      "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize po"
+      "Sources: Jensen Huang held the Energy Department's Q-level security cl"
     ]
   },
-  "judged": 28,
-  "kept": 6,
+  "judged": 36,
+  "kept": 10,
   "research": {
     "investigated": 5,
     "confirmed": 2,
     "tool_calls": 18
   },
   "research_log": [
-    "Australia's AirTrunk plans to invest ~$19B in new data centers in Japa: confirmed (searched “AirTrunk Japan investment 19 billion 900MW”; read forbes.com; read msn.com)",
-    "Sources: US Congress nears tighter AI chip and chipmaking tool export : unconfirmed (searched “Tim Scott three bills defense package AI chip export rules China Congress Bloomberg Maggie Eastland”; read thehill.com; read cnbc.com; searched “Tim Scott backs three bills AI chip export NDAA December 2026 Bloomberg Eastland”)",
-    "A profile of Oregon-based Panthalassa, which is building a wave-powere: unconfirmed (searched “Panthalassa $250 million funding wave-powered data center $1.95 billion valuation”; read kgw.com; read bizjournals.com; read msn.com)",
-    "Sources: Jensen Huang held the Energy Department's Q-level security cl: unconfirmed (searched “Jensen Huang Q-level security clearance 2026”; read msn.com; read gizmodo.com; searched “CNN Jensen Huang Q clearance 2019 2026”)",
-    "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize po: confirmed (searched “Coinbase Brian Armstrong code red post quantum security Lloyd Lee Business Insider”; read decrypt.co; read bitcoinmagazine.com)"
-  ],
-  "threads": [
-    "AI cryptanalysis breakthrough meets NSA pause request: Coinbase declares code red to accelerate post-quantum securi"
+    "Sources: US Congress nears tighter AI chip and chipmaking tool export : unconfirmed (searched “US Congress AI chip export rules China Tim Scott defense package Bloomberg”; searched “Tim Scott AI chip export rules China defense package Bloomberg”; searched “\"Tim Scott\" \"defense package\" \"chip\" Bloomberg”; searched “\"Tim Scott\" AI chip export China defense package”)",
+    "RBI issues final model risk management guidelines, with specific safeg: unconfirmed (searched “RBI final model risk management guidelines agentic AI”; read rediff.com; read rediff.com; searched “\"final model risk management\" RBI”)",
+    "In an open letter, Bill Gates asks Congress to regulate AI, calling fo: confirmed (searched “Bill Gates open letter to Congress regulate AI law incentivize hiring humans executive branch office for AI policy”; read msn.com; read foxnews.com)",
+    "Sources: Jensen Huang held the Energy Department's Q-level security cl: unconfirmed (searched “Jensen Huang Q-level security clearance 2026”; read msn.com; read gizmodo.com; read msn.com)",
+    "A profile of Oregon-based Panthalassa, which is building a wave-powere: confirmed (searched “Panthalassa wave powered floating power plant AI data center $250M $1.95B valuation Wall Street Journal”; read wsj.com; read unite.ai)"
   ],
   "videos": {
-    "OpenAI": "ok (14 in feed, 5 new)",
+    "OpenAI": "ok (14 in feed, 0 new)",
     "Anthropic": "ok (13 in feed, 1 new)",
     "Google DeepMind": "ok (15 in feed, 4 new)",
-    "Google for Developers": "ok (13 in feed, 2 new)",
+    "Google for Developers": "ok (13 in feed, 3 new)",
     "AI at Meta": "ok (10 in feed, 0 new)",
     "Microsoft Research": "ok (11 in feed, 0 new)",
     "NVIDIA": "ok (9 in feed, 0 new)",
-    "Hugging Face": "ok (14 in feed, 1 new)",
+    "Hugging Face": "ok (14 in feed, 2 new)",
     "Mistral AI": "ok (0 in feed, 0 new)",
     "xAI": "ok (1 in feed, 0 new)",
     "Two Minute Papers": "ok (15 in feed, 1 new)",
-    "AI Explained": "ok (15 in feed, 2 new)",
+    "AI Explained": "ok (15 in feed, 1 new)",
     "Lex Fridman": "ok (15 in feed, 0 new)",
     "Dwarkesh Patel": "ok (15 in feed, 1 new)",
     "No Priors": "ok (3 in feed, 1 new)",
@@ -256,40 +295,32 @@
     "Hard Fork": "ok (3 in feed, 0 new)",
     "The Cognitive Revolution": "ok (9 in feed, 0 new)",
     "Lenny's Podcast": "ok (2 in feed, 0 new)",
-    "20VC": "ok (4 in feed, 0 new)"
+    "20VC": "ok (5 in feed, 1 new)"
   },
-  "videos_kept": "21 kept from 23 new",
-  "tagged": 2,
-  "trackers": "filed 1 stories; updated ai-infrastructure",
-  "claims": "321 tracked, 314 open, 0 updated this run",
-  "model_tracker": "81 models, 7 changes today",
+  "videos_kept": "19 kept from 20 new",
+  "tagged": 4,
+  "trackers": "filed 5 stories; updated ai-regulation, india-ai, ai-infrastructure, ai-money",
+  "claims": "323 tracked, 316 open, 0 updated this run",
+  "model_tracker": "81 models, 8 changes today",
   "briefing": "4 themes from 20 stories",
-  "photos": "1 saved, 1 unavailable",
+  "india_briefing": "3 themes from 5 stories",
+  "photos": "3 saved, 1 unavailable",
   "stock photos": "1 added",
-  "alerts": "15 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":12}",
-  "ai_requests_run": 47,
-  "ai_tokens_run": 241327,
-  "ai_requests_today": 189,
+  "alerts": "18 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":29}",
+  "ai_requests_run": 46,
+  "ai_tokens_run": 137937,
+  "ai_requests_today": 235,
   "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini: 503 (server busy) on several tries; resting it for 2 minutes",
     "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
     "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
     "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/qwen/qwen3.8-27b: per-minute limit hit; trying next model",
-    "groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing",
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.5-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.5-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.5-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.5-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.5-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing"
   ]
 }
