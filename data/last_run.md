@@ -1,126 +1,81 @@
-## Frontier Wire newsroom run — 2026-12-05T00:51:00+00:00
+## Frontier Wire newsroom run — 2026-12-05T03:50:55+00:00
 
-Fetched 3049 items · fresh 53 · judged 56 · kept 17 · **written 2**
-AI: 44 requests, 145,118 tokens this run · 45 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing the fallout from Jensen Huang's testimony and Nvidia's governance crisis while tracking enterprise AI revenue pressures.
-  Priorities: Nvidia says it can't meet its 10-Q filing deadline and requested an SE (Major governance crisis at Nvidia with SEC filing delays and board probes into Jensen Huang's relationships.); OpenAI is restricting its independent evaluators, Apollo Research exec (Critical development on lab transparency as OpenAI restricts independent evaluators like Apollo Research.); Security reviews find Anthropic and OpenAI models remain vulnerable to (Security risk revelations showing Anthropic and OpenAI models vulnerable to nation-state weight theft.); TSMC adds $100B to Arizona factory because everyone is thirsty for chi (Massive $100B TSMC Arizona investment underlines ongoing silicon demand pressures.); Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn  (Notable consumer AI funding round in India for Gaurav Munjal's Magic startup ($11M at $55M valuation).)
-  Thin areas: india, safety
-  Searches: OpenAI independent evaluators Apollo Research restriction: 4 new
-  Dig deeper: Nvidia says it can't meet its 10-Q filing deadline and requested an SE; OpenAI is restricting its independent evaluators, Apollo Research exec
-Research agent: investigated 5 stories with 20 tool calls, confirmed 1
-Daily briefing: 3 themes from 15 stories
-Threads updated: Nvidia China export testimony fallout: Nvidia CEO Jensen Huang’s Q‑level clearance rescinded after 
-Videos: 15 kept from 24 new · OpenAI ok (13 in feed, 2 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 2 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 5 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 2 new), Hard Fork ok (3 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Builders desk: picked 7 from 60 candidates (1 removed by checks); 5 with pictures, 0 with videos
-Top Voices: 3 debates from 50 posts by 7 people (1 removed by checks); 4 portraits, 4 pictures
-Daily self-check: coverage 100% of 2 significant stories; 0 missed, 0 added to this run
-Photos: 2 saved, 0 unavailable
-Alerts: 5 events sent: {"subscribers":5,"sent":0,"queued":15}
-Claims: 324 tracked, 317 open, 0 updated this run
-Trackers: filed 1 stories; updated agent-safety
+Fetched 3050 items · fresh 28 · judged 28 · kept 7 · **written 5**
+AI: 40 requests, 98,767 tokens this run · 85 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking the escalating Nvidia executive and financial probe fallout alongside security vulnerabilities in frontier AI labs.
+  Priorities: Nvidia didn't file 10-Q after identifying "material weaknesses in its  (Nvidia delayed its 10-Q filing citing material weaknesses and board probes into executive relationships.); Transcript: Jensen Huang confirmed he was aware of evidence of chip di (Jensen Huang's released testimony reveals critical admissions on chip diversion and administration contacts.); Security reviews find Anthropic and OpenAI models remain vulnerable to (Security reviews show Anthropic and OpenAI models vulnerable to weight theft by nation-state actors.); TSMC adds $100B to Arizona factory because everyone is thirsty for chi (TSMC adds a massive $100B expansion to its Arizona facility to meet surging chip demand.); YouTube cuts off subscription royalties for AI-made music, saying it h (YouTube cuts off subscription royalties for AI-generated music amid quality backlash.)
+  Thin areas: research
+  Dig deeper: Nvidia didn't file 10-Q after identifying "material weaknesses in its ; Transcript: Jensen Huang confirmed he was aware of evidence of chip di
+Research agent: investigated 5 stories with 14 tool calls, confirmed 5
+Daily briefing: 3 themes from 16 stories
+Threads updated: Nvidia China export testimony fallout: Transcript shows Jensen Huang was aware of chip diversion by; AI model safety and security vulnerabilities: Security reviews find Anthropic and OpenAI models vulnerable; Nvidia China export testimony fallout: Nvidia misses SEC filing deadline and cites material weaknes; Data center expansion and power infrastructure challenges: Samsung in advanced talks to buy data center cooling maker M
+Videos: 14 kept from 15 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 1 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 2 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 1 new), Hard Fork ok (3 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 1 new), 20VC ok (5 in feed, 0 new)
+Photos: 5 saved, 0 unavailable
+Alerts: 10 events sent: {"subscribers":5,"sent":0,"queued":31}
+Claims: 325 tracked, 318 open, 0 updated this run
+Trackers: filed 5 stories; updated us-china, agent-safety, ai-infrastructure
 Model tracker: 81 models, 2 changes today
-Tagged 2 stories by sector, region and deal
-Self-review written (see the newsroom issue)
-Time: gather 106s, audit 5s, plan 4s, judge 82s, verify and write 307s, videos 117s, tagging 3s, trackers 30s, claims 27s, builders 106s, top voices 61s, briefing 16s, self-review 28s, alerts 3s
+Explainers: 1 added to earlier stories
+Tagged 5 stories by sector, region and deal
+India briefing: 3 themes from 3 stories
+Time: gather 99s, plan 7s, judge 30s, verify and write 176s, videos 9s, tagging 3s, explainers 8s, trackers 32s, claims 11s, briefing 6s, alerts 4s
 
 ### New stories
-- **safety** — [OpenAI limits access for Apollo Research in safety evaluator pilot](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says)  
-  OpenAI’s embedded assessment pilot gave Apollo Research less access than promised, restricting the evaluator’s ability to test model alignment. Apollo’s head Alex Meinke said the company limited the scope to one part of a model’s training, contrary to Sam Altman's earlier pledge of “employee‑like access.”  
-  _5 source(s), 1 verified quote(s)_
-- **industry** — [Nvidia CEO Jensen Huang’s Q‑level clearance rescinded after resignation](https://techmeme.com/261204/p37)  
-  The U.S. Energy Department’s National Nuclear Security Agency revoked Jensen Huang’s Q‑level security clearance shortly after he stepped down as Nvidia’s chief executive. Huang told senators he was “not sure” whether he still held the clearance.  
-  _5 source(s), 1 verified quote(s)_
+- **industry** — [TSMC adds $100 billion to expand its Arizona chip manufacturing campus](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips)  
+  Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment at the groundbreaking ceremony for its fifth factory in Phoenix, Arizona. Executives from Apple, AMD, Broadcom, and Qualcomm attended the event alongside President Donald Trump.  
+  _3 source(s), 2 verified quote(s)_
+- **policy** — [Transcript shows Jensen Huang was aware of chip diversion by early 2026](https://techmeme.com/261204/p45)  
+  Nvidia CEO Jensen Huang acknowledged awareness of evidence regarding chip diversion to China by early 2026, according to a hearing transcript. The disclosures also revealed details about his communications with Donald Trump via Messenger.  
+  _4 source(s), 0 verified quote(s)_
+- **safety** — [Security reviews find Anthropic and OpenAI models vulnerable to hackers](https://techmeme.com/261204/p41)  
+  Security reviews revealed that Anthropic and OpenAI models are vulnerable to nation-state hackers and lack sufficient protection to prevent the theft of model weights. Both labs are classified at or just below Rand security level three out of five, meaning they cannot defend against enhanced hacking capabilities.  
+  _4 source(s), 1 verified quote(s)_
+- **industry** — [Nvidia misses SEC filing deadline and cites material weaknesses in controls](https://techmeme.com/261204/p38)  
+  Nvidia missed its routine deadline to file its quarterly 10-Q report with the SEC after identifying material weaknesses in its internal financial controls. The company disclosed that it is investigating executive relationships and export control compliance.  
+  _4 source(s), 0 verified quote(s)_
+- **industry** — [Samsung in advanced talks to buy data center cooling maker Modexus for $15B](https://techmeme.com/261204/p40)  
+  Samsung Electronics is in advanced talks to acquire US-based data center cooling systems maker Modexus Solutions for approximately $15 billion. The cash deal could be announced as soon as next week and would mark the largest overseas takeover by a South Korean company.  
+  _4 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Sierra completes 3 months of work in 2 days with Codex — score 5: Routine customer success case study and marketing post.
-- Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model — duplicate of e6feb77fd1b3
-- NVIDIA publishes failure-gen-yam-bimanual-inference on Hugging Face — score 3: Minor robotics model upload on Hugging Face.
-- The spectrum between coding and vibe coding — score 4: Blog post discussing coding workflows and vibe coding, score 4.
-- Did AI rediscover a cryptographic attack NSA had known since 2015? — score 5: Discussion on cryptographic attacks and AI capabilities, score 5.
-- Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) — score 5: User anecdote regarding cloud billing lag for AI alerts, score 5.
-- Fears over OpenAI missing revenue targets prompt tech sell-off — score 5: General tech market news regarding revenue reports, score 5.
-- Claude still falls for old jailbreak exploits — score 5: Article on jailbreaks, lower score than the broader Financial Times security review already published.
-- Open Source Volumetric Capture — not AI: Open source computer vision/graphics project without an AI core.
-- Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX — not AI: Rust utility for document conversion, no AI angle.
-- Got PQC? — score 4: Post on post-quantum cryptography, adjacent to security themes but not strictly AI.
-- OpenAI’s annualized revenue reportedly hovers at $50B — duplicate of f52dcb720365
-- Jensen Huang’s testimony has made Nvidia’s mess a lot bigger — duplicate of dc4a81864d8b
-- Trump is flip-flopping on Jensen Huang — or is he? — duplicate of dc4a81864d8b
-- DoorDash systems were hacked using ‘automated AI tools’ — score 4: DoorDash data breach using automated tools is adjacent and routine security news, not major AI policy or model news.
-- Ars Live: How to make sure AI benefits society — not AI: General podcast/talk announcement without significant breaking AI research or policy news.
-- Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report — not AI: Fintech licensing and transfer news between Flipkart and PhonePe, no AI relevance.
-- Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap — not AI: Building materials company reverse merger, no AI angle.
-- Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable — not AI: Razorpay expansion is a fintech story with no AI angle.
-- Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption — not AI: Government cybersecurity alert and PQC push concern digital infrastructure, not AI.
-- GTA VI design documents enter France's national library: Why is Rockstar preserving the game's secrets? — not AI: Video game design preservation story, no AI angle.
-- King Charles unveiling human-centered AI principles with tech giants — score 5: King Charles' AI principles announcement is a policy event but not a major regulatory or frontier AI development.
-- Trump calls for end to Jensen Huang's Senate hearing, says he should return to work — score 4: Trump's political comment on Jensen Huang's Senate hearing is not a core AI development; AI is only a secondary context.
-- [Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise — not AI: General VC funding roundup for Indian startups does not focus on AI.
-- Why European Founders Should Go To Silicon Valley Early — not AI: Opinion/advice piece for European founders on moving to Silicon Valley, lacking core AI news.
-- Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S. — not AI: Animated character influencer startup, no AI angle mentioned.
-- Talk Python: Hello Python 3.15, now we can use 3.11 — not AI: Python podcast appearance, off-topic for AI.
-- Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) — not AI: WebAssembly and Python tutorial, off-topic for AI.
-- November sponsors-only newsletter — score 4: Newsletter promotion summarizing past posts and podcast links.
-- Ethan Mollick: Pretty wow: I asked Fable 5.2 "I want an epic that takes humanity through all of deep time, from our origins to the end of the universe,… — score 5: Routine social post about an interactive AI generation session, score 5.
-- Source: Trump Media transferred $25M to cover Blockchain.com's margin call, as bitcoin falls 20% month-to-date to below $50K (Anirban Sen/Reuters) — not AI: Crypto margin call and Trump Media financial transfer, off-topic for AI.
-- India clarifies its rules for overseas investors' tax claims, after Tiger Global lost a Supreme Court case over the sale of its $1.6B Flipkart stake in January (Jagmeet Singh/TechCrunch) — not AI: General tax clarification for overseas investors in India following a Flipkart supreme court case, not AI news.
-- Nine Bitcoin Core developers say they are working to draft Bitcoin Improvement Proposals by the end of January to include a post-quantum signature scheme (Kyle Baird/The Block) — score 4: Post-quantum cryptography planning for Bitcoin, not primarily an AI story.
-- TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips for AI in 2024 (CNBC) — score 9: Duplicate of TSMC $100B Arizona factory expansion story already published.
-- OpenAI's Independent Evaluator Pilot Hits Early Roadblocks — score 7: Duplicate of OpenAI restricting independent evaluators story.
-- OpenAI faces criticism over limited access for independent safety evaluators — score 7: Duplicate of OpenAI restricting independent evaluators story.
-- Apollo Says OpenAI Limited Access During AI Safety Pilot — score 7: Duplicate of OpenAI restricting independent evaluators story.
-- The biggest obstacle to runaway AI is paying for compute — variety: already 2 stories from techcrunch.com this run
-- Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC) — could not verify yet; will retry next run
-- TSMC adds $100B to Arizona factory because everyone is thirsty for chips — could not verify yet; will retry next run
-- Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times) — could not verify yet; will retry next run
-- The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony (Reuters) — could not verify yet; will retry next run
-- Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg) — could not verify yet; will retry next run
-- YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of "low-effort music" that is pulling "money away from human artists" (Anna Nicolaou/Financial Times) — could not verify yet; will retry next run
-- Responding to OpenAI releasing its models' "perplexity", Anthropic shares its pretraining loss curve and discusses three disadvantages of loss-based AI pacing (Jared Kaplan/Anthropic) — could not verify yet; will retry next run
-- Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation — could not verify yet after a second try; dropped
+- How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 — not AI: Tutorial and guide on upgrading SSH and PGP keys, off-topic for AI.
+- C64 3D first person game written in assembly by an LLM — score 4: A retro C64 game written in assembly by an LLM is a minor community project / novelty rather than a core research breakthrough.
+- My OpenAI Dot made a discovery without me asking — score 3: Hacker News points listicle/user anecdote, not substantive news.
+- OpenAI's matrix multiplication paper solved a harder problem in computer science — score 4: Vague Hacker News link referencing an OpenAI research paper without details or link to the paper.
+- Measuring model capabilities for pacing the frontier — score 5: Anthropic blog post discussing capability measurement without a specific new model release or major breakthrough announcement.
+- Robo-soldier startup imploding after co-founder firing, missed payrolls — not AI: Robo-soldier startup story with no direct AI model or core AI angle.
+- Satellite Internet Wants a Seat on India’s Telecom Tower, Not Every Rooftop — not AI: TRAI telecommunication and satellite internet recommendations, not specifically AI news.
+- MediaNama This Week: Top 10 Stories (28 November – 4 December 2026) — not AI: Weekly roundup of miscellaneous local news and insurance articles, not primarily AI.
+- 50 years of Indian women breaking boundaries; What’s next for Indian edtech? — not AI: Retrospective feature on women's cricket and edtech history, not AI news.
+- The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — score 5: Crunchbase weekly funding roundup mentioning megadeals already covered individually.
+- Biotech Startup Funding Hits Highest Level In Four Years — score 4: Broader biotech funding stats touching on AI intersection, too general.
+- Simon Willison: "You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices… — not AI: General commentary on personal software and Tailscale without a direct AI focus.
+- Simon Willison: Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using… — not AI: Software demo on Datasette Lite and WebAssembly, off-topic for AI.
+- Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch) — not AI: Bank network traffic analysis and data sharing; no AI angle.
+- Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google) — not AI: Android 18 beta release, routine operating system news.
+- The House Foreign Affairs Committee says Jensen Huang "claims to lack basic knowledge of Megaspeed" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News) — score 7: House Foreign Affairs Committee details from Jensen Huang's closed-door testimony regarding Megaspeed and chip smuggling.
+- Transcript summary: Jensen Huang said "I do not recall" 138 times and "I don't know" 122 times during his closed-door testimony on December 1 (Associated Press) — score 4: Duplicate of d691a955db29 (Jensen Huang testimony transcript details)
+- The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony (Reuters) — score 5: Duplicate of d691a955db29 (Jensen Huang closed-door testimony transcript release)
+- Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC) — score 5: Duplicate of 644027e8a113 covering Nvidia's missed 10-Q filing deadline and board probes.
+- YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of "low-effort music" that is pulling "money away from human artists" (Anna Nicolaou/Financial Times) — could not verify yet after a second try; dropped
+- The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC) — could not verify yet; will retry next run
 
 </details>
 
-### Sources with problems
-- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
-For more i
-- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
-F
-
 <details><summary>Research agent's work</summary>
 
-- Nvidia says it can't meet its 10-Q filing deadline and requested an SE: unconfirmed (searched “Nvidia miss 10-Q filing deadline board probes Huang relationships staffers stock down 7.8%”; read cnbc.com; read msn.com; read msn.com)
-- TSMC adds $100B to Arizona factory because everyone is thirsty for chi: unconfirmed (searched “TSMC adds $100 billion to Arizona factory”; read msn.com; read cnbc.com; searched “Reuters TSMC Arizona $100 billion”)
-- OpenAI is restricting its independent evaluators, Apollo Research exec: confirmed (searched “OpenAI restricting independent evaluators Apollo Research executive says”; read cryptobriefing.com; read androguider.com)
-- Security reviews find Anthropic and OpenAI models remain vulnerable to: unconfirmed (searched “security review Anthropic OpenAI model weights vulnerable nation-state hackers”; read msn.com; searched “"Financial Times" Anthropic OpenAI vulnerable Chinese state hackers”; read msn.com)
-- The US House Foreign Affairs and China Select Committees release the t: unconfirmed (searched “Jensen Huang testimony transcript House Foreign Affairs Committee China Select Committee released”; read cnbc.com; read msn.com; read msn.com; searched “Politico Jensen Huang transcript House Foreign Affairs Committee”)
+- TSMC adds $100B to Arizona factory because everyone is thirsty for chi: confirmed (searched “TSMC 100 billion Arizona factory”; read cnbc.com; read foxbusiness.com)
+- Transcript: Jensen Huang confirmed he was aware of evidence of chip di: confirmed (searched “Jensen Huang transcript Bloomberg chip diversion China Trump Messenger”; searched “Jensen Huang Messenger Trump Bloomberg transcript”; read politico.com)
+- Security reviews find Anthropic and OpenAI models remain vulnerable to: confirmed (searched “Anthropic OpenAI models vulnerable nation-state hackers model weights Financial Times”; read nypost.com)
+- Nvidia didn't file 10-Q after identifying "material weaknesses in its : confirmed (searched “Nvidia 10-Q material weaknesses Ajay Puri Anissa Gardizy Wall Street Journal”; read wsj.com; searched “Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls Wall Street Journal”)
+- Sources: Samsung is in advanced talks to buy Modexus, a US maker of co: confirmed (searched “Samsung Modexus Modine acquisition 15 billion”; read barrons.com; read bloomberglaw.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 552772799c13 for 'TSMC announces another $100B investment at the gro'
-- ignored made-up duplicate id de80ce686bae for 'OpenAI's Independent Evaluator Pilot Hits Early Ro'
-- ignored made-up duplicate id de80ce686bae for 'OpenAI faces criticism over limited access for ind'
-- ignored made-up duplicate id de80ce686bae for 'Apollo Says OpenAI Limited Access During AI Safety'
-- dropped non-quote (Mark Chen): mischaracterization of the initial access we were intending …
+- ignored made-up duplicate id d691a955db29 for 'Transcript summary: Jensen Huang said "I do not re'
+- ignored made-up duplicate id d691a955db29 for 'The US House Foreign Affairs and China Select Comm'
+- ignored made-up duplicate id 644027e8a113 for 'Nvidia says it can't meet its 10-Q filing deadline'
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- dropped non-quote (Jensen Huang): "I'm not sure,"…
-- 15 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: answer cut off; retrying with more room
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- 1 kept item(s) carried over to the next run
