@@ -1,14 +1,5 @@
 {
   "posts": {
-    "68cfb35a007a": {
-      "id": "68cfb35a007a",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
-      "person": "Simon Willison",
-      "text": "datasette-charts 0.4a0. Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core cha",
-      "published": "2026-11-27T23:57:17+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
     "e075b3e2fafb": {
       "id": "e075b3e2fafb",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3dqyr6nnc2b",
@@ -51,15 +42,6 @@
       "person": "swyx",
       "text": "[AINews] Inside the exploding Coding Data Market. There’s a lot of online drama around potential Claude sabotage and general trust in Anthropic , but we’re hesitant to give it more full title story treatment at this point barring further evidence (see below). In it’s place we’re choosing to highlight the coding data market, which has multiple ~1 year old statups all making $~100m/year in data contracts for frontier labs: View post on X ↗ Fortunately we have just the right episode today - with G2i as a co-organizer and sponsor of AIE Code, now demonstrably the top AI coding conference , we grabbed CEO Gabe Greenberg to take us inside the training-data market . He walks through how engineers…",
       "published": "2026-11-28T03:45:59+00:00",
-      "via": "Latent Space",
-      "kind": "post"
-    },
-    "42f8ff418476": {
-      "id": "42f8ff418476",
-      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
-      "person": "swyx",
-      "text": "Inside the AI Training Data Market — Gabe Greenberg, G2i. A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger engagements, and when it makes sense to build a data operation in-house. We also get into what the labs are buying. A good training task should sit just ahead of what a model can do today. Gabe explains how senior engineers design the task, choose the starting data, and build a verifier that can score the result. Thanks to G2i for co-organizing AI Engineer CODE 2026 and sponsoring…",
-      "published": "2026-11-27T22:19:18+00:00",
       "via": "Latent Space",
       "kind": "post"
     },
@@ -535,52 +517,102 @@
       "published": "2026-12-04T19:24:42.698Z",
       "via": "Bluesky",
       "kind": "post"
+    },
+    "f7ae1bec8a12": {
+      "id": "f7ae1bec8a12",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "person": "Simon Willison",
+      "text": "Talk Python: Hello Python 3.15, now we can use 3.11. Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+      "published": "2026-12-04T23:54:46+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "c7b309ef481b": {
+      "id": "c7b309ef481b",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "person": "Simon Willison",
+      "text": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4). Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+      "published": "2026-12-04T23:34:10+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "e835193ce520": {
+      "id": "e835193ce520",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
+      "person": "swyx",
+      "text": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly. Open video on YouTube ↗ Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that bet. In this episode, we talk with Eddie Siegel, Ode’s CTO and cofounder, and Hugh Wimberly, a staff software engineer there, about what happens to the services business with cheap code and intelligence. Eddie and CEO Chris Taylor spent two and a half years quietly building Fractional AI. Then word got around in private equity, and in May, Anthropic chose Fractional as the team to build its new…",
+      "published": "2026-12-04T19:48:56+00:00",
+      "via": "Latent Space",
+      "kind": "post"
+    },
+    "5bdc46f36c4a": {
+      "id": "5bdc46f36c4a",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "person": "swyx",
+      "text": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt. When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5 , 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show…",
+      "published": "2026-12-04T18:24:42+00:00",
+      "via": "Latent Space",
+      "kind": "post"
+    },
+    "ad22a68f537b": {
+      "id": "ad22a68f537b",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+      "person": "swyx",
+      "text": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!. Our general title story policy is to cover decacorn rounds as approximate milestones of the most important companies in our space, but it is increasingly hard to do when 1) multiple companies report these monster rounds on the same day, 2) each round also includes multiple tens of billions of increase in valuation. Cognition shows up in both of today’s rounds: Cognition raised more than $3B at a $78B valuation Baseten raised $3B at $30B in two tranches — with Canva, Coinbase, Datadog, HubSpot and Cognition as named customers ( Disclosure: we have had an advisory relationship with Cognition since the $10B round . )…",
+      "published": "2026-12-04T04:47:10+00:00",
+      "via": "Latent Space",
+      "kind": "post"
+    },
+    "0330433367fc": {
+      "id": "0330433367fc",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+      "person": "swyx",
+      "text": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI. When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started asking it the questions he would normally ask a coworker. A surprising amount of the answer was already in Slack. That’s the easiest way into this episode. The more interesting question is what happens when the same bot joins a Slack thread with your coworkers, comes to a meeting, and can pick up the work afterward. We sat down with Matt and Lauren Tan (@poteto) at AI Engineer CODE to see how far…",
+      "published": "2026-12-04T04:16:07+00:00",
+      "via": "Latent Space",
+      "kind": "post"
+    },
+    "f437ba8d9310": {
+      "id": "f437ba8d9310",
+      "url": "https://blockchain.news/ainews/ft-names-the-infinity-machine-business-book-of-the-year",
+      "person": "Demis Hassabis",
+      "text": "Source Analysis Demis Hassabis congratulated Sebastian Mallaby on winning the Financial Times Business Book of the Year Award for the book The Infinity Machine according to a post by Hassabis on X.",
+      "published": "2026-12-03T16:06:00+00:00",
+      "via": "Blockchain News",
+      "kind": "reported",
+      "headline": "FT names The Infinity Machine Business Book of the Year"
     }
   },
   "digest": {
-    "written_at": "2026-12-04T03:51:03+00:00",
-    "range": "27 Nov – 4 Dec 2026",
-    "headline": "AI experts debate urgent post-quantum encryption warnings, organizational productivity gaps, and the shifting frontier of model capabilities.",
+    "written_at": "2026-12-05T00:51:00+00:00",
+    "range": "28 Nov – 5 Dec 2026",
+    "headline": "This week AI leaders clash over post‑quantum security, coding agents’ impact, and the rise of open‑weight models.",
     "debates": [
       {
-        "title": "Is AI cryptanalysis forcing an urgent post-quantum shift?",
-        "summary": "Industry leaders and observers are reacting to urgent warnings from the NSA and major tech companies regarding unexpected AI-driven breakthroughs in cryptanalysis. The situation highlights the pressing need to transition encrypted systems to post-quantum standards before vulnerabilities can be exploited.",
+        "title": "Urgency of moving to post‑quantum cryptography",
+        "summary": "Multiple leaders warn that AI research has exposed critical weaknesses in current encryption, prompting a rapid shift to post‑quantum standards. The debate centers on how quickly the industry and governments must act and what the broader implications are for security.",
         "positions": [
           {
-            "person": "Ethan Mollick",
-            "stance": "Flags that an expected breakthrough in cryptanalysis and urgent industry warnings about post-quantum encryption are driving rapid security transitions.",
-            "posts": [
-              {
-                "id": "7e0ad2b74bf2",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qnyvlccs26",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-03"
-              },
-              {
-                "id": "3fe0918f5443",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ql7ztn2k2p",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-03"
-              },
-              {
-                "id": "29e194a2343e",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i73xis3s2b",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-11-29"
-              }
-            ]
-          },
-          {
             "person": "swyx",
-            "stance": "Points to the NSA's urgent directive on post-quantum cryptography as an unprecedented level of real-world risk driven by frontier AI lab disclosures.",
+            "stance": "Reports the NSA’s directive for immediate post‑quantum migration after AI labs disclosed vulnerable cryptography.",
             "posts": [
               {
                 "id": "945a856223db",
                 "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
                 "via": "Latent Space",
+                "kind": "post",
+                "date": "2026-12-03"
+              }
+            ]
+          },
+          {
+            "person": "Ethan Mollick",
+            "stance": "Notes rumors of a breakthrough AI cryptanalysis tool, underscoring the heightened risk to existing crypto.",
+            "posts": [
+              {
+                "id": "3fe0918f5443",
+                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ql7ztn2k2p",
+                "via": "Bluesky",
                 "kind": "post",
                 "date": "2026-12-03"
               }
@@ -592,12 +624,25 @@
         "video": "35ZWesLrv5A"
       },
       {
-        "title": "How does AI change teamwork and organizational productivity?",
-        "summary": "As AI tools drastically accelerate small teams and automate coding tasks, organizations face a disconnect between individual productivity spikes and collaborative workflows. The debate centers on how human roles and corporate structures must adapt as technical execution becomes frictionless.",
+        "title": "AI coding agents: solving software or reshaping roles",
+        "summary": "The rise of coding assistants sparks a clash over whether software engineering is becoming a solved problem or entering a new era of higher‑level work. The conversation weighs productivity gains against the need for new human expertise.",
         "positions": [
           {
+            "person": "Simon Willison",
+            "stance": "Argues that coding agents have essentially solved routine programming, shifting engineers toward design, strategy, and trade‑off analysis.",
+            "posts": [
+              {
+                "id": "bac68c4c09ff",
+                "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+                "via": "Simon Willison",
+                "kind": "post",
+                "date": "2026-11-29"
+              }
+            ]
+          },
+          {
             "person": "Ethan Mollick",
-            "stance": "Argues that while small teams inside companies are achieving massive productivity gains, AI remains fundamentally a single-player experience that fails to match organizational structures.",
+            "stance": "Highlights that small AI‑augmented teams are outpacing whole organizations, creating a productivity gap that requires systemic change.",
             "posts": [
               {
                 "id": "fe7b8c37ae57",
@@ -616,15 +661,15 @@
             ]
           },
           {
-            "person": "Simon Willison",
-            "stance": "Suggests that as coding agents solve traditional software engineering, the core human skills shift toward understanding trade-offs and deciding what is worth building.",
+            "person": "Dwarkesh Patel",
+            "stance": "Suggests releasing internal models could democratize access to powerful coding agents, influencing the balance of power in software development.",
             "posts": [
               {
-                "id": "bac68c4c09ff",
-                "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-                "via": "Simon Willison",
+                "id": "076a2847d436",
+                "url": "https://dwarkesh.com/p/no-internal-external-gap",
+                "via": "Dwarkesh Podcast",
                 "kind": "post",
-                "date": "2026-11-29"
+                "date": "2026-12-02"
               }
             ]
           }
@@ -634,25 +679,25 @@
         "video": "izuAcwXLDso"
       },
       {
-        "title": "Are US closed models outpacing international open weights?",
-        "summary": "Observers are tracking the evolving capability gap between US closed models and international open-weight releases. The conversation weighs the impact of anti-distillation efforts against the rapid release cycles of new frontier models.",
+        "title": "Open‑weight models vs closed labs: competition stakes",
+        "summary": "Amazon’s new open‑weight model and the broader push for publicly available large models raise questions about performance, geopolitics, and the future of frontier AI research. Stakeholders debate whether openness will accelerate progress or cede advantage to well‑funded closed labs.",
         "positions": [
           {
-            "person": "Ethan Mollick",
-            "stance": "Notes that while Chinese labs continue to improve their best open-weight models despite anti-distillation efforts, US closed models are widening the capability gap.",
+            "person": "swyx",
+            "stance": "Shows Amazon’s Ergo 1.1T‑parameter open‑weight model outperforming rivals, proving open models can lead on benchmarks.",
             "posts": [
               {
-                "id": "3699a92b93c2",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b",
-                "via": "Bluesky",
+                "id": "43877257e4a7",
+                "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+                "via": "Latent Space",
                 "kind": "post",
-                "date": "2026-11-29"
+                "date": "2026-12-02"
               }
             ]
           },
           {
             "person": "Nathan Lambert",
-            "stance": "Discusses the shifting landscape of open weights and the competitive positioning of new US open models against global counterparts.",
+            "stance": "Frames the US open‑weight lead as a geopolitical edge, questioning how China will respond.",
             "posts": [
               {
                 "id": "4e728518634b",
@@ -671,18 +716,9 @@
     ],
     "standouts": [
       {
-        "id": "f71fb3ccf250",
-        "person": "Ethan Mollick",
-        "why": "Details the disconnect between individual productivity gains and corporate structures as small teams outpace traditional departments.",
-        "url": "https://oneusefulthing.org/p/the-organizational-ai-gap",
-        "via": "One Useful Thing",
-        "kind": "post",
-        "title": "The Organizational AI Gap. I keep hearing the same story when I speak to executives at companies that have…"
-      },
-      {
         "id": "945a856223db",
         "person": "swyx",
-        "why": "Captures the immediate and high-stakes industry response to AI-driven cryptographic vulnerabilities.",
+        "why": "NSA’s urgent call to shift to post‑quantum cryptography after AI‑lab disclosures.",
         "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
         "via": "Latent Space",
         "kind": "post",
@@ -692,15 +728,27 @@
       {
         "id": "bac68c4c09ff",
         "person": "Simon Willison",
-        "why": "Offers a clear-eyed perspective on what remains for human engineers in a world where coding is largely solved.",
+        "why": "Simon Willison’s claim that coding is solved, redefining the engineer’s role.",
         "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
         "via": "Simon Willison",
         "kind": "post",
         "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison. Lenny's Podcast: Coding is solved—now what do…",
         "video": "izuAcwXLDso"
+      },
+      {
+        "id": "43877257e4a7",
+        "person": "swyx",
+        "why": "Amazon’s Ergo open‑weight model demonstrates the competitive power of publicly released large models.",
+        "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+        "via": "Latent Space",
+        "kind": "post",
+        "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?. After Black Friday/Cyber Monday, it is…",
+        "image": "img/voices/43877257e4a7.jpg",
+        "video": "35ZWesLrv5A"
       }
     ],
     "people": [
+      "Dwarkesh Patel",
       "Ethan Mollick",
       "Nathan Lambert",
       "Simon Willison",
@@ -710,11 +758,13 @@
     "reported": 0,
     "portraits": {
       "Simon Willison": "img/people/simon-willison.jpg",
-      "Ethan Mollick": "img/people/ethan-mollick.jpg",
-      "swyx": "img/people/swyx.jpg"
+      "swyx": "img/people/swyx.jpg",
+      "Dwarkesh Patel": "img/people/dwarkesh-patel.jpg",
+      "Ethan Mollick": "img/people/ethan-mollick.jpg"
     },
     "portrait_credits": [
-      "Bluesky"
+      "Bluesky",
+      "Wikimedia Commons"
     ]
   },
   "portraits": {
