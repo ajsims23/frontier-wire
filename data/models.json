@@ -303,7 +303,7 @@
       "released": "2026-10-23",
       "context": 1048576,
       "price_in": 0.253,
-      "price_out": 8.8,
+      "price_out": 8.1,
       "inputs": [
         "text",
         "image",
@@ -794,19 +794,6 @@
       ]
     },
     {
-      "id": "mistralai/devstral-2512",
-      "name": "Devstral 2 2512",
-      "lab": "Mistral AI",
-      "released": "2025-12-09",
-      "context": 262144,
-      "price_in": 0.4,
-      "price_out": 2.0,
-      "inputs": [
-        "text",
-        "file"
-      ]
-    },
-    {
       "id": "amazon/nova-2-lite-v1",
       "name": "Nova 2 Lite",
       "lab": "Amazon",
@@ -829,6 +816,19 @@
       "context": 262144,
       "price_in": 0.2,
       "price_out": 0.2,
+      "inputs": [
+        "text",
+        "image"
+      ]
+    },
+    {
+      "id": "mistralai/ministral-8b-2512",
+      "name": "Ministral 3 8B 2512",
+      "lab": "Mistral AI",
+      "released": "2025-12-02",
+      "context": 262144,
+      "price_in": 0.15,
+      "price_out": 0.15,
       "inputs": [
         "text",
         "image"
@@ -1085,13 +1085,6 @@
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-01",
-      "model": "DeepSeek V4 Pro 0423",
-      "lab": "DeepSeek",
-      "kind": "price_rise",
-      "text": "DeepSeek V4 Pro 0423 output price raised: $1.5082 → $1.5369 per 1M tokens"
-    },
     {
       "date": "2026-12-01",
       "model": "Ergo",
@@ -1504,7 +1497,14 @@
       "lab": "Moonshot AI",
       "kind": "price_rise",
       "text": "Kimi K2.6 output price raised: $3.41 → $4 per 1M tokens"
+    },
+    {
+      "date": "2026-12-05",
+      "model": "Kimi K3.1 Pro",
+      "lab": "Moonshot AI",
+      "kind": "price_cut",
+      "text": "Kimi K3.1 Pro output price cut: $8.8 → $8.1 per 1M tokens"
     }
   ],
-  "updated_at": "2026-12-05T18:51:02+00:00"
+  "updated_at": "2026-12-05T21:50:59+00:00"
 }
