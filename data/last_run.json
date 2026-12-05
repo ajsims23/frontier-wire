@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-05T15:50:58+00:00",
+  "started_at": "2026-12-05T18:10:40+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -8,7 +8,7 @@
     "cerebras"
   ],
   "sources": {
-    "openai": "ok (1446)",
+    "openai": "ok (1447)",
     "deepmind": "ok (100)",
     "google-ai": "ok (20)",
     "huggingface": "ok (928)",
@@ -17,161 +17,53 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)",
-    "mistral-news": "ok (1)",
-    "hf-models": "ok (57)",
-    "arxiv": "ok (40)",
-    "hf-papers": "ok (9)",
-    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (23)",
-    "techcrunch-ai": "ok (20)",
-    "verge-ai": "ok (10)",
-    "mit-tr-ai": "ok (10)",
-    "ars-ai": "ok (20)",
-    "aim": "ok (50)",
-    "inc42": "ok (24)",
-    "medianama": "ok (10)",
-    "mint-tech": "ok (35)",
-    "et-tech": "ok (50)",
-    "yourstory": "ok (20)",
-    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
-    "crunchbase-news": "ok (10)",
-    "import-ai": "ok (10)",
-    "simon-willison": "ok (30)",
-    "sam-altman": "ok (30)",
-    "bluesky": "ok (26)",
-    "auto-techmeme.com": "ok (15)"
+    "mistral": "ok (6)"
   },
-  "dropped": [
-    {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "reason": "not AI: OpenSSH key type default update is standard software security infrastructure without an AI angle."
-    },
-    {
-      "title": "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26",
-      "reason": "not AI: Financial report for a quick-service restaurant chain with no AI relevance."
-    },
-    {
-      "title": "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor Concerns?",
-      "reason": "not AI: Tax treaty rules for foreign investors do not focus specifically on AI."
-    },
-    {
-      "title": "Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow",
-      "reason": "score 4: General Indian soonicorn tracker covering all tech startups rather than AI specifically."
-    },
-    {
-      "title": "Huawei takes its wide-screen foldable global: Pura X Max set for December 10 debut; what makes it different?",
-      "reason": "not AI: Huawei foldable phone launch lacks significant AI focus."
-    },
-    {
-      "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
-      "reason": "could not verify yet; will retry next run"
-    }
-  ],
+  "dropped": [],
   "written": [
     {
-      "id": "eb0fa7118555",
-      "headline": "Odyssey CEO Oliver Cameron on training robots with world models",
-      "category": "models",
-      "summary": "Odyssey CEO Oliver Cameron discussed training robots using AI world models trained on vast amounts of video on a live podcast taping at the AWS re:Invent conference. He stated that traditional self-driving systems are narrow and that video-based world models could offer more flexibility.",
-      "url": "https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "sources": 2,
+      "id": "819f28e69b8a",
+      "headline": "OpenAI and Anthropic report internet cryptography weaknesses found by AI models",
+      "category": "safety",
+      "summary": "Researchers at OpenAI and Anthropic separately found underlying mathematical weaknesses in existing internet cryptography while testing unreleased models. Both companies have reported the findings to the US government and accelerated their migration to post-quantum cryptography standards to the first half of 2027.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "sources": 5,
       "quotes": 0
     }
   ],
-  "notes": [
-    "1 kept item(s) carried over to the next run"
-  ],
-  "mode": "full",
+  "notes": [],
+  "mode": "breaking",
   "timings": {
-    "gather": 97.7,
-    "audit": -0.0,
-    "plan": 2.4,
-    "judge": 3.1,
-    "verify and write": 15.7,
-    "videos": 6.3,
-    "tagging": 1.6,
-    "explainers": -0.0,
-    "trackers": 1.4,
-    "claims": 2.4,
-    "model tracker": 0.1,
-    "weekly": 0.0,
-    "builders": 0.0,
-    "top voices": 0.0,
-    "briefing": 53.0,
-    "self-review": 0.0,
-    "photos": 0.3,
+    "gather": 12.1,
+    "judge": 1.3,
+    "verify and write": 87.3,
+    "tagging": 1.3,
+    "trackers": 1.9,
+    "photos": 0.1,
     "stock photos": 0.0,
-    "daily email": 0.0,
-    "alerts": 2.7
+    "alerts": 1.1
   },
-  "fetched": 3046,
-  "fresh": 7,
-  "plan": {
-    "focus": "Tracking the global tech divide and India startup tax policy shifts amid heavy policy turbulence.",
-    "priorities": [
-      "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor  (Analyzes post-Tiger Global tax treaty rules impacting India tech investors.)",
-      "As the US and China widened their AI lead this year, remaking the econ (Examines the macro economic split between US-China AI dominance and the rest of the world.)",
-      "Huawei takes its wide-screen foldable global: Pura X Max set for Decem (Global foldable launch from Huawei relevant to Asian hardware and mobile AI distribution.)",
-      "OpenSSH: \"switch default key type generated to ECDSA NISTP384\" (OpenSSH default key type switch impacts foundational developer security infrastructure.)",
-      "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26 (Financial health update on Indian AI/tech startups in FY26.)"
-    ],
-    "thin_areas": [
-      "india"
-    ],
-    "searches": [
-      "India tax treaty Tiger Global ruling: 0 new"
-    ],
-    "dig_deeper": [
-      "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor "
-    ]
-  },
-  "judged": 7,
-  "kept": 2,
+  "fetched": 2547,
+  "fresh": 1,
+  "judged": 1,
+  "kept": 1,
   "research": {
-    "investigated": 2,
+    "investigated": 1,
     "confirmed": 1,
-    "tool_calls": 6
+    "tool_calls": 3
   },
   "research_log": [
-    "As the US and China widened their AI lead this year, remaking the econ: unconfirmed (searched “Jeanna Smialek New York Times AI US China economic order”; searched “Jeanna Smialek New York Times AI economic order US China”; searched “As the US and China widened their AI lead this year remaking the economic order”)",
-    "How to train your robot, with Odyssey CEO Oliver Cameron: confirmed (searched “Odyssey CEO Oliver Cameron Decoder AWS re Invent”; searched “Oliver Cameron Odyssey world models Decoder podcast”; read msn.com)"
+    "Joint statement from OpenAI and Anthropic on recent advances in crypto: confirmed (searched “OpenAI Anthropic joint statement cryptography NIST post quantum”; read anthropic.com; read cryptobriefing.com)"
   ],
-  "videos": {
-    "OpenAI": "ok (13 in feed, 0 new)",
-    "Anthropic": "ok (13 in feed, 1 new)",
-    "Google DeepMind": "ok (14 in feed, 4 new)",
-    "Google for Developers": "ok (13 in feed, 1 new)",
-    "AI at Meta": "ok (10 in feed, 0 new)",
-    "Microsoft Research": "ok (10 in feed, 0 new)",
-    "NVIDIA": "ok (9 in feed, 0 new)",
-    "Hugging Face": "ok (14 in feed, 2 new)",
-    "Mistral AI": "ok (0 in feed, 0 new)",
-    "xAI": "ok (1 in feed, 0 new)",
-    "Two Minute Papers": "ok (15 in feed, 1 new)",
-    "AI Explained": "ok (15 in feed, 0 new)",
-    "Lex Fridman": "ok (15 in feed, 0 new)",
-    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
-    "No Priors": "ok (3 in feed, 1 new)",
-    "Latent Space": "ok (15 in feed, 1 new)",
-    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
-    "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (14 in feed, 0 new)",
-    "Hard Fork": "ok (3 in feed, 0 new)",
-    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
-    "Lenny's Podcast": "ok (2 in feed, 1 new)",
-    "20VC": "ok (5 in feed, 0 new)"
-  },
-  "videos_kept": "12 kept from 12 new",
+  "threads": [
+    "Tech and AI firms back post-quantum cryptography guidance: OpenAI and Anthropic report internet cryptography weaknesses"
+  ],
   "tagged": 1,
-  "trackers": "filed 0 stories; no tracker changed",
-  "claims": "328 tracked, 321 open, 0 updated this run",
-  "model_tracker": "81 models, 2 changes today",
-  "briefing": "3 themes from 17 stories",
+  "trackers": "filed 1 stories; updated agent-safety",
   "photos": "1 saved, 0 unavailable",
-  "alerts": "9 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":5}",
-  "ai_requests_run": 17,
-  "ai_tokens_run": 30076,
-  "ai_requests_today": 200,
+  "alerts": "9 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":8}",
+  "ai_requests_run": 10,
+  "ai_tokens_run": 20979,
+  "ai_requests_today": 210,
   "provider_log": []
 }
