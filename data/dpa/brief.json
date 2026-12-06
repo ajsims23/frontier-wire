@@ -1,27 +1,27 @@
 {
- "date": "2026-12-05",
- "written_at": "2026-12-05T02:06:47+00:00",
- "headline": "Docling V2 extraction tests begin, AWS Greenlight assessed for agents, and open-weight risks flagged",
+ "date": "2026-12-06",
+ "written_at": "2026-12-06T02:20:57+00:00",
+ "headline": "Long-context models invite testing, local AWS deployment requires assessment, and open models need caution",
  "calls": [
   {
-   "title": "Test Granite Docling V2 for Fund Reports",
-   "text": "Test IBM's Granite Docling V2 on 20 complex fund reports to compare single-step structural conversion speed and accuracy against current OCR and extraction tools for DPA's document pipelines.",
+   "title": "Test Qwen4-35B-A3B for long fund report extraction",
+   "text": "Test Qwen4-35B-A3B on extracting financial tables and figures from 50-page complex PDF fund reports and compare extraction accuracy with current pipelines. The 1M-token context window can handle long-document extraction for alternatives fund reports.",
    "move": "trial",
    "story_ids": [
-    "7d9b2122caf5"
+    "dbb2285f26a4"
    ]
   },
   {
-   "title": "Evaluate AWS Greenlight for Agent Safeguards",
-   "text": "Review AWS Greenlight preview documentation and test how it translates DPA workflow compliance rules into formal logic checks to block rogue actions in multi-step automation agents.",
+   "title": "Evaluate on-premises Claude deployment via AWS",
+   "text": "Evaluate the deployment setup and latency of running Claude on-premises via AWS for extracting confidential financial data from restricted client files. This satisfies strict client data residency rules for sensitive financial documents.",
    "move": "assess",
    "story_ids": [
-    "0274bd5979e5"
+    "8c5d30bc595d"
    ]
   },
   {
-   "title": "Weigh Risks of Chinese Open-Weight Models",
-   "text": "Flag potential compliance and data sovereignty risks when using Chinese open-weight models for financial-services clients, given rising US congressional scrutiny on model dependency.",
+   "title": "Beware data sovereignty risks in open models",
+   "text": "Avoid reliance on Chinese open-weight models for core client deliverables to protect against data sovereignty and compliance risks highlighted in recent congressional findings.",
    "move": "caution",
    "story_ids": [
     "722fe69ea0ce"
