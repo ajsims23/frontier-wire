@@ -1,74 +1,50 @@
-## Frontier Wire newsroom run — 2026-12-05T21:50:59+00:00
+## Frontier Wire newsroom run — 2026-12-06T00:51:02+00:00
 
-Fetched 3090 items · fresh 22 · judged 19 · kept 4 · **written 3**
-AI: 33 requests, 86,159 tokens this run · 282 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracing the fallout from Nvidia's D.C. hearings and major cybersecurity disclosures by frontier AI labs.
-  Priorities: OpenAI and Anthropic say their discovery prompted US encryption warnin (Direct follow-up on OpenAI and Anthropic discovering internet cryptography vulnerabilities prompting US warnings.); Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits (Crucial legal fallout and investor lawsuit updates regarding Jensen Huang's congressional testimony.); Sources: this year SoftBank acquired the US arm of data center company (Important industry consolidation and national security data center deal involving SoftBank and SkyVault AI.); YouTube says it’s cutting off ‘fully AI’ tracks from subscription payo (Major industry policy shift as YouTube cuts off fully AI-generated tracks from payouts.); OpenAI mcpfs: MCP Filesystem Tools (Practical open-source tool release for builders working with OpenAI's Model Context Protocol.)
-  Thin areas: research
-  Searches: Jensen Huang congressional testimony lawsuits: 0 new; OpenAI Anthropic cryptography weaknesses US warning: 6 new
-  Dig deeper: OpenAI and Anthropic say their discovery prompted US encryption warnin; Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits
-Research agent: investigated 4 stories with 10 tool calls, confirmed 3
-Daily briefing: 3 themes from 20 stories
-Threads updated: Nvidia China export testimony fallout and investigations: Lawyers eye Jensen Huang's testimony as a boon for Nvidia in
+Fetched 3054 items · fresh 9 · judged 9 · kept 3 · **written 1**
+AI: 23 requests, 44,870 tokens this run · 23 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracing the ripple effects of Nvidia's fallout, AI security risks, and enterprise infrastructure shifts.
+  Priorities: Brazil Sends Google the Bill for YouTube's Fake AI Doctors (Brazil's action against Google over AI misinformation touches key intersection of policy and liability.); Analysts on US corporate bond market in 2027: Citigroup sees dollar bo (Hyperscaler corporate bond issuance shift signals major capital expenditure recalibrations for builders and investors.); Cryptography rumors are getting more specific (Builds directly on recent reports regarding cryptography weaknesses and AI models.); Datasette Agent - an AI assistant for analyzing data in SQLite (Datase (Valuable practical tool update for builders utilizing SQLite and AI agents.); OpenAI mcpfs: MCP Filesystem Tools (New OpenAI MCP filesystem developer tooling release.)
+  Thin areas: research, business
+  Dig deeper: Brazil Sends Google the Bill for YouTube's Fake AI Doctors; Analysts on US corporate bond market in 2027: Citigroup sees dollar bo
+Research agent: investigated 3 stories with 9 tool calls, confirmed 1
+Daily briefing: 3 themes from 19 stories
 Videos: 13 kept from 13 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 1 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 1 new), 20VC ok (5 in feed, 0 new)
-Builders desk: picked 5 from 55 candidates (1 removed by checks); 5 with pictures, 0 with videos
-Top Voices: 2 debates from 50 posts by 6 people; 4 portraits, 2 pictures
-Photos: 2 saved, 0 unavailable
-Alerts: 13 events sent: {"subscribers":5,"sent":0,"queued":25}
+Daily self-check: coverage 100% of 10 significant stories; 0 missed, 0 added to this run
+Photos: 1 saved, 0 unavailable
+Alerts: 3 events sent: {"subscribers":5,"sent":0,"queued":6}
 Claims: 329 tracked, 322 open, 0 updated this run
-Trackers: filed 4 stories; updated us-china, copyright, ai-infrastructure, ai-money
-Model tracker: 81 models, 3 changes today
-Explainers: 1 added to earlier stories
-Tagged 3 stories by sector, region and deal
-Time: gather 133s, plan 2s, judge 4s, verify and write 106s, videos 6s, tagging 2s, explainers 2s, trackers 7s, claims 2s, builders 19s, top voices 13s, briefing 2s, alerts 6s
+Trackers: filed 0 stories; no tracker changed
+Weekly deep dive: wrote 2026-W49 with 5 shifts
+Model tracker: 81 models, 2 changes today
+Tagged 1 stories by sector, region and deal
+Self-review written (see the newsroom issue)
+Time: gather 98s, audit 3s, plan 1s, judge 2s, verify and write 70s, videos 7s, claims 2s, weekly 3s, briefing 2s, self-review 1s, alerts 1s
 
 ### New stories
-- **policy** — [YouTube excludes fully AI tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts)  
-  YouTube announced it will exclude tracks that are fully generated by artificial intelligence from its music subscription payouts. The policy change aims to protect human musicians by ensuring subscription revenue benefits human artists.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [SoftBank divested SkyVault AI's US arm over Megaspeed ties](https://techmeme.com/261205/p14)  
-  SoftBank acquired the US corporate entity of data center company SkyVault AI earlier this year and subsequently divested it. The sale followed growing concerns regarding the firm's ties to Megaspeed.  
+- **policy** — [Brazil court orders Google to pay R$2 million over AI doctor videos on YouTube](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors)  
+  A São Paulo judge ordered Google to pay R$2 million (about US$353,000) in collective moral damages after AI avatars falsely posing as doctors promoted cures for cancer, diabetes, and dementia on YouTube. The court also ordered the immediate removal of 14 channels still hosting the videos, while refusing to mandate pre-screening for all health content.  
   _2 source(s), 0 verified quote(s)_
-- **industry** — [Lawyers eye Jensen Huang's testimony as a boon for Nvidia investor lawsuits](https://techmeme.com/261205/p13)  
-  Lawyers are using CEO Jensen Huang's recent congressional testimony to support pending investor lawsuits against Nvidia. The suits allege the company and its directors made misleading statements about chip smuggling into China and executive relationships.  
-  _3 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- OpenAI and Anthropic say their discovery prompted US encryption warning — duplicate of 819f28e69b8a
-- FBI warns AI helping hackers automate attacks on US targets , after series of breaches — score 4: FBI warning on AI automation rehashes broader threat intelligence reports covered elsewhere.
-- MI6 tracking potentially catastrophic risk linked to AI – spy chief | Richmond and Twickenham Times — duplicate of 6a588e38557c
-- MI6 tracking potentially catastrophic risk linked to AI – spy chief — duplicate of 6a588e38557c
-- Microsoft Stock Just Lost $320 Billion in a Week , More Than Nvidia . Here What Investors Should Do — not AI: Stock market price commentary and financial advice, not AI news.
-- Anthropic is not living up to its ideals — score 4: LessWrong post discussing Anthropic ideals without fresh news.
-- Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote — not AI: General encryption legislation without AI focus.
-- OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ — score 6: Duplicate of already published story about AI models finding crypto weaknesses.
-- OpenAI and Anthropic found ‘weaknesses’ in internet cryptography — score 6: Duplicate of already published story about AI models finding crypto weaknesses.
-- AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online — score 6: Duplicate of already published story about AI models finding crypto weaknesses.
-- Simon Willison: The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today — not AI: Routine developer tool update (Datasette advent calendar) without an AI focus.
-- OpenAI And Anthropic Confirm Their Models Found Weaknesses In The Internet's Encryption — score 6: Duplicate of already published story about AI models finding crypto weaknesses.
-- OpenAI and Anthropic speed up efforts to prevent cryptography attacks — score 6: Duplicate of already published story about AI models finding crypto weaknesses.
-- OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins — score 6: Duplicate of already published story about AI models finding crypto weaknesses.
-- OpenAI and Anthropic Are Vagueposting About Cryptography Again — score 6: Duplicate of already published story about AI models finding crypto weaknesses.
-- OpenAI mcpfs: MCP Filesystem Tools — could not verify yet; will retry next run
+- AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment — score 5: Academic paper on AI scams, score=5, routine research overview.
+- OpenAI mcpfs: MCP Filesystem Tools — score 5: Developer utility for Model Context Protocol filesystems, score=5, incremental tool release.
+- Brooklyn art space faces backlash after hosting Palantir holiday party — score 4: Art space controversy over hosting a defense and AI company party, adjacent cultural news rather than core AI.
+- Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) — score 5: Practical tool update for SQLite, score=5, too minor for main news.
+- datasette-llm 0.2a0 — score 4: Minor plugin pre-release update for Datasette, score=4.
+- Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg) — could not verify yet; will retry next run
+- Cryptography rumors are getting more specific — could not verify yet; will retry next run
 
 </details>
 
-### Sources with problems
-- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
-For more i
-- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
-F
-
 <details><summary>Research agent's work</summary>
 
-- YouTube says it’s cutting off ‘fully AI’ tracks from subscription payo: confirmed (searched “YouTube cutting off fully AI tracks from subscription payouts”; read musicbusinessworldwide.com)
-- Sources: this year SoftBank acquired the US arm of data center company: confirmed (searched “SoftBank SkyVault AI Megaspeed”; searched “SoftBank SkyVault AI”; read theinformation.com)
-- OpenAI mcpfs: MCP Filesystem Tools: unconfirmed (searched “OpenAI mcpfs MCP Filesystem Tools”; searched “openai mcpfs github”; searched “site:github.com openai mcpfs”)
-- Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits: confirmed (searched “Jensen Huang testimony Nvidia investor lawsuits Bloomberg”; read yahoo.com)
+- Brazil Sends Google the Bill for YouTube's Fake AI Doctors: confirmed (searched “Brazil Google YouTube fake AI doctors bill fine”; searched “Brazil Google YouTube fake AI doctors Latin American Post Rio Times”; read riotimesonline.com)
+- Analysts on US corporate bond market in 2027: Citigroup sees dollar bo: unconfirmed (searched “Citigroup Barclays hyperscalers bond issuance 2027 Bloomberg”; searched “Citigroup Barclays hyperscalers bond issuance 2027”; searched “"In AI Tug of War, US Bond Investors Gain Ground"”)
+- Cryptography rumors are getting more specific: unconfirmed (searched “Cryptography rumors are getting more specific Hacker News”; searched “dlp attack john d cook cryptography rumors”; searched “dlp attack discrete logarithm cryptography”)
 
 </details>
 
 ### Notes
-- dropped unverifiable quote (Waleed Diab): When fans pay for a music subscription on YouTube, that mone…
-- 1 kept item(s) carried over to the next run
+- 2 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model

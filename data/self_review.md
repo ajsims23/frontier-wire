@@ -1,53 +1,49 @@
-## Newsroom self-review, 2026-12-05
+## Newsroom self-review, 2026-12-06
 
-Looked at 110 runs over the last 3 days (104 stories written).
+Looked at 88 runs over the last 3 days (89 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **fix source** · `crunchbase-news`: Check and update the feed URL or add required headers (e.g., User-Agent) to avoid the 403. https://news.crunchbase.com/feed/  
-  _Why:_ crunchbase-news returns 403 Forbidden on most runs, causing many missed stories.
-- [ ] **remove source** · `arxiv`: Remove arxiv from the source list and consider a more reliable free API if needed.  
-  _Why:_ arxiv times out in 7 of 110 runs, slowing the pipeline without yielding results.
-- [ ] **coverage gap** · `xAI`: Add a dedicated source for xAI announcements (e.g., their blog or news feed).  
-  _Why:_ The lab xAI was tracked but produced no stories this week, indicating a coverage gap.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Raise min_score_to_publish_1_to_10 from 5 to 6 to improve overall story quality.  
-  _Why:_ 178 stories were dropped for score 4, suggesting the current min_score_to_publish=5 lets many low‑quality items through.
-- [ ] **fix source** · `microsoft-ai`: Update the Microsoft AI source URL to the current feed location or handle redirects properly.  
-  _Why:_ microsoft-ai fails with TooManyRedirects, indicating an outdated or incorrect endpoint.
+- [ ] **remove source** · `crunchbase-news`: Remove crunchbase-news from the sources list until the feed access issue is resolved. https://news.crunchbase.com/feed/  
+  _Why:_ Crunchbase news is failing frequently with HTTP 403 Forbidden errors across multiple runs.
+- [ ] **coverage gap** · `xAI`: Investigate or add an alternative RSS/news source for xAI to ensure coverage.  
+  _Why:_ xAI has produced zero stories this week despite being tracked.
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
+  _Why:_ There is a high volume of articles dropped due to scoring 4 (151 drops) just below the publication threshold of 5, while scores of 5 only yielded 63 published stories. Lowering the minimum publication score from 5 to 4 could significantly increase story output without relying on paid APIs.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 110,
- "stories_written": 104,
+ "runs": 88,
+ "stories_written": 89,
  "source_failures": {
-  "arxiv": "7/110 runs; last error: failed: ReadTimeout: The read operation timed out",
-  "crunchbase-news": "18/110 runs; last error: failed: HTTPStatusError: Client error '403 Forbidden' for url 'https://news.crunchbase.com/feed/'\nFor more information check: https://develo",
-  "microsoft-ai": "3/110 runs; last error: failed: TooManyRedirects: Exceeded maximum allowed redirects."
+  "crunchbase-news": "16/88 runs; last error: failed: HTTPStatusError: Client error '403 Forbidden' for url 'https://news.crunchbase.com/feed/'\nFor more information check: https://develo",
+  "microsoft-ai": "2/88 runs; last error: failed: TooManyRedirects: Exceeded maximum allowed redirects.",
+  "arxiv": "2/88 runs; last error: failed: ReadTimeout: The read operation timed out"
  },
  "sources_returning_nothing": {},
  "drop_reasons": {
-  "not AI": 250,
-  "score 4": 178,
-  "score 3": 116,
-  "score 5": 87,
-  "could not verify yet": 49,
-  "score 6": 19,
-  "score 2": 17,
+  "not AI": 203,
+  "score 4": 151,
+  "score 3": 107,
+  "score 5": 63,
+  "could not verify yet": 44,
+  "score 6": 22,
+  "score 2": 15,
   "duplicate of dc4a81864d8b": 13
  },
  "tracked_labs_without_stories_this_week": [
   "xAI"
  ],
  "provider_notes": [
-  "gemini: 503 (server busy) on several tries; resting it for 2 minutes",
-  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
   "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
   "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+  "groq/openai/gpt-oss-120b: answer cut off; retrying with more room",
   "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
   "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+  "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,
