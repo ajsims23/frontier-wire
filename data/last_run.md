@@ -1,123 +1,104 @@
-## Frontier Wire newsroom run — 2026-12-07T12:51:00+00:00
+## Frontier Wire newsroom run — 2026-12-07T15:51:01+00:00
 
-Fetched 3075 items · fresh 68 · judged 60 · kept 15 · **written 5**
-AI: 44 requests, 143,388 tokens this run · 194 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing major AI funding rounds, post-quantum policy, and enterprise infrastructure shifts while balancing our daily reporting desks.
-  Priorities: Sources: AI video startup Higgsfield nears an extension to its $400M S (Higgsfield's massive extension to $1.5B+ valuation signals huge appetite for AI video startups.); CERT-In advisory calls for post-quantum encryption: How does quantum c (CERT-In post-quantum advisory ties directly into our ongoing coverage of AI encryption and safety.); Datology, which curates and generates AI training data inside customer (Datology's $100M Series B at a $1B valuation highlights the boom in private cloud AI training data curation.); Adani Group to Invest ₹1 Lakh Crore in Telangana Data Centres Over 5 Y (Adani Group's ₹1 Lakh Crore investment in Telangana data centres anchors our AI in India coverage.); Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidi (Blue Origin's massive $10B+ external funding round involving OpenAI and Nvidia links AI capital to aerospace infrastructure.)
-  Thin areas: india, business
-  Searches: Higgsfield AI video valuation funding: 1 new; CERT-In post quantum encryption advisory India: 1 new
-  Dig deeper: Sources: AI video startup Higgsfield nears an extension to its $400M S; CERT-In advisory calls for post-quantum encryption: How does quantum c
-Research agent: investigated 5 stories with 14 tool calls, confirmed 4
-Daily briefing: 3 themes from 20 stories
-Threads updated: Data center expansion and power infrastructure challenges: Koç Holding agrees to acquire 75% stake in cooling maker Gün; AI cryptanalysis breakthrough meets NSA pause request: CERT-In urges post-quantum transition as AI uncovers crypto 
-Videos: 13 kept from 13 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Fetched 3047 items · fresh 32 · judged 36 · kept 11 · **written 4**
+AI: 40 requests, 127,879 tokens this run · 234 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing OpenAI's pretraining proposals and CoreWeave funding while tracking agent security and infrastructure.
+  Priorities: OpenAI Chief Scientist Jakub Pachocki proposes AI labs establish a mut (OpenAI Chief Scientist Jakub Pachocki proposing a mutual, enforceable pretraining stopping point is major safety and policy news.); Jane Street invests an additional $3B in CoreWeave to fund its backlog (Jane Street pouring another $3B into CoreWeave highlights massive ongoing neocloud capital intensity.); Poland-based Viktor, which builds an AI agent that operates like a vir (Viktor raising a $100M Series B at a $2B valuation signals continued massive investor appetite for enterprise AI agents.); Kora Security, which builds security AI agents for customers using pre (Kora Security emerging from stealth adds to the rapid surge in AI security startups we are tracking.); What AI math is like: a look into the sub-n-log-n multiplication algor (Vitalik Buterin breaking down sub-n-log-n matrix multiplication adds crucial depth to our math and model research coverage.)
+  Thin areas: models, safety
+  Searches: OpenAI pretraining stopping point perplexity: 0 new; CoreWeave Jane Street funding 3 billion: 3 new; Jensen Huang ouster open source AI: 1 new
+  Dig deeper: OpenAI Chief Scientist Jakub Pachocki proposes AI labs establish a mut; Jane Street invests an additional $3B in CoreWeave to fund its backlog
+Research agent: investigated 5 stories with 12 tool calls, confirmed 4
+Daily briefing: 3 themes from 20 stories (1 removed by checks)
+Threads updated: OpenAI proposes limits and stopping points on superintellige: OpenAI chief scientist proposes mutual pretraining stopping ; ATI security layer and Dante Security agent monitoring: Kora Security emerges from stealth with $20M seed to build s
+Videos: 14 kept from 15 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (11 in feed, 1 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Builders desk: picked 7 from 58 candidates; 5 with pictures, 0 with videos
+Top Voices: 3 debates from 50 posts by 6 people; 4 portraits, 2 pictures
 Photos: 3 saved, 1 unavailable
-Alerts: 14 events sent: {"subscribers":5,"sent":0,"queued":32}
-Claims: 338 tracked, 331 open, 0 updated this run
-Trackers: filed 8 stories; updated us-china, india-ai, ai-infrastructure, ai-money
-Model tracker: 81 models, 3 changes today
-Tagged 5 stories by sector, region and deal
-India briefing: 3 themes from 3 stories
-Time: gather 140s, plan 83s, judge 91s, verify and write 221s, videos 7s, tagging 5s, trackers 184s, claims 28s, briefing 45s, photos 1s, stock photos 29s, alerts 3s
+Alerts: 15 events sent: {"subscribers":5,"sent":0,"queued":28}
+Claims: 341 tracked, 334 open, 0 updated this run
+Trackers: filed 4 stories; updated frontier-race, agent-safety, ai-infrastructure, ai-money
+Model tracker: 81 models, 4 changes today
+Tagged 4 stories by sector, region and deal
+Time: gather 107s, plan 8s, judge 40s, verify and write 296s, videos 20s, tagging 8s, trackers 229s, claims 47s, builders 64s, top voices 82s, briefing 18s, photos 1s, alerts 4s
 
 ### New stories
-- **industry** — [AI video startup Higgsfield seeks $1.5 billion funding, valuation rises to $15 billion](https://techmeme.com/261207/p34)  
-  Higgsfield Inc. is preparing to close an extension to its $400 million Series B round, increasing total funding to more than $1.5 billion. The new financing would value the AI video company at about $15 billion, up from $5.4 billion in August.  
-  _2 source(s), 0 verified quote(s)_
-- **industry** — [Adani Group plans ₹1 lakh crore investment in Telangana data centres](https://analyticsindiamag.com/ai-news/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-over-five-years)  
-  The Adani Group plans to invest approximately ₹1 lakh crore in Telangana's data centre business over five years through its joint venture AdaniConneX. Announced by Jeet Adani at the Invest Telangana Global Summit 2026, the project targets 1.5 gigawatts of capacity powered by renewable energy.  
+- **safety** — [OpenAI chief scientist proposes mutual pretraining stopping points using perplexity scores](https://techmeme.com/261207/p45)  
+  OpenAI Chief Scientist Jakub Pachocki proposed that AI labs establish a mutual, enforceable stopping point for pretraining using proprietary perplexity scores. Pachocki argues that common caps are needed to pause development until researchers can better understand and monitor AI behavior.  
+  _3 source(s), 2 verified quote(s)_
+- **industry** — [Jane Street invests $3B more in CoreWeave as part of financing package](https://techmeme.com/261207/p37)  
+  Jane Street invested an additional $3 billion in AI cloud-services provider CoreWeave, following a $1 billion investment in April. CoreWeave also raised $650 million through an at-the-market equity program as part of a broader financing package to fund its operations through 2027.  
   _5 source(s), 0 verified quote(s)_
-- **industry** — [Datology raises $100M Series B at $1B valuation for AI data curation](https://techmeme.com/261207/p30)  
-  DatologyAI has raised a $100 million Series B funding round at a $1 billion valuation to expand its AI data-curation software. The financing was co-led by Bain Capital Ventures and New Enterprise Associates.  
-  _4 source(s), 0 verified quote(s)_
-- **industry** — [Koç Holding agrees to acquire 75% stake in cooling maker Güntner](https://techmeme.com/261207/p27)  
-  Turkish conglomerate Koç Holding agreed to acquire a 75 percent stake in German cooling systems maker Güntner Group in a deal valuing the firm at €1.69 billion. Current owner A-HEAT will retain a 25 percent stake in the company.  
-  _3 source(s), 1 verified quote(s)_
-- **safety** — [CERT-In urges post-quantum transition as AI uncovers crypto flaws](https://medianama.com/2026/12/223-cert-in-advisory-post-quantum-encryption)  
-  The Indian Computer Emergency Response Team issued a critical-severity advisory urging organizations to accelerate their transition to Post-Quantum Cryptography due to emerging AI and quantum threats. Meanwhile, tech companies and AI labs moved their internal migration deadlines up to 2027 after discovering mathematical weaknesses in traditional cryptography.  
-  _4 source(s), 1 verified quote(s)_
+- **research** — [Vitalik Buterin analyzes AI-discovered sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)  
+  OpenAI published research detailing an integer multiplication algorithm that breaks the O(n log n) theoretical bound, accompanied by formal proofs verified in Lean. Ethereum co-founder Vitalik Buterin noted that while the mathematical discovery is valid, the algorithm requires inputs exceeding 2^(2^182) bits to outperform prior records.  
+  _2 source(s), 1 verified quote(s)_
+- **industry** — [Kora Security emerges from stealth with $20M seed to build security AI agents](https://techmeme.com/261207/p43)  
+  Cybersecurity startup Kora Security launched with $20 million in seed funding led by Team8 and Striker. The company builds and runs tailored AI agents for enterprise security teams using pre-built integrations.  
+  _3 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- A California lawmaker wants to stop AI from being used to write the state laws — score 4: A local legislative proposal regarding AI-generated bills is minor regional policy news.
-- Anthropic CEO says US shouldnt pause AI unless China joins ( ANT : NASDAQ ) — duplicate of 9c9c523af210
-- Give AI Companies a Legal Duty to Warn - By Fransiscus Nanga Roka — score 3: Opinion piece on legal duty to warn for AI companies, routine commentary.
-- Stocks ease as caution prevails before Nvidia earnings — not AI: Stock market routine commentary ahead of earnings.
-- AI social media assistant : What it does and how to choose one - Social Media Marketing & Management Dashboard — not AI: Social media marketing listicle and tutorial.
-- Botswana AI ambition faces a harder test : Turning innovation into wealth — score 4: General regional feature on Botswana AI ambitions, too high-level and non-frontier.
-- Anthropic CEO Dario Amodei says AI development should pause only if China also agrees — duplicate of 9c9c523af210
-- AI is cracking math hardest problems and sparking a reckoning for mathematicians — score 4: Broad piece on AI and math without specific new research breakthroughs or announcements.
-- Arthamrit Technologies Sets Out to Transform Odisha Business Landscape with AI , IT and Financial Solutions — score 2: Local IT and financial services company expansion in Odisha, routine regional business news.
-- Prediction : This Is What $15 , 000 Split Between Nvidia , SpaceX , and Anthropic Will Be Worth in 2028 — not AI: Stock price prediction listicle.
-- Japan to Revamp School Curricula for AI Era — score 4: General school curriculum updates for technology, too broad.
-- AI was supposed to make home shopping easier , so why does it feel so messy ? — not AI: General consumer shopping commentary.
-- Microsoft stock is getting crushed . OpenAI slowdown may be to blame — not AI: Stock price commentary and market speculation.
-- A Human – AI Interaction Model — score 3: Academic paper on human-AI interaction models, routine research.
-- Welcome to the age of AI paranoia — score 4: General culture piece on Hollywood and AI paranoia without hard news.
-- Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January 4 — score 5: Startup shuts its AI app‑builder platform; modest impact and below news threshold.
-- LG Energy Solution Resumes Production at 7 Plants After Cyberattack — not AI: Report on a cyber‑attack at LG Energy Solution; no AI component.
-- HealthKois Marks First Close Of $250 Mn Healthcare Fund At $80 Mn — not AI: Healthcare sector fund first close, not specifically an AI fund.
-- IPO-Bound Fibe’s H1 FY27 Profit Surges 79% YoY To ₹225 Cr, Revenue Up 58% — not AI: Profit and revenue surge of a lending‑tech startup; no AI angle.
-- Relief For Ola: Consumer Body Stays CCPA’s Order Against Advance Tipping — not AI: The story is about a consumer protection order for Ola and contains no AI content; ai_relevance is none, so it does not meet Frontier Wire's focus.
-- Flipkart’s 2026: The Year That Triggered A Reset — not AI: Business‑strategy piece on Flipkart’s 2026 reset; lacks an AI focus.
-- Sauce VC Closes Fourth Seed Fund At ₹660 Cr — not AI: VC fund closure announcement; not specifically tied to AI investments, so AI relevance is none and the story does not meet the news threshold.
-- YourNest VC Launches ₹1,500 Cr Deeptech Focused Fund — duplicate of 87790bf33dea
-- Namma Yatri parent Moving Tech raises Rs 27 cr from Dell Foundation — not AI: Funding round for a mobility platform; no AI component mentioned.
-- Travelstack IPO: Offer size, financial report card, risk factors & other takeaways — not AI: IPO analysis of Travelstack without any AI angle.
-- Section 79(3)(b) of IT Act doesn’t mandate disclosure of legal notice, IT Ministry tells Delhi HC — not AI: Legal news about IT Act disclosure; no AI relevance.
-- OnePlus Pad Go 2r India launch on Dec 9: 2.4K display, 11,000mAh battery, stylus in box — not AI: Launch of a consumer tablet; no AI focus.
-- YouTube TV raises monthly price to $89.99: What changes for subscribers from January 2027? How can you pay less? — not AI: YouTube TV price increase; unrelated to AI.
-- Post-quantum cryptography needs collaborative effort beyond government: Jitendra Singh — not AI: Discusses post‑quantum cryptography policy in India with no AI angle; ai_relevance is none.
-- Indian enterprises strong in AI architecture but lag in scaling business impact: Report — score 5: Deloitte and Google Cloud study on Indian enterprises adopting agentic AI is routine consulting report output.
-- An evening of innovation, insights, networking: Technophiles India hosts 8th edition of Sundowner with DevOps — not AI: General DevOps and tech meetup in Mumbai with no specific AI focus.
-- India's AI story will be built by founders, backed by a ‘village of partners’ — score 4: General commentary and discussions at a Google event in India on sovereign AI and founders are routine industry conference coverage.
-- Why are people becoming obsessed with protecting their peace — not AI: A lifestyle piece about personal peace; no AI relevance.
-- How can small businesses use AI without hiring large teams — score 4: A generic list of ways small businesses can use AI; essentially a listicle with limited news value, scoring below the threshold for publication.
-- Telangana unveils 13 new policies, 51 industrial parks at Invest Telangana Global Summit 2026 — not AI: General industrial‑policy announcements at a summit; no specific AI initiative disclosed.
-- AU Small Finance Bank secures $100M financing from AIIB for climate investments — score 4: General climate and green tech financing for a small finance bank, marginal AI mention ('innovative technologies').
-- LocalCircles survey reports 1 in 4 users experienced side effects from supplements — not AI: Survey about supplement side‑effects; unrelated to AI.
-- Tesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+ (Elisabeth Behrmann/Bloomberg) — not AI: Tesla and SpaceX merger talks termination is a corporate governance and automotive/aerospace story without a core AI angle.
-- The UK's Network Rail is using a converted train to collect data on its high-speed network and find defects, generating ~7TB of data over daily 450-mile runs (Financial Times) — score 4: Network Rail using a converted train to collect high-speed network data involves routine infrastructure monitoring with minor AI/hallucination mentions.
-- Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebranding products (Rebecca Chao/New York Times) — score 4: Major retailers restricting or removing certain AI toys ahead of holidays is a consumer retail story rather than core AI news.
-- GTA VI's massive launch is causing widespread PS5 and Xbox shortages in North America at major retailers; PS5 Pro secondary market prices are as high as $1,600 (Emmett Lindner/New York Times) — not AI: Gaming console shortages due to GTA VI release, no AI angle.
-- Most Claude Models Did Not Need Supercomputer for Training — variety: already 2 stories from analyticsindiamag.com this run
-- Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B (Rafe Rosner-Uddin/Financial Times) — loosely AI: lower priority than this run's AI stories
-- OpenAI’s chief scientist: “We must establish a stopping point” — could not verify yet; will retry next run
-- Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients (New York Times) — could not verify yet; will retry next run
-- Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users (Steve Johnson/Financial Times) — could not verify yet; will retry next run
-- Owning AI Infrastructure Won’t Win Indian IT the Enterprise AI Budget — could not verify yet; will retry next run
-- Extinction in the next few year : Skype co - founder and Anthropic investor Jaan Tallinn warns AI must remain under human control — could not verify yet; will retry next run
+- Harness Adapters for All, Now! — not AI: Too brief and uninformative to evaluate as a significant model release or tool launch.
+- Tesla, SpaceX call off merger over disagreements on valuation — not AI: Tesla and SpaceX merger called off; no AI angle in the source.
+- QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety — score 5: QIZ Security raising a $19 million Series A for encryption focuses on general cybersecurity rather than AI core developments.
+- OpenAI’s chief scientist: “We must establish a stopping point” — score 6: Duplicate of 3e3f87052934 covering OpenAI chief scientist Jakub Pachocki proposing a stopping point for pretraining.
+- Tidal is getting rid of 29 million AI songs nobody asked for — score 4: Tidal removing AI songs is routine content moderation and music industry cleanup, not a major AI development.
+- IPO-Bound Atomberg Posts ₹15.9 Cr Profit In H1 FY27, Revenue Jumps 47% — not AI: Standard financial results for a consumer appliance maker with no AI angle.
+- Licious’ FY26 Loss Increases 28% To ₹279 Cr, Revenue Crosses ₹1,100 Cr — not AI: Meat delivery unicorn earnings report with no AI relevance.
+- AI-Led Attacks Pushing Defenders Into Panic Patching — score 4: Generic cybersecurity article on AI-driven attacks without specific major news or product announcements.
+- BigBasket To Shut bbDaily In 18 Cities Amid Quick Commerce Push — not AI: Quick commerce and grocery delivery shut down news with no AI relevance.
+- Suryakumar Yadav Backs Sugar Replacement Brand The Sweet Change — not AI: D2C consumer startup funding news with no AI connection.
+- How Bout India uses human expertise to plan personalized trips where AI falls short — score 4: Profile of a travel startup emphasizing human curation over AI, secondary AI mention.
+- OYO parent firm PRISM prices IPO at Rs 12-13 per share — not AI: General IPO news for an Indian hospitality company without any AI angle.
+- Atomberg Technologies’ IPO to open on Dec 11 — not AI: IPO announcement for consumer electronics maker with no AI focus.
+- Verizon agrees to acquire PE-owned broadband operator Fidium for ~$6.5B and mid-band wireless spectrum licenses across 98 US markets from Array for $1.5B (Kelcee Griffis/Bloomberg) — not AI: Verizon broadband and wireless spectrum acquisition; no AI angle.
+- Nasdaq and NYSE Arca launch 23/5 trading, with an overnight session from 9pm to 4am ET, to cater to global demand driven by crypto and tokenized securities (Tanaya Macheel/CNBC) — not AI: Nasdaq and NYSE Arca launching 23/5 trading sessions; general equity market news.
+- Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, with plans to expand to Meta's AI glasses in the coming months (Meta Newsroom) — score 7: Meta launches Muse personal AI agent in the EU across mobile platforms and web, expanding to AI glasses. Notable regional rollout for Meta's consumer AI agent.
+- Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement "did the dirty work by spreading rumors" (Eric S. Raymond/@esrtweet) — score 4: Speculative commentary by Eric S. Raymond on Jensen Huang's ouster and open-source AI politics; falls under routine commentary/opinion.
+- Alphabet's Wing expands its drone delivery partnership with DoorDash to launch in US cities including Houston, Detroit, Kansas City, Philadelphia in 2027 (Esther Fung/Wall Street Journal) — score 3: Alphabet's Wing expanding drone delivery with DoorDash; logistics and drone operations with negligible AI relevance.
+- Polish game maker CD Projekt RED plans to grow its developer workforce by 20%+ to 1,300+ by the end of 2027 and is targeting a 2028 release for The Witcher 4 (Adrianna Ebert/Reuters) — not AI: CD Projekt RED workforce expansion and Witcher 4 timeline; standard gaming industry news.
+- The NYT agrees to acquire Letterboxd for $330M, closing in early 2027, adding 35M monthly users to its products; Letterboxd projects ~$15M in 2026 earnings (New York Times) — not AI: New York Times acquiring Letterboxd for $330M; media and entertainment M&A.
+- Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients (New York Times) — score 8: Southeast Asia emerging as a major AI computing hub for Chinese tech giants navigating US chip export restrictions; significant AI infrastructure and geopolitical reporting.
+- Jensen Huang’s Case Signals A Global Race For AI Sovereignty — score 4: General commentary and opinion piece on geopolitical AI sovereignty tied to recent news.
+- Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May (Iain Martin/Forbes) — could not verify yet; will retry next run
+- Cohere updates its open-source transcription model, launches a nano version — could not verify yet; will retry next run
+- WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 (Megan Graham/Wall Street Journal) — could not verify yet; will retry next run
+- Owning AI Infrastructure Won’t Win Indian IT the Enterprise AI Budget — could not verify yet after a second try; dropped
+- IndiaAI mission to fund cancer AI Pilot testing across National Cancer Grid hospitals — could not verify yet; will retry next run
+- Lenskart Backs AI Customer Engagement Startup Comify — could not verify yet; will retry next run
 
 </details>
 
+### Sources with problems
+- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
+For more i
+- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
+F
+
 <details><summary>Research agent's work</summary>
 
-- Sources: AI video startup Higgsfield nears an extension to its $400M S: unconfirmed (searched “Higgsfield Series B extension $1.5 billion valuation $15 billion”; searched “Higgsfield AI video startup funding round 2026”; read techtimes.com)
-- Adani Group to Invest ₹1 Lakh Crore in Telangana Data Centres Over 5 Y: confirmed (searched “Adani Group invest 1 lakh crore Telangana data centres 2026 Telangana Global Summit Jeet Adani”; read msn.com; read moneycontrol.com)
-- Datology, which curates and generates AI training data inside customer: confirmed (searched “Datology 100 million Series B valuation”; read yahoo.com; read msn.com)
-- Turkish conglomerate Koc agrees to acquire a 75% stake in German data : confirmed (searched “Koc Holding Guentner 1.69 billion”; read hurriyetdailynews.com)
-- CERT-In advisory calls for post-quantum encryption: How does quantum c: confirmed (searched “CERT-In advisory post quantum encryption HNDL”; read moneycontrol.com; read dqindia.com)
+- OpenAI Chief Scientist Jakub Pachocki proposes AI labs establish a mut: confirmed (searched “Jakub Pachocki perplexity stopping point pretraining MIT Technology Review”; read technologyreview.com)
+- Jane Street invests an additional $3B in CoreWeave to fund its backlog: confirmed (searched “Jane Street CoreWeave 3B Aaron Weinman Bloomberg”; read bloomberglaw.com; searched “CoreWeave raises 650M Jane Street Aaron Weinman”)
+- Poland-based Viktor, which builds an AI agent that operates like a vir: unconfirmed (searched “Viktor AI agent $100M Series B DST $2B valuation”; searched “Viktor AI startup DST $2B valuation”; searched “"Viktor" "DST" Series B valuation Poland AI”)
+- What AI math is like: a look into the sub-n-log-n multiplication algor: confirmed (searched “vitalik sub-n-log-n multiplication algorithm ai math”; read cryptobriefing.com)
+- Kora Security, which builds security AI agents for customers using pre: confirmed (searched “Kora Security $20M seed Team8 Striker Forbes”; read siliconangle.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 2f1f12f8b6d5 for 'CERT-In advisory calls for post-quantum encryption'
-- dropped non-quote (Jeet Adani): Over the next five years, the Adani Group has planned a capi…
-- dropped non-quote (Ari Morcos): Datology has about 75 employees and expects to roughly ⁠doub…
-- dropped non-quote (OpenAI and Anthropic): The weaknesses are in the underlying mathematics and have al…
+- ignored made-up duplicate id 3e3f87052934 for 'OpenAI’s chief scientist: “We must establish a sto'
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 8 kept item(s) carried over to the next run
+- 6 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
 - gemini/gemini-3.6-flash: 503 (server busy); trying next model
 - gemini/gemini-3.5-flash: 503 (server busy); trying next model
 - gemini: 503 (server busy) on several tries; resting it for 2 minutes
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model

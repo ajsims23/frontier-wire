@@ -1,6 +1,315 @@
 [
   {
     "explainer": {
+      "what_it_means": "OpenAI Chief Scientist Jakub Pachocki proposes that AI labs use in-house perplexity scores to set shared, enforceable limits on model pretraining. Perplexity measures how well an AI predicts upcoming text on unseen data, serving as an internal indicator of underlying model intelligence. Pachocki argues that labs should agree to pause development at common score thresholds until researchers can better understand and monitor AI behavior.",
+      "terms": [
+        {
+          "term": "perplexity",
+          "meaning": "A metric that measures how accurately a model predicts the next token or text chunk on unseen material, where lower figures indicate better performance."
+        },
+        {
+          "term": "pretraining",
+          "meaning": "The initial training phase where a base model learns from an enormous corpus of text."
+        },
+        {
+          "term": "chain-of-thought reasoning",
+          "meaning": "A technique where reasoning models break down problems into intermediate steps before answering."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "AI developers tracking pretraining can use proprietary perplexity scores as a technical yardstick for model capabilities instead of easily maxed-out downstream benchmarks.",
+      "business": "Lab executives and strategists face proposals to establish mutual, enforceable stopping points and shared safety caps for frontier model pretraining.",
+      "investors": "Capital and market power face potential coordination agreements and common caps on AI development across top labs to slow the pace of pretraining."
+    },
+    "id": "3e3f87052934",
+    "headline": "OpenAI chief scientist proposes mutual pretraining stopping points using perplexity scores",
+    "summary": "OpenAI Chief Scientist Jakub Pachocki proposed that AI labs establish a mutual, enforceable stopping point for pretraining using proprietary perplexity scores. Pachocki argues that common caps are needed to pause development until researchers can better understand and monitor AI behavior.",
+    "why_it_matters": "While industry leaders have publicly discussed the risks of rapid AI development, Pachocki’s proposal introduces a specific internal metric—perplexity—as a concrete yardstick for coordinating limits across competing labs.",
+    "category": "safety",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "OpenAI",
+      "Jakub Pachocki",
+      "perplexity",
+      "pretraining",
+      "AI safety"
+    ],
+    "quotes": [
+      {
+        "text": "The scenario I am most concerned about is that we will enter an arms race on AI",
+        "speaker": "Jakub Pachocki",
+        "speaker_role": "Chief Scientist, OpenAI",
+        "source_url": "https://technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+      },
+      {
+        "text": "I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.",
+        "speaker": "Jakub Pachocki",
+        "speaker_role": "Chief Scientist, OpenAI",
+        "source_url": "https://technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+      }
+    ],
+    "score": 10,
+    "url": "https://techmeme.com/261207/p45",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261207/p45",
+        "publisher": "techmeme.com",
+        "title": "OpenAI Chief Scientist Jakub Pachocki proposes AI labs establish a mutual, enforceable stopping point for pretraining by using in-house \"perplexity\" scores (Will Douglas Heaven/MIT Technology Review)"
+      },
+      {
+        "url": "https://technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+        "publisher": "MIT Technology Review AI",
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
+      },
+      {
+        "url": "https://betanews.com/article/openai-perplexity-limits-frontier-ai",
+        "publisher": "BetaNews",
+        "title": "OpenAI wants rival labs to agree on shared perplexity limits for AI"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-07T15:45:00+00:00",
+    "created_at": "2026-12-07T15:51:01+00:00",
+    "thread": "t-357a75612315",
+    "sectors": [
+      "cybersecurity",
+      "finance",
+      "healthcare"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "OpenAI",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Kora Security builds and runs customized AI agents to handle corporate cybersecurity tasks such as patching vulnerabilities and triaging alerts. The company embeds its own engineers within customer security teams to set up the systems, and customers only pay after seeing results in production.",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "An autonomous software entity designed to perceive its environment, make decisions, and execute tasks using tools."
+        },
+        {
+          "term": "Pre-built integrations",
+          "meaning": "Software connectors that allow systems to communicate and exchange data with external applications and services."
+        },
+        {
+          "term": "Live drift monitoring",
+          "meaning": "The process of tracking the performance and reliability of an AI system after deployment to detect degradation over time."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Kora Security uses pre-built integrations, security playbooks, and specialized evaluation infrastructure to build and run security agents.",
+      "business": "Kora Security provides managed AI solutions for enterprise security teams, charging a fixed annual price per security process and taking on build risk.",
+      "investors": "Kora Security emerged from stealth with $20 million in seed funding led by Team8 and Striker."
+    },
+    "id": "760c6f7c74b7",
+    "headline": "Kora Security emerges from stealth with $20M seed to build security AI agents",
+    "summary": "Cybersecurity startup Kora Security launched with $20 million in seed funding led by Team8 and Striker. The company builds and runs tailored AI agents for enterprise security teams using pre-built integrations.",
+    "why_it_matters": "The funding highlights growing investor interest in startups that offer applied AI solutions to address capacity constraints within enterprise security teams.",
+    "category": "industry",
+    "lab": "Kora Security",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Kora Security",
+      "cybersecurity",
+      "AI agents",
+      "funding"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://techmeme.com/261207/p43",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/korasecurity-800x530.jpeg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261207/p43",
+        "publisher": "techmeme.com",
+        "title": "Kora Security, which builds security AI agents for customers using pre-built integrations, emerges from stealth with a $20M seed led by Team8 and Striker (Tim Keary/Forbes)"
+      },
+      {
+        "url": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams",
+        "publisher": "SiliconANGLE",
+        "title": "Kora Security launches with $20M to build and run AI agents for security teams"
+      },
+      {
+        "url": "https://unite.ai/kora-security-raises-20m-to-bring-applied-ai-to-security-teams",
+        "publisher": "Unite.AI",
+        "title": "Kora Security Raises $20M to Bring Applied AI to Security Teams"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-07T15:15:01+00:00",
+    "created_at": "2026-12-07T15:51:01+00:00",
+    "thread": "t-96b909c982d5",
+    "sectors": [
+      "cybersecurity"
+    ],
+    "regions": [
+      "us"
+    ],
+    "deal": {
+      "type": "funding",
+      "company": "Kora Security",
+      "amount": "$20 million",
+      "usd": 20000000.0
+    },
+    "relevance": {
+      "builders": 1,
+      "business": 2,
+      "investors": 3
+    },
+    "cover": "$20M",
+    "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "CoreWeave secured a financing package including a $3 billion equity offering, a $4.3 billion term loan facility, and customer prepayments to cover its capital needs through 2027. Jane Street invested an additional $3 billion in the company, following a $1 billion investment in April. CoreWeave also brought in approximately $650 million through an at-the-market equity program.",
+      "terms": [
+        {
+          "term": "Revenue backlog",
+          "meaning": "Contracted revenue still to be delivered rather than cash already collected."
+        },
+        {
+          "term": "Delayed-draw term loan facility (DDTL 4.",
+          "meaning": "A term loan facility backed by contracted customer workloads and high-performance computing infrastructure."
+        },
+        {
+          "term": "At-the-market equity program",
+          "meaning": "A program allowing a company to sell its shares directly into the open market at prevailing prices."
+        }
+      ],
+      "watch_next": [
+        "The equity offering is expected to close on December 9, 2026.",
+        "Customer prepayments and deposits are expected to exceed $10.5 billion within three months of the earnings call."
+      ]
+    },
+    "audiences": {
+      "builders": "CoreWeave's expansion and financing packages secure high-performance computing infrastructure and cloud capacity needed for AI workloads.",
+      "business": "CoreWeave raised financing including a $3 billion equity offering and a $4.3 billion term loan facility to fund its $132.5 billion revenue backlog through 2027.",
+      "investors": "Jane Street invested an additional $3 billion in CoreWeave following a $1 billion investment in April, while CoreWeave also raised $650 million through an at-the-market equity program."
+    },
+    "id": "fc866f556f9c",
+    "headline": "Jane Street invests $3B more in CoreWeave as part of financing package",
+    "summary": "Jane Street invested an additional $3 billion in AI cloud-services provider CoreWeave, following a $1 billion investment in April. CoreWeave also raised $650 million through an at-the-market equity program as part of a broader financing package to fund its operations through 2027.",
+    "why_it_matters": "The financing package directly addresses the capital requirements needed to support CoreWeave's reported $132.5 billion revenue backlog through 2027 without relying on uncommitted capital for existing obligations.",
+    "category": "industry",
+    "lab": "CoreWeave",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "CoreWeave",
+      "Jane Street",
+      "Funding",
+      "Cloud Computing"
+    ],
+    "quotes": [],
+    "score": 10,
+    "url": "https://techmeme.com/261207/p37",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://www.unite.ai/wp-content/uploads/2026/12/coreweave-prices-3b-equity-offering-to-fund-ai-backlog-through-2027.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261207/p37",
+        "publisher": "techmeme.com",
+        "title": "Jane Street invests an additional $3B in CoreWeave to fund its backlog of operations through 2027-end, after investing $1B in April; CoreWeave also raises $650M (Aaron Weinman/Bloomberg)"
+      },
+      {
+        "url": "https://msn.com/en-us/money/top-stocks/coreweave-pares-offering-losses-on-jane-street-s-3b-bet-nvidia-filing-delay-weighs/ar-AA2j2jtu",
+        "publisher": "Benzinga on MSN",
+        "title": "CoreWeave pares offering losses on Jane Street's $3B bet; Nvidia filing delay weighs"
+      },
+      {
+        "url": "https://streetinsider.com/Corporate+News/CoreWeave+raises+over+%249.5B+to+fund+AI+cloud+backlog+through+2027/27442807.html",
+        "publisher": "StreetInsider.com",
+        "title": "CoreWeave raises over $9.5B to fund AI cloud backlog through 2027"
+      },
+      {
+        "url": "https://unite.ai/coreweave-prices-3b-equity-offering-to-fund-ai-backlog-through-2027",
+        "publisher": "Unite.AI",
+        "title": "CoreWeave Prices $3B Equity Offering to Fund AI Backlog Through 2027"
+      },
+      {
+        "url": "https://news.bloomberglaw.com/capital-markets/jane-street-invests-an-additional-3-billion-in-coreweave",
+        "publisher": "Bloomberg Law News",
+        "title": "Jane Street Invests an Additional $3 Billion in CoreWeave (2)"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-07T13:35:01+00:00",
+    "created_at": "2026-12-07T15:51:01+00:00",
+    "sectors": [],
+    "regions": [
+      "us"
+    ],
+    "deal": {
+      "type": "investment",
+      "company": "CoreWeave",
+      "amount": "$3 billion",
+      "usd": 3000000000.0
+    },
+    "relevance": {
+      "builders": 0,
+      "business": 2,
+      "investors": 3
+    },
+    "cover": "$3 billion",
+    "trackers": [
+      "ai-infrastructure",
+      "ai-money"
+    ],
+    "photo_failed": true,
+    "stock_tried": "2026-12-07T15:51:01+00:00",
+    "photo_local": true,
+    "image_kind": "stock",
+    "photo_credit": {
+      "key": "ov:b73d6a7e-37f4-4f5e-9468-5ac1d0ef30fe",
+      "by": "Helloquence",
+      "license": "CC0",
+      "page": "https://stocksnap.io/photo/writing-papers-Y01VDYAX63",
+      "via": "Stocksnap"
+    }
+  },
+  {
+    "explainer": {
       "what_it_means": "The additional funding gives Higgsfield resources to expand its AI video platform, hire staff, and accelerate product development. A $15 billion valuation places the company among the most valuable AI firms, attracting more attention from partners and customers.",
       "terms": [
         {
@@ -851,6 +1160,96 @@
     "trackers": [
       "ai-infrastructure",
       "ai-money"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "AI tools are now generating new mathematical algorithms along with machine-verified proofs in the Lean programming language. While these algorithms achieve theoretical speedups over historical records, the hidden computational constants are so massive that the methods cannot be used in real-world computing. Consequently, these discoveries remain theoretical breakthroughs rather than practical software updates.",
+      "terms": [
+        {
+          "term": "Galactic algorithm",
+          "meaning": "An algorithm with superior theoretical performance that is impractical for real-world use due to massive constant factors."
+        },
+        {
+          "term": "Lean",
+          "meaning": "A programming language and proof assistant used to formally verify mathematical arguments."
+        },
+        {
+          "term": "O(n log n)",
+          "meaning": "A mathematical bound describing the computational complexity and scaling behavior of multiplication algorithms."
+        }
+      ],
+      "watch_next": [
+        "Expected reports of additional AI-driven cryptographic attack methods, including a rumored attack on elliptic curves."
+      ]
+    },
+    "audiences": {
+      "builders": "Engineers cannot implement the new algorithm in software because its performance advantage only applies to input sizes exceeding 2^(2^182) bits."
+    },
+    "id": "c23e5b105743",
+    "headline": "Vitalik Buterin analyzes AI-discovered sub-n-log-n multiplication algorithm",
+    "summary": "OpenAI published research detailing an integer multiplication algorithm that breaks the O(n log n) theoretical bound, accompanied by formal proofs verified in Lean. Ethereum co-founder Vitalik Buterin noted that while the mathematical discovery is valid, the algorithm requires inputs exceeding 2^(2^182) bits to outperform prior records.",
+    "why_it_matters": "The work demonstrates AI's ability to discover valid mathematical proofs and break long-standing theoretical complexity bounds, while highlighting the gap between asymptotic scaling and practical utility.",
+    "category": "research",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "AI research",
+      "algorithms",
+      "mathematics",
+      "Lean",
+      "OpenAI"
+    ],
+    "quotes": [
+      {
+        "text": "However, most - but not all - of the results appear \"galactic\" - impressive asymptotic runtimes, but with constant factors so large that they do not matter at any practical sizes.",
+        "speaker": "Vitalik Buterin",
+        "speaker_role": "Ethereum co-founder",
+        "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+      }
+    ],
+    "score": 8,
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "source_id": "hn",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/07001512/library-ai-finds-a-sub-n-log-n-multiplication-algorithm-but-it-o.jpg",
+    "sources": [
+      {
+        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+        "publisher": "vitalik.eth.limo",
+        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+      },
+      {
+        "url": "https://cryptobriefing.com/ai-sub-n-log-n-multiplication-galactic-algorithm",
+        "publisher": "Crypto Briefing",
+        "title": "AI finds a sub-n-log-n multiplication algorithm, but it only works at galactic scale"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed"
+    },
+    "published_at": "2026-12-07T07:08:03+00:00",
+    "created_at": "2026-12-07T15:51:01+00:00",
+    "sectors": [
+      "science"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 1,
+      "investors": 0
+    },
+    "cover": "OpenAI",
+    "trackers": [
+      "frontier-race"
     ],
     "photo_local": true
   },
@@ -23276,7 +23675,13 @@
     "photo_local": true,
     "trackers": [
       "frontier-race"
-    ]
+    ],
+    "thread": "t-357a75612315",
+    "video": {
+      "id": "S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "channel": "AI Explained"
+    }
   },
   {
     "explainer": {
