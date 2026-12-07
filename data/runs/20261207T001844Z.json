@@ -1,0 +1,188 @@
+{
+  "started_at": "2026-12-07T00:18:44+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1447)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (928)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (10)",
+    "gdelt": "ok (23)",
+    "hn": "ok (23)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (28)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [],
+  "written": [
+    {
+      "id": "c5aa9c40c68c",
+      "headline": "Satya Nadella says AI models are capable enough for everyday office work",
+      "category": "voices",
+      "summary": "Microsoft CEO Satya Nadella published an essay on LinkedIn stating that current AI models are capable enough for everyday office work and companies should focus on the cost-to-outcome frontier. He argued that businesses should determine how much intelligence a specific task is worth rather than always using the newest models.",
+      "url": "https://techmeme.com/261206/p13",
+      "sources": 3,
+      "quotes": 2
+    },
+    {
+      "id": "9dbf23d3f7ba",
+      "headline": "Simon Willison demos Datasette Apps for in-tool web apps",
+      "category": "voices",
+      "summary": "Simon Willison demonstrated Datasette Apps, a tool that lets users build custom HTML and JavaScript applications inside Datasette. The apps run in a sandbox with controlled access to run queries against attached databases.",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3zsuwm4fs2j",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "8d50cf41aca7",
+      "headline": "DOJ investigates Alice Huang for potential foreign agent violations",
+      "category": "policy",
+      "summary": "The U.S. Department of Justice is investigating former Megaspeed executive Alice Huang for potentially violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent. The FBI-led probe is separate from an existing federal inquiry into potential violations of U.S. export control laws concerning artificial intelligence technology transfers to China.",
+      "url": "https://techmeme.com/261206/p14",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "57c60b1289bc",
+      "headline": "Ron Conway launches Project Blueprint and taps Jay Carney for new AI policy center",
+      "category": "policy",
+      "summary": "Democratic megadonor Ron Conway has launched Project Blueprint and tapped Jay Carney to lead a new AI policy center. The initiative aims to reconcile artificial intelligence companies with Democratic lawmakers who are seeking to rein in the technology.",
+      "url": "https://techmeme.com/261206/p11",
+      "sources": 3,
+      "quotes": 0
+    }
+  ],
+  "notes": [],
+  "mode": "full",
+  "timings": {
+    "gather": 187.7,
+    "audit": 2.7,
+    "plan": 1.5,
+    "judge": 1.4,
+    "verify and write": 67.2,
+    "videos": 3.9,
+    "tagging": 1.7,
+    "explainers": 0.0,
+    "trackers": 3.2,
+    "claims": 2.3,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 2.3,
+    "self-review": 1.0,
+    "photos": 0.3,
+    "stock photos": 1.9,
+    "daily email": 0.0,
+    "alerts": 3.6
+  },
+  "fetched": 3072,
+  "fresh": 4,
+  "audit": "coverage 100% of 11 significant stories; 0 missed, 0 added to this run",
+  "plan": {
+    "focus": "Chasing the fallout from national security probes while tracking new app-building tools and tech policy.",
+    "priorities": [
+      "Sources: the DOJ is investigating Alice Huang for possibly violating t (Follows the Alice Huang federal investigation tied to foreign agent laws.)",
+      "AI models are already capable enough for everyday office work, so comp (Satya Nadella on optimizing intelligence costs for everyday office work.)",
+      "Simon Willison: Here's my video demo of Datasette Apps - think Claude  (Simon Willison demoing Datasette Apps for in-app HTML-JS building.)",
+      "A profile of Ron Conway, who helped Democrats win Congress, and his ne (Ron Conway's Project Blueprint bridging AI firms and Democrats.)"
+    ],
+    "thin_areas": [
+      "research"
+    ],
+    "searches": [
+      "Alice Huang DOJ investigation FARA: 0 new"
+    ],
+    "dig_deeper": [
+      "Sources: the DOJ is investigating Alice Huang for possibly violating t",
+      "Simon Willison: Here's my video demo of Datasette Apps - think Claude "
+    ]
+  },
+  "judged": 4,
+  "kept": 4,
+  "research": {
+    "investigated": 4,
+    "confirmed": 4,
+    "tool_calls": 10
+  },
+  "research_log": [
+    "AI models are already capable enough for everyday office work, so comp: confirmed (searched “Satya Nadella maximizing outcomes relative to the cost of intelligence”; searched “Satya Nadella cost of intelligence frontier”; read thenextweb.com)",
+    "Simon Willison: Here's my video demo of Datasette Apps - think Claude : confirmed (searched “Simon Willison Datasette Apps Claude Artifacts”; read simonwillison.net)",
+    "Sources: the DOJ is investigating Alice Huang for possibly violating t: confirmed (searched “Alice Huang DOJ investigation FARA Sarah N Lynch CBS News”; read cbsnews.com)",
+    "A profile of Ron Conway, who helped Democrats win Congress, and his ne: confirmed (searched “Ron Conway Project Blueprint San Francisco Standard”; searched “Ron Conway Project Blueprint San Francisco Standard Emily Shugerman”; searched “Ron Conway Project Blueprint AI”)"
+  ],
+  "threads": [
+    "Microsoft Copilot strategy and platform updates: Satya Nadella says AI models are capable enough for everyday",
+    "Simon Willison coding tools and agent outputs: Simon Willison demos Datasette Apps for in-tool web apps",
+    "US tech export controls and national security enforcement: DOJ investigates Alice Huang for potential foreign agent vio"
+  ],
+  "videos": {
+    "OpenAI": "ok (13 in feed, 0 new)",
+    "Anthropic": "ok (13 in feed, 1 new)",
+    "Google DeepMind": "ok (14 in feed, 4 new)",
+    "Google for Developers": "ok (13 in feed, 2 new)",
+    "AI at Meta": "ok (10 in feed, 0 new)",
+    "Microsoft Research": "ok (10 in feed, 0 new)",
+    "NVIDIA": "ok (9 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 2 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 2 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 2 new)",
+    "No Priors": "ok (3 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (1 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (2 in feed, 0 new)",
+    "20VC": "ok (5 in feed, 0 new)"
+  },
+  "videos_kept": "15 kept from 15 new",
+  "tagged": 4,
+  "trackers": "filed 2 stories; updated us-china, ai-regulation",
+  "claims": "331 tracked, 324 open, 0 updated this run",
+  "model_tracker": "81 models, 1 changes today",
+  "briefing": "4 themes from 20 stories",
+  "india_briefing": "2 themes from 2 stories",
+  "self_review": "17 lines written to data/self_review.md",
+  "photos": "3 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "7 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":23}",
+  "ai_requests_run": 31,
+  "ai_tokens_run": 59886,
+  "ai_requests_today": 31,
+  "provider_log": []
+}
