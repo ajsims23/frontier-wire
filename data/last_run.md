@@ -1,104 +1,85 @@
-## Frontier Wire newsroom run — 2026-12-07T15:51:01+00:00
+## Frontier Wire newsroom run — 2026-12-07T18:51:03+00:00
 
-Fetched 3047 items · fresh 32 · judged 36 · kept 11 · **written 4**
-AI: 40 requests, 127,879 tokens this run · 234 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing OpenAI's pretraining proposals and CoreWeave funding while tracking agent security and infrastructure.
-  Priorities: OpenAI Chief Scientist Jakub Pachocki proposes AI labs establish a mut (OpenAI Chief Scientist Jakub Pachocki proposing a mutual, enforceable pretraining stopping point is major safety and policy news.); Jane Street invests an additional $3B in CoreWeave to fund its backlog (Jane Street pouring another $3B into CoreWeave highlights massive ongoing neocloud capital intensity.); Poland-based Viktor, which builds an AI agent that operates like a vir (Viktor raising a $100M Series B at a $2B valuation signals continued massive investor appetite for enterprise AI agents.); Kora Security, which builds security AI agents for customers using pre (Kora Security emerging from stealth adds to the rapid surge in AI security startups we are tracking.); What AI math is like: a look into the sub-n-log-n multiplication algor (Vitalik Buterin breaking down sub-n-log-n matrix multiplication adds crucial depth to our math and model research coverage.)
-  Thin areas: models, safety
-  Searches: OpenAI pretraining stopping point perplexity: 0 new; CoreWeave Jane Street funding 3 billion: 3 new; Jensen Huang ouster open source AI: 1 new
-  Dig deeper: OpenAI Chief Scientist Jakub Pachocki proposes AI labs establish a mut; Jane Street invests an additional $3B in CoreWeave to fund its backlog
-Research agent: investigated 5 stories with 12 tool calls, confirmed 4
-Daily briefing: 3 themes from 20 stories (1 removed by checks)
-Threads updated: OpenAI proposes limits and stopping points on superintellige: OpenAI chief scientist proposes mutual pretraining stopping ; ATI security layer and Dante Security agent monitoring: Kora Security emerges from stealth with $20M seed to build s
-Videos: 14 kept from 15 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (11 in feed, 1 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Builders desk: picked 7 from 58 candidates; 5 with pictures, 0 with videos
-Top Voices: 3 debates from 50 posts by 6 people; 4 portraits, 2 pictures
+Fetched 3049 items · fresh 27 · judged 40 · kept 10 · **written 5**
+AI: 38 requests, 98,720 tokens this run · 272 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing major agent interoperability consortia and California's strict new AI auditing legislation.
+  Priorities: Nvidia, Microsoft, and OpenAI team up to connect AI agents (Major industry consortium between Nvidia, Microsoft, OpenAI, and Notion for agent standards.); California lawmakers introduce the Assure Act, which would embed audit (California's Assure Act introduces aggressive state auditor positioning and emergency model training powers.); Chinese filings detail Nvidia's 2020 "secret agreement" with China's g (New Chinese filings reveal historical Nvidia-China agreements regarding the Mellanox acquisition.); AI’s cryptography scare exposed a communication problem that isn’t goi (Follow-up analysis on the cryptography communication crisis triggered by recent AI flaws.); Poland-based Viktor, which builds an AI agent that operates like a vir (Significant $100M Series B at a $2B valuation for Poland's AI virtual coworker startup Viktor.)
+  Thin areas: policy, india
+  Searches: Assure Act California AI auditor: 1 new; Nvidia Microsoft OpenAI agent standards consortium: 6 new; Nvidia China Mellanox secret agreement filing: 6 new
+  Dig deeper: Nvidia, Microsoft, and OpenAI team up to connect AI agents; California lawmakers introduce the Assure Act, which would embed audit
+Research agent: investigated 5 stories with 13 tool calls, confirmed 3
+Daily briefing: 4 themes from 20 stories
+Threads updated: California AI model standards and state regulation: California lawmakers introduce the Assure Act to regulate AI; Nvidia China export testimony fallout and investigations: Chinese filings detail Nvidia's 2020 secret agreement with B
+Videos: 15 kept from 15 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (10 in feed, 1 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
 Photos: 3 saved, 1 unavailable
-Alerts: 15 events sent: {"subscribers":5,"sent":0,"queued":28}
-Claims: 341 tracked, 334 open, 0 updated this run
-Trackers: filed 4 stories; updated frontier-race, agent-safety, ai-infrastructure, ai-money
-Model tracker: 81 models, 4 changes today
-Tagged 4 stories by sector, region and deal
-Time: gather 107s, plan 8s, judge 40s, verify and write 296s, videos 20s, tagging 8s, trackers 229s, claims 47s, builders 64s, top voices 82s, briefing 18s, photos 1s, alerts 4s
+Alerts: 20 events sent: {"subscribers":5,"sent":0,"queued":44}
+Claims: 342 tracked, 335 open, 0 updated this run
+Trackers: filed 4 stories; updated us-china, ai-regulation, agent-safety, ai-money
+Model tracker: 81 models, 8 changes today
+Tagged 5 stories by sector, region and deal
+Time: gather 114s, plan 2s, judge 32s, verify and write 98s, videos 5s, tagging 9s, trackers 16s, claims 2s, briefing 5s, photos 2s, stock photos 30s, alerts 8s
 
 ### New stories
-- **safety** — [OpenAI chief scientist proposes mutual pretraining stopping points using perplexity scores](https://techmeme.com/261207/p45)  
-  OpenAI Chief Scientist Jakub Pachocki proposed that AI labs establish a mutual, enforceable stopping point for pretraining using proprietary perplexity scores. Pachocki argues that common caps are needed to pause development until researchers can better understand and monitor AI behavior.  
-  _3 source(s), 2 verified quote(s)_
-- **industry** — [Jane Street invests $3B more in CoreWeave as part of financing package](https://techmeme.com/261207/p37)  
-  Jane Street invested an additional $3 billion in AI cloud-services provider CoreWeave, following a $1 billion investment in April. CoreWeave also raised $650 million through an at-the-market equity program as part of a broader financing package to fund its operations through 2027.  
-  _5 source(s), 0 verified quote(s)_
-- **research** — [Vitalik Buterin analyzes AI-discovered sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)  
-  OpenAI published research detailing an integer multiplication algorithm that breaks the O(n log n) theoretical bound, accompanied by formal proofs verified in Lean. Ethereum co-founder Vitalik Buterin noted that while the mathematical discovery is valid, the algorithm requires inputs exceeding 2^(2^182) bits to outperform prior records.  
-  _2 source(s), 1 verified quote(s)_
-- **industry** — [Kora Security emerges from stealth with $20M seed to build security AI agents](https://techmeme.com/261207/p43)  
-  Cybersecurity startup Kora Security launched with $20 million in seed funding led by Team8 and Striker. The company builds and runs tailored AI agents for enterprise security teams using pre-built integrations.  
+- **industry** — [Nvidia, Microsoft, and OpenAI form consortium to connect AI agents](https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)  
+  Nvidia, Microsoft, OpenAI, and Notion formed a new consortium to connect AI agents across platforms using “Interoperable Context” standards. The initiative allows agents to share skills, plugins, and instructions, sparing users from repeatedly re-teaching them.  
+  _9 source(s), 0 verified quote(s)_
+- **policy** — [California lawmakers introduce the Assure Act to regulate AI developers](https://techmeme.com/261207/p52)  
+  California lawmakers introduced the Assure Act, aiming to address public concerns over AI technology developed by companies like OpenAI and Anthropic. The bill would embed auditors inside AI companies and grant state officials emergency powers to halt model training.  
+  _2 source(s), 0 verified quote(s)_
+- **policy** — [Chinese filings detail Nvidia's 2020 secret agreement with Beijing](https://techmeme.com/261207/p46)  
+  Chinese corporate and government records reviewed by CBS News show Nvidia made a confidential agreement with Beijing in 2020 to secure approval for its $6.9bn Mellanox acquisition. The terms included supplying chips to China and a commitment not to move critical technology from the Israeli firm to the US.  
+  _7 source(s), 1 verified quote(s)_
+- **industry** — [Viktor raises $100M Series B at $2B valuation for AI agent](https://techmeme.com/261207/p44)  
+  Poland-based startup viktor.com raised a $100M Series B round led by DST Global at a $2B valuation. The company builds Viktor, an AI agent that operates as a virtual coworker and reached $50M in annualised revenue.  
   _3 source(s), 0 verified quote(s)_
+- **research** — [Startup BosonAI releases benchmark testing voice cloning in 110 languages](https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai)  
+  Startup BosonAI released Higgs-Multilingual, an open-source text-to-speech benchmark evaluating voice cloning across 110 languages using reference recordings from over 8,000 speakers. Testing results show that top models achieve word error rates between 7.9% and 10.5% while varying in speaker similarity.  
+  _1 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Harness Adapters for All, Now! — not AI: Too brief and uninformative to evaluate as a significant model release or tool launch.
-- Tesla, SpaceX call off merger over disagreements on valuation — not AI: Tesla and SpaceX merger called off; no AI angle in the source.
-- QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety — score 5: QIZ Security raising a $19 million Series A for encryption focuses on general cybersecurity rather than AI core developments.
-- OpenAI’s chief scientist: “We must establish a stopping point” — score 6: Duplicate of 3e3f87052934 covering OpenAI chief scientist Jakub Pachocki proposing a stopping point for pretraining.
-- Tidal is getting rid of 29 million AI songs nobody asked for — score 4: Tidal removing AI songs is routine content moderation and music industry cleanup, not a major AI development.
-- IPO-Bound Atomberg Posts ₹15.9 Cr Profit In H1 FY27, Revenue Jumps 47% — not AI: Standard financial results for a consumer appliance maker with no AI angle.
-- Licious’ FY26 Loss Increases 28% To ₹279 Cr, Revenue Crosses ₹1,100 Cr — not AI: Meat delivery unicorn earnings report with no AI relevance.
-- AI-Led Attacks Pushing Defenders Into Panic Patching — score 4: Generic cybersecurity article on AI-driven attacks without specific major news or product announcements.
-- BigBasket To Shut bbDaily In 18 Cities Amid Quick Commerce Push — not AI: Quick commerce and grocery delivery shut down news with no AI relevance.
-- Suryakumar Yadav Backs Sugar Replacement Brand The Sweet Change — not AI: D2C consumer startup funding news with no AI connection.
-- How Bout India uses human expertise to plan personalized trips where AI falls short — score 4: Profile of a travel startup emphasizing human curation over AI, secondary AI mention.
-- OYO parent firm PRISM prices IPO at Rs 12-13 per share — not AI: General IPO news for an Indian hospitality company without any AI angle.
-- Atomberg Technologies’ IPO to open on Dec 11 — not AI: IPO announcement for consumer electronics maker with no AI focus.
-- Verizon agrees to acquire PE-owned broadband operator Fidium for ~$6.5B and mid-band wireless spectrum licenses across 98 US markets from Array for $1.5B (Kelcee Griffis/Bloomberg) — not AI: Verizon broadband and wireless spectrum acquisition; no AI angle.
-- Nasdaq and NYSE Arca launch 23/5 trading, with an overnight session from 9pm to 4am ET, to cater to global demand driven by crypto and tokenized securities (Tanaya Macheel/CNBC) — not AI: Nasdaq and NYSE Arca launching 23/5 trading sessions; general equity market news.
-- Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, with plans to expand to Meta's AI glasses in the coming months (Meta Newsroom) — score 7: Meta launches Muse personal AI agent in the EU across mobile platforms and web, expanding to AI glasses. Notable regional rollout for Meta's consumer AI agent.
-- Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement "did the dirty work by spreading rumors" (Eric S. Raymond/@esrtweet) — score 4: Speculative commentary by Eric S. Raymond on Jensen Huang's ouster and open-source AI politics; falls under routine commentary/opinion.
-- Alphabet's Wing expands its drone delivery partnership with DoorDash to launch in US cities including Houston, Detroit, Kansas City, Philadelphia in 2027 (Esther Fung/Wall Street Journal) — score 3: Alphabet's Wing expanding drone delivery with DoorDash; logistics and drone operations with negligible AI relevance.
-- Polish game maker CD Projekt RED plans to grow its developer workforce by 20%+ to 1,300+ by the end of 2027 and is targeting a 2028 release for The Witcher 4 (Adrianna Ebert/Reuters) — not AI: CD Projekt RED workforce expansion and Witcher 4 timeline; standard gaming industry news.
-- The NYT agrees to acquire Letterboxd for $330M, closing in early 2027, adding 35M monthly users to its products; Letterboxd projects ~$15M in 2026 earnings (New York Times) — not AI: New York Times acquiring Letterboxd for $330M; media and entertainment M&A.
-- Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients (New York Times) — score 8: Southeast Asia emerging as a major AI computing hub for Chinese tech giants navigating US chip export restrictions; significant AI infrastructure and geopolitical reporting.
-- Jensen Huang’s Case Signals A Global Race For AI Sovereignty — score 4: General commentary and opinion piece on geopolitical AI sovereignty tied to recent news.
-- Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May (Iain Martin/Forbes) — could not verify yet; will retry next run
-- Cohere updates its open-source transcription model, launches a nano version — could not verify yet; will retry next run
-- WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 (Megan Graham/Wall Street Journal) — could not verify yet; will retry next run
-- Owning AI Infrastructure Won’t Win Indian IT the Enterprise AI Budget — could not verify yet after a second try; dropped
-- IndiaAI mission to fund cancer AI Pilot testing across National Cancer Grid hospitals — could not verify yet; will retry next run
-- Lenskart Backs AI Customer Engagement Startup Comify — could not verify yet; will retry next run
+- The Flattening of Culture Enters the A.I. Era — score 4: Cultural commentary piece with a light AI angle, better suited for general essays.
+- The smooth 4D Poincaré conjecture is false — duplicate of 4fe206ab087a
+- Show HN: Low-Poly Version of Helsinki — not AI: Show HN project creating a low-poly version of Helsinki, no AI angle.
+- Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s — score 4: Hacker News link about optimizing a model version on B200s, lacks substantive verification.
+- OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations — score 4: Lawsuit dismissal motion regarding a tragic shooting incident is legal news rather than a significant AI product, research, or policy development.
+- Cohere updates its open source transcription model, launches a nano version — score 5: Minor incremental model update (transcription cleaning and nano version) from Cohere, falling below our threshold for major model releases.
+- AI’s cryptography scare exposed a communication problem that isn’t going away — duplicate of 819f28e69b8a
+- Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious — score 3: Gaming company admitting to AI-assisted writing after fan suspicion is peripheral gaming/culture news with a weak AI angle.
+- IIT Delhi invites applications for 6-month electric vehicle technology programme; check fee, course details — not AI: General EV course announcement, no AI angle.
+- Apple may change how iPhone users download apps as it explores a new App Store model for AI agents: Report — duplicate of 1784b45674fa
+- Fibe leans on merchant-sourced loans to fuel growth as IPO nears — not AI: Fintech IPO and loan story, no AI angle.
+- Accenture fires Americas CEO for employee relationship, Manish Sharma to take over the role — not AI: Executive dismissal at Accenture, not AI-specific.
+- NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers (Jacob Robbins/PitchBook) — score 3: Venture capital fund-raising geographic trends report, general finance/VC news rather than a core AI development.
+- Have I Been Pwned: DoorDash's data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch) — not AI: DoorDash data breach disclosure with no AI angle.
+- London-based Arondite, whose AI tools help militaries manage drones, ground robots, and sensors from different manufacturers, raised a $30M Series A (John Reynolds/Tech.eu) — score 5: Arondite raising a $30M Series A for military drone and robot AI management tools is an early-stage funding round below major frontier thresholds.
+- Israel-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8 (Lucas Ropek/TechCrunch) — score 4: Cybersecurity migration startup funding round with a general enterprise security focus rather than core AI technology.
+- Nvidia made secret China deal to circumvent US export controls: report — score 3: Duplicate of de1e1217eb8d
+- Chinese filings detail Nvidia’s 2020 deal with Beijing over Mellanox — score 3: Duplicate of de1e1217eb8d
+- Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers' Chase cards to make purchases on their behalf (Yueqi Yang/The Information) — could not verify yet; will retry next run
+- IndiaAI mission to fund cancer AI Pilot testing across National Cancer Grid hospitals — could not verify yet after a second try; dropped
+- Shravin Bharti Mittal-founded Unbound raises $200M in Fund III — could not verify yet; will retry next run
+- Safeguards for autonomous systems must advance alongside AI capabilities: RBI Dy Guv — could not verify yet; will retry next run
+- Lenskart Backs AI Customer Engagement Startup Comify — could not verify yet after a second try; dropped
 
 </details>
 
-### Sources with problems
-- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
-For more i
-- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
-F
-
 <details><summary>Research agent's work</summary>
 
-- OpenAI Chief Scientist Jakub Pachocki proposes AI labs establish a mut: confirmed (searched “Jakub Pachocki perplexity stopping point pretraining MIT Technology Review”; read technologyreview.com)
-- Jane Street invests an additional $3B in CoreWeave to fund its backlog: confirmed (searched “Jane Street CoreWeave 3B Aaron Weinman Bloomberg”; read bloomberglaw.com; searched “CoreWeave raises 650M Jane Street Aaron Weinman”)
-- Poland-based Viktor, which builds an AI agent that operates like a vir: unconfirmed (searched “Viktor AI agent $100M Series B DST $2B valuation”; searched “Viktor AI startup DST $2B valuation”; searched “"Viktor" "DST" Series B valuation Poland AI”)
-- What AI math is like: a look into the sub-n-log-n multiplication algor: confirmed (searched “vitalik sub-n-log-n multiplication algorithm ai math”; read cryptobriefing.com)
-- Kora Security, which builds security AI agents for customers using pre: confirmed (searched “Kora Security $20M seed Team8 Striker Forbes”; read siliconangle.com)
+- Nvidia, Microsoft, and OpenAI team up to connect AI agents: confirmed (searched “Nvidia Microsoft OpenAI AI agents interoperable context standards Bloomberg”; read thenextweb.com)
+- California lawmakers introduce the Assure Act, which would embed audit: unconfirmed (searched “California Assure Act AI Maxwell Zeff Wall Street Journal”; searched “California Assure Act AI auditors”; searched “Assure Act California AI Maxwell Zeff”)
+- Chinese filings detail Nvidia's 2020 "secret agreement" with China's g: confirmed (searched “Nvidia secret agreement China Mellanox Josh Boswell CBS News”; read msn.com; read cryptobriefing.com)
+- Poland-based Viktor, which builds an AI agent that operates like a vir: confirmed (searched “Viktor AI $100M Series B DST $2B valuation”; read thenextweb.com)
+- Source: JPMorgan Chase is in talks with AI companies to set up integra: unconfirmed (searched “JPMorgan Chase AI agents credit card purchases Yueqi Yang The Information”; searched “JPMorgan Chase talks AI companies integrations agents Chase cards The Information”; searched “"JPMorgan Chase" "AI companies" integrations agents cards "The Information"”)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 3e3f87052934 for 'OpenAI’s chief scientist: “We must establish a sto'
+- ignored made-up duplicate id de1e1217eb8d for 'Nvidia made secret China deal to circumvent US exp'
+- ignored made-up duplicate id de1e1217eb8d for 'Chinese filings detail Nvidia’s 2020 deal with Bei'
+- dropped unverifiable quote (Ivan Zhao): We care about what the agent reads and writes — specifically…
+- dropped unverifiable quote (Fryd Wiatrowski): At viktor.com we have one rule: whatever we do, we do it for…
+- dropped unverifiable quote (Tom Stafford): We are moving from AI as a co-pilot to AI as a co-worker…
+- dropped unverifiable benchmark: OmniVoice OmniVoice word error rate 3.9%
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 6 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini: 503 (server busy) on several tries; resting it for 2 minutes
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: 503 (server busy); trying next model
-- gemini/gemini-3.5-flash: 503 (server busy); trying next model
-- gemini: 503 (server busy) on several tries; resting it for 2 minutes
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- 3 kept item(s) carried over to the next run
