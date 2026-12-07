@@ -1,87 +1,89 @@
-## Frontier Wire newsroom run — 2026-12-07T06:50:59+00:00
+## Frontier Wire newsroom run — 2026-12-07T09:50:55+00:00
 
-Fetched 3006 items · fresh 28 · judged 30 · kept 10 · **written 6**
-AI: 37 requests, 95,546 tokens this run · 106 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing OpenAI's internal leadership shifts and Dario Amodei's global pacing proposals alongside enterprise AI agent funding.
-  Priorities: Greg Brockman has become OpenAI's de facto number two, overseeing more (Greg Brockman becoming OpenAI's de facto number two ahead of an IPO is a major industry signal.); Dario Amodei proposes pacing AI development globally, with democracies (Dario Amodei's call for global AI pacing, regulation, and chip export curbs addresses key geopolitical shifts.); Israel-based Mint Security, which monitors and secures AI agents acros (Mint Security's $27M Series A highlights the booming market for securing enterprise AI agents.); Outset, whose AI agents help Microsoft and other companies conduct cus (Outset's $80M Series C at an $800M valuation underscores massive investor appetite for customer-survey agents.); Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to enc (Bitcoin nearing a 3-year low due to AI cryptanalysis threats connects AI safety breakthroughs to financial markets.)
-  Thin areas: india
-  Searches: OpenAI IPO Greg Brockman: 2 new
-  Dig deeper: Greg Brockman has become OpenAI's de facto number two, overseeing more; Dario Amodei proposes pacing AI development globally, with democracies
-Research agent: investigated 5 stories with 13 tool calls, confirmed 5
-Daily briefing: 3 themes from 20 stories
-Threads updated: OpenAI funding struggles and restructuring ahead of IPO: OpenAI shifts focus to revenue and IPO preparation under Gre; ATI security layer and Dante Security agent monitoring: Mint Security emerges from stealth with $35 million to secur
-Videos: 14 kept from 16 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 3 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 2 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Photos: 4 saved, 1 unavailable
-Alerts: 13 events sent: {"subscribers":5,"sent":0,"queued":35}
-Claims: 334 tracked, 327 open, 0 updated this run
-Trackers: filed 6 stories; updated us-china, ai-infrastructure, ai-money
+Fetched 3047 items · fresh 41 · judged 45 · kept 16 · **written 5**
+AI: 44 requests, 106,532 tokens this run · 150 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing the fallout from Nvidia investigations and AI market shifts while tracking global AI math and enterprise trends.
+  Priorities: The Jensen Huang scandal could force Nvidia to reveal the dollar value (Nvidia Megaspeed transaction disclosures and fallout under scrutiny.); Analysis: 32 of the 100 most-studied open math problems were resolved  (Massive surge in solved open math problems using cheap AI compute.); Analysts: US AI labs may widen their lead over Chinese rivals in 2027, (Latest analysis on US-China lab gap and chip access restrictions.); Bloomberg Intelligence revises neoclouds' capex forecast for 2027 to 2 (Bloomberg Intelligence slashing neoclouds capex forecasts significantly.); Bankers resent paying frontier AI labs to patch AI-exposed vulnerabili (Banking sector facing massive unexpected cybersecurity overhauls for AI vulnerabilities.)
+  Thin areas: research, business
+  Searches: Nvidia Megaspeed scandal investigation: 2 new; neoclouds capex forecast Bloomberg Intelligence: 2 new
+  Dig deeper: The Jensen Huang scandal could force Nvidia to reveal the dollar value; Analysis: 32 of the 100 most-studied open math problems were resolved 
+Research agent: investigated 5 stories with 15 tool calls, confirmed 2
+Daily briefing: 4 themes from 20 stories
+Threads updated: Nvidia China export testimony fallout and investigations: Jensen Huang scandal could force Nvidia to disclose Megaspee; Nscale IPO and neocloud capex forecast revisions: Bloomberg Intelligence revises neoclouds' capex forecast dow; US tech export controls and national security enforcement: US AI labs may widen lead over Chinese rivals in 2027; Nvidia China export testimony fallout and investigations: Nvidia faces scrutiny over Megaspeed relationship and financ
+Videos: 13 kept from 13 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 4 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (9 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 4 saved, 0 unavailable
+Alerts: 13 events sent: {"subscribers":5,"sent":0,"queued":33}
+Claims: 335 tracked, 328 open, 0 updated this run
+Trackers: filed 5 stories; updated us-china, india-ai, ai-infrastructure, ai-money
 Model tracker: 81 models, 2 changes today
-Tagged 6 stories by sector, region and deal
-Time: gather 112s, plan 2s, judge 7s, verify and write 78s, videos 4s, tagging 3s, trackers 40s, claims 2s, briefing 2s, stock photos 3s, alerts 3s
+Explainers: 1 added to earlier stories
+Tagged 5 stories by sector, region and deal
+India briefing: 3 themes from 3 stories
+Time: gather 103s, plan 2s, judge 16s, verify and write 135s, videos 4s, tagging 2s, explainers 1s, trackers 14s, claims 2s, briefing 26s, stock photos 2s, alerts 7s
 
 ### New stories
-- **industry** — [OpenAI shifts focus to revenue and IPO preparation under Greg Brockman](https://techmeme.com/261207/p7)  
-  OpenAI president Greg Brockman told employees in an internal memo that top-line revenue will be the company's most important business metric as it prepares to go public. The memo followed reports that OpenAI's annualized revenue ended November at about $50 billion, nearly 20% below its internal fourth-quarter target.  
-  _5 source(s), 0 verified quote(s)_
-- **policy** — [Dario Amodei proposes global AI pacing through regulation and export controls](https://techmeme.com/261207/p3)  
-  Anthropic CEO Dario Amodei proposed a decentralized approach to pacing global AI development using democratic regulation, chip export controls, and restrictions on distillation. He stated that neither Anthropic nor the U.S. industry should pause unilaterally, though he would support a verifiable global pause involving China if it were possible.  
-  _2 source(s), 1 verified quote(s)_
-- **industry** — [Outset raises $80 million Series C at $800M valuation for AI customer research](https://techmeme.com/261206/p22)  
-  Customer research startup Outset raised an $80 million Series C funding round led by Scale Venture Partners at an $800 million valuation. The company uses AI agents to conduct and synthesize in-depth customer interviews for enterprise clients including Microsoft, Uber, and Nestlé.  
-  _5 source(s), 2 verified quote(s)_
-- **safety** — [Bitcoin drops near three-year low amid AI encryption fears](https://economictimes.indiatimes.com/tech/technology/bitcoin-hovers-near-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption/articleshow/136515763.cms)  
-  Bitcoin fell to $40,952.89 over the weekend as fears that AI advances could break current encryption systems rattled crypto markets. The drop prompted Standard Chartered to halve its 2027-end bitcoin forecast to $100,000.  
+- **industry** — [Jensen Huang scandal could force Nvidia to disclose Megaspeed transactions](https://techmeme.com/261207/p21)  
+  The ongoing Jensen Huang scandal could compel Nvidia to disclose the dollar value of its transactions with Megaspeed, a figure it previously avoided sharing. Following congressional testimony regarding chip export controls and supply chains, lawmakers are probing Nvidia's financial reporting and revenue details.  
+  _3 source(s), 2 verified quote(s)_
+- **industry** — [Bloomberg Intelligence revises neoclouds' capex forecast down by 40%](https://techmeme.com/261207/p18)  
+  Bloomberg Intelligence reduced its 2027 to 2030 capital expenditure forecast for AI neoclouds from $1.27 trillion to $754.8 billion. The downward revision is driven by financing, permitting, and construction challenges, alongside reports that infrastructure spending is outpacing revenue.  
   _3 source(s), 0 verified quote(s)_
-- **industry** — [Mint Security emerges from stealth with $35 million to secure AI agents](https://techmeme.com/261207/p6)  
-  Mint Security has emerged from stealth with $35 million in combined seed and Series A funding, featuring a $27 million Series A round led by Accel and Dell Technologies Capital. The Israeli cybersecurity startup offers a platform designed to discover, monitor, and protect AI agents across corporate systems.  
-  _5 source(s), 1 verified quote(s)_
-- **voices** — [Simon Willison highlights common user interface tells in LLM-generated designs](https://simonwillison.net/2026/Dec/7/llm-ui-smells)  
-  Simon Willison highlighted recurring stylistic quirks in user interface designs generated with tools like Claude, such as monospace eyebrows and performative marketing copy. Taylor Finley collected these design tells in a Gist designed to be pasted into an agent for an audit pass.  
-  _1 source(s), 0 verified quote(s)_
+- **research** — [US AI labs may widen lead over Chinese rivals in 2027](https://techmeme.com/261207/p22)  
+  Bloomberg Intelligence reported that US AI labs are expected to widen their lead over Chinese competitors in 2027 due to new chip restrictions and domestic supply constraints. Chinese developers had previously narrowed the performance gap to 3 per cent in September.  
+  _4 source(s), 0 verified quote(s)_
+- **policy** — [Nvidia faces scrutiny over Megaspeed relationship and financial transparency](https://msn.com/en-us/news/other/nvidia-flagged-megaspeed-17-months-before-commerce-acted-now-a-senator-wants-answers-under-oath/ar-AA2iZLzc)  
+  Nvidia faces ongoing investigations and potential financial disclosures regarding its transactions with Singapore-based customer Megaspeed. A senator is seeking answers under oath, and investigations are probing whether Nvidia knew the final destination of its chips.  
+  _2 source(s), 0 verified quote(s)_
+- **industry** — [HCLTech explores $500 million fund for AI and deeptech startups](https://analyticsindiamag.com/ai-news/hcltech-explores-500-million-ai-and-deeptech-investment-fund-report)  
+  HCLTech is in talks to launch a $500 million fund to invest in artificial intelligence and deeptech startups. The proposed vehicle would expand the IT services major's investment strategy beyond individual deals.  
+  _2 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Data centers in space don't work — not AI: General space tech and physics discussion with no AI angle.
-- Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre> — not AI: ASCII art demo with no AI relevance.
-- FirstCry Subsidiary Swara Baby Cuts IPO Size To ₹632 Cr After Undersubscription — not AI: Retail subsidiary IPO adjustment, not AI news.
-- Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation — not AI: Fintech lending IPO pricing, not AI news.
-- Atomberg’s IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr — not AI: Consumer appliances IPO update, not AI news.
-- OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation — not AI: Hospitality group IPO pricing details, not AI news.
-- Charging citizens for Aadhaar cards was once considered: Who should pay for digital public infrastructure? — not AI: Discussion on Aadhaar and digital public infrastructure funding; no AI angle.
-- Exclusive: Shivnath Thukral to join Google as VP for Govt Affairs & Public Policy for India — score 4: Routine executive appointment in public policy, not significant for global AI development or strategy.
-- “We will never give up on our regulatory space”: Piyush Goyal on digital trade — score 3: General digital trade and regulatory policy comments without specific focus on AI.
-- Microsoft Copilot users face new weekly limits despite 'extensive usage' promise: What subscribers should know — score 5: Incremental usage limits introduced for Microsoft Copilot features.
-- Opening a free demat account? Three stock market indicators to understand before you invest — not AI: Stock market investing guide; no AI angle.
-- PathnSitu Biotechnologies raises Rs 105 Cr in funding round led by HealthQuad Fund III — not AI: Biotech fundraising announcement with no AI relevance.
-- How QUIPU is building the memory layer underneath enterprise AI agents — score 4: An early-stage startup feature about an enterprise memory layer, too minor for global frontier coverage and routine content.
-- Filing: Japanese HR software provider WHI Holdings postpones what was set to be Japan's biggest IPO of 2026 after a data leak derailed the ~$652M listing plan (Yasutaka Tamura/Bloomberg) — not AI: Japanese HR software IPO postponed due to a data leak, lacking an AI angle.
-- Abu Dhabi-based trading platform Sarwa raised a $40M Series C led by Portage, with Tencent and Inovia Capital participating, sources say at a $100M+ valuation (Swetha Gopinath/Bloomberg) — not AI: Middle Eastern fintech trading platform funding round with no specific AI focus.
-- Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy's stock fell ~20% in a week (Jason Shubnell/The Block) — not AI: Cryptocurrency and Bitcoin news; no AI angle.
-- OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT's Dots agent in everyday life (Lee Jae-eun/CHOSUNBIZ) — score 4: A retail pop-up store opening in Seoul is a minor marketing and promotional event rather than core frontier AI news.
-- Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025 (Jagmeet Singh/TechCrunch) — duplicate of 7e6dd98f875f
-- Analysis: SoftBank's credit risk hits its highest level since 2009 as OpenAI's slowing revenue growth raises concerns about its ability to recoup big AI bets (Takahiko Hyuga/Bloomberg) — already covered (story 9b26263f8340)
-- Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M (Patrick Hatzis/FreightWaves) — could not verify yet; will retry next run
-- Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026 — could not verify yet; will retry next run
-- Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico (John Reynolds/Tech.eu) — could not verify yet after a second try; dropped
+- Learnings from running an LLM honeypot network — not AI: General security honeypot discussion without specific AI frontier breakthroughs.
+- A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit — not AI: Routine startup executive lawsuit over personal loans without AI relevance.
+- FreeCAD 26.3 released, moving to three releases a year — not AI: CAD software release update, not AI news.
+- Satya Nadella Says AI’s Economic Value Matters More Than Model Intelligence — duplicate of c5aa9c40c68c
+- Shivnath Thukral to Join Google as VP of Government Affairs and Public Policy for India — score 4: Executive appointment at Google India for public policy; adjacent to tech policy but not specific AI news.
+- Travelstack IPO Subscribed 17% So Far On Day 2, QIBs Lead Demand — not AI: General travel tech IPO news without an AI focus.
+- Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network — not AI: Duplicate of Moving Tech funding round.
+- Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally — not AI: Cancer diagnostics funding round without a stated AI focus.
+- MHA committee rejects WhatsApp’s risk-based SIM-binding proposal — not AI: MHA committee WhatsApp SIM binding decision is a cybersecurity/messaging policy matter without an AI angle.
+- National consumer commission stays CCPA order against Ola’s pre-ride tipping, seeks data on consumer impact — not AI: Consumer protection ruling on ride-hailing tipping feature with no AI relevance.
+- Flipkart seeks RBI approval to transfer lending biz to PhonePe: Report — not AI: Fintech/NBFC licensing transfer news with no AI angle.
+- Views: A hash value, a certificate, and an expert approval—why digital evidence can still fail in court — not AI: General legal commentary on digital evidence rules without an AI focus.
+- Premium Looks, Practical Value: How HP ProBook 4 G2iS Is Redefining Business Laptop Design — not AI: General laptop product review without AI focus.
+- Will captive GCCs become the next big customers for India’s AI startups? — score 5: Speculative commentary on whether global capability centers will adopt Indian AI startup solutions.
+- Healthcare focused VC firm HealthKois raises $80M as first close for Fund III — score 3: Healthcare fund first close; AI is at most an adjacent theme in healthcare tech, not core news for our AI-focused audience.
+- Startup news and updates: daily roundup (December 7, 2026) — score 3: Routine daily startup roundup containing general manufacturing MoUs and updates.
+- Bank of America's former India CEO Kaku Nakhate is no more — not AI: Obituary for former Bank of America India CEO with no AI relevance.
+- The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times) — score 5: Mining industry adoption of AI for metal discovery and recovery is an adjacent enterprise automation trend.
+- Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times) — score 5: Healthcare adoption of AI raises routine questions about clinical accountability and medical deskilling.
+- European carmakers are turning to AI agents and other tools to increase productivity and shorten vehicle development cycles to keep pace with Chinese rivals (Kana Inagaki/Financial Times) — score 5: European automakers using AI agents to accelerate vehicle development cycles; adjacent automation story.
+- A profile of Gojek co-founder Nadiem Makarim, the ex-education minister of Indonesia sentenced to 9 years in prison for power abuses over a Chromebook contract (Bloomberg) — not AI: Profile of Gojek co-founder's legal troubles over a Chromebook contract; no AI relevance.
+- Japanese news aggregation app SmartNews and its backers raised ~$70.3M in a Tokyo IPO, valuing the company at ~$270M; it was valued at $2B after a 2021 raise (Yasutaka Tamura/Bloomberg) — not AI: SmartNews IPO in Tokyo; general tech/news app story with no AI angle.
+- Indeed: US senior-level job listings are up 18% YoY, while entry-level postings dip slightly, as employers value experienced workers who can oversee AI systems (Wall Street Journal) — score 5: Indeed data on senior-level job listings rising due to employers valuing workers who can oversee AI systems; adjacent labor market trends.
+- 'AI is Making Software Cheap, IT Firms Must Sell Something Else,' Says Nagarro's Anurag Sahay — variety: already 2 stories from analyticsindiamag.com this run
+- Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes (Greg Ip/Wall Street Journal) — variety: already 2 stories from wall street journal this run
+- Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute (Damon Binder/Defenses in Depth) — could not verify yet; will retry next run
+- Bankers resent paying frontier AI labs to patch AI-exposed vulnerabilities; BCG estimates global banks face a $25B cybersecurity overhaul sooner than expected (Financial Times) — could not verify yet; will retry next run
+- Latin America is seeing a rapid data center build-out, with 80+ facilities planned or being built in Brazil, where ~90% of power comes from renewable sources (Samantha Pearson/Wall Street Journal) — could not verify yet; will retry next run
+- Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026 — could not verify yet after a second try; dropped
+- Indian enterprises strong in AI architecture but lag in scaling business impact: Report — could not verify yet; will retry next run
 
 </details>
 
-### Sources with problems
-- `arxiv`: failed: ReadTimeout: The read operation timed out
-
 <details><summary>Research agent's work</summary>
 
-- Greg Brockman has become OpenAI's de facto number two, overseeing more: confirmed (searched “Greg Brockman OpenAI IPO Financial Times”; searched “Greg Brockman Financial Times OpenAI number two IPO”; searched “"Greg Brockman" "Financial Times" OpenAI number two”)
-- Dario Amodei proposes pacing AI development globally, with democracies: confirmed (searched “Dario Amodei pacing AI development chip exports distillation China”; read unite.ai)
-- Outset, whose AI agents help Microsoft and other companies conduct cus: confirmed (searched “Outset 80M Series C Scale Venture Partners 800M valuation”; searched “Fortune Outset 80M Series C Nick Lichtenberg”; read yahoo.com)
-- Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to enc: confirmed (searched “Bitcoin hovers near lowest in almost 3 years hurt by AI threat to encryption”; read msn.com; read businesstimes.com.sg)
-- Israel-based Mint Security, which monitors and secures AI agents acros: confirmed (searched “Mint Security AI 27M Series A Accel Dell CTech”; read calcalistech.com)
+- Analysis: 32 of the 100 most-studied open math problems were resolved : unconfirmed (searched “Damon Binder math problems AI May 32 of 100”; searched “Damon Binder Defenses in Depth math problems”; searched “Defenses in Depth math problems AI”)
+- The Jensen Huang scandal could force Nvidia to reveal the dollar value: confirmed (searched “Jensen Huang scandal Nvidia Megaspeed Jonathan Weil Wall Street Journal”; searched “Jonathan Weil Wall Street Journal Jensen Huang Megaspeed”; read techmeme.com)
+- Bloomberg Intelligence revises neoclouds' capex forecast for 2027 to 2: unconfirmed (searched “Bloomberg Intelligence neoclouds capex forecast 754 8B”; searched “Bloomberg Intelligence neoclouds capex forecast”; searched “neocloud spending forecast falls 40 Bloomberg Intelligence”)
+- Bankers resent paying frontier AI labs to patch AI-exposed vulnerabili: unconfirmed (searched “Bankers resent paying frontier AI labs BCG 25B cybersecurity overhaul Financial Times”; searched “Bankers resent paying frontier AI labs BCG 25B cybersecurity overhaul”; searched “BCG global banks 25B cybersecurity overhaul”)
+- Analysts: US AI labs may widen their lead over Chinese rivals in 2027,: confirmed (searched “Analysts US AI labs widen lead Chinese rivals 2027 Bloomberg”; read bloomberg.com; read japantimes.co.jp)
 
 </details>
 
 ### Notes
-- dropped non-quote (Greg Brockman): our most important business metric will be top-line revenue…
-- dropped unverifiable quote (Geoff Kendrick): Until Bitcoin is seen as successfully mitigating the risks p…
-- dropped non-quote (Brent Donnelly): Your bank deposits, if hacked, will still be there tomorrow.…
+- ignored made-up duplicate id 0d601e5446b5 for 'Namma Yatri Parent Moving Tech Raises ₹27 Cr To Ex'
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 2 kept item(s) carried over to the next run
+- 9 kept item(s) carried over to the next run
