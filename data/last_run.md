@@ -1,73 +1,97 @@
-## Frontier Wire newsroom run — 2026-12-08T15:51:08+00:00
+## Frontier Wire newsroom run — 2026-12-08T18:37:23+00:00
 
-Fetched 3041 items · fresh 33 · judged 36 · kept 12 · **written 7**
-AI: 44 requests, 137,874 tokens this run · 235 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing the fallout from Nvidia chip diversion and massive data center power infrastructure deals while tracking safety policy updates.
-  Priorities: Sources: Amazon is favored over Google and OpenAI to build the UK's la (Amazon favored to build the UK's largest data center (1.4GW) after Anthropic exits exclusive talks, a massive infrastructure play.); Nvidia keeps finding out about chip diversion from journalists (Journalists continuing to scoop Nvidia on chip diversion highlights ongoing enforcement and supply chain issues.); slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank (slice raises $100M at a $570M valuation to build an AI-native bank, significant for the India desk.); AI safety can’t wait — We need bold action now to protect the public (Microsoft's public push for urgent AI safety legislation and mandatory testing.); Cyber Security in the Age of Attack Agents: A Timeline and Analysis of (Important research paper mapping offensive agentic cyber security frameworks from 2024 to 2026.)
-  Thin areas: india, policy
-  Searches: Nvidia chip diversion journalists investigation: 2 new; Amazon UK data center Teesside Anthropic: 1 new
-  Dig deeper: Sources: Amazon is favored over Google and OpenAI to build the UK's la; Nvidia keeps finding out about chip diversion from journalists
-Research agent: investigated 5 stories with 15 tool calls, confirmed 3
-Threads updated: Data center expansion and power infrastructure challenges: Amazon is favored to build UK's largest data center in Teess; Nvidia chip smuggling expands to Europe: Nvidia general counsel questioned on reliance on investigati; Mistral AI specialized models and research rollout: TCS becomes first systems integrator to partner with Mistral
-Videos: 16 kept from 19 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (11 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 4 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 1 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 1 new)
-Photos: 5 saved, 0 unavailable
-Alerts: 23 events sent: {"subscribers":5,"sent":0,"queued":41}
-Model tracker: 81 models, 8 changes today
-Explainers: 1 added to earlier stories
-Tagged 11 stories by sector, region and deal
-Time: gather 109s, plan 2s, judge 38s, verify and write 389s, videos 94s, tagging 27s, explainers 87s, model tracker 694s, self-review 29s, stock photos 11s, alerts 12s
+Fetched 3081 items · fresh 80 · judged 80 · kept 14 · **written 6**
+AI: 46 requests, 157,952 tokens this run · 281 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing the fallout from Nvidia chip smuggling and crypto-AI policy friction while covering major model drops.
+  Priorities: Unsealed indictment: the DOJ adds Chinese CEO Shuwei Shao to a prosecu (Major update on the Megaspeed Nvidia chip smuggling indictment involving a Chinese CEO.); Anthropic updates its Usage Policy to prohibit using Claude to develop (Anthropic updates its usage policy regarding cryptography and security math, tying into recent government scrutiny.); Google launches Nano Banana 3, offering precise object-level editing a (Google's launch of Nano Banana 3 marks a significant release in the image generation and editing space.); Meta launches Muse Ember 1.1, saying it is smarter across agents, codi (Meta's launch of Muse Ember 1.1 at aggressive pricing reshapes the foundational model landscape.); Canva launches Cora, an AI assistant that generates designs across its (Canva's launch of Cora aims to cut AI costs drastically while expanding agentic design capabilities.)
+  Thin areas: policy, safety
+  Searches: Megaspeed Nvidia indictment DOJ China: 6 new; Anthropic cryptography security policy NSA: 6 new
+  Dig deeper: Unsealed indictment: the DOJ adds Chinese CEO Shuwei Shao to a prosecu; Anthropic updates its Usage Policy to prohibit using Claude to develop
+Research agent: investigated 5 stories with 15 tool calls, confirmed 4
+Threads updated: Meta Muse and Ember AI agent updates: Meta launches Muse Ember 1.1 with lower pricing and higher e; AI cryptanalysis breakthrough meets NSA pause request: Anthropic updates Usage Policy to ban using Claude to break ; Google Gemini and healthcare AI model rollouts: Google launches Nano Banana 3 with object-level editing and ; Nvidia China export testimony fallout and investigations: DOJ adds Chinese CEO to $2.5B Nvidia server diversion case
+Videos: 19 kept from 19 new · OpenAI ok (11 in feed, 1 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 6 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (11 in feed, 1 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 3 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Builders desk: picked 6 from 60 candidates; 6 with pictures, 1 with videos
+Top Voices: 2 debates from 50 posts by 6 people; 3 portraits, 2 pictures
+Photos: 6 saved, 0 unavailable
+Alerts: 24 events sent: {"subscribers":5,"sent":0,"queued":41}
+Claims: 354 tracked, 347 open, 0 updated this run
+Trackers: filed 6 stories; updated us-china, frontier-race, ai-regulation, agent-safety
+Model tracker: 81 models, 10 changes today
+Tagged 6 stories by sector, region and deal
+Time: gather 117s, plan 17s, judge 121s, verify and write 390s, videos 20s, tagging 294s, trackers 36s, claims 3s, builders 21s, top voices 28s, photos 3s, alerts 8s
 
 ### New stories
-- **industry** — [Amazon is favored to build UK's largest data center in Teesside](https://techmeme.com/261208/p20)  
-  Amazon has emerged as the frontrunner over Google and OpenAI to build the UK's largest data center on the 220-acre former Redcar Steelworks site in Teesside. The project follows Anthropic's exit from exclusive negotiations for the site, which is set to have access to 1.4 gigawatts of power by 2029.  
+- **models** — [Meta launches Muse Ember 1.1 with lower pricing and higher efficiency](https://techmeme.com/261208/p27)  
+  Meta released Muse Ember 1.1 globally through Muse Code and the Muse API at $0.07 per million input tokens and $0.35 per million output tokens. The model is positioned as a lower-cost, more efficient variant that performs better on agentic and coding tasks than its predecessor.  
   _5 source(s), 0 verified quote(s)_
-- **research** — [Paper tracks rise of agentic offensive cyber tools from 2024 to 2026](https://arxiv.org/abs/2612.11607)  
-  Researcher Xavier Bellekens analyzed 51 reported events from 2024 to 2026 tracking the shift of open-source agentic offensive frameworks from research prototypes to routine cyberattack tools. The study found the interval between a framework being publicly named and appearing in governmental security alerts shrank from approximately one year to five weeks.  
-  _1 source(s), 0 verified quote(s)_
-- **industry** — [Nvidia general counsel questioned on reliance on investigative reports for chip diversion](https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists)  
-  Lawmakers questioned Nvidia general counsel Tim Teter over why the company frequently learns about illegal chip diversion from investigative journalists rather than its own internal teams. Teter defended the company's reliance on press reports while pointing to Nvidia's Global Intelligence National Security team as a future resource.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Slice raises $100 Mn at $570 Mn valuation to build AI-native bank](https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank)  
-  Small finance bank slice raised $100 million in a funding round led by Goodwater Capital and Neo Group at a $570 million valuation. The company plans to use the capital to build an AI-native bank, strengthen cybersecurity, and support regulated operations.  
-  _2 source(s), 1 verified quote(s)_
-- **industry** — [Inco AI raises $45 million seed round to speed up AI inference](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents)  
-  Palo Alto startup Inco AI raised $45 million in a seed funding round to optimize AI inference workloads using AI agents. The six-month-old company states it currently serves about 4 trillion tokens daily.  
-  _2 source(s), 0 verified quote(s)_
-- **industry** — [TCS becomes first systems integrator to partner with Mistral on crash AI](https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai)  
-  Tata Consultancy Services (TCS) partnered with Mistral to become the first systems integrator to build customized solutions using Mistral's Crash Dynamics model. The collaboration aims to help carmakers accelerate engineering simulations and cut vehicle development time.  
+- **models** — [Canva launches Cora AI assistant, promising 90% lower AI costs](https://techmeme.com/261208/p37)  
+  Canva introduced Cora, an AI assistant that creates designs across its platform and claims to cut AI operating costs by 90% after a costly April AI revamp.  
+  _4 source(s), 2 verified quote(s)_
+- **policy** — [Anthropic updates Usage Policy to ban using Claude to break cryptography](https://techmeme.com/261208/p36)  
+  Anthropic updated its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security. The company said it expanded its cyber safeguards to address the accelerating mathematical capabilities of advanced models.  
   _5 source(s), 0 verified quote(s)_
-- **models** — [Roblox rolls out mobile AI game creation tool Build in the US](https://techmeme.com/261208/p18)  
-  Roblox launched its mobile AI game creation tool, Build, in the U.S. for age-verified players aged 9 and older. More than 1.3 million players have used the feature to publish over 300,000 games.  
+- **models** — [Google launches Nano Banana 3 with object-level editing and multi‑image generation](https://techmeme.com/261208/p31)  
+  Google released Nano Banana 3, an image generation model that can edit individual objects, separate images into layers, add transparent backgrounds, control typography, and generate up to four images at once.  
   _2 source(s), 0 verified quote(s)_
+- **policy** — [DOJ adds Chinese CEO to $2.5B Nvidia server diversion case](https://techmeme.com/261208/p28)  
+  The U.S. Justice Department added Chinese CEO Shuwei Shao to an unsealed indictment alleging $2.5 billion in Nvidia-powered servers were diverted to China on behalf of Megaspeed. The updated prosecution marks the first chip diversion case tied to Nvidia since CEO Jensen Huang's brief resignation last month.  
+  _7 source(s), 0 verified quote(s)_
+- **policy** — [Microsoft calls for federal AI regulation, warning technology is outpacing control](https://theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)  
+  Microsoft President Brad Smith warned that artificial intelligence is slipping beyond human control and called for urgent federal legislation and legally binding safety rules. The company proposed a five-step plan including government evaluations for advanced frontier models and legal limits on dangerous capabilities.  
+  _4 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Millennium expands access to OpenAI models and expertise — score 4: Routine enterprise software adoption expansion.
-- AI safety can’t wait — We need bold action now to protect the public — duplicate of 79fc55774301
-- Jeveration: A frozen vision-language model –> 512 px image as one decision — score 4: Incremental research preprint update on Hacker News.
-- Roblox brings its AI game creation tool Build to the US — score 4: Consumer gaming feature rollout.
-- The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work — duplicate of 358581b16764
-- The Verge’s 2026 in review — not AI: End of year review article covering broad tech trends rather than specific AI news.
-- Eternal CFO Calls Food Delivery Growth A Subsidy-Fuelled ‘Sugar Rush’ — score 2: Food delivery growth commentary, not specifically about AI.
-- Microsoft president urges mandatory safety testing for advanced AI — duplicate of 79fc55774301
-- UPI merchant fee risks wiping out ₹2,000 crore subsidy saving, says report — not AI: UPI merchant fee policy report, no AI angle.
-- Create, Build and Grow Online with Hostinger’s AI-powered tools — not AI: Hostinger marketing content for AI website building tools.
-- From 100 bank rejections to the default payments brand: Razorpay’s founders never stopped asking “What’s Missing?” — score 3: Profile of Razorpay founders, mentioning Sam Altman in passing, not core AI news.
-- Exclusive | US-based Cow Group eyes SpiceJet stake with €3 billion turnaround plan — not AI: Airlines turnaround plan with no AI relevance.
-- Swiggy's Instamart to exit 10 cities in Tier II, III markets amid restructuring, profitability push: Report — not AI: Quick-commerce store closures and job cuts, no AI angle.
-- T K Kurien to step down as CEO of Premji Invest, CFO to take over role — not AI: Executive leadership change at private equity firm, no AI relevance.
-- Tonbo Imaging, HBL Engineering invest in Apollyon Dynamics — score 4: Autonomous aerial systems investment for defense, adjacent hardware/robotics startup funding.
-- Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work — score 5: Early stage startup seed round ($6.5M) for business software is too small for our audience.
-- US officials: multiple current and former Megaspeed execs besides Alice Huang maintained contact with China's MSS, and some may have been working as its assets (New York Times) — not AI: Intelligence reporting on executive espionage and foreign contacts, not AI development or industry news.
-- Amazon expands same-day fresh grocery delivery to 3,000+ US cities and towns, with one- and three-hour windows in select areas, to better compete with Walmart (Connor Hart/Wall Street Journal) — not AI: Retail grocery delivery expansion with no AI relevance.
-- Amazon signs a multiyear deal with Twitch's top streamer Kai Cenat, covering livestreams, ad sales, Prime Video titles, an Amazon MGM first-look deal, and more (Todd Spangler/Variety) — not AI: Streaming partnership deal with Twitch creator Kai Cenat has no AI angle.
-- Putin Allegedly Purchased $104M in Nvidia AI Chips Through Secret Dealings as U.S. Probes China — score 3: Rehash of Nvidia chip diversion investigations.
-- Why Nvidia chip smugglers are looking to Europe — duplicate of 2501585ac5dd
-- Amazon set to turn former UK steelworks into AI data centre, Anthropic could be a customer — score 4: Covers the same UK data center project by Amazon and Anthropic already reported.
-- Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million — variety: already 2 stories from techcrunch.com this run
-- Sources: Blackstone and Coatue passed on investing in Lambda's pre-IPO round, which the WSJ reported in October they would lead at a $14.5B pre-money valuation (Dakin Campbell/The Information) — could not verify yet; will retry next run
-- Mobility Global: booming AI data center demand will add an average of $300 to new car costs by 2027; sources: GM has used a $4.5B safety fund to secure chips (Wall Street Journal) — could not verify yet; will retry next run
-- Infosys Partners With Belgium's TITAN Group on AI Transformation — could not verify yet; will retry next run
+- Perplexity builds and secures AI search with Codex and Daybreak — score 4: Promotional post from OpenAI highlighting partner usage.
+- Nano Banana 3 brings precise creative control to your images — score 4: Duplicate announcement of Google's Nano Banana 3 release.
+- Create and edit images in Search with Nano Banana 3, our best image model yet. — score 4: Duplicate announcement of Google's Nano Banana 3 release.
+- See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics. — score 5: Routine feature update for Google Analytics with minor conversational assistant capabilities.
+- Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA — score 5: Vendor blog post highlighting Perplexity and Nvidia collaboration.
+- Google DeepMind publishes magenta-realtime-3 on Hugging Face — not AI: Routine audio model upload on Hugging Face with minimal details and low engagement.
+- The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China — score 8: Duplicate of unsealed indictment involving Megaspeed and Nvidia chip smuggling.
+- The US AI advantage relies on hard power , not better tech — score 4: Opinion piece on US AI advantage relying on hard power, lacking concrete news.
+- Microsoft calls for legal limits on dangerous AI capabilities , warns of risks to encryption — duplicate of 79fc55774301
+- Microsoft president calls for regulating advanced AI – NBC New York — duplicate of 79fc55774301
+- AI companies are fueling fears of catastrophe . The US government is finally responding — duplicate of 79fc55774301
+- Nonpoint Address AI Artwork Allegations in New Statement — not AI: Band statement on AI artwork allegations; routine music news.
+- Top 100 Taiwan business groups achieve record assets , revenue amid AI boom — score 4: General business roundup on Taiwan business groups achieving record assets amid the AI boom, lacking specific AI insights.
+- NSA backs AI firms in cryptography research row — duplicate of 3f316f26bd6a
+- US NSA says it is collaborating with AI firms to defend against foreign spies — duplicate of 839cab28c2bb
+- New York Times Sues Elon Musk AI Company Over Grok Copyright Claims — duplicate of 358581b16764
+- Everyone is focused on what OpenAI said about revenue yesterday , but that wasnt the important detail — duplicate of 614e6fad6439
+- Chinese Executive Who Worked on Behalf of Megaspeed Charged With Diverting Nvidia Chips to China — score 4: Duplicate of the unsealed indictment for Megaspeed chip diversion.
+- A 35 - year - old actor licenses her voice to AI , making $4 , 500 a month for about a day work . This costly mistake taught her how to cash in — score 3: Human voice licensing anecdote, standard lifestyle feature.
+- Hold That Thought : On AI in the classroom — score 3: Opinion piece on AI in the classroom, general commentary.
+- U . S . Charges Chinese Executive with Helping Megaspeed Divert Nvidia Chips to China — score 4: Duplicate of the unsealed indictment for Megaspeed chip diversion.
+- Workers must have a say in united kingdom AI adoption , says minister Kate Dearden — score 4: Minor ministerial comment on worker involvement in AI adoption; lacks concrete policy or news value.
+- AI Is Coming for Cybersecurity . Here the 1 Stock Id Buy Right Now Without Hesitation — not AI: Stock-picking listicle; off-topic financial advice.
+- Nvidia agreed to non public conditions with China to get key technology , testimony shows | National AP — duplicate of de1e1217eb8d
+- AI Era Demands Continuous Cyber Recovery ( eBook ) — not AI: Promotional eBook on cybersecurity.
+- AI dangers were exposed in 2026 but they are not inevitable — score 4: General retrospective commentary on AI safety risks in 2026.
+- Microsoft president joins industry calls for AI safety guardrails and urges legal limits — duplicate of 79fc55774301
+- Moore Named to Inc . 2026 Best in Business List , Advancing Connected Constituent Experiences with Data and AI — not AI: Corporate PR/marketing award announcement.
+- The NSA and OpenAI Just Validated IonQ Biggest Bet , So Im Buying — score 3: Stock promotion / buy recommendation article based on vague quantum/AI headlines, low quality.
+- Nano Banana 3 — score 7: Duplicate of Google Nano Banana 3 launch announcement already kept.
+- Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations — score 4: Speculative or sensationalist political donation clickbait, not core AI policy news.
+- Anthropic makes first payment in record £1.1B settlement — score 4: Vague or satirical headline about an alleged £1.1B settlement, lacks substance or verification for a major record settlement.
+- On Donald Knuth’s lecture “Claude and The Art of Computer Programming” — score 5: Discussion of Donald Knuth lecture on AI and programming, interesting but more community/essay than hard news release.
+- Australia Post hacked, data of 5M customers accessed — not AI: General data breach incident (Australia Post), no AI angle.
+- Quiver debuts a newsreader that uses AI to organize articles by topic — score 5: Minor AI consumer newsreader app launch, incremental product feature.
+- Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity — score 5: Consumer hardware product launch (notetaking earbuds with AI feature), minor hardware/AI integration.
+- Nori launches an AI agent to help families manage their everyday lives — score 4: Duplicate of Canva Cora launch (7632ea95f8be)
+- Canva’s new AI agent can design across its entire platform — score 5: Duplicate of Canva Cora AI assistant launch (7632ea95f8be)
+- Google’s Nano Banana 3 AI image generator can match your custom style — score 4: Duplicate of Google Nano Banana 3 launch (e4a4073fcec8)
+- Nothing’s Ear Note is a meeting recorder in a nice pair of headphones — score 4: Hardware review of AI meeting recorder headphones; routine product coverage.
+- Google unveils Nano Banana 3 image model supporting transparency and layers — score 5: Duplicate of Google Nano Banana 3 release (e4a4073fcec8)
+- Infosys Partners With Belgium's TITAN Group on AI Transformation — score 5: Infosys partners with TITAN Group on digital and AI transformation, routine enterprise IT services deal.
+- InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO — not AI: Fintech unicorn IPO anchor investment, not an AI story.
+- Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry — score 4: Acquisition of a manufacturing platform that uses AI for matching, but primarily a standard M&A and digital marketplace story.
+- Confirmtkt Cofounders Exit ixigo As Company Unifies Bus, Train Businesses — not AI: Travel tech leadership reshuffle, not AI news.
+- Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via the Gemini API as Nano Banana 2.1 (David Gewirtz/ZDNET) — score 4: Duplicate of Google Nano Banana 3 launch coverage.
+- UK moves to bring standalone AI chatbots under Online Safety Act — could not verify yet; will retry next run
+- US Congress eyes tightened chip controls after Nvidia scandal — could not verify yet; will retry next run
+- The creator of Pokémon Go has built an AI model that mirrors the real world — could not verify yet; will retry next run
+- The NSA says it's working with AI labs to fend off foreign actors "actively targeting" them and denies it asked OpenAI and Anthropic to pause cryptography work (Financial Times) — could not verify yet; will retry next run
 
 </details>
 
@@ -79,42 +103,42 @@ F
 
 <details><summary>Research agent's work</summary>
 
-- Sources: Amazon is favored over Google and OpenAI to build the UK's la: confirmed (searched “Amazon UK largest data center Teesside 1.4GW Anthropic Robert Peston”; searched “Amazon Teesside Robert Peston ITV News data center”; read itv.com)
-- Cyber Security in the Age of Attack Agents: A Timeline and Analysis of: unconfirmed (searched “arXiv 2612.11607”; searched “Cyber Security in the Age of Attack Agents Timeline Analysis Agentic Offensive Frameworks”; searched “"Cyber Security in the Age of Attack Agents" arXiv”)
-- Nvidia keeps finding out about chip diversion from journalists: confirmed (searched “Nvidia chip diversion journalists New York Times Megaspeed”; read cryptobriefing.com; searched “"Nvidia" "TechCrunch" chip diversion journalists 2026”)
-- Sources: Blackstone and Coatue passed on investing in Lambda's pre-IPO: unconfirmed (searched “Blackstone Coatue Lambda pre IPO round Information”; searched “Lambda Blackstone Coatue Information Dakin Campbell”; searched “Blackstone Coatue Lambda pre-IPO”)
-- TCS Becomes First Systems Integrator to Build Solutions With Mistral's: confirmed (searched “TCS Mistral Crash AI automotive engineering simulations”; read business-standard.com; read mistral.ai)
+- Meta launches Muse Ember 1.1, saying it is smarter across agents, codi: confirmed (searched “Meta Muse Ember 1.1”; read meta.ai)
+- Canva launches Cora, an AI assistant that generates designs across its: confirmed (searched “Canva Cora AI assistant TechCrunch Ivan Mehta”; searched “Canva Cora AI assistant 90% cost reduction”; read techcrunch.com)
+- Anthropic updates its Usage Policy to prohibit using Claude to develop: unconfirmed (searched “Anthropic usage policy cryptography Claude update”; read bloomberglaw.com; read cryptobriefing.com; read beincrypto.com)
+- Unsealed indictment: the DOJ adds Chinese CEO Shuwei Shao to a prosecu: confirmed (searched “Shuwei Shao Megaspeed Nvidia indictment DOJ unsealed”; searched “Megaspeed $2.5 billion Nvidia servers diverted China indictment”; read msn.com; read seekingalpha.com)
+- Microsoft says ‘humanity has lost control’ of AI, and it’s time to do : confirmed (searched “Microsoft Brad Smith humanity lost control AI Washington DC”; read nextgov.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id a1a3b4d4bdfb for 'Putin Allegedly Purchased $104M in Nvidia AI Chips'
-- ignored made-up duplicate id e8b05acedaf0 for 'Amazon set to turn former UK steelworks into AI da'
-- dropped non-quote (Tim Teter): I’m not surprised that investigative reporting is able to id…
-- dropped unverifiable quote (Lucas Liebenwein): Our agents are essentially constantly analyzing the workload…
-- dropped non-quote (Johannes Brandstetter): the companies were exploring how to help manufacturers build…
-- dropped non-quote (Sreenivasa Chakravarti): applying AI to complex engineering tasks would require speci…
+- ignored made-up duplicate id e4a4073fcec8 for 'Nano Banana 3 brings precise creative control to y'
+- ignored made-up duplicate id e4a4073fcec8 for 'Create and edit images in Search with Nano Banana '
+- ignored made-up duplicate id 3bdf456cdb4d for 'The Latest : US indictment alleges Megaspeed facil'
+- ignored made-up duplicate id 3bdf456cdb4d for 'Chinese Executive Who Worked on Behalf of Megaspee'
+- ignored made-up duplicate id 3bdf456cdb4d for 'U . S . Charges Chinese Executive with Helping Meg'
+- ignored made-up duplicate id e4a4073fcec8 for 'Nano Banana 3'
+- ignored made-up duplicate id 7632ea95f8be for 'Nori launches an AI agent to help families manage '
+- ignored made-up duplicate id 7632ea95f8be for 'Canva’s new AI agent can design across its entire '
+- ignored made-up duplicate id e4a4073fcec8 for 'Google’s Nano Banana 3 AI image generator can matc'
+- ignored made-up duplicate id e4a4073fcec8 for 'Google unveils Nano Banana 3 image model supportin'
+- ignored made-up duplicate id e4a4073fcec8 for 'Google updates the Gemini app with a template gall'
+- dropped non-quote (Jensen Huang): get to the bottom…
+- dropped non-quote (Brad Smith): We should not wait.…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 4 kept item(s) carried over to the next run
-- trackers skipped: every configured provider failed: cerebras: payment required (402) — free quota used up or billing needed; skipping provider | every provider is resting; waiting 120s for the first to come back | nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room | nvidia: unreachable or too slow (ReadTimeout); resting it for 2 minutes
-- claims skipped: time budget of 22 minutes for AI reached this run
-- builders skipped: time budget of 22 minutes for AI reached this run
-- top voices skipped: time budget of 22 minutes for AI reached this run
-- briefing skipped: time budget of 22 minutes for AI reached this run
+- 8 kept item(s) carried over to the next run
+- briefing skipped: daily cap of 900,000 tokens reached
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
 - groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: answer cut off; retrying with more room
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
 - groq: 429 after retry (rate_limit_exceeded tokens Rate limit reached for model `openai/gpt-oss-120b` in); moving to next provider for this run
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run
-- nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room
+- gemini/gemini-3.6-flash: 503 (server busy); trying next model
+- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
 - nvidia: unreachable or too slow (ReadTimeout); resting it for 2 minutes
 - cerebras: payment required (402) — free quota used up or billing needed; skipping provider
-- every provider is resting; waiting 120s for the first to come back
-- nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room
-- nvidia: unreachable or too slow (ReadTimeout); resting it for 2 minutes
-- every provider is resting; waiting 120s for the first to come back
+- every provider is resting; waiting 0s for the first to come back
