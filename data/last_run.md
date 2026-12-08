@@ -1,104 +1,138 @@
-## Frontier Wire newsroom run — 2026-12-08T03:50:53+00:00
+## Frontier Wire newsroom run — 2026-12-08T06:50:56+00:00
 
-Fetched 3047 items · fresh 25 · judged 34 · kept 8 · **written 5**
-AI: 41 requests, 113,711 tokens this run · 67 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracking market tremors from Nvidia's filing delay and Anthropic's monumental mathematical breakthroughs.
-  Priorities: Anthropic's Levent Alpöge claims he and an unnamed colleague, using Cl (Anthropic researcher claims proofs for abc conjecture and Vojta's conjecture using Claude.); Sources: as Nvidia races to meet an earnings report deadline, some boa (Nvidia delays its 10-Q filing, triggering a sharp semiconductor and tech market selloff.); Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave (Broad market fallout following Nvidia's filing delay and semiconductor drop.); Nvidia agreed to 'non public' conditions with China to get key technol (New testimony on Nvidia's non-public conditions with China for technology access.); Suno says it agrees "with the spirit" of YouTube's move to demonetize  (Suno agrees with YouTube's demonetization of AI tracks and plans a human-authored badge.)
+Fetched 3070 items · fresh 64 · judged 74 · kept 13 · **written 5**
+AI: 48 requests, 160,605 tokens this run · 115 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing major AI cryptography breakthroughs and the widening geopolitical fallout from Nvidia compliance and smuggling probes.
+  Priorities: Anthropic's Levent Alpöge claims he and an unnamed colleague, using Cl (Anthropic researcher claims major breakthroughs in long-standing mathematical conjectures using Claude.); Sources: US officials have urged OpenAI and Anthropic to route their A (US officials ask AI labs to route cryptographic math discoveries through government review.); Sources: Chinese smugglers have turned to the UK, France, Germany, and (Chinese chip smuggling adapts to European channels after US crackdown.); Transcript: Tim Teter pointed to the role of executives Jay Puri and R (Details emerge on Nvidia executive involvement in vetting Asia-based customers.); An analysis of 28K messages between the Tumbler Ridge shooting suspect (WSJ investigation reveals how suspect bypassed ChatGPT guardrails in attack planning.)
   Thin areas: research, india
-  Searches: Anthropic abc conjecture proof Claude: 3 new; Nvidia 10-Q filing delay board members: 6 new
-  Dig deeper: Anthropic's Levent Alpöge claims he and an unnamed colleague, using Cl; Sources: as Nvidia races to meet an earnings report deadline, some boa
-Research agent: investigated 5 stories with 17 tool calls, confirmed 3
+  Searches: Levent Alpoge abc conjecture Claude: 4 new; Nvidia China secret agreement testimony: 6 new
+  Dig deeper: Anthropic's Levent Alpöge claims he and an unnamed colleague, using Cl; Sources: US officials have urged OpenAI and Anthropic to route their A
+Research agent: investigated 5 stories with 19 tool calls, confirmed 2
 Daily briefing: 4 themes from 20 stories
-Threads updated: Nvidia SEC filing delay and controls: Nvidia board weighs further delay to quarterly filing; Nvidia SEC filing delay and controls: Nvidia shares drop 7% after delayed 10‑Q filing and material; Nvidia China export testimony fallout: Nvidia blocked several Super Micro sales over end‑user conce; Nvidia SEC filing delay and controls: Nvidia delays quarterly 10‑Q filing as board seeks more time
-Videos: 15 kept from 19 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (11 in feed, 1 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 3 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 3 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (0 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Photos: 5 saved, 0 unavailable
-Alerts: 13 events sent: {"subscribers":5,"sent":0,"queued":33}
+Threads updated: Nvidia chip smuggling expands to Europe: Chinese smugglers route Nvidia AI chips through UK, France, 
+Videos: 1 kept from 16 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (11 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 3 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (0 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 3 saved, 0 unavailable
+Alerts: 13 events sent: {"subscribers":5,"sent":0,"queued":36}
 Claims: 344 tracked, 337 open, 0 updated this run
-Trackers: filed 6 stories; updated us-china, india-ai, ai-money
+Trackers: filed 4 stories; updated us-china, india-ai, agent-safety, ai-money
 Model tracker: 80 models, 2 changes today
 Tagged 5 stories by sector, region and deal
-India briefing: 3 themes from 6 stories
-Time: gather 100s, plan 2s, judge 178s, verify and write 236s, videos 96s, tagging 3s, trackers 84s, claims 38s, briefing 29s, alerts 6s
+India briefing: 3 themes from 7 stories
+Time: gather 80s, plan 112s, judge 186s, verify and write 367s, videos 78s, tagging 6s, trackers 241s, claims 3s, briefing 18s, photos 2s, alerts 5s
 
 ### New stories
-- **industry** — [Nvidia board weighs further delay to quarterly filing](https://techmeme.com/261207/p66)  
-  Some Nvidia board members are considering a further delay to the company's overdue quarterly financial filing, while the finance team targets completion on Dec. 9. The debate follows investigations into export compliance and internal financial controls.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Nvidia shares drop 7% after delayed 10‑Q filing and material weakness disclosure](https://techmeme.com/261207/p64)  
-  Nvidia stock fell about 7% after the chipmaker missed its quarterly 10‑Q filing deadline and disclosed material weaknesses in its internal financial controls, blaming senior management’s tone at the top.  
+- **industry** — [Chinese smugglers route Nvidia AI chips through UK, France, Germany, Denmark](https://techmeme.com/261208/p5)  
+  After a U.S. crackdown on illegal AI chip trading through Southeast Asia, Chinese smugglers have begun purchasing Nvidia AI chips via the United Kingdom, France, Germany and Denmark. The shift aims to keep Beijing’s technology sector supplied with high‑performance computing hardware.  
   _2 source(s), 0 verified quote(s)_
-- **industry** — [Nvidia blocked several Super Micro sales over end‑user concerns](https://techmeme.com/261207/p62)  
-  Nvidia Corp. blocked multiple sales deals with server maker Super Micro Computer after raising concerns about the potential end users of its chips. General counsel Tim Teter said the company tracks the ultimate customer, typically a data‑center developer, through server manufacturers.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Nvidia delays quarterly 10‑Q filing as board seeks more time](https://msn.com/en-us/money/financial-regulation/nvidia-10-q-delay-quarterly-report-late-as-company-withdraws-reliance-on-pwc-controls-report/ar-AA2j1gvK)  
-  Nvidia missed the SEC deadline to file its Form 10‑Q and disclosed material weaknesses in its internal financial controls. Some board members are pushing to extend the filing deadline while the finance team aims to complete the report by Wednesday.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Mela Ventures closes first ₹440 cr of its ₹1,000 cr MV Core Tech Fund II](https://inc42.com/buzz/mela-ventures-announces-first-close-of-fund-ii-at-%e2%82%b9440-cr)  
-  Mela Ventures announced the first close of its second deep‑tech fund at ₹440 cr, with ₹523 cr in signed commitments and plans to back 16‑20 early‑stage B2B startups with $2‑4 m investments.  
+- **safety** — [OpenAI’s ChatGPT failed to stop mass‑shooter from planning attack, WSJ analysis shows](https://techmeme.com/261208/p4)  
+  An analysis of 28,000 messages shows that 18‑year‑old Jesse Van Rutsellar used ChatGPT to discuss and refine plans for the February Tumbler Ridge school shooting, obtaining details despite the bot’s refusals. OpenAI suspended his account but did not report him to police, and the teen created a new account to continue the conversations.  
+  _5 source(s), 0 verified quote(s)_
+- **research** — [Researchers propose GUAVA framework for adapting foundation models to new modalities](https://arxiv.org/abs/2612.10961)  
+  The paper introduces GUAVA, a method for guiding adaptation of pre‑trained models to five novel modalities—including force, embodied navigation, EMG‑to‑pose, olfaction, and molecular toxicity—using low‑data settings as small as 16 examples.  
+  _1 source(s), 0 verified quote(s)_
+- **research** — [Researchers extract full parameters of GPT-2 small using 750 million queries](https://arxiv.org/abs/2612.10948)  
+  Shi Tang and Sunan Wang demonstrated a full-parameter extraction of GPT-2 small (124 M parameters) using 7.5×10⁸ queries and about 15 hours on an NVIDIA A100 GPU, reproducing the model with negligible error.  
+  _1 source(s), 0 verified quote(s)_
+- **industry** — [Unbound closes $200 million Fund III to back AI and fintech startups in India and US](https://inc42.com/buzz/shravin-bharti-mittals-unbound-closes-200-mn-fund-iii-for-ai-fintech-bets)  
+  Growth equity firm Unbound, founded by Shravin Bharti Mittal, has closed its third fund with $200 million of capital, a large portion earmarked for India. The fund will lead Series B and C rounds in enterprise AI and fintech, investing about $10 million in each of 10‑12 companies.  
   _2 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- AI could cut car crash simulations to seconds, OpenAI rival Mistral says — score 4: General commentary on potential simulation speedups from Mistral without significant new product or research disclosures.
-- Disruption with GitHub Actions — not AI: GitHub Actions service disruption is general developer tooling infrastructure, not AI news.
-- YourNest Ventures Backs Deeptech With New ₹1,500 Cr Fund IV — not AI: Deeptech VC fund with no stated AI focus; general venture news, not AI.
-- Apple Says TSMC Arizona Fab Will Make 100 Mn Chips for Its Products — score 4: TSMC Arizona chip production for Apple is general semiconductor news with no AI-specific angle stated.
-- Flipkart’s Year Of Reset, Layoffs In 2026 & More — not AI: Flipkart leadership/layoffs roundup; general business news with no AI angle.
-- Skyroot’s Breakout Year: From Vikram-1 To Unicorn Club — not AI: Skyroot's progress in space launch is unrelated to AI; AI relevance is none.
-- ARKLE Energy Nets ₹20 Cr To Expand Battery Production — not AI: ARKLE Energy's battery funding is a deep‑tech hardware story without an AI angle; AI relevance is none.
-- US Supreme Court rejects Intel, Google challenge to US agency's patent-review policy — not AI: Supreme Court patent-review ruling; general IP/policy news with no AI angle.
-- US defense tech boom heads for shakeout as startups fight for Pentagon dollars — not AI: US defense-tech consolidation; no AI angle stated.
-- Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually — not AI: General startup-fund policy with no AI angle; not about AI startups or AI compute.
-- OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets — not AI: The story is about PRISM's IPO and a finance bank's climate fund; there is no AI component, so AI relevance is none.
-- The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) — score 3: Routine personal project update / developer advent calendar post.
-- datasette-llm 0.3a0 — score 3: Minor software release note for a personal tool.
-- Simon Willison: I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint… — score 3: Social media post announcing developer tool updates, better suited for a personal feed than front-page wire news.
-- Ethan Mollick: I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark… — score 3: Social media post about a personal benchmarking experiment with procedural shaders.
-- Binance moved ~$15B in bitcoin to fresh wallets this weekend; estimates: ~6.5M BTC sit in older addresses with public keys already exposed on-chain (Shikhar Gupta/CNBC) — not AI: Bitcoin movement by Binance is a crypto finance story with no AI angle.
-- Suno says it agrees "with the spirit" of YouTube's move to demonetize AI tracks and plans a "human-authored" badge for songs with "verifiable" human creativity (Ivan Mehta/TechCrunch) — duplicate of 7a276583ac01
-- Cohere debuts Transcribe 2, a 2B-parameter transcription model it says tops Hugging Face's Open ASR Leaderboard among open models, plus a 450M-parameter version (Ivan Mehta/TechCrunch) — duplicate of ebacc5aff535
-- Anthropic mathematician says Claude cracked a 40-year-old puzzle that unlocks dozens of math’s biggest results — score 8: Duplicate of previously published story on Anthropic mathematician’s claim about Claude solving major math conjectures.
-- Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports — score 5: Duplicate of already published story about Nvidia directors seeking more time for 10‑Q filing.
-- Nvidia falls 5.7% after delayed 10-Q filing reveals internal-control weaknesses — score 6: Same event as the already-kept market-reaction story (Nvidia down ~6% on the delayed 10-Q). Redundant.
-- Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more (Levent/@__alpoge__) — could not verify yet; will retry next run
-- Nvidia agreed to 'non public' conditions with China to get key technology, testimony shows — could not verify yet; will retry next run
-- SiMa.ai Expands India Hiring to Slash Physical AI Development From Months to a Day — could not verify yet; will retry next run
+- CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning — score 3: Incremental reinforcement learning paper on FP8 training; does not meet the high threshold for daily arXiv papers.
+- EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories — score 3: Specialised hardware verification assertion paper; routine academic research.
+- Relaxing the Equal-Weight Assumption: A Citation Intent-Framework for Novelty Measurement of Academic Papers — score 2: Scientometrics paper on novelty measurement; outside core frontier model and systems research.
+- Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs — score 4: Incremental paper on token-efficient reasoning control in LLMs; does not represent a landmark breakthrough.
+- Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling — score 3: Specialized NLP application paper on cognitive behavioral therapy counseling; routine academic work.
+- CrossReplay: Prefix Caching Across Hybrid Language Models — score 5: Technical improvement for prefix caching across hybrid language models; incremental engineering without a clear breakthrough.
+- VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting — score 5: Advances Gaussian splatting for large‑scale 3D reconstruction but is an incremental technical contribution.
+- Quantitative Convergence and Uniform Error Bounds for Third-Order Langevin Samplers — not AI: Theoretical analysis of third‑order Langevin samplers; niche and not directly relevant to Frontier Wire’s audience.
+- ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base — score 5: Applies LLMs to auto‑bidding algorithm discovery; interesting but an incremental application rather than a frontier AI breakthrough.
+- OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination — score 5: Robotics paper on humanoid loco‑manipulation; notable within robotics but not a major AI frontier development.
+- JudgeFolio: Weighting LLM Judges Like a Portfolio with Training Priors Across Labeling Budgets — score 5: Proposes a portfolio‑style weighting for LLM judges; useful but an incremental methodological tweak.
+- When Momentum Becomes Stale: Avoidable Forgetting in Muon at Language Model Data Switches — not AI: Study of optimizer momentum effects; technical and narrow, lacking broader AI impact.
+- Mind the Gap: Isolating, Assessing and Improving Cross-Variate In-Context Learning for Multivariate Time-Series Foundation Models — score 5: Analyzes cross‑variate in‑context learning for time‑series models; incremental insight without a breakthrough.
+- MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation — score 3: Incremental applied research on emotional support conversation; not a breakthrough relevant to frontier readers.
+- Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits — score 3: Niche quantum-PEFT fine-tuning paper; incremental and not a notable advance for our audience.
+- FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning — score 3: Federated learning Shapley-coalition method; incremental, not a landmark result.
+- Adapting Sinhala Moderation to New Writers: A Matched-Writing Benchmark at a Fixed Human-Review Budget — score 2: Small-scale Sinhala moderation benchmark; narrow and not significant for our readers.
+- Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task — score 2: Executable ontology for a temporal task; niche, not a frontier advance.
+- Beyond Class Balance: Concept-Aware Coreset Selection for Object Detection — score 3: Coreset selection for object detection; incremental method, not notable.
+- Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation — score 2: mmWave RIS allocation via RL; telecom/ML crossover, not relevant to AI frontier readers.
+- StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos — score 3: Streaming video captioning benchmark/method; incremental, not a breakthrough.
+- DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors — score 3: Meta-learning for molecular property prediction; niche, not a frontier advance.
+- From Global to Dense Representational Convergence: Shared Semantic Geometry Simplifies Vision-Language Connection — score 3: Representational convergence analysis; incremental theoretical work, not a landmark result.
+- WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning — score 4: Incremental federated learning method; not a clear breakthrough or major impact for builders/investors.
+- Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators — score 4: Technical compression work for vehicular channel estimators; niche and unlikely to affect the broader AI frontier.
+- Beyond Voice Activity: Robust Turn-Taking Prediction for Full-Duplex Speech Interaction with Real User Conversations — score 4: Speech turn‑taking prediction is useful but an incremental improvement rather than a landmark result.
+- ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies — score 4: Task‑agnostic video‑editing model is interesting but not a frontier breakthrough; more of a niche application.
+- PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News — score 4: Evaluation of emotional narration in LLM‑generated news is a useful study but not a major technical advance.
+- Deblurring Is Solved: An Open Framework for Making Motion Deblurring Reproducible and Accessible — score 4: Framework for reproducible motion deblurring claims “solved” but offers no new algorithmic breakthrough.
+- Approximating the Core: Algorithms, Hardness, and Applications to Pluralistic Alignment — score 5: Theoretical work on fairness and pluralistic alignment is intellectually interesting but not an immediate frontier development.
+- Learning Editorial Decisions as Executable Caption Programs for Unscripted Entertainment — score 4: Caption‑generation system for unscripted entertainment is a niche application without broader AI impact.
+- BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design — score 4: RL for de‑novo drug design is domain‑specific and does not constitute a frontier AI breakthrough.
+- Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning — score 3: Niche decision-focused learning theory paper; incremental and not a breakthrough for our audience.
+- DERM-Clu: A Diffusion-based Explainable Representation Model using Clustering for Skin Lesion Classification — score 2: Applied dermatology classification model; narrow domain, not a frontier advance.
+- Proximal Actor-Critic — score 4: RL method paper on credit assignment for LLM RL; interesting but incremental, not a landmark result.
+- Folio: Retractable Nogoods and Shared Lemmas for Multi-Branch LLM Reasoning — score 4: Test-time search / reasoning pruning technique; incremental research, not a headline advance.
+- IPD: Iterative-Prompt Distillation for Online Domain Adaptation — score 3: Prompt distillation / domain adaptation method; incremental, not a notable advance.
+- Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds — score 4: World-model driving paper with modest traction (17 upvotes); not a landmark result.
+- OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together — duplicate of 342b02683d2c
+- Every GCC That Opened in India in 2026 — not AI: Listicle of global capability centres opening in India; no AI subject.
+- Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus — not AI: Fintech funding story with no AI angle; not relevant to Frontier Wire audience.
+- The Paradox Of India’s Lab-Grown Diamond Boom — not AI: Lab-grown diamond industry feature; no AI angle.
+- Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest — not AI: Grocery/quick-commerce funding round; no AI angle, so it is off-topic for an AI-focused outlet.
+- Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation — not AI: Atomberg's IPO pricing is a consumer‑appliance finance story with no AI component, so it falls outside Frontier Wire's core coverage.
+- Roblox received 109 India reports in November, down from 255 in October; took 71 actions — not AI: Roblox India grievance-reporting statistics; no AI angle.
+- US Commission considers tightening satellite access rules for India as Starlink still waits on govt clearance — not AI: The FCC proposal on satellite market access concerns satellite policy, not AI, and offers no substantive AI angle for our audience.
+- Mint Explainer | Why tech giants are warning the world to upgrade encryption now — duplicate of 33459b9ff99a
+- iPhone 18 launch tipped for March 2027 with bigger battery, A20 chip: What to expect — not AI: Unconfirmed iPhone 18 hardware leaks; no AI angle and not genuinely news.
+- Razorpay powers 85% of India’s unicorns, since before they were part of the billion-dollar club — not AI: Razorpay payments podcast feature; no AI angle.
+- Peak XV launches Future Founders Fellowship for aspiring student entrepreneurs — not AI: A student entrepreneurship fellowship; no AI subject matter, so it falls outside Frontier Wire's scope.
+- Sources: the State Department shuts down SHIFTS, its unclassified payment system used by US embassies globally to process payments, after a breach two weeks ago (Abigail Williams/NBC News) — not AI: State Department payment-system breach; no AI angle in the source, off-topic for an AI site.
+- Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government (Bloomberg) — duplicate of 3f316f26bd6a
+- Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more (Levent/@__alpoge__) — duplicate of 4fe206ab087a
+- After Riemann breakthrough, Claude claims to solve more math problems — score 7: Same Claude math-breakthrough event as 6c3f6b35eac8; the Anthropic-mathematician item is the stronger, more specific story.
+- Secret China deal to dodge US export controls: Nvidia lawyer’s key revelations in testimony — duplicate of de1e1217eb8d
+- Details of Nvidia's secret Israel pact with Beijing surface — duplicate of de1e1217eb8d
+- Nvidia's secret 2020 China deal over $6.9 billion Mellanox acquisition revealed after congressional testimony: Report — duplicate of de1e1217eb8d
+- Nvidia made a 'secret deal' with China to secure Mellanox acquisition: How it may have helped Beijing bypass US chip curbs — duplicate of de1e1217eb8d
+- Nvidia Made One Big Promise to China Under Secret Deal — duplicate of de1e1217eb8d
+- Nvidia's alleged secret deal with Beijing raises fresh questions over China chip exports: Report — duplicate of de1e1217eb8d
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Anthropic's Levent Alpöge claims he and an unnamed colleague, using Cl: unconfirmed (searched “Levent Alpöge Claude abc conjecture proof”; read cryptobriefing.com; read kucoin.com; searched “Levent Alpöge abc conjecture Claude proof news”)
-- Nvidia agreed to 'non public' conditions with China to get key technol: unconfirmed (searched “Nvidia agreed to non public conditions with China testimony shows”; read koreaherald.com; read engadget.com; read koreaherald.com; read unb.com.bd)
-- Sources: as Nvidia races to meet an earnings report deadline, some boa: confirmed (searched “Nvidia board members mull further delay filing Rohan Goswami Semafor”; read seekingalpha.com)
-- Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave: confirmed (searched “Nvidia delaying its 10-Q Anthropic CoreWeave Wall Street Journal Rob Curran”; searched “Rob Curran Wall Street Journal Nvidia 10-Q Anthropic CoreWeave”; read yahoo.com)
-- Transcript: Tim Teter said Nvidia blocked several Super Micro deals ov: confirmed (searched “Nvidia blocked several Super Micro deals concerns about end users Bloomberg Tim Teter”; read bloomberg.com; searched “Nvidia blocked Super Micro deals Bloomberg Tim Teter CNBC”)
+- Sources: Chinese smugglers have turned to the UK, France, Germany, and: confirmed (searched “Chinese smugglers Nvidia AI chips UK France Germany Denmark”; read ft.com; searched “US crackdown illegal trading SE Asia Nvidia chips smuggling Europe”)
+- An analysis of 28K messages between the Tumbler Ridge shooting suspect: confirmed (searched “Tumbler Ridge shooting suspect ChatGPT 28,000 messages analysis”; read msn.com; searched “Tumbler Ridge shooter ChatGPT messages analysis WSJ”)
+- Nvidia agreed to 'non public' conditions with China to get key technol: unconfirmed (searched “Nvidia agreed to non public conditions with China testimony shows”; read koreaherald.com; read straitstimes.com; read msn.com; read moneycontrol.com)
+- Transcript: Tim Teter pointed to the role of executives Jay Puri and R: unconfirmed (searched “Tim Teter Nvidia Asia customers chip smuggling Jay Puri Raymond Teh”; read techmeme.com; searched “"Tim Teter" Nvidia compliance executives Jay Puri Raymond Teh”; searched “Financial Times Tim Teter Jay Puri Raymond Teh chip smuggling”)
+- Anthropic mathematician claims AI breakthroughs in conjecture, Vojta a: unconfirmed (searched “Anthropic mathematician AI breakthrough abc conjecture Vojta Mordell”; read techmeme.com; read officechai.com; read newsbytesapp.com)
 
 </details>
 
 ### Notes
 - not India desk: 'Nvidia agreed to 'non public' conditions with Chin'
-- ignored made-up duplicate id 779ac5b59dae for 'Anthropic mathematician says Claude cracked a 40-y'
-- ignored made-up duplicate id d5ef38eae3a6 for 'Some Nvidia directors want more time to submit del'
-- ignored made-up duplicate id 7a0ead8a145a for 'Nvidia falls 5.7% after delayed 10-Q filing reveal'
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 3 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: 503 (server busy); trying next model
-- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
+- 6 kept item(s) carried over to the next run
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: answer cut off; retrying with more room
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
