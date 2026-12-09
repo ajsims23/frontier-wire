@@ -1,50 +1,54 @@
-## Newsroom self-review, 2026-12-08
+## Newsroom self-review, 2026-12-09
 
-Looked at 27 runs over the last 3 days (89 stories written).
+Looked at 28 runs over the last 3 days (101 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **remove source** · `gdelt-india`: Remove gdelt-india from the active sources list.  
-  _Why:_ Failing frequently (21 out of 27 runs returning nothing) and redundant with other regional sources.
-- [ ] **remove source** · `gdelt`: Remove gdelt from the active sources list.  
-  _Why:_ Failing frequently, returning nothing in 17 out of 27 runs.
-- [ ] **coverage gap** · `xAI`: Add a dedicated direct news or blog RSS source for xAI to improve coverage.  
-  _Why:_ xAI had no stories written this week despite being a tracked lab.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
-  _Why:_ A high volume of stories (41) are dropping out at score 5, which matches the current minimum threshold. Lowering the threshold to 4 would capture these near-miss stories and increase output.
+- [ ] **remove source** · `gdelt-india`: Remove gdelt-india source to save check time.  
+  _Why:_ Returning nothing in over 60% of runs (20/28).
+- [ ] **remove source** · `gdelt`: Remove gdelt source.  
+  _Why:_ Returning nothing in over 60% of runs (17/28).
+- [ ] **remove source** · `mistral-news`: Remove mistral-news source.  
+  _Why:_ Returning nothing in over 57% of runs (16/28).
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Raise min_score_to_publish_1_to_10 from 5 to 6 to reduce low-quality published outputs.  
+  _Why:_ High volume of rejected stories scored 4 (101 drops) vs 53 published (score 5). Raising the publishing threshold or filtering non-AI content earlier will save generation cycles.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 27,
- "stories_written": 89,
- "source_failures": {},
+ "runs": 28,
+ "stories_written": 101,
+ "source_failures": {
+  "arxiv": "2/28 runs; last error: failed: ReadTimeout: The read operation timed out"
+ },
  "sources_returning_nothing": {
-  "gdelt": "17/27 runs",
-  "gdelt-india": "21/27 runs"
+  "gdelt": "17/28 runs",
+  "gdelt-india": "20/28 runs",
+  "mistral-news": "16/28 runs"
  },
  "drop_reasons": {
-  "not AI": 139,
-  "score 4": 74,
-  "could not verify yet": 43,
-  "score 5": 41,
-  "score 3": 30,
-  "duplicate of 819f28e69b8a": 16,
-  "could not verify yet after a second try": 9,
-  "score 6": 9
+  "not AI": 175,
+  "score 4": 101,
+  "score 3": 59,
+  "score 5": 53,
+  "could not verify yet": 48,
+  "variety": 11,
+  "could not verify yet after a second try": 10,
+  "score 2": 9
  },
  "tracked_labs_without_stories_this_week": [
+  "Google DeepMind",
   "xAI"
  ],
  "provider_notes": [
   "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
-  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+  "groq: 429 after retry (rate_limit_exceeded tokens Rate limit reached for model `openai/gpt-oss-120b` in); moving to next provider for this run",
   "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
   "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
-  "gemini/gemini-3.5-flash: 503 (server busy); trying next model",
-  "gemini: 503 (server busy) on several tries; resting it for 2 minutes",
-  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
+  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
+  "nvidia: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
+  "cerebras: payment required (402) \u2014 free quota used up or billing needed; skipping provider",
+  "every provider is resting; waiting 0s for the first to come back"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,

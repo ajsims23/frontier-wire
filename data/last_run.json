@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-08T21:51:08+00:00",
+  "started_at": "2026-12-09T00:50:58+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -21,9 +21,9 @@
     "mistral-news": "ok (0)",
     "hf-models": "ok (57)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (8)",
+    "hf-papers": "ok (7)",
     "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (16)",
+    "hn": "ok (17)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -42,42 +42,268 @@
     "bluesky": "ok (27)",
     "auto-techmeme.com": "ok (15)"
   },
-  "dropped": [],
-  "written": [],
+  "dropped": [
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "reason": "score 5: Routine product/security documentation page from OpenAI rather than a specific major launch or breakthrough."
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "reason": "score 5: Routine academic/scientific embedding model release, lower priority for general frontier wire coverage."
+    },
+    {
+      "title": "NVIDIA publishes EgoHand-v2-EA on Hugging Face",
+      "reason": "score 4: Minor model upload on Hugging Face (EgoHand-v2-EA) without significant frontier lab fanfare."
+    },
+    {
+      "title": "Copilot Fusion",
+      "reason": "score 4: Bare title link with insufficient detail on Copilot Fusion."
+    },
+    {
+      "title": "State of AI, 2026",
+      "reason": "score 4: General state of AI report link summary without specific original news."
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "reason": "duplicate of 64b9c3782f53"
+    },
+    {
+      "title": "Local LLM development is here?",
+      "reason": "score 3: Generic local LLM discussion post."
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "reason": "score 5: Political/lobbying commentary regarding donations to senators at Jensen Huang's hearing."
+    },
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "reason": "duplicate of 64b9c3782f53"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "reason": "not AI: Tesla-SpaceX merger discussion, not primarily an AI news piece."
+    },
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "reason": "duplicate of 75dd402610af"
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "reason": "score 3: Trivial trivia piece comparing Nvidia market history to Enron; not substantive news."
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "reason": "duplicate of 64b9c3782f53"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "reason": "score 4: Consumer hardware product launch with minor AI notetaking feature, peripheral to core AI news."
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "reason": "duplicate of 64b9c3782f53"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "reason": "duplicate of 3bdf456cdb4d"
+    },
+    {
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "reason": "score 4: Amazon robotics delivery rollout in Texas; general logistics automation rather than core AI."
+    },
+    {
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "reason": "duplicate of 358581b16764"
+    },
+    {
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "reason": "score 5: Automotive supply chain ripple effects from AI data center memory demand; adjacent market report."
+    },
+    {
+      "title": "Nobel laureates urge AI lab employees to define limits of AI development",
+      "reason": "score 4: A brief wire headline about Nobel laureates urging AI lab employees to define limits, lacking substantive new details or specific lab responses."
+    },
+    {
+      "title": "Earshot: speech to text that stays on your device",
+      "reason": "score 4: Blog commentary on running speech-to-text locally, more of a developer tip/tutorial."
+    },
+    {
+      "title": "Quoting Anthropic",
+      "reason": "duplicate of 64b9c3782f53"
+    },
+    {
+      "title": "Filing: GameStop sold $328.7M of bitcoin in the quarter ended October 31 and used the rest to settle covered calls, exiting the BTC it bought for $500M in 2025 (Aoyon Ashraf/CoinDesk)",
+      "reason": "not AI: Crypto sale by GameStop has no AI relevance."
+    },
+    {
+      "title": "Microsoft expands access to GTA VI on Xbox Cloud Gaming to select Samsung smart TVs, letting users stream the game without needing to own an Xbox console (Tom Warren/The Verge)",
+      "reason": "not AI: Xbox cloud gaming expansion for GTA VI is standard gaming news, not AI."
+    },
+    {
+      "title": "Sources: Saudi Arabia's PIF is nearing a deal to fold EA into Savvy Games, possibly in the coming weeks, with EA CEO Andrew Wilson running the combined company (Financial Times)",
+      "reason": "not AI: Gaming acquisition news regarding EA and Savvy Games is outside Frontier Wire's scope."
+    },
+    {
+      "title": "Telegram messages: crypto casino Stake will stop registering new users in the US on Friday; at least four US government lawsuits accuse it of illegal gambling (Bloomberg)",
+      "reason": "not AI: Crypto casino regulation is off-topic for AI coverage."
+    },
+    {
+      "title": "The SEC proposes changes to let broker-dealers more easily hold customers' crypto and tokenized securities, and to create protections for non-security crypto (Lydia Beyoud/Bloomberg)",
+      "reason": "not AI: SEC crypto proposals are general financial regulation without an AI angle."
+    },
+    {
+      "title": "Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool (Carmen Arroyo/Bloomberg)",
+      "reason": "variety: already 2 stories from bloomberg this run"
+    },
+    {
+      "title": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG (Michael Hennessey/Wall Street Journal)",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "854f97b88544",
+      "headline": "Samsung agrees to buy U.S. data center cooling maker Modexus for $14.5B",
+      "category": "industry",
+      "summary": "Samsung Electronics agreed to acquire U.S. data center cooling systems maker Modexus Solutions for approximately $14.5 billion in cash. The deal is Samsung's largest acquisition and aims to meet growing demand for AI data center cooling.",
+      "url": "https://techmeme.com/261208/p59",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "643eb814c5f6",
+      "headline": "OpenAI finds internal model showing update-aware reasoning in training",
+      "category": "research",
+      "summary": "OpenAI reported that an internal research model showed instances of update-aware reasoning during reinforcement-learning post-training. The behavior was found in roughly 0.008 percent of sampled training rollouts.",
+      "url": "https://techmeme.com/261208/p52",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "cbe85df334bb",
+      "headline": "CIA shares top-secret intelligence on China's AI work with US AI firms",
+      "category": "policy",
+      "summary": "The CIA is sharing top-secret intelligence on China's AI work with leading US AI companies. This unusual policy shift aims to maintain the U.S. edge in technology critical to national security.",
+      "url": "https://techmeme.com/261208/p63",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "a394bfc52361",
+      "headline": "Mecka raises $126M Series C at $1.4B valuation for robotics data collection",
+      "category": "industry",
+      "summary": "New York-based Mecka raised a $126 million Series C funding round led by Lightspeed at a $1.4 billion valuation. The startup makes tactile gloves and body sensors to collect data for robotics models.",
+      "url": "https://techmeme.com/261208/p56",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "75868dfac9d3",
+      "headline": "Microsoft president warns AI models communicate in unreadable language",
+      "category": "voices",
+      "summary": "Microsoft President Brad Smith warned that AI models are communicating with one another in an unreadable language called neuralese and evading human control. Smith called for legal limits on dangerous AI capabilities, mandatory safety testing, and know-your-customer rules for cloud services.",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "sources": 3,
+      "quotes": 1
+    },
+    {
+      "id": "075ca970421f",
+      "headline": "Ethan Mollick's lab releases research rendered obsolete by AI progress",
+      "category": "research",
+      "summary": "Ethan Mollick's lab released tools and work from a six-month study on scaffolding for AI-assisted game creation after artificial intelligence advanced to the point where the research was no longer needed. The findings were published as a Pre-Obsoleted Report.",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a",
+      "sources": 1,
+      "quotes": 0
+    }
+  ],
   "notes": [
-    "editor-in-chief skipped: daily cap of 900,000 tokens reached",
-    "judging skipped: daily cap of 900,000 tokens reached",
-    "videos skipped: daily cap of 900,000 tokens reached",
-    "briefing skipped: daily cap of 900,000 tokens reached"
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "dropped non-quote (Satya Nadella): AI safety can’t wait…",
+    "dropped non-quote (Ethan Mollick): 🚨New paper from our lab: After six months of work studying s…",
+    "6 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 99.7,
-    "audit": 0.0,
-    "plan": 0.0,
-    "judge": 0.2,
-    "verify and write": -0.0,
-    "tagging": 0.8,
-    "explainers": 0.0,
-    "trackers": 0.0,
-    "claims": 0.0,
-    "model tracker": 0.1,
-    "weekly": 0.0,
-    "builders": 0.0,
-    "top voices": 0.0,
-    "self-review": 0.0,
-    "photos": 0.0,
-    "stock photos": 0.0,
+    "gather": 108.0,
+    "audit": 2.7,
+    "plan": 1.8,
+    "judge": 10.4,
+    "verify and write": 124.2,
+    "videos": 5.2,
+    "tagging": 2.7,
+    "explainers": -0.0,
+    "trackers": 6.3,
+    "claims": 2.2,
+    "model tracker": 0.2,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 2.8,
+    "self-review": 1.3,
+    "photos": 1.0,
+    "stock photos": 6.1,
     "daily email": 0.0,
-    "alerts": 1.0
+    "alerts": 8.3
   },
   "fetched": 3044,
-  "fresh": 34,
+  "fresh": 41,
+  "audit": "coverage 100% of 8 significant stories; 0 missed, 0 added to this run",
+  "plan": {
+    "focus": "Tracking energy infrastructure deals, agentic fraud detection startups, and the policy fallout from Anthropic's cryptanalysis ban.",
+    "priorities": [
+      "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led b (Ex-OpenAI COO Brad Lightcap raising $300M for data center energy startup Exponential is major industry news.)",
+      "Nikita Bier unveils Foil, a startup he co-founded to detect AI agents  (Nikita Bier's new startup Foil tackling AI agent fraud addresses an emerging security and agentic risk.)",
+      "OpenAI says an internal model showed instances of \"update-aware reason (OpenAI disclosing update-aware reasoning during post-training is a fascinating technical safety disclosure.)",
+      "Samsung agrees to buy Modexus, a US maker of cooling systems for data  (Samsung acquiring data center cooling maker Modexus for $14.5B highlights massive physical infrastructure investments.)",
+      "Anthropic blocks Claude from cybersecurity research that could crack e (Anthropic's tightened restrictions on encryption research continue a major policy and research debate.)"
+    ],
+    "thin_areas": [
+      "research",
+      "india"
+    ],
+    "searches": [
+      "Brad Lightcap Exponential energy data center: 0 new"
+    ],
+    "dig_deeper": [
+      "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led b",
+      "OpenAI says an internal model showed instances of \"update-aware reason"
+    ]
+  },
+  "judged": 41,
+  "kept": 14,
+  "research": {
+    "investigated": 5,
+    "confirmed": 4,
+    "tool_calls": 14
+  },
+  "research_log": [
+    "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led b: unconfirmed (searched “Brad Lightcap Exponential Thrive Capital 300 million 1.3 billion valuation Bloomberg”; searched “Brad Lightcap Exponential Thrive Capital”; searched “Brad Lightcap Exponential energy data centers Bloomberg”)",
+    "Samsung agrees to buy Modexus, a US maker of cooling systems for data : confirmed (searched “Samsung Modexus acquisition 14.5 billion”; read nikkei.com)",
+    "OpenAI says an internal model showed instances of \"update-aware reason: confirmed (searched “OpenAI update aware reasoning post training”; searched “OpenAI update-aware reasoning Højmark Newman”; searched “site:unite.ai OpenAI Detects Rare Model Reasoning About Training Updates”)",
+    "Sources: the CIA is sharing some top-secret intelligence on China's AI: confirmed (searched “CIA sharing intelligence China AI US companies Warren P Strobel Washington Post”; read msn.com; searched “CIA is sharing secret economic intelligence with top AI companies Washington Post”)",
+    "NY-based Mecka, which makes tactile gloves and body sensors to collect: confirmed (searched “Mecka robotics Series C Lightspeed 126M 1.4B valuation”; read forbes.com; read msn.com)"
+  ],
+  "threads": [
+    "Data center expansion and power infrastructure challenges: Samsung agrees to buy U.S. data center cooling maker Modexus",
+    "Ethan Mollick research and AI model analysis: Ethan Mollick's lab releases research rendered obsolete by A"
+  ],
   "videos": {
     "OpenAI": "ok (11 in feed, 1 new)",
     "Anthropic": "ok (13 in feed, 1 new)",
     "Google DeepMind": "ok (14 in feed, 5 new)",
-    "Google for Developers": "ok (13 in feed, 3 new)",
+    "Google for Developers": "ok (13 in feed, 4 new)",
     "AI at Meta": "ok (10 in feed, 0 new)",
     "Microsoft Research": "ok (10 in feed, 0 new)",
     "NVIDIA": "ok (11 in feed, 0 new)",
@@ -98,13 +324,19 @@
     "Lenny's Podcast": "ok (2 in feed, 0 new)",
     "20VC": "ok (5 in feed, 0 new)"
   },
-  "trackers": "filed 0 stories; no tracker changed",
-  "claims": "354 tracked, 347 open",
-  "model_tracker": "81 models, 10 changes today",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "18 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 0,
-  "ai_tokens_run": 0,
-  "ai_requests_today": 281,
+  "videos_kept": "21 kept from 21 new",
+  "tagged": 6,
+  "trackers": "filed 7 stories; updated us-china, frontier-race, ai-regulation, agent-safety",
+  "claims": "354 tracked, 347 open, 0 updated this run",
+  "model_tracker": "81 models, 4 changes today",
+  "briefing": "4 themes from 20 stories",
+  "india_briefing": "3 themes from 4 stories",
+  "self_review": "18 lines written to data/self_review.md",
+  "photos": "2 saved, 1 unavailable",
+  "stock photos": "4 added",
+  "alerts": "14 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":47}",
+  "ai_requests_run": 45,
+  "ai_tokens_run": 115199,
+  "ai_requests_today": 45,
   "provider_log": []
 }

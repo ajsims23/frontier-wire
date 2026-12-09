@@ -1,50 +1,5 @@
 {
   "posts": {
-    "10f701649ddc": {
-      "id": "10f701649ddc",
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
-      "person": "Simon Willison",
-      "text": "Large CSV imports in Datasette (Datasette Advent Day 1). Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool",
-      "published": "2026-12-01T23:59:01+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "448a56e6f1fe": {
-      "id": "448a56e6f1fe",
-      "url": "https://simonwillison.net/2026/Dec/1/ty",
-      "person": "Simon Willison",
-      "text": "ty 1.0. ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
-      "published": "2026-12-01T21:53:09+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "08ec28d1f484": {
-      "id": "08ec28d1f484",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q",
-      "person": "Simon Willison",
-      "text": "I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago! www.youtube.com/watch?v=_M0V...",
-      "published": "2026-12-02T00:19:08.528Z",
-      "via": "Bluesky",
-      "kind": "post"
-    },
-    "c82ebf9496b5": {
-      "id": "c82ebf9496b5",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
-      "person": "Simon Willison",
-      "text": "datasette 1.0a46. Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
-      "published": "2026-12-01T23:08:10+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "43877257e4a7": {
-      "id": "43877257e4a7",
-      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
-      "person": "swyx",
-      "text": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?. After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo , a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index , seven points ahead of Inkling 2 Small and the highest score among US open-weights models in its comparison, ranking just behind Kimi K3.1 Pro , the ruling Open Weights leader. Ergo matches GPT-6.1 Terra at medium reasoning on the overall index. It does so with about 139K output tokens per task , including reasoning tokens,…",
-      "published": "2026-12-02T00:02:51+00:00",
-      "via": "Latent Space",
-      "kind": "post"
-    },
     "d3dbdf292722": {
       "id": "d3dbdf292722",
       "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
@@ -655,6 +610,15 @@
       "person": "Simon Willison",
       "text": "Quoting Anthropic. Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
       "published": "2026-12-08T19:17:25+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "ea42761fd101": {
+      "id": "ea42761fd101",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "person": "Simon Willison",
+      "text": "Earshot: speech to text that stays on your device. Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rj",
+      "published": "2026-12-08T22:38:00+00:00",
       "via": "Simon Willison",
       "kind": "post"
     }
