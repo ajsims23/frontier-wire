@@ -4997,9 +4997,24 @@
   },
   "79fc55774301": {
    "date": "2026-12-09",
-   "outcome": "retry",
-   "attempts": 1,
-   "why": "ruling failed the checks"
+   "outcome": "corrected",
+   "note": "Reworded why it matters to remove unsupported claim about industry leaders and internal divide, as sources do not document that.",
+   "edits": {
+    "why_it_matters": {
+     "from": "This call from a major tech company contrasts with industry leaders who push back against regulation, highlighting a growing internal divide over government oversight in the AI sector.",
+     "to": "This call from a major tech company underscores Microsoft’s push for AI safety legislation."
+    }
+   },
+   "rulings": [
+    {
+     "claim": "Industry leaders push back against regulation, indicating a growing internal divide over government oversight in the AI sector.",
+     "ruling": "reword",
+     "evidence": ""
+    }
+   ],
+   "sources_read": 2,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 2
   },
   "e4a4073fcec8": {
    "date": "2026-12-09",
