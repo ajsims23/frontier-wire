@@ -1,94 +1,110 @@
-## Frontier Wire newsroom run — 2026-12-09T12:51:00+00:00
+## Frontier Wire newsroom run — 2026-12-09T15:51:09+00:00
 
-Fetched 3052 items · fresh 36 · judged 39 · kept 15 · **written 6**
-AI: 43 requests, 114,940 tokens this run · 216 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracking heavy semiconductor export policy shifts and massive AI infrastructure rounds amid tightening global trade controls.
-  Priorities: ASML warns the US' MATCH Act will trigger knock-on effects across the  (ASML warning on the US MATCH Act and chip ecosystem impacts.); AI agent search engine Exa raised a $500M Series D led by Menlo Ventur (Exa's massive $500M Series D at a $7B valuation shows huge appetite for AI search agents.); London-based Nscale terminates its $1.65B all-stock acquisition of Any (Nscale terminates its $1.65B Anyscale acquisition due to cash crunch and stalled Nvidia talks.); Reflection Robotics’ new model aims to one-shot electronics manufactur (Reflection Robotics' new model targeting one-shot electronics manufacturing.); Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use (Rapidus launches Rapidus Dream backed by Nvidia for AI-powered fab digital twins.)
-  Thin areas: research, india
-  Searches: MATCH Act chip export US policy: 3 new; Nscale Anyscale acquisition terminated Nvidia: 0 new
-  Dig deeper: ASML warns the US' MATCH Act will trigger knock-on effects across the ; AI agent search engine Exa raised a $500M Series D led by Menlo Ventur
-Research agent: investigated 5 stories with 12 tool calls, confirmed 5
-Daily briefing: 3 themes from 20 stories
-Threads updated: AI cryptanalysis breakthrough meets NSA pause request: NSA weighs restrictions on AI cryptography research as compa
-Videos: 19 kept from 19 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (11 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 4 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Photos: 6 saved, 0 unavailable
-Alerts: 25 events sent: {"subscribers":5,"sent":0,"queued":35}
-Claims: 356 tracked, 349 open, 1 updated this run
-Trackers: filed 7 stories; updated us-china, frontier-race, agent-safety, ai-infrastructure
-Model tracker: 81 models, 13 changes today
+Fetched 3054 items · fresh 27 · judged 31 · kept 9 · **written 6**
+AI: 50 requests, 201,898 tokens this run · 266 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking US cloud provider scrutiny in chip export enforcement while evaluating Google's enterprise Gemini agent rollout and data center funding.
+  Priorities: Sources: US officials are scrutinizing the role of AWS and Microsoft i (US scrutiny of AWS and Microsoft cloud services adds a critical cloud access dimension to Nvidia export control enforcement.); Google Cloud rolls out Gemini agent globally to Workspace and launches (Google's global rollout of Workspace Gemini agents and minis marks a major step in enterprise agentic deployment.); Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, a (Rivian's purpose-built D2 robotaxi agreement with Uber represents a significant commercial commitment to autonomous fleets.); Modular data center startup Giga Energy, a former bitcoin miner, raise (Giga Energy's $465M round highlights massive capital flows into modular data center infrastructure for AI workloads.); Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused o (Megaspeed's response to DOJ server diversion allegations provides key updates to ongoing Nvidia chip smuggling investigations.)
+  Thin areas: safety, voices
+  Searches: US cloud provider Chinese access Nvidia: 3 new; NSA AI cryptography research restrictions: 1 new
+  Dig deeper: Sources: US officials are scrutinizing the role of AWS and Microsoft i; Google Cloud rolls out Gemini agent globally to Workspace and launches
+Research agent: investigated 5 stories with 15 tool calls, confirmed 3
+Daily briefing: 4 themes from 20 stories
+Threads updated: Data center expansion and power infrastructure challenges: Giga Energy raises $465M at $1.93B valuation; Nvidia chip smuggling expands to Europe: US officials examine AWS, Microsoft role in Chinese access t
+Videos: 19 kept from 20 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (11 in feed, 0 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 4 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 1 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (4 in feed, 0 new)
+Builders desk: picked 5 from 56 candidates; 5 with pictures, 0 with videos
+Top Voices: 3 debates from 50 posts by 6 people; 4 portraits, 2 pictures
+Photos: 4 saved, 0 unavailable
+Alerts: 32 events sent: {"subscribers":5,"sent":0,"queued":37}
+Claims: 360 tracked, 353 open, 0 updated this run
+Trackers: filed 4 stories; updated us-china, ai-infrastructure, ai-money
+Model tracker: 81 models, 20 changes today
+Explainers: 1 added to earlier stories
 Tagged 6 stories by sector, region and deal
-India briefing: 4 themes from 7 stories
-Time: gather 101s, plan 2s, judge 10s, verify and write 95s, videos 11s, tagging 23s, trackers 7s, claims 3s, briefing 41s, alerts 10s
+India briefing: 4 themes from 8 stories
+Time: gather 98s, plan 31s, judge 212s, verify and write 363s, videos 123s, tagging 5s, explainers 3s, trackers 63s, claims 3s, builders 18s, top voices 154s, briefing 11s, stock photos 2s, alerts 13s
 
 ### New stories
-- **industry** — [AI search engine Exa raises $500M Series D at $7B valuation](https://techmeme.com/261209/p24)  
-  AI agent search engine Exa raised a $500 million Series D led by Menlo Ventures at a $7 billion valuation. The funding follows a $250 million Series C in May 2026 that valued the company at $2.2 billion.  
-  _3 source(s), 0 verified quote(s)_
-- **policy** — [ASML warns US MATCH Act will cause wider semiconductor ecosystem disruption](https://techmeme.com/261209/p25)  
-  ASML warned that the US MATCH Act will cause unintended knock-on effects across the broader semiconductor ecosystem. The bipartisan bill would require allied nations to match US restrictions on selling and servicing advanced chipmaking tools in China within 150 days.  
-  _4 source(s), 0 verified quote(s)_
-- **industry** — [Nscale terminates $1.65B Anyscale acquisition amid cash crunch](https://techmeme.com/261209/p15)  
-  London-based data center startup Nscale terminated its $1.65 billion all-stock acquisition of software startup Anyscale. The decision was made to manage a cash crunch following delays in a credit backstop with Nvidia and a delayed initial public offering.  
-  _4 source(s), 1 verified quote(s)_
-- **research** — [Reflection Robotics reveals RM-1 model for electronics manufacturing](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing)  
-  Startup Reflection Robotics revealed its first foundation model, RM-1, designed to enable existing factory robot arms to perform precision electronics assembly tasks after brief demonstrations. The Seattle-based company previously closed a $12 million seed round in July 2026.  
-  _4 source(s), 1 verified quote(s)_
-- **industry** — [Rapidus announces Nvidia-backed digital twin initiative for chipmaking](https://techmeme.com/261209/p11)  
-  Japanese chipmaker Rapidus announced Rapidus DREAM, an Nvidia-backed initiative utilizing artificial intelligence and digital twins at its Chitose, Hokkaido plant. The platform aims to accelerate advanced chip development and production through virtual manufacturing simulations.  
-  _3 source(s), 0 verified quote(s)_
-- **safety** — [NSA weighs restrictions on AI cryptography research as companies pause work](https://techmeme.com/261209/p16)  
-  The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research, including potential government security clearance requirements and oversight of code-breaking discoveries. Alphabet's Google, OpenAI, and Anthropic have already paused parts of their cryptography work at the agency's request.  
+- **models** — [Google Cloud launches global Gemini agent rollout and customizable AI minis for Workspace](https://techmeme.com/261209/p31)  
+  Google Cloud began a phased global rollout of its Gemini AI agent across Google Workspace, adding “Minis” – avatar‑equipped AI coworker agents that can handle recurring tasks. Minis are available as personal assistants now, with team‑focused versions and OpenAI model support slated for preview soon.  
+  _5 source(s), 0 verified quote(s)_
+- **industry** — [Giga Energy raises $465M at $1.93B valuation](https://techmeme.com/261209/p26)  
+  Modular data center startup Giga Energy, a former bitcoin miner, raised $465 million in a Series B round led by CIV, with $155 million in equity, at a $1.93 billion valuation.  
   _2 source(s), 0 verified quote(s)_
+- **policy** — [US officials examine AWS, Microsoft role in Chinese access to Nvidia AI servers](https://techmeme.com/261209/p27)  
+  U.S. officials are reviewing whether Amazon Web Services and Microsoft Azure enabled Chinese entities to use advanced Nvidia-powered servers and AI models via cloud compute, prompting a Commerce Department rule that requires a BIS license for compute above roughly 12 million performance and sets a Feb 17 2027 compliance deadline.  
+  _2 source(s), 0 verified quote(s)_
+- **voices** — [Mollick: AI use by applicants makes assessing junior candidates harder](https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g)  
+  Ethan Mollick says a paper shows that AI use by applicants makes assessing junior candidates harder, leading to tougher interviews and less hiring of early-career employees.  
+  _1 source(s), 1 verified quote(s)_
+- **policy** — [Pew survey finds 52% of Americans expect AI to harm environment](https://techmeme.com/261209/p32)  
+  A Pew Research Center survey of 5,273 U.S. adults found that 52% expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024. Negative expectations for AI's impact on K-12 education also rose to 51%, up from 34% two years prior.  
+  _3 source(s), 0 verified quote(s)_
+- **industry** — [Curium raises $9 million seed round for AI recommendation optimization](https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners)  
+  AI startup Curium has raised $9 million in a seed funding round led by General Catalyst and Nexus Venture Partners, with participation from Vicus Ventures. Founded by Princeton researchers who defined generative engine optimisation, the company reached $2 million in annualised recurring revenue within six months of launching.  
+  _2 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- New York governor says she made ‘over 500’ reforms with the help of AI — score 5: New York Governor's use of AI for routine state regulatory reforms is an incremental administrative update rather than frontier AI news.
-- RBI Proposes SETU Framework to Prepare Financial Sector for Quantum Era — score 4: RBI SETU framework for quantum readiness in the financial sector touches on post-quantum crypto but is adjacent and general financial infrastructure rather than AI core.
-- Cloned Voices, Lost Royalties: Artists Seek More From YouTube’s AI Crackdown — score 4: Artist perspectives on YouTube music policies are broad creator commentary rather than core AI developments
-- InCred IPO: Issue Subscribed 3% On Day 1 So Far — not AI: Fintech IPO subscription updates without an AI angle
-- WhatsApp Partners With SEBI To Flag Potential Investment Scams Circulating On Platform — score 4: Messaging app scam alerts are a general platform feature rather than core AI news
-- UK to ban social media for under-16s from May 2027: Which platforms will be affected and why? — not AI: UK social media ban for under-16s has no AI angle.
-- RBI to expand Account Aggregator framework to joint and business accounts — not AI: RBI Account Aggregator framework expansion is about general financial data, not AI.
-- RBI proposes NBFCs disclose loan interest rates and APRs online — not AI: RBI proposal on NBFC loan interest rate disclosures is general fintech regulation.
-- Exclusive: Pebble to begin smart glasses manufacturing in India next month, reveals co-founder Komal Agarwal — score 4: Pebble smart glasses manufacturing in India mentions AI wearables as part of a general consumer electronics portfolio, scoring below threshold.
-- Razorpay’s workforce shrank 11% year on year, IPO filing shows — not AI: Fintech IPO filing and workforce metrics without an AI focus
-- The truth your boss won't tell you — not AI: Podcast episode on management and feedback with no AI relevance
-- 5 startup schemes and policy changes founders must know about in 2026 — not AI: General startup schemes and policies review without specific AI focus.
-- India Inc's next challenge is finding investment opportunities, not funding: S&P — not AI: S&P report on Indian corporate investment trends lacks an AI focus.
-- Startup news and updates: Daily roundup (December 9, 2026) — not AI: Daily roundup snippet with no specific AI focus.
-- Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026 — score 4: Broad Crunchbase venture capital retrospective reviewing 2026 funding trends in AI and robotics without a specific singular milestone.
-- When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&A? — not AI: General venture capital commentary on investment theses without a specific AI news hook.
-- Apple challenges the EU's $2B antitrust fine over App Store anti-steering rules for music streaming services at EU's General Court, calling it "unprecedented" (Edith Hancock/Wall Street Journal) — not AI: Apple's appeal against an EU antitrust fine regarding App Store music streaming rules is a general antitrust and app store legal battle with no direct AI connection.
-- Google Quantum AI signs its first commercial on-premises quantum deal with MIT to build, deploy, and support a state-of-the-art system at MIT's Cambridge lab (Hartmut Neven/Google) — score 5: Google Quantum AI signing its first commercial on-premises quantum deal with MIT is quantum computing hardware development, highly adjacent but outside core AI models or infrastructure.
-- Australia's eSafety Commissioner fines TikTok AU$364K for failing to provide documents about its under-16 social media ban compliance, the first under the law (BBC) — not AI: Social media regulation for minors is off-topic for AI.
-- The EU General Court rules against Meta in its challenge to a privacy order that barred it from using some user data to target Facebook and Instagram ads (Samuel Stolton/Bloomberg) — not AI: Privacy and targeted advertising ruling on Meta is standard tech policy rather than core AI news.
-- The UK government launches its National Cyber Action Plan, setting a voluntary baseline for organizations to adopt basic security measures, after delays (Alexander Martin/The Record) — not AI: General cybersecurity action plan without a specific AI focus.
-- Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia — duplicate of 705cf1168242
-- US defense bill proposes new AI chip export curbs on China — duplicate of 705cf1168242
-- Chip Export Controls: Vance Urges Congress to Act; Bill on Renting Nvidia Chips Abroad Not Cleared — duplicate of 705cf1168242
-- TCS Selected to Build BIS' AI-Powered Digital Portal — variety: already 2 stories from analyticsindiamag.com this run
-- Japan's Sumitomo Weighs India Chip Plant as Japanese Firms Line up Behind Dholera Fab — variety: already 2 stories from analyticsindiamag.com this run
-- Survey: 71% of Americans view President Trump's intervention to reinstate Jensen Huang as inappropriate, with only 14% believing Huang should have returned (Washington Post) — could not verify yet; will retry next run
-- What India’s VCs Really Wanted From AI Startups in 2026 — could not verify yet; will retry next run
-- BHASHINI Partners With LIC to Bring Indic Language AI to Insurance — could not verify yet; will retry next run
-- Inside petition: Delhi journalist sues Meta and content creator over alleged covert recording using AI glasses — could not verify yet after a second try; dropped
+- Can Your Agent's Memory Find the Answer? Introducing recall-eval — score 4: Routine evaluation benchmark release from Hugging Face blog without broader significance.
+- Building a networking switch ASIC chip — not AI: General hardware design discussion about networking switch ASICs without a specific AI focus.
+- A landmark report forecast AI doom by 2030. We checked if it’s on track — score 5: Retrospective feature analyzing predictions from the 2025 AI Futures Project report.
+- Fraud prevention as a catalyst for growth — score 3: Enterprise case study on financial fraud prevention software adoption with minor AI relevance.
+- What India’s VCs Really Wanted From AI Startups in 2026 — score 5: Retrospective commentary and analysis on Indian VC funding trends without breaking news.
+- Mindgrove Targets Commercial Chip Shipments By March 2027 — score 4: Commercial shipment update for a general microcontroller fabless startup, not specific to AI hardware or compute.
+- IRDAI May Ease Proposed Insurance Distribution Reforms: Report — not AI: Financial insurance regulatory update with no AI angle.
+- IPO-bound Fibe posts Rs 225 cr profit in H1 FY27, revenue jumps 58% — not AI: Financial results for a consumer lending platform with no AI relevance.
+- GTA 6 PC release: Did Rockstar confirm 2027 launch? What Take-Two revealed, expected price, preorder, Steam availability — not AI: Video game release commentary with no AI relevance.
+- AI introduces new brands in 7 of 10 shopping journeys in India, reshaping marketing: CII-BCG report — score 5: Report on consumer shopping behavior and brand discovery via AI in India; routine market research and industry report rather than a significant AI milestone or business breakthrough.
+- Simon Willison: Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call… — not AI: Call for proposals reminder for PyCon US 2027.
+- Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy safeguards (Natalie Lung/Bloomberg) — score 4: Consumer hardware review of Amazon's Bee Eclipse device.
+- Survey: 71% of Americans view President Trump's intervention to reinstate Jensen Huang as inappropriate, with only 14% believing Huang should have returned (Washington Post) — score 5: Public opinion polling on presidential intervention in Nvidia leadership crisis.
+- Microsoft to renew call for US cloud providers to vet AI customers, flag misuse — duplicate of 6341f9796ef2
+- US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China — duplicate of 3bdf456cdb4d
+- NSA working with AI companies to counter foreign intelligence threats — duplicate of 12fa3b13f7b4
+- AgentPhone raises $4.5M to give AI agents their own phone numbers — could not verify yet; will retry next run
+- BHASHINI Partners With LIC to Bring Indic Language AI to Insurance — could not verify yet after a second try; dropped
+- Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco and Miami in 2028 (Andrew J. Hawkins/The Verge) — could not verify yet; will retry next run
 
 </details>
 
+### Sources with problems
+- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
+For more i
+- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
+F
+
 <details><summary>Research agent's work</summary>
 
-- AI agent search engine Exa raised a $500M Series D led by Menlo Ventur: confirmed (searched “Exa $500M Series D Menlo Ventures $7B valuation Morgan Chittum Fortune”; searched “Exa 500M Series D Menlo Ventures Fortune Morgan Chittum”; searched “Exa raises $500M Series D at $7B valuation Menlo Ventures”)
-- ASML warns the US' MATCH Act will trigger knock-on effects across the : confirmed (searched “ASML Roger Dassen MATCH Act China”; read bloomberg.com)
-- London-based Nscale terminates its $1.65B all-stock acquisition of Any: confirmed (searched “Nscale Anyscale $1.65B acquisition terminate Bloomberg”; searched “Nscale Anyscale Bloomberg”)
-- Reflection Robotics’ new model aims to one-shot electronics manufactur: confirmed (searched “Reflection Robotics seed round electronics manufacturing Cota Capital Fusion Fund”; read unite.ai)
-- Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use: confirmed (searched “Rapidus Rapidus Dream Nvidia digital twins fab”; searched “Nikkei Asia Rapidus Dream Nvidia digital twins fab”; searched “Rapidus Nvidia Dream digital twin fab”)
+- Google Cloud rolls out Gemini agent globally to Workspace and launches: confirmed (searched “Google Gemini agent Workspace Gemini minis avatar Ina Fried Axios”; read 9to5google.com)
+- Modular data center startup Giga Energy, a former bitcoin miner, raise: confirmed (searched “Giga Energy $465 million Series B CIV valuation $1.93 billion”; read bloomberg.com; searched “"Giga Energy" "Series B"”)
+- Sources: US officials are scrutinizing the role of AWS and Microsoft i: unconfirmed (searched “US officials scrutinizing AWS Microsoft Chinese access Nvidia servers AI models”; read techmeme.com; searched “US government review AWS Microsoft cloud providers China Nvidia chip access”)
+- AgentPhone raises $4.5M to give AI agents their own phone numbers: unconfirmed (searched “AgentPhone raises $4.5M”; searched “AgentPhone AI agents phone numbers startup”; searched “AgentPhone startup phone numbers AI agents”; read cnbc.com)
+- Survey: 52% of Americans expect AI to negatively impact the environmen: confirmed (searched “Pew Research Center survey AI negatively impact environment 52% Americans”; read pewresearch.org; searched “52% Americans expect AI to negatively impact the environment Pew 2026 survey”)
 
 </details>
 
 ### Notes
-- dropped non-quote (Bobby Yazdani): We told him stay stealth and don’t tell the story, Don’t lau…
-- dropped non-quote (Atsuyoshi Koike): a digital twin of its semiconductor fabrication plant in Chi…
+- dropped non-quote (Google): Personal minis operate as dedicated extensions of your own G…
+- dropped non-quote (Google): They run under your existing credentials, access only the sy…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 6 kept item(s) carried over to the next run
+- 2 kept item(s) carried over to the next run
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: answer cut off; retrying with more room
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing
+- groq/qwen/qwen3.8-27b: garbled tool call
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
 - gemini/gemini-3.6-flash: answer cut off; retrying with more room
