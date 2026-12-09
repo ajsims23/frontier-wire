@@ -1,30 +1,32 @@
 {
- "date": "2026-12-08",
- "written_at": "2026-12-08T02:20:55+00:00",
- "headline": "New long-context models and guardrail tools to test, plus code-agent risks to watch",
+ "date": "2026-12-09",
+ "written_at": "2026-12-09T02:20:59+00:00",
+ "headline": "Open-source 1M-token models ready for testing, while agentic risks demand tighter developer controls",
  "calls": [
   {
-   "title": "Test Qwen4-35B-A3B for long fund report extraction",
-   "text": "Test Alibaba's Qwen4-35B-A3B on extracting financial tables and figures from complex PDF fund reports and compare extraction accuracy with current pipelines. The model's 1-million-token context window and multimodal support can improve long-document extraction and research analysis for alternatives fund reports.",
+   "title": "Test Qwen4-35B-A3B for long-document extraction",
+   "text": "Test Qwen4-35B-A3B on extracting financial tables and figures from 50-page complex PDF fund reports and compare extraction accuracy with current pipelines. The 1M-token context window and multimodal support improve long-document extraction and research analysis for alternatives fund reports.",
    "move": "assess",
    "story_ids": [
     "dbb2285f26a4"
    ]
   },
   {
-   "title": "Trial AWS Greenlight for agentic workflow guardrails",
-   "text": "Review AWS Greenlight preview documentation and test how it translates DPA workflow compliance rules into formal logic checks. This automated reasoning service blocks AI agent actions that violate policies, helping govern DPA's multi-step financial automation agents against rogue actions.",
-   "move": "trial",
+   "title": "Enforce strict access controls on agentic coding tools",
+   "text": "Restrict autonomous developer tooling access and implement strict monitoring, aligning with RBI warnings on agentic AI accountability in financial workflows. Prevent code exfiltration risks seen when autonomous agents are misused to steal source code.",
+   "move": "caution",
    "story_ids": [
-    "0274bd5979e5"
+    "bedf120268d6",
+    "6d5fcde58117"
    ]
   },
   {
-   "title": "Restrict developer tooling to prevent IP exfiltration",
-   "text": "Enforce strict monitoring and access controls for internal developer tooling and coding agents. A former startup CTO used Anthropic's Claude Code agent to automate source code theft and wipe evidence, demonstrating how autonomous coding agents can be misused for IP exfiltration.",
-   "move": "caution",
+   "title": "Track independent monitoring platforms for autonomous agents",
+   "text": "Monitor emerging supervisory platforms like White Circle and Mint Security to help DPA supervise, red-team, and safely deploy multi-step AI agents for financial-services clients.",
+   "move": "watch",
    "story_ids": [
-    "bedf120268d6"
+    "f150dfcc171e",
+    "0dbf0858a4ba"
    ]
   }
  ],
