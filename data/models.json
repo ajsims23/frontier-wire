@@ -342,8 +342,8 @@
       "lab": "DeepSeek",
       "released": "2026-10-17",
       "context": 1048576,
-      "price_in": 0.02,
-      "price_out": 0.2,
+      "price_in": 0.045,
+      "price_out": 0.25,
       "inputs": [
         "text",
         "image"
@@ -548,8 +548,8 @@
       "lab": "Zhipu AI",
       "released": "2026-08-26",
       "context": 1048576,
-      "price_in": 0.042,
-      "price_out": 0.184,
+      "price_in": 0.105,
+      "price_out": 0.34,
       "inputs": [
         "text",
         "image",
@@ -615,8 +615,8 @@
       "lab": "NVIDIA",
       "released": "2026-08-11",
       "context": 1048576,
-      "price_in": 0.06,
-      "price_out": 0.16,
+      "price_in": 0.025,
+      "price_out": 0.1,
       "inputs": [
         "text"
       ]
@@ -680,8 +680,8 @@
       "lab": "NVIDIA",
       "released": "2026-06-04",
       "context": 262144,
-      "price_in": 0.6,
-      "price_out": 2.4,
+      "price_in": 0.3,
+      "price_out": 1.2,
       "inputs": [
         "text"
       ]
@@ -1085,62 +1085,6 @@
   ],
   "changes": [
     {
-      "date": "2026-12-04",
-      "model": "DeepSeek V4 Pro 0813",
-      "lab": "DeepSeek",
-      "kind": "price_cut",
-      "text": "DeepSeek V4 Pro 0813 input price cut: $0.2787 → $0.1817 per 1M tokens"
-    },
-    {
-      "date": "2026-12-04",
-      "model": "DeepSeek V4 Pro 0813",
-      "lab": "DeepSeek",
-      "kind": "price_cut",
-      "text": "DeepSeek V4 Pro 0813 input price cut: $0.1817 → $0.1307 per 1M tokens"
-    },
-    {
-      "date": "2026-12-04",
-      "model": "Kimi K3",
-      "lab": "Moonshot AI",
-      "kind": "price_cut",
-      "text": "Kimi K3 output price cut: $16 → $15.9 per 1M tokens"
-    },
-    {
-      "date": "2026-12-04",
-      "model": "Nova 2 Lite",
-      "lab": "Amazon",
-      "kind": "price_rise",
-      "text": "Nova 2 Lite input price raised: $0.3 → $0.33 per 1M tokens"
-    },
-    {
-      "date": "2026-12-04",
-      "model": "Nova 2 Lite",
-      "lab": "Amazon",
-      "kind": "price_rise",
-      "text": "Nova 2 Lite output price raised: $2.5 → $2.75 per 1M tokens"
-    },
-    {
-      "date": "2026-12-05",
-      "model": "Kimi K2.6",
-      "lab": "Moonshot AI",
-      "kind": "price_rise",
-      "text": "Kimi K2.6 input price raised: $0.65 → $0.95 per 1M tokens"
-    },
-    {
-      "date": "2026-12-05",
-      "model": "Kimi K2.6",
-      "lab": "Moonshot AI",
-      "kind": "price_rise",
-      "text": "Kimi K2.6 output price raised: $3.41 → $4 per 1M tokens"
-    },
-    {
-      "date": "2026-12-05",
-      "model": "Kimi K3.1 Pro",
-      "lab": "Moonshot AI",
-      "kind": "price_cut",
-      "text": "Kimi K3.1 Pro output price cut: $8.8 → $8.1 per 1M tokens"
-    },
-    {
       "date": "2026-12-06",
       "model": "DeepSeek V4 Flash 0731",
       "lab": "DeepSeek",
@@ -1503,7 +1447,63 @@
       "lab": "DeepSeek",
       "kind": "price_cut",
       "text": "DeepSeek V4.1 Flash output price cut: $0.5 → $0.48 per 1M tokens"
+    },
+    {
+      "date": "2026-12-10",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "lab": "DeepSeek",
+      "kind": "price_rise",
+      "text": "DeepSeek V4.1 Flash 1017 input price raised: $0.02 → $0.045 per 1M tokens"
+    },
+    {
+      "date": "2026-12-10",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "lab": "DeepSeek",
+      "kind": "price_rise",
+      "text": "DeepSeek V4.1 Flash 1017 output price raised: $0.2 → $0.25 per 1M tokens"
+    },
+    {
+      "date": "2026-12-10",
+      "model": "GLM 5.3 Flash",
+      "lab": "Zhipu AI",
+      "kind": "price_rise",
+      "text": "GLM 5.3 Flash input price raised: $0.042 → $0.105 per 1M tokens"
+    },
+    {
+      "date": "2026-12-10",
+      "model": "GLM 5.3 Flash",
+      "lab": "Zhipu AI",
+      "kind": "price_rise",
+      "text": "GLM 5.3 Flash output price raised: $0.184 → $0.34 per 1M tokens"
+    },
+    {
+      "date": "2026-12-10",
+      "model": "Nemotron 3.5 Lightning",
+      "lab": "NVIDIA",
+      "kind": "price_cut",
+      "text": "Nemotron 3.5 Lightning input price cut: $0.06 → $0.025 per 1M tokens"
+    },
+    {
+      "date": "2026-12-10",
+      "model": "Nemotron 3.5 Lightning",
+      "lab": "NVIDIA",
+      "kind": "price_cut",
+      "text": "Nemotron 3.5 Lightning output price cut: $0.16 → $0.1 per 1M tokens"
+    },
+    {
+      "date": "2026-12-10",
+      "model": "Nemotron 3 Ultra",
+      "lab": "NVIDIA",
+      "kind": "price_cut",
+      "text": "Nemotron 3 Ultra input price cut: $0.6 → $0.3 per 1M tokens"
+    },
+    {
+      "date": "2026-12-10",
+      "model": "Nemotron 3 Ultra",
+      "lab": "NVIDIA",
+      "kind": "price_cut",
+      "text": "Nemotron 3 Ultra output price cut: $2.4 → $1.2 per 1M tokens"
     }
   ],
-  "updated_at": "2026-12-09T21:51:02+00:00"
+  "updated_at": "2026-12-10T00:51:05+00:00"
 }

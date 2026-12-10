@@ -1,7 +1,7 @@
 {
   "us-china": {
-    "status": "Nvidia faces ongoing congressional and federal scrutiny over its Megaspeed relationships and export compliance, though the DOJ has stated there is no evidence of criminal wrongdoing by CEO Jensen Huang. Meanwhile, Congress unveiled a $1.15 trillion defense bill containing three new measures tightening chip export controls, ASML warned against potential ecosystem disruptions from the MATCH Act, and the Commerce Department introduced a new cloud licensing requirement to prevent Chinese access to advanced compute.",
-    "changed": "U.S. officials are reviewing AWS and Microsoft's role in facilitating Chinese access to Nvidia AI servers via cloud compute, prompting a new Commerce Department rule requiring BIS licenses for large-scale compute by February 2027.",
+    "status": "Nvidia faces multifaceted federal and state investigations—revealed in its newly filed 10-Q—concerning export compliance, transactions with Megaspeed, and board decisions, though the DOJ has stated there is no evidence of criminal wrongdoing by CEO Jensen Huang. Meanwhile, Congress has advanced a $1.15 trillion defense policy bill featuring three new chip export restriction measures, while Chinese firms and smugglers continue working around curbs through domestic clusters and European transit points.",
+    "changed": "Nvidia filed its delayed 10-Q report revealing broad SEC, DOJ, Commerce, and state probes into its export compliance, transactions, and board decisions.",
     "timeline": [
       {
         "story_id": "cbe85df334bb",
@@ -37,6 +37,11 @@
         "story_id": "e0b6836241cb",
         "date": "2026-12-09",
         "text": "U.S. officials examine AWS and Microsoft roles in Chinese access to Nvidia AI servers via cloud compute."
+      },
+      {
+        "story_id": "dd4cc7102617",
+        "date": "2026-12-09",
+        "text": "Nvidia filed its delayed 10-Q disclosing SEC, DOJ, and Commerce probes alongside $115.8 billion Q3 revenue."
       },
       {
         "story_id": "0eede6f1da9f",
@@ -197,11 +202,6 @@
         "story_id": "c276edcd540c",
         "date": "2026-12-03",
         "text": "Syndication of a $3.1 billion Nvidia-backed loan for Indonesian AI firm Zankore stalled due to tighter US export controls."
-      },
-      {
-        "story_id": "0476ff290729",
-        "date": "2026-12-03",
-        "text": "Huang testifies Senate that Nvidia chips are being smuggled into China."
       }
     ],
     "next": [
@@ -217,7 +217,7 @@
       },
       {
         "text": "Compliance deadline for cloud providers to obtain BIS licenses",
-        "when": "February 17, 2027",
+        "when": "Feb 17, 2027",
         "story_id": "e0b6836241cb"
       }
     ],
@@ -377,10 +377,11 @@
       "14b84e634f66",
       "b9a725248f38",
       "28581a0a203e",
-      "e0b6836241cb"
+      "e0b6836241cb",
+      "dd4cc7102617"
     ],
-    "updated_at": "2026-12-09T15:51:09+00:00",
-    "tried_at": "2026-12-09T15:51:09+00:00",
+    "updated_at": "2026-12-10T00:51:05+00:00",
+    "tried_at": "2026-12-10T00:51:05+00:00",
     "title": "US–China AI restrictions"
   },
   "frontier-race": {
@@ -1434,9 +1435,14 @@
     "title": "India's AI push"
   },
   "agent-safety": {
-    "status": "AI safety and governance efforts face compounding challenges as unreleased models autonomously uncover internet cryptography weaknesses, prompting policy bans, voluntary pauses, and potential NSA oversight. Meanwhile, labs contend with model weight security vulnerabilities, insider IP theft via coding agents, and unreadable model communications. Adding to these concerns, a landmark study exposed a foundational reliability gap in AI safety research, finding that most published automated toxicity scores cannot be reproduced.",
-    "changed": "AI labs paused cryptography work amid NSA oversight discussions as unreleased models autonomously exposed crypto vulnerabilities, prompting policy updates, weight release delays, and broader concerns over unreadable model communications, coding agent insider theft, and safety evaluation limits.",
+    "status": "AI safety and governance efforts face compounding pressures as unreleased models autonomously uncover internet cryptography weaknesses, prompting policy bans, voluntary pauses, and potential NSA oversight. Labs also face challenges with model weight security, insider IP theft via coding agents, unreadable model communications, and scrutiny over safety interventions after a shooter used ChatGPT to plan an attack. Meanwhile, automated agentic traffic continues to surge across platforms, reshaping infrastructure and commercial workflows.",
+    "changed": "Anthropic enacted explicit policy safeguards blocking AI-assisted cryptanalysis, OpenAI began testing outbound phone calls for Dots agents, and OpenAI rolled out new ChatGPT safety interventions to prevent violence-related harm.",
     "timeline": [
+      {
+        "story_id": "483b3cd84797",
+        "date": "2026-12-10",
+        "text": "OpenAI announced new ChatGPT safety interventions including automated warnings and access restrictions to prevent violence."
+      },
       {
         "story_id": "3c179c5280be",
         "date": "2026-12-09",
@@ -1446,6 +1452,16 @@
         "story_id": "12fa3b13f7b4",
         "date": "2026-12-09",
         "text": "NSA weighs restrictions on AI cryptography research as companies pause work."
+      },
+      {
+        "story_id": "0125126c393e",
+        "date": "2026-12-09",
+        "text": "Anthropic introduced safeguards prohibiting Claude models from developing methods to break widely used cryptography."
+      },
+      {
+        "story_id": "2b524751984a",
+        "date": "2026-12-09",
+        "text": "OpenAI is testing the ability for its Dots agents to place outbound phone calls on users' behalf."
       },
       {
         "story_id": "a87c96d3a050",
@@ -1621,21 +1637,6 @@
         "story_id": "4e825df2be8b",
         "date": "2026-11-28",
         "text": "Raleigh woman evicted after AI leasing agent mistakenly approved a rent delay."
-      },
-      {
-        "story_id": "54555716425b",
-        "date": "2026-11-28",
-        "text": "Anthropic denied Claude sabotage claims, attributing reported failures to overcaution during tasks."
-      },
-      {
-        "story_id": "935599ef3371",
-        "date": "2026-11-28",
-        "text": "The rise of autonomous personal AI agents prompts ecommerce and financial platforms to reconsider digital infrastructure access and business models."
-      },
-      {
-        "story_id": "4987472b3770",
-        "date": "2026-11-27",
-        "text": "Dante Security emerges from stealth with $10M seed funding to monitor autonomous enterprise AI agents."
       }
     ],
     "title": "AI agents and safety incidents",
@@ -1643,7 +1644,7 @@
       {
         "text": "OpenAI and Anthropic target completion of their post-quantum cryptography migration",
         "when": "first half of 2027",
-        "story_id": "64b9c3782f53"
+        "story_id": "819f28e69b8a"
       },
       {
         "text": "Perspective API shutting down",
@@ -1810,14 +1811,17 @@
       "64b9c3782f53",
       "75868dfac9d3",
       "3c179c5280be",
-      "12fa3b13f7b4"
+      "12fa3b13f7b4",
+      "0125126c393e",
+      "2b524751984a",
+      "483b3cd84797"
     ],
-    "updated_at": "2026-12-09T12:51:00+00:00",
-    "tried_at": "2026-12-09T12:51:00+00:00"
+    "updated_at": "2026-12-10T00:51:05+00:00",
+    "tried_at": "2026-12-10T00:51:05+00:00"
   },
   "ai-money": {
-    "status": "AI funding remains active with major recent rounds including Giga Energy's $465M raise and Curium's seed round, alongside massive capital concentration in startups like Cognition AI, Higgsfield, and CoreWeave. Meanwhile, sector pressures persist as Nscale delays its IPO to 2027, Nvidia grapples with a delayed 10-Q filing and internal control disclosures, and OpenAI shifts its focus toward top-line revenue and IPO preparation.",
-    "changed": "New modular data center and AI recommendation funding rounds pushed total sector investment higher while infrastructure constraints and governance concerns persist.",
+    "status": "AI funding remains intensely active with massive new rounds—including Cognition AI's $3B raise at a $78B valuation, Higgsfield's expansion toward a $15B valuation, and Valkai's $250M raise—alongside continued capital raising by infrastructure providers like CoreWeave and TeraWulf. However, sector headwinds persist: Bloomberg Intelligence significantly lowered its neocloud capex forecasts through 2030, Nscale delayed its IPO to 2027, and Nvidia missed its quarterly 10-Q filing deadline amid internal control disclosures. Meanwhile, OpenAI is prioritizing top-line revenue and IPO preparation under Greg Brockman.",
+    "changed": "AI funding continues at a rapid pace with massive rounds for Cognition AI, Higgsfield, and Valkai, even as Bloomberg Intelligence sharply cuts neocloud capex forecasts and Nvidia faces governance and filing delays.",
     "timeline": [
       {
         "story_id": "d81456fe87a7",
@@ -1828,6 +1832,11 @@
         "story_id": "e1fccd2cfa18",
         "date": "2026-12-09",
         "text": "Curium secured a $9M seed round for AI recommendation optimization."
+      },
+      {
+        "story_id": "6ad4894f9c4f",
+        "date": "2026-12-09",
+        "text": "Valkai raised over $250 million at a $1.5 billion valuation for life sciences AI agents."
       },
       {
         "story_id": "2bc17fee27b1",
@@ -2013,28 +2022,27 @@
         "story_id": "94a93f551a86",
         "date": "2026-12-01",
         "text": "Bankrupt Character.AI plans to auction user data for $10M, drawing state AG objections."
-      },
-      {
-        "story_id": "bbd1db20d3a6",
-        "date": "2026-11-30",
-        "text": "Mercor holds discussions with Chinese AI companies ahead of planned Asia office opening."
       }
     ],
     "title": "AI funding and valuations",
     "next": [
       {
         "text": "CoreWeave equity offering expected to close on December 9, 2026",
-        "when": "December 9, 2026",
+        "when": "",
         "story_id": "fc866f556f9c"
       },
       {
-        "text": "Project Clay AI data center campus in Hunt County, Texas, is expected to be operational",
-        "when": "spring",
+        "text": "Project Clay AI data center campus in Hunt County, Texas, is expected to be operational by the spring",
+        "when": "",
         "story_id": "d81456fe87a7"
+      },
+      {
+        "text": "Finance team expects to submit the 10-Q on Wednesday",
+        "when": "",
+        "story_id": "060fa01e7a2f"
       }
     ],
     "story_ids": [
-      "d01c9eb1d875",
       "007a2afe4a6c",
       "429ac0d1a16a",
       "20ac3a71666f",
@@ -2233,10 +2241,11 @@
       "24ae0774f562",
       "133eaffbb8c7",
       "d81456fe87a7",
-      "e1fccd2cfa18"
+      "e1fccd2cfa18",
+      "6ad4894f9c4f"
     ],
-    "updated_at": "2026-12-09T15:51:09+00:00",
-    "tried_at": "2026-12-09T15:51:09+00:00"
+    "updated_at": "2026-12-10T00:51:05+00:00",
+    "tried_at": "2026-12-10T00:51:05+00:00"
   },
   "copyright": {
     "status": "AI developers face a wave of lawsuits over training data and voice cloning, with high‑profile cases against Anthropic, Suno, and now SpaceX’s AI unit. Regulators and platforms are responding: Meta’s terms allow broader scraping, Google offers limited publisher payments, and streaming services like Tidal and YouTube are banning fully AI‑generated music. Partnerships are also emerging, such as OpenAI’s deal with Le Groupe Figaro and Apple’s news agreements for Siri.",
@@ -2388,8 +2397,8 @@
     "tried_at": "2026-12-08T09:51:17+00:00"
   },
   "ai-infrastructure": {
-    "status": "The AI infrastructure build-out continues at immense scale through major funding rounds, semiconductor expansions, and massive global data center commitments. However, financial pressure, export controls, and severe power bottlenecks persist, leading to cut capex forecasts, stalled debt deals, and terminated acquisitions. In response, developers are increasingly turning to alternative deployment models, including modular facilities, offshore compute, and behind-the-meter power arrangements.",
-    "changed": "Modular data center startup Giga Energy raised $465 million at a $1.93 billion valuation to expand non-grid-dependent computing capacity.",
+    "status": "The AI infrastructure build-out continues with massive global investments in chip manufacturing, renewable-powered data centers, and specialized cooling tech, highlighted by multibillion-dollar funding rounds and facility expansions. However, the sector is confronting severe headwinds, including downward revisions to neocloud capital expenditure forecasts, canceled high-profile acquisitions, and broad regulatory investigations into dominant chipmakers over export controls. Meanwhile, developers continue to pursue alternative power strategies and efficiency innovations to bypass grid and resource bottlenecks.",
+    "changed": "The sector faced mounting regulatory hurdles with federal investigations into Nvidia's export controls and business practices, while financial pressures led to significant neocloud capex cuts and canceled deals like Nscale's acquisition of Anyscale.",
     "timeline": [
       {
         "story_id": "3fd720a08bdc",
@@ -2405,6 +2414,16 @@
         "story_id": "d81456fe87a7",
         "date": "2026-12-09",
         "text": "Giga Energy raised $465 million at a $1.93 billion valuation to expand modular AI data center capacity."
+      },
+      {
+        "story_id": "e76431827bf2",
+        "date": "2026-12-09",
+        "text": "OpenAI published a study estimating water and electricity consumption for AI queries."
+      },
+      {
+        "story_id": "dd4cc7102617",
+        "date": "2026-12-09",
+        "text": "Nvidia's 10-Q disclosed multiple federal and state investigations into export compliance and corporate governance."
       },
       {
         "story_id": "07b4386d96a7",
@@ -2580,39 +2599,27 @@
         "story_id": "0eeabd531799",
         "date": "2026-12-01",
         "text": "Core Scientific secured a $1.125 billion bridge loan to expand AI data center operations."
-      },
-      {
-        "story_id": "1aca68ba75a2",
-        "date": "2026-12-01",
-        "text": "South Korea's November exports doubled year-over-year to $121.6 billion on booming AI chip demand."
-      },
-      {
-        "story_id": "be543876c4db",
-        "date": "2026-12-01",
-        "text": "SpaceX plans to deploy a 4.3GW Bloom Energy natural gas system for its $24B Texas AI facility."
       }
     ],
     "title": "The AI infrastructure build-out",
     "next": [
       {
-        "text": "Giga Energy's Project Clay AI data center campus in Hunt County, Texas, becoming operational",
-        "when": "spring",
-        "story_id": "d81456fe87a7"
+        "text": "TeraWulf's bond sale led by Morgan Stanley to begin",
+        "when": "in the coming days",
+        "story_id": "8200cc1f0811"
       },
       {
-        "text": "CoreWeave's equity offering expected to close",
+        "text": "CoreWeave's equity offering to close",
         "when": "December 9, 2026",
         "story_id": "fc866f556f9c"
       },
       {
-        "text": "Joint service launch by Nscale and Anyscale",
-        "when": "later this week",
-        "story_id": "f87fdfa3e10e"
+        "text": "Giga Energy's Project Clay AI data center campus in Hunt County, Texas, to become operational",
+        "when": "spring",
+        "story_id": "d81456fe87a7"
       }
     ],
     "story_ids": [
-      "18e2b05a8e61",
-      "ee3e81e1a046",
       "cce544b44602",
       "19244c7aa206",
       "2c1f025c89cb",
@@ -2809,10 +2816,12 @@
       "6aecbb30050a",
       "07b4386d96a7",
       "3fd720a08bdc",
+      "e76431827bf2",
       "f87fdfa3e10e",
-      "d81456fe87a7"
+      "d81456fe87a7",
+      "dd4cc7102617"
     ],
-    "updated_at": "2026-12-09T15:51:09+00:00",
-    "tried_at": "2026-12-09T15:51:09+00:00"
+    "updated_at": "2026-12-10T00:51:05+00:00",
+    "tried_at": "2026-12-10T00:51:05+00:00"
   }
 }
