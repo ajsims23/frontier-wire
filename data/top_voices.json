@@ -36,15 +36,6 @@
       "via": "Latent Space",
       "kind": "post"
     },
-    "5c7705228016": {
-      "id": "5c7705228016",
-      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
-      "person": "swyx",
-      "text": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant. Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery. If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo • The oracle test for a virtual cell: what would a perfect prediction let you do? • Why the scientific method might be easier for LLMs to learn than biology • SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform •…",
-      "published": "2026-12-03T02:15:24+00:00",
-      "via": "Latent Space",
-      "kind": "post"
-    },
     "f10905a4588c": {
       "id": "f10905a4588c",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3rquhaaqs25",
@@ -711,6 +702,33 @@
       "text": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9). Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been",
       "published": "2026-12-09T23:56:27+00:00",
       "via": "Simon Willison",
+      "kind": "post"
+    },
+    "eb05ed311a74": {
+      "id": "eb05ed311a74",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "person": "Simon Willison",
+      "text": "datasette-llama-server-mac 1.1.1a0. Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running l",
+      "published": "2026-12-09T22:58:54+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "24dfa296ca63": {
+      "id": "24dfa296ca63",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "person": "Simon Willison",
+      "text": "datasette-llama-server 0.1a0. Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: Th",
+      "published": "2026-12-09T22:49:53+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "2acb719ee1dd": {
+      "id": "2acb719ee1dd",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
+      "person": "Simon Willison",
+      "text": "Qwen 3.5 4B and the new Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom HTML+JS dashboards My video also introduces a new datasette-llama-server plugin, to install and run local models youtu.be/_cUd4W6HMXI",
+      "published": "2026-12-10T01:02:55.638Z",
+      "via": "Bluesky",
       "kind": "post"
     }
   },

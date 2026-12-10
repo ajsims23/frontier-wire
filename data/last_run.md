@@ -1,101 +1,117 @@
-## Frontier Wire newsroom run — 2026-12-10T00:51:05+00:00
+## Frontier Wire newsroom run — 2026-12-10T03:51:01+00:00
 
-Fetched 3064 items · fresh 51 · judged 57 · kept 15 · **written 7**
-AI: 47 requests, 141,876 tokens this run · 47 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing the heavy corporate and regulatory fallout hitting Nvidia, OpenAI, and crypto-encryption safeguards.
-  Priorities: 10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes i (Nvidia 10-Q filing details multiple probes (SEC, DOJ, Commerce) and executive comp changes amid reporting safeguards weaknesses.); Sources: at a December 2 briefing, Anthropic said cracking ECC would c (Anthropic briefing reveals China nearing ECC cryptanalysis breakthroughs, tying directly into our cryptography threat storyline.); OpenAI details new ChatGPT interventions to help prevent violence-rela (OpenAI details new violence-prevention interventions and safety safeguards for ChatGPT.); OpenAI says it's testing, with a small group, the ability for its Dots (OpenAI testing outbound phone-calling AI agents (Dots) on user behalf.); Nvidia just issued a slew of new warnings about problems with its busi (Nvidia issues fresh business warnings amid intense regulatory scrutiny.)
-  Thin areas: policy, safety
-  Searches: Nvidia 10 Q SEC DOJ probes: 6 new; Anthropic ECC cryptography China briefing: 1 new
-  Dig deeper: 10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes i; Sources: at a December 2 briefing, Anthropic said cracking ECC would c
-Research agent: investigated 5 stories with 15 tool calls, confirmed 5
-Daily briefing: 3 themes from 20 stories
-Threads updated: Nvidia chip smuggling expands to Europe: Nvidia 10-Q reveals SEC, DOJ, and Commerce probes into expor; Tech and AI firms back post-quantum cryptography guidance: Anthropic blocks AI-assisted cryptanalysis following ECC wea; OpenAI safety interventions against violence and harm: OpenAI introduces new ChatGPT safety interventions to preven; Meta Muse and Ember AI agent updates: UK CMA opens antitrust probe into Meta over WhatsApp AI rest; Nvidia chip smuggling expands to Europe: Nvidia reduces CEO Jensen Huang's salary to $1 through fisca
-Videos: 22 kept from 26 new · OpenAI ok (11 in feed, 2 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 1 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (12 in feed, 6 new), Hugging Face ok (14 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 4 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 2 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (4 in feed, 0 new)
-Daily self-check: coverage 100% of 6 significant stories; 0 missed, 0 added to this run
-Photos: 5 saved, 2 unavailable
-Alerts: 19 events sent: {"subscribers":5,"sent":0,"queued":64}
-Claims: 361 tracked, 354 open, 0 updated this run
-Trackers: filed 7 stories; updated us-china, agent-safety, ai-infrastructure, ai-money
+Fetched 3089 items · fresh 95 · judged 80 · kept 8 · **written 5**
+AI: 43 requests, 133,183 tokens this run · 90 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing the fallout from Nvidia's 10-Q disclosures and Magic's massive pivot while monitoring emerging infrastructure policy.
+  Priorities: 10-Q: Nvidia faces three class-action lawsuits and five shareholder la (Nvidia's 10-Q filing details multiple probes, shareholder lawsuits, and export control risks in Taiwan.); AI startup Magic says it laid off about a third of its staff and turne (AI startup Magic lays off a third of staff and turns down a $10B valuation to pivot to alignment research.); OpenAI Is Reportedly Shopping Around a Replacement for Sam Altman (Reports surface that OpenAI is shopping around a potential replacement for Sam Altman.); Senator Josh Hawley introduces legislation imposing a one-year morator (First Republican senator introduces legislation for a one-year moratorium on data center construction.); A US official says 17+ states' unemployment sites have been hit by AI- (AI-enabled attacks hit unemployment sites across 17+ US states, forcing portals offline.)
+  Thin areas: policy, india
+  Searches: Nvidia 10 Q Megaspeed Taiwan investigation: 6 new; Magic startup alignment pivot layoffs valuation: 2 new; OpenAI Sam Altman replacement report: 2 new
+  Dig deeper: 10-Q: Nvidia faces three class-action lawsuits and five shareholder la; AI startup Magic says it laid off about a third of its staff and turne
+Research agent: investigated 5 stories with 12 tool calls, confirmed 4
+Daily briefing: 4 themes from 20 stories
+Threads updated: Nvidia legal fallout from Jensen Huang testimony: Nvidia discloses multiple lawsuits and grand jury subpoena i; Data center expansion and power infrastructure challenges: Senator Josh Hawley introduces one-year data center moratori
+Videos: 19 kept from 21 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 3 new), No Priors ok (3 in feed, 1 new), Latent Space ok (15 in feed, 4 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 4 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 1 new), 20VC ok (4 in feed, 0 new)
+Photos: 5 saved, 0 unavailable
+Alerts: 19 events sent: {"subscribers":5,"sent":0,"queued":33}
+Claims: 363 tracked, 356 open, 0 updated this run
+Trackers: filed 8 stories; updated frontier-race, ai-regulation, agent-safety, ai-infrastructure
 Model tracker: 81 models, 8 changes today
-Tagged 8 stories by sector, region and deal
-Self-review written (see the newsroom issue)
-Time: gather 104s, audit 5s, plan 2s, judge 13s, verify and write 116s, videos 6s, tagging 3s, trackers 7s, claims 2s, briefing 2s, self-review 2s, photos 1s, stock photos 3s, alerts 10s
+Explainers: 0 added to earlier stories
+Tagged 5 stories by sector, region and deal
+Time: gather 114s, plan 97s, judge 17s, verify and write 75s, videos 5s, tagging 2s, trackers 6s, claims 2s, briefing 1s, alerts 3s
 
 ### New stories
-- **industry** — [Nvidia 10-Q reveals SEC, DOJ, and Commerce probes into export controls and Megaspeed](https://techmeme.com/261209/p48)  
-  Nvidia filed its delayed quarterly report disclosing investigations by the SEC, Justice and Commerce departments, and multiple state authorities into export compliance, customer transactions, and board decisions concerning CEO Jensen Huang. The chipmaker also reported third-quarter revenue of $115.8 billion, up 103% year-on-year, and net income of $65.3 billion.  
-  _9 source(s), 0 verified quote(s)_
-- **safety** — [Anthropic blocks AI-assisted cryptanalysis following ECC weakness fears](https://techmeme.com/261209/p44)  
-  Anthropic introduced safeguards prohibiting Claude models from developing new methods to break widely used cryptography or solving underlying cryptographic mathematics. The restrictions follow independent discoveries by Anthropic and OpenAI of mathematical weaknesses in internet cryptography while testing unreleased models.  
-  _5 source(s), 0 verified quote(s)_
-- **safety** — [OpenAI introduces new ChatGPT safety interventions to prevent violence-related harm](https://techmeme.com/261209/p52)  
-  OpenAI announced new ChatGPT interventions, including automated in-chat warnings, ending conversations, and restricting account access to prevent violence-related harm. The update arrives following court filings in lawsuits concerning the Tumbler Ridge mass shooting.  
-  _4 source(s), 0 verified quote(s)_
-- **models** — [OpenAI tests outbound phone calls for Dots agents](https://techmeme.com/261209/p51)  
-  OpenAI is testing the ability for its Dots agents to place outbound phone calls on users' behalf with a small group. The agents are required to disclose that they are artificial intelligence.  
+- **voices** — [OpenAI is reportedly discussing potential successors for CEO Sam Altman](https://futurism.com/artificial-intelligence/openai-replacement-sam-altman)  
+  OpenAI executives and sources are discussing potential successors for CEO Sam Altman, with cofounder Greg Brockman positioned as a possible replacement. The discussions occur as the company faces ballooning financial losses and competition from rival Anthropic.  
+  _2 source(s), 0 verified quote(s)_
+- **industry** — [Nvidia discloses multiple lawsuits and grand jury subpoena in delayed 10-Q](https://techmeme.com/261209/p59)  
+  Nvidia filed its delayed third-quarter 10-Q report with the SEC, disclosing three class-action lawsuits, five shareholder lawsuits, a grand jury subpoena over Megaspeed, and a security clearance review. The report also highlights a material weakness in internal controls regarding management's failure to report relationships and set an appropriate tone at the top.  
+  _2 source(s), 0 verified quote(s)_
+- **industry** — [AI startup Magic lays off staff and pivots to alignment research](https://techmeme.com/261209/p55)  
+  AI startup Magic laid off approximately one-third of its staff and rejected a $10 billion valuation offer to shift its focus toward AI alignment research. The company was valued at $2.75 billion last year.  
   _3 source(s), 0 verified quote(s)_
-- **policy** — [UK CMA opens antitrust probe into Meta over WhatsApp AI restrictions](https://techmeme.com/261209/p42)  
-  The UK Competition and Markets Authority opened an antitrust investigation into Meta for allegedly blocking rival AI agents from WhatsApp while promoting its own Muse assistant. The regulator also proposed an interim order to restore competing agents' access to the platform during the probe.  
-  _5 source(s), 1 verified quote(s)_
-- **industry** — [Nvidia reduces CEO Jensen Huang's salary to $1 through fiscal 2028](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1)  
-  Nvidia reduced CEO Jensen Huang's base salary to $1 through the end of fiscal 2028, according to an SEC filing. The company also awarded $15 million in stock to four C-suite executives, while former interim CEO Colette Kress received a $250,000 cash stipend and $20 million in stock.  
-  _3 source(s), 0 verified quote(s)_
-- **research** — [OpenAI publishes report on water and electricity use for AI queries](https://openai.com/index/how-much-water-and-electricity-does-ai-use)  
-  OpenAI published a study estimating the water and electricity consumed by ChatGPT and Codex queries in July 2026 based on data center records. A typical query used a median of 0.33 watt-hours of electricity and 0.002 milliliters of water at the data center.  
-  _1 source(s), 0 verified quote(s)_
+- **safety** — [AI-enabled attacks hit state unemployment systems across US](https://techmeme.com/261209/p57)  
+  Artificial intelligence-enabled cyberattacks targeted unemployment systems in at least 17 states since December 4. The activity prompted at least seven states to take their online portals offline following spikes in fraudulent claims and account changes.  
+  _3 source(s), 1 verified quote(s)_
+- **policy** — [Senator Josh Hawley introduces one-year data center moratorium bill](https://techmeme.com/261209/p56)  
+  Senator Josh Hawley introduced the Moratorium on AI Data Centers Act on Wednesday to impose a one-year halt on construction and upgrades unless specific conditions are met. Hawley is the first Republican senator to call for a data center moratorium.  
+  _4 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm — score 5: Official lab blog post duplicating the OpenAI safety intervention news.
-- Try your Google AI Ultra plan in eligible coding agents — score 5: Minor product integration banner for Google AI Ultra and coding agents.
-- What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) — score 3: Hardware tutorial and marketing post for Lenovo workstations.
-- What a Minecraft farm can teach kids about AI — not AI: Educational Minecraft tutorial for kids, no substantive AI news.
-- GPUI Has Its Own Repository — score 3: UI framework repo update, not directly about AI models or labs.
-- Nvidia just issued a slew of new warnings about problems with its business — score 4: Duplicate of existing Nvidia filing coverage.
-- AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z — duplicate of 6ad4894f9c4f
-- As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger — score 5: Rehash of recent Google agent minis and Meta Muse rollouts already covered.
-- OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others — score 5: Duplicate of story 483b3cd84797 covering OpenAI's new ChatGPT violence interventions.
-- Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China — score 4: Legal and criminal filings about chip smuggling, already covered extensively in similar updates.
-- Accel Offloads ₹136 Cr Stake In BlackBuck Via Block Deal — not AI: Routine VC stake sale in a logistics company, no AI angle.
-- Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr — not AI: Venture capital share sale in Paytm, general fintech news with no direct AI angle.
-- RBI Panel Submits Report To Make India’s Financial Sector Quantum-Safe — score 4: RBI panel submits report on quantum-safe financial sector; adjacent to security concerns in the post-quantum era but not primarily AI news.
-- Retailers Seek ₹1,000 Minimum Order Rule For Quick Commerce Apps — not AI: Retailers association lobbying for quick commerce minimum order rules; no AI angle.
-- IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors — not AI: Lending tech startup Fibe nets anchor investment for IPO; general fintech news.
-- ECB reviews banks readiness for AI, quantum-era encryption risks — score 5: European Central Bank reviewing banks' readiness for AI and quantum encryption risks; global banking/policy news, covered by wire services.
-- Quantum Startup Funding Hits All-Time High — score 4: General quantum computing funding round-up; quantum is adjacent but this is too broad.
-- Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) — score 10000000000000000617278335278671568869943723109630112583100528505388133765396715589425391709444647966943104584514912613103459078543395617173821153536698722855425910210916188218613474303381375362727338596024627724499484625789034803081540112423670420191213257583185130503608895092113260150784: Routine developer tip and plugin release, score:4,same_event_as:
-- Nvidia 8-K: Jensen Huang's salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint (Russell Brandom/TechCrunch) — score 5: Duplicate coverage of Jensen Huang's salary reduction and Nvidia 8-K disclosures.
-- Nvidia files its 10-Q before the SEC's final deadline, days after saying it would miss the initial one and citing "material weaknesses" in reporting safeguards (Bloomberg) — score 5: Duplicate coverage of Nvidia's 10-Q filing and material weakness disclosures.
-- Tencent will invest €448M in Ubisoft, mostly in Vantage Studios at a €3.8B pre-money valuation, as Ubisoft must repay €675M to its creditors in November 2027 (Benoit Berthelot/Bloomberg) — not AI: Tencent's investment in Ubisoft is general gaming and entertainment business news with no core AI relevance.
-- World Mechanics launches with $30 million to peer inside the AI that powers robots — variety: already 2 stories from techcrunch.com this run
-- Senator Hawley introduces a data center moratorium bill, the first from a Republican — variety: already 2 stories from techcrunch.com this run
-- AI’s Jevons paradox may be losing steam — variety: already 2 stories from techcrunch.com this run
-- Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses — variety: already 2 stories from techcrunch.com this run
-- Claude’s new explore page will let you find artifacts created by your colleagues — variety: already 2 stories from techcrunch.com this run
-- Former product chief at X launches trust infrastructure startup called Foil — could not verify yet; will retry next run
-- Oolka raises $45M in Series B led by Bessemer Venture Partners — could not verify yet; will retry next run
-- Sources: Anduril has been selected to build autonomous "wingman" drones for the British Army's Apache helicopters, beating European rivals like BAE Systems (Sylvia Pfeifer/Financial Times) — could not verify yet; will retry next run
+- The Shelf Life of LLM Findings — score 4: Paper discussing the shelf life of LLM empirical findings is too incremental for a high-bar research selection.
+- Model Averaging for Density-Convoluted Support Vector Machines — score 3: Theoretical paper on support vector machines lacks direct frontier AI relevance.
+- Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning — score 3: Prompt-based continual learning paper is routine incremental research.
+- Posterior concentration for Poisson BCART models — score 2: Statistical theory paper on Poisson BCART models is outside core AI focus.
+- Locating and Editing Factual Associations in Graph Transformers — score 3: Graph Transformers paper on factual associations is standard incremental research.
+- A2SI: Designing Agent-to-Software Interfaces — not AI: Routine academic paper on agent interfaces; does not meet the threshold for frontier research breakthroughs.
+- Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin — not AI: Routine academic paper on flow-matching robot policies; lacks broad significance for frontier readers.
+- Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction — not AI: Standard academic pre-print on diagnosis model learning; not a major landmark result.
+- Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning — not AI: Niche physics-informed neural network paper; routine academic research.
+- Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception for Risk-Constrained UAV Navigation in Dense Forests — not AI: Specialized robotics/UAV navigation paper; incremental academic contribution.
+- From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming — not AI: Perspective piece on programming and LLMs; opinion/commentary without empirical breakthrough.
+- Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction — not AI: Academic paper on multi-task peer prediction for AI swarms; routine preprint.
+- Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization — not AI: Incremental computer vision and Gaussian head avatar paper.
+- Rethinking Capacity in Lightweight 3D Medical Image Segmentation — not AI: Medical image segmentation preprint; routine academic study.
+- Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification — not AI: Academic paper on unsupervised LLM output verification; incremental contribution.
+- Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation — score 3: Incremental research paper on game-theoretic evaluation limits; below the bar for Frontier Wire.
+- Message Passing GNN for Graph Based Wireless Communication Models — score 3: Standard application of GNNs to wireless communication; routine academic paper.
+- See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving — score 4: Autonomous driving benchmark paper; not a landmark breakthrough.
+- Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors — score 3: Technical communication paper comparing GNNs and GRUs; routine research.
+- Topology-Aware Skein Transformers for Branching Connectivity Inference and Occluded Tree Reconstruction from 3D Point Clouds — score 3: Specialized 3D point cloud reconstruction paper; niche academic work.
+- Visitor Acceptance of a Hybrid Human-AI Walking Tour — score 3: Pilot study on hybrid human-AI walking tours; niche applied HCI research.
+- Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention — score 3: Spiking neural network paper for object detection; incremental architectural research.
+- Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model — score 4: Looped language model optimization paper; standard arXiv preprint without immediate broad frontier significance.
+- Olympus: A Modular Framework for Training Deployment-Ready Reinforcement Learning-Based Congestion Control — score 3: Reinforcement learning congestion control framework paper; niche systems research.
+- Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion — score 5: Compact chemistry reasoning models open-weight release; interesting niche family but lacks major frontier lab impact or broader novelty compared to major releases.
+- From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era — score 4: arXiv paper on data sharing for agentic AI; incremental conceptual discussion rather than a landmark result.
+- FARRMAC: Fast Approximate Runtime Robustness Metric with Adversarial Calibration — score 3: arXiv paper on runtime robustness metrics for perception classifiers; niche research.
+- Zero-shot spectral unmixing of mixtures with unknown constituents by a hypernetwork autoencoder — score 3: arXiv paper on spectral unmixing via hypernetwork autoencoders; incremental academic contribution.
+- Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework — score 3: arXiv paper on federated learning optimization; standard academic paper.
+- Measuring Visitor Attention through Kiosk Interaction Logs — score 3: arXiv paper on measuring visitor attention through kiosk logs using AI; niche application.
+- Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling — score 3: arXiv paper on attention in weather forecasts for energy systems; narrow academic scope.
+- Replacing QKV with a Comparison Operator — score 5: arXiv paper proposing replacing QKV attention with an antisymmetric comparison operator; interesting attention architecture variant but lacks benchmark validation at scale to warrant coverage.
+- Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices — score 3: arXiv paper on multimodal emotion recognition on edge devices; standard incremental paper.
+- AI That Belongs to Us: Finding Common Ground in a Swiss Public Dialogue — score 3: arXiv paper on public dialogue for AI governance in Switzerland; policy/societal study rather than frontier AI breakthrough.
+- VEC-TTA: Visual-Evidence-Calibrated Test-Time Adaptation for Compact Multimodal Language Models — score 3: arXiv paper on visual-evidence-calibrated test-time adaptation for MLLMs; incremental research.
+- SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models — score 4: Incremental benchmark paper for 3D chemical reasoning in vision-language models.
+- CrowdSPH: A Learnable Weakly Compressible SPH Model for Dense Crowd Simulation — score 3: Physics simulation paper with minimal relevance to core AI models or agents.
+- RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs — score 4: Robotics escape-room benchmark paper.
+- Measured Intervention Value Depends on the Evaluation Setting: Attribution in Discriminative VLM Hallucination Benchmarks — score 4: Academic paper on hallucination attribution benchmarks.
+- SAFE: A Shared-Anchored Framework with Reliable Residual Correction for Incomplete Multimodal Learning — score 3: Incomplete multimodal learning paper.
+- OpticsLab: Can LLM Agents Run Laboratory Experiments? — score 5: Hugging Face daily paper on LLM agents running laboratory experiments.
+- DataMEDS AI Interim Co - CEO to Appear on Schwab Network on Thursday , December 10 , 2026 at 11 : 25AM ET — score 1: Minor media appearance announcement for an obscure company.
+- Misalignment Failure : How AI Firms Coopt Safety , Security — score 4: Opinion/analysis piece on AI safety and security cooptation, too general.
+- Billions of robots by 2041 ? Elon Musk predicts AI will surpass all human intelligence — score 4: Routine speculation by Elon Musk about billions of robots and superintelligence by 2041, lacking concrete news value.
+- CA Companies Must Report AI - Driven Layoffs — score 4: Local radio rehash of California labor reporting requirements for AI-driven layoffs.
+- Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to China — score 5: Megaspeed issuing distance statements regarding chip diversion probes, covered more thoroughly elsewhere.
+- Women clean America homes . AI robots could take their jobs . – 106 . 7 The Eagle — score 3: Speculative piece on household robots taking over cleaning jobs.
+- CA Companies Must Report AI - Driven Layoffs | Sports Radio 800 KXIC — score 3: Duplicate local radio report on California AI layoff reporting.
+- Mag Mile Capital Reports Third Quarter 2026 Revenue Growth of 221 % and Return to Profitability ; Announces Investment in Next - Generation AI Platform , OrigynAI — score 3: Quarterly financial results for a real estate firm mentioning a routine investment in an AI platform.
+- Claude Code forgets sooner now , and that might be exactly what your sessions need — score 4: Opinionated tutorial/blog commentary on Claude Code context window behavior.
+- CA Companies Must Report AI - Driven Layoffs | News Radio 920 AM & 104 . 7 FM — score 3: Duplicate local radio report on California AI layoff reporting rules.
+- Microsoft AI Regulation Push Faces Practical Hurdles — duplicate of 75dd402610af
+- State Medical Boards Group Proposing Stronger AI Oversight — score 4: Vague proposal snippet without specific policy action or model news.
+- The GCCs That Closed or Were Sold in 2026 — not AI: GCC business closures review with no AI relevance.
+- Paytm’s Year Of Profits, YouTube’s Voice Police & More — not AI: Fintech earnings review with no AI relevance.
+- Unacademy’s Big Move In 2026: From The House Of Gaurav Munjal To upGrad — not AI: Edtech acquisition report involving Unacademy and upGrad with no meaningful AI angle.
+- Australian cyber breaches mount in 2026 — not AI: General cybersecurity breaches in Australia with no mention of AI.
+- Britain to boost offensive cyber capabilities with £2.5 billion investment — score 4: General British cyber defense investment without specific AI focus.
+- OpenAI reveals extent of ChatGPT's water, electricity consumption — duplicate of e76431827bf2
+- Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance — duplicate of dd4cc7102617
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- 10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes i: confirmed (searched “Nvidia 10-Q SEC DOJ export controls Megaspeed Huang”; read msn.com; read cryptobriefing.com)
-- Sources: at a December 2 briefing, Anthropic said cracking ECC would c: confirmed (searched “Anthropic December 2 briefing ECC New York Times”; searched “Anthropic ECC New York Times December briefing”; read nytimes.com)
-- OpenAI details new ChatGPT interventions to help prevent violence-rela: confirmed (searched “OpenAI ChatGPT interventions violence related harm Ashley Capoot CNBC”; read cnbc.com; read openai.com)
-- OpenAI says it's testing, with a small group, the ability for its Dots: confirmed (searched “OpenAI Dots agents outbound phone calls Natalie Lung Bloomberg”; read bloomberg.com; read unite.ai)
-- The UK CMA opens a probe into whether Meta abused its dominance by blo: confirmed (searched “UK CMA probe Meta WhatsApp rival AI agents interim order”; searched “CMA Meta WhatsApp interim order AI agents Bloomberg”; read bloomberg.com)
+- OpenAI Is Reportedly Shopping Around a Replacement for Sam Altman: unconfirmed (searched “OpenAI replacement Sam Altman”; read cryptobriefing.com; searched “OpenAI shopping around replacement Sam Altman”)
+- 10-Q: Nvidia faces three class-action lawsuits and five shareholder la: confirmed (searched “Nvidia class action lawsuits Megaspeed grand jury subpoena 10-Q”; searched “Nvidia class-action lawsuits shareholder lawsuits Megaspeed 10-Q Ayah Ali-Ahmad”)
+- AI startup Magic says it laid off about a third of its staff and turne: confirmed (searched “Magic AI startup laid off third of staff pivot alignment research Stephen Council Business Insider”; read businessinsider.com)
+- A US official says 17+ states' unemployment sites have been hit by AI-: confirmed (searched “unemployment systems cyberattacks AI enabled 17 states Geoff Mulvihill Associated Press”; read chicagotribune.com)
+- Senator Josh Hawley introduces legislation imposing a one-year morator: confirmed (searched “Josh Hawley Moratorium on AI Data Centers Act”; read senate.gov; read techcrunch.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 483b3cd84797 for 'OpenAI and Moonshot partner to introduce earlier i'
-- ignored made-up duplicate id 31333bd81bd6 for 'Nvidia just issued a slew of new warnings about pr'
-- ignored made-up duplicate id 483b3cd84797 for 'OpenAI says ChatGPT has new interventions for conv'
-- ignored made-up duplicate id f4d0bb4938f2,id: for 'Nvidia 8-K: Jensen Huang's salary is cut to $1 thr'
-- ignored made-up duplicate id dd4cc7102617 for '10-Q: Nvidia discloses SEC, DOJ, Commerce, and mul'
-- ignored made-up duplicate id dd4cc7102617,id: for 'Nvidia files its 10-Q before the SEC's final deadl'
-- dropped unverifiable quote (Ross Frenett): This intervention draws on more than a decade of our work wi…
-- dropped non-quote (Samir): the agent will always disclose itself as an AI assistant…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
 - 3 kept item(s) carried over to the next run
