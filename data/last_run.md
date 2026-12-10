@@ -1,93 +1,128 @@
-## Frontier Wire newsroom run — 2026-12-10T12:50:57+00:00
+## Frontier Wire newsroom run — 2026-12-10T15:51:09+00:00
 
-Fetched 3017 items · fresh 34 · judged 38 · kept 11 · **written 5**
-AI: 39 requests, 116,873 tokens this run · 219 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracking the geopolitical and market fallout for Nvidia and DeepSeek alongside surging physical infrastructure investments.
-  Priorities: Sources: DeepSeek is targeting a $250B valuation for its upcoming Shan (DeepSeek targeting a massive $250B valuation for a Shanghai IPO marks a major milestone in global AI markets.); Jensen Huang is set to appear before the House Permanent Select Commit (Jensen Huang facing further congressional scrutiny in closed-door intelligence hearings continues the major Nvidia regulatory storyline.); SpaceX's $50B, 6GW Colossus 3 data center in Arizona's Cochise County  (SpaceX's colossal $50B, 6GW data center project clearing a key hurdle highlights massive physical AI infrastructure demands.); Tacit Labs, which aims to enable autonomous "zero-person biotech" drug (Tacit Labs raising $48M for zero-person biotech drug development signals major advancements in autonomous AI agents.); OpenAI and Anthropic each commit $100M to anchor the $240M San Francis (OpenAI and Anthropic anchoring a $240M San Francisco housing fund highlights how the AI boom is reshaping urban economies.)
-  Thin areas: safety, india
-  Searches: DeepSeek IPO filing valuation Shanghai: 6 new; Jensen Huang House intelligence hearing Nvidia: 0 new
-  Dig deeper: Jensen Huang is set to appear before the House Permanent Select Commit; Sources: DeepSeek is targeting a $250B valuation for its upcoming Shan
-Research agent: investigated 5 stories with 12 tool calls, confirmed 5
+Fetched 3094 items · fresh 67 · judged 63 · kept 13 · **written 6**
+AI: 48 requests, 161,441 tokens this run · 267 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing the fallout from Nvidia export restrictions and Anthropic milestones while tracking infrastructure shifts.
+  Priorities: Time names Dario Amodei as its Person of the Year, citing Anthropic's  (Dario Amodei named Time Person of the Year with major industry implications.); Sources: Nvidia B300 server prices on the Chinese black market jumped  (Nvidia B300 server prices surge on Chinese black market following new US curbs.); Conduct, founded by ex-Palantir execs to use AI to map and analyze leg (Conduct raises $100M at $1.35B valuation led by Iconiq for legacy enterprise mapping.); German AI developer Black Forest Labs acquires Swiss robotics startup  (Black Forest Labs acquires Swiss robotics startup Mimic for nine figures.); Nscale’s Anthropic data center on hold as Nvidia’s austerity bites (Nscale's Anthropic data center on hold as Nvidia austerity bites.)
+  Thin areas: india, models
+  Searches: Nvidia export curbs black market B300: 4 new
+  Dig deeper: Time names Dario Amodei as its Person of the Year, citing Anthropic's ; Sources: Nvidia B300 server prices on the Chinese black market jumped 
+Research agent: investigated 5 stories with 13 tool calls, confirmed 5
 Daily briefing: 4 themes from 20 stories
-Threads updated: Data center expansion and power infrastructure challenges: SpaceX clears key hurdle for $50B Arizona data center; DeepSeek $23B funding and early 2027 Shanghai IPO: DeepSeek targets $250B valuation for mid-2027 Shanghai IPO; Nvidia legal fallout from Jensen Huang testimony: Nvidia CEO Jensen Huang faces third congressional hearing in
-Videos: 15 kept from 21 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 2 new), No Priors ok (4 in feed, 2 new), Latent Space ok (15 in feed, 4 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 3 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 1 new), 20VC ok (4 in feed, 0 new)
-Builders desk: picked 4 from 58 candidates (1 removed by checks); 4 with pictures, 0 with videos
-Top Voices: 2 debates from 50 posts by 6 people; 1 portraits, 0 pictures
-Photos: 4 saved, 0 unavailable
-Alerts: 23 events sent: {"subscribers":5,"sent":0,"queued":31}
-Claims: 368 tracked, 361 open, 2 updated this run
-Trackers: filed 5 stories; updated us-china, ai-infrastructure, ai-money
-Model tracker: 81 models, 10 changes today
-Tagged 5 stories by sector, region and deal
-Time: gather 99s, plan 3s, judge 24s, verify and write 73s, videos 7s, tagging 2s, trackers 46s, claims 3s, builders 11s, top voices 10s, briefing 2s, stock photos 1s, alerts 7s
+Threads updated: Anthropic expands Claude product suite and data centers: Nscale pauses West Virginia AI data center construction amid; Nvidia China export testimony fallout and investigations: Nvidia B300 server prices jump on China black market after U; Google DeepMind open model rollouts for biological and cance: AlphaFold Kinome: Mapping the internal wiring of the cell
+Videos: 17 kept from 19 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 5 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (10 in feed, 0 new), Microsoft Research ok (10 in feed, 1 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (14 in feed, 3 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 2 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 1 new), 20VC ok (4 in feed, 0 new)
+Photos: 6 saved, 0 unavailable
+Alerts: 26 events sent: {"subscribers":5,"sent":0,"queued":39}
+Claims: 371 tracked, 364 open, 0 updated this run
+Trackers: filed 6 stories; updated us-china, frontier-race, ai-infrastructure, ai-money
+Model tracker: 81 models, 12 changes today
+Explainers: 2 added to earlier stories
+Tagged 6 stories by sector, region and deal
+Time: gather 73s, plan 75s, judge 53s, verify and write 167s, videos 257s, tagging 15s, explainers 40s, trackers 159s, claims 28s, briefing 35s, photos 1s, alerts 6s
 
 ### New stories
-- **industry** — [SpaceX clears key hurdle for $50B Arizona data center](https://techmeme.com/261210/p11)  
-  The Cochise County Planning and Zoning Commission voted 7-2 to approve a land use permit for SpaceX's proposed $50 billion, 6-gigawatt Colossus 3 data center near Willcox, Arizona. The decision followed a contentious public hearing lasting roughly 8 to 10 hours that drew hundreds of residents and strong local opposition over power and water supplies.  
+- **voices** — [Time names Anthropic CEO Dario Amodei as Person of the Year](https://techmeme.com/261210/p22)  
+  Time magazine named Anthropic chief executive Dario Amodei as its 2026 Person of the Year. The selection highlights his role in guiding artificial intelligence development and the company's rapid growth.  
+  _8 source(s), 1 verified quote(s)_
+- **industry** — [Nscale pauses West Virginia AI data center construction amid funding squeeze](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites)  
+  Nscale is temporarily pausing construction on its 8-gigawatt Monarch Compute Campus in West Virginia while it works to secure project financing. The halted development affects a facility intended to supply capacity for an estimated $45 billion contract with Anthropic.  
   _5 source(s), 0 verified quote(s)_
-- **industry** — [DeepSeek targets $250B valuation for mid-2027 Shanghai IPO](https://techmeme.com/261210/p9)  
-  Chinese AI startup DeepSeek is reportedly targeting a $250 billion valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027. The target represents a nearly threefold increase from its October funding round, though the timeline remains subject to change.  
-  _9 source(s), 0 verified quote(s)_
-- **research** — [Tacit Labs raises $48M Series A led by Sequoia and a16z](https://techmeme.com/261210/p19)  
-  Tacit Labs raised a $48 million Series A funding round led by Sequoia and a16z. The applied AI research lab builds verification and evaluation frameworks for agentic AI in drug discovery.  
-  _3 source(s), 1 verified quote(s)_
-- **industry** — [OpenAI and Anthropic commit $200M to San Francisco housing fund](https://techmeme.com/261210/p18)  
-  OpenAI and Anthropic have each committed $100 million to anchor the $240 million San Francisco Housing Catalyst Fund. The initiative aims to boost construction and address stalled development following an AI-driven rent surge.  
-  _3 source(s), 0 verified quote(s)_
-- **policy** — [Nvidia CEO Jensen Huang faces third congressional hearing in two weeks](https://techmeme.com/261210/p14)  
-  Nvidia CEO Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday. This marks his third congressional hearing in two weeks amid ongoing scrutiny regarding export controls and a former customer investigated for smuggling chips to China.  
-  _5 source(s), 2 verified quote(s)_
+- **industry** — [Nvidia B300 server prices jump on China black market after US export curbs](https://techmeme.com/261210/p23)  
+  Nvidia B300 server prices on the Chinese black market increased by about 30% to $2.7 million in early December following new U.S. export licensing rules. The transactions reportedly require minimum orders of 32 units.  
+  _6 source(s), 0 verified quote(s)_
+- **industry** — [Black Forest Labs acquires Mimic Robotics in nine-figure deal](https://techmeme.com/261210/p21)  
+  German AI developer Black Forest Labs acquired Swiss robotics startup Mimic for a nine-figure sum to create a new division called Black Forest Labs Robotics. The acquisition brings Mimic's more than 60 employees into Black Forest Labs, increasing its total headcount to over 175.  
+  _4 source(s), 2 verified quote(s)_
+- **industry** — [Conduct raises $100M at $1.35B valuation for legacy software AI analysis](https://techmeme.com/261210/p20)  
+  London-based startup Conduct has raised $100 million in a funding round led by Iconiq, valuing the company at $1.35 billion. Founded by former Palantir executives, Conduct uses AI to help large enterprises analyze and update legacy software architectures.  
+  _5 source(s), 1 verified quote(s)_
+- **research** — [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell)  
+  Google DeepMind published AlphaFold Kinome, detailing work on mapping the internal wiring of the cell.  
+  _1 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- GitHub Sponsors took a $1k fee on a $1k donation — not AI: GitHub Sponsors platform fee discussion lacks any AI relevance.
-- Godfather of Process Mining Tells India to Stop Chasing the LLM Race — score 4: General commentary by Celonis chief scientist advising enterprises to fix processes before rushing into autonomous AI.
-- [Update] InCred IPO Subscribed 69% On Day 2, QIBs Lead Demand — not AI: Financial services IPO news, no AI relevance.
-- Amazon Takes Inventory-Based Route To Exports Months After Centre Clears The Way — not AI: General e-commerce export model update, no AI angle.
-- Quick Commerce In 2026: A Tale Of Two Balance Sheets — not AI: General business analysis of quick commerce balance sheets in India without an AI angle.
-- [Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed — not AI: IPO subscription update for Fibe with no AI relevance.
-- Inside SFLC’s petition challenging state surveillance of citizens over Jantar Mantar protests — not AI: Legal petition on state surveillance of protests, general civil liberties rather than AI policy.
-- Govt moves to make social media companies, telecom providers accountable for digital fraud compensation — not AI: General financial and digital fraud liability framework, not AI-specific.
-- PhonePe to acquire Flipkart’s lending biz: where do the two overlap? — not AI: Fintech acquisition between PhonePe and Flipkart with no AI angle.
-- India can offer the world people-centric alternative in AI, must build own models: Sarvams Kumar — score 5: Routine commentary by Sarvam AI co-founder on building indigenous models and people-centric alternatives.
-- 8 Indian brands making traditional products popular again — not AI: Lifestyle and traditional crafts roundup, off-topic.
-- From AI to web design: 7 Free courses worth exploring — not AI: General listicle of online courses, not specific AI news.
-- Public Companies Spent Record Sums Buying Startups This Year — not AI: General tech industry acquisition statistics lack a specific AI focus.
-- The Single Point Of Failure: 3 Venture Predictions For 2027 — not AI: General venture capital predictions for 2027 are too broad and lack specific AI news value.
-- US House Rep. Jamie Raskin says ShinyHunters' FBI breach in September compromised 100K+ people's data, including security clearance details for federal judges (Dustin Volz/New York Times) — not AI: Report on FBI breach involving ShinyHunters is a cybersecurity story without an AI angle.
-- A look at the history of the NSA and encryption after the agency's AI warnings; companies should look past NSA advice to the options cryptographers trust most (Christopher Soghoian) — score 4: Commentary on encryption history and general advice after NSA AI warnings, slightly repetitive and low novelty.
-- Cloudflare CEO Matthew Prince sparks crypto industry backlash over his "vagueposting" about Bitcoin cryptography; some post vague claims about Cloudflare flaws (Terrence O'Brien/The Verge) — score 3: Social media controversy and vagueposting about crypto/Bitcoin by a tech CEO rather than substantive AI news.
-- 10-Q: Nvidia says federal prosecutors in California "served Nvidia with a grand jury subpoena" related to "Megaspeed and related entities" in December 2025 (Financial Times) — duplicate of dd4cc7102617
-- EU Employment Commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules (Barbara Moens/Financial Times) — score 5: Routine EU regulatory commentary on workplace AI rules and HR processes.
-- Amazon SVP Panos Panay says the company plans "a whole slew of new devices" over the coming years, including a push into mobile AI gadgets "for sure" in 2027 (Mark Gurman/Bloomberg) — could not verify yet; will retry next run
-- Claude Code creator Boris Cherny reflects on AI coding's rise, how AI is similar to Gutenberg's printing press, and the coming era of "abundant intelligence" (Boris Cherny/New York Times) — could not verify yet; will retry next run
-- Maharashtra to Clear Data Centre Projects Only After Expert Review, Local Consultations: Minister — could not verify yet; will retry next run
-- Chariot Open-Sources Indic Shift to Reduce Token Use Across 22 Indian Languages — could not verify yet after a second try; dropped
-- Hiring by SaaS companies in India decline 7% in 2026 as focus shifts to AI skills: report — could not verify yet; will retry next run
+- Investing in San Francisco — score 4: Routine corporate blog post about San Francisco housing fund investment, duplicating existing coverage.
+- Honoring human rights defenders — not AI: Human Rights Day resource post with no significant AI research or business news.
+- Training the next Olmo with Google Cloud TPUs — score 4: Brief update on training Olmo using Google Cloud TPUs without major milestone or paper details.
+- Phonon TTS now speaks 15 languages — score 4: Minor update on Phonon TTS language support.
+- Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations — score 4: Routine policy compliance post without major news impact.
+- AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake — score 3: Customer case study about the arts; low relevance for frontier AI readers.
+- AI Office , Central Bank of UAE announce winners of first generative AI commemorative coin design challenge — not AI: Generative AI commemorative coin design challenge is a minor novelty.
+- AI attacks hit at least 17 state unemployment systems , source says — score 5: Duplicate of earlier story covering AI-enabled attacks on state unemployment systems.
+- Anthropic Stock Shows It Possible to Create Generational Wealth With AI Stocks — not AI: Stock commentary and retail investor advice article.
+- RediffOne Nirma Moment : How Data and AI Could Reshape India Enterprise Software Market — score 3: General commentary piece on India enterprise software and data.
+- SpaceX Could Make This AI Stock a Huge Winner Too ( Hint : It Not Tesla ) — not AI: Stock picking listicle and commentary.
+- Can the Welfare State Survive AI ? - Dissent Magazine — score 4: Broad opinion and commentary essay on AI and the welfare state.
+- NHIA warns specialists against losing human touch in era of artificial intelligence – Ghanamma . com — not AI: Routine warning by health authority about medical professionals using AI; no specific AI news.
+- Nvidia CEO Jensen Huang returning to Capitol Hill for House interview — score 5: Routine follow-up on Nvidia CEO Jensen Huang's congressional hearings, which are already extensively covered.
+- France Macron calls for military transformation as AI transforms warfare — score 4: General political commentary on military transformation and AI in warfare.
+- How Nvidia has tried to influence congressional regulation — score 4: General retrospective on Nvidia lobbying and congressional relations rather than breaking news.
+- Anthropic share price today : ANT stock : Anthropic CEO is Time Person of the Year . Does the cover mean anything for the stock you might own ? — not AI: Stock market speculation about Anthropic (which is private) prompted by Time magazine cover; retail investor focus.
+- Broadcom CEO Hock Tan Just Delivered Great News for AI Investors — score 4: Broadcom stock commentary and earnings/guidance rehash, typical investor advice piece.
+- Israeli company unveils AI technology to detect people behind walls — score 4: Surveillance and radar technology announcement with minor AI angle.
+- Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours — score 3: Duplicate of already published story about Claude helping find a dwarf planet candidate (f07ee0130ed1).
+- Prediction : The Fed Latest Rate Hike Will Be Huge for Artificial Intelligence ( AI ) Stocks . Here the One Id Buy . — not AI: Stock price prediction and rate hike commentary, low relevance stock pitch.
+- Oil Wells Hidden in Plain Sight in L.A — not AI: General local interest story about oil wells with no AI angle.
+- Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall — score 3: Personal blog post about fixing hardware using Claude, minor tutorial.
+- Qwen-SVG — score 4: GitHub repository release (Qwen-SVG) without substantial accompanying context.
+- macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled — not AI: macOS telemetry issue, no AI connection.
+- Sunflower’s AI email app is designed to make your inbox a calmer place — score 5: Sunflower launches AI email app with seed funding. Minor consumer email product.
+- Palantir alums hit $1.35B valuation betting on what AI coding tools miss — score 7: Duplicate of Conduct's $100M funding round at $1.35B valuation (4a44c6df63ad).
+- Former product chief at X launches trust infrastructure startup called Foil — score 6: Former X product chief launches Foil, a trust infrastructure startup for good vs bad bots.
+- I wore Google’s trendy new AI glasses for a week — score 5: Review of Google Android XR AI glasses. Minor product review.
+- Indian IT Wants GCC Talent—Even If It Comes With a Mild Headache — score 4: General analysis of Indian IT and GCC talent acquisition with only a passing mention of AI.
+- Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation — not AI: Agritech ecommerce funding round with no significant AI angle.
+- Temasek Anchors HDFC AMC’s ₹2,500 Cr New-Age Sector Focused Fund — score 4: General new-age sector fund close, only loosely related to AI.
+- Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint — not AI: Consumer health startup funding round, not AI-related.
+- Ultrahuman Gets Breakthrough In Oura Dispute As US Rejects Latter’s Patent Claims — not AI: Legal patent dispute between smart ring makers; not AI-focused.
+- Travelstack IPO: Accel Rakes In ₹96 Cr, Anupam Mittal Mints 44.1X Return — not AI: IPO returns and investor payouts for a travel/hotel tech company are not AI news.
+- Australia sends notice to TikTok over failure to comply with under-16 social media ban, issues penalty — not AI: Australian regulatory notice to TikTok regarding under-16 social media ban; no AI angle.
+- Google to install its first commercial on-premises quantum computer at MIT; Sundar Pichai hails pact as ‘critical step’ — duplicate of fa6564d80a02
+- Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — not AI: Health benefits startup funding, no AI focus in description.
+- Amazon secures 70+ rocket launches from Eric Schmidt's Relativity Space in a "significant multibillion-dollar commitment", as it diversifies its rocket partners (Annie Palmer/CNBC) — not AI: Space launch contract between Amazon and Relativity Space; space and launch infrastructure rather than AI.
+- EU governments and lawmakers reach a deal establishing a common legislative framework for the digital euro, ahead of a 12-month trial planned for H2 2027 (Bloomberg) — not AI: EU legislative framework for the digital euro; fintech/crypto/central bank digital currency policy, not AI.
+- Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager (Sam Rutherford/Engadget) — score 5: Product review of smart eyewear with Gemini integration; minor hardware review/rehash of existing device category.
+- Cloudflare says it will halt its 1.1.1.1 public DNS resolver for all IP addresses geolocated to Belgium on January 2, to avoid €100K daily noncompliance fines (Cloudflare) — not AI: Cloudflare halting public DNS resolver in Belgium due to EU regulation; internet infrastructure/policy, not AI.
+- Amazon confirms a bunch of mobile AI devices are coming next year , and it looking at glasses , too . — could not verify yet; will retry next run
+- Maharashtra to Clear Data Centre Projects Only After Expert Review, Local Consultations: Minister — could not verify yet after a second try; dropped
+- Fireflies.ai Eyes Cheaper India Subscriptions, Recorder Preorders To Open In Jan — could not verify yet; will retry next run
+- Hiring by SaaS companies in India decline 7% in 2026 as focus shifts to AI skills: report — could not verify yet after a second try; dropped
 
 </details>
 
-### Sources with problems
-- `arxiv`: failed: HTTPStatusError: Client error '429 Unknown Error' for url 'https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.CL+OR+
-- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
-For more i
-- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
-F
-
 <details><summary>Research agent's work</summary>
 
-- SpaceX's $50B, 6GW Colossus 3 data center in Arizona's Cochise County : confirmed (searched “SpaceX Colossus 3 data center Arizona Cochise County Bloomberg”; read yahoo.com)
-- Sources: DeepSeek is targeting a $250B valuation for its upcoming Shan: confirmed (searched “DeepSeek 250B valuation Shanghai IPO Reuters”)
-- Tacit Labs, which aims to enable autonomous "zero-person biotech" drug: confirmed (searched “Tacit Labs 48M Series A Sequoia a16z”; read msn.com; searched “"Tacit Labs" "48 million"”)
-- OpenAI and Anthropic each commit $100M to anchor the $240M San Francis: confirmed (searched “OpenAI Anthropic San Francisco Housing Catalyst Fund Jim Carlton Wall Street Journal”; searched “"OpenAI" "Anthropic" "San Francisco Housing Catalyst Fund"”; read msn.com)
-- Jensen Huang is set to appear before the House Permanent Select Commit: confirmed (searched “Jensen Huang House Permanent Select Committee on Intelligence closed door hearing Thursday”; read nytimes.com; read indiatimes.com)
+- Time names Dario Amodei as its Person of the Year, citing Anthropic's : confirmed (searched “Dario Amodei Time Person of the Year Billy Perrigo”; read time.com)
+- Nscale’s Anthropic data center on hold as Nvidia’s austerity bites: confirmed (searched “Nscale Anthropic data center Nvidia austerity”; read businessinsider.com; read yahoo.com)
+- Sources: Nvidia B300 server prices on the Chinese black market jumped : confirmed (searched “Nvidia B300 server prices Chinese black market Bloomberg”; searched “Kari Soo Lindberg Nvidia B300 Bloomberg”; searched “Nvidia B300 server prices Chinese black market Bloomberg December”)
+- German AI developer Black Forest Labs acquires Swiss robotics startup : confirmed (searched “Black Forest Labs acquires Swiss robotics startup Mimic”; read wired.com; read tech.eu)
+- Conduct, founded by ex-Palantir execs to use AI to map and analyze leg: confirmed (searched “Conduct AI Palantir Iconiq 100M 1.35B valuation”; read techcrunch.com)
 
 </details>
 
 ### Notes
-- not India desk: 'Jensen Huang is set to appear before the House Per'
-- not India desk: 'SpaceX's $50B, 6GW Colossus 3 data center in Arizo'
-- not India desk: 'Sources: DeepSeek is targeting a $250B valuation f'
-- dropped unverifiable quote (Riley Trettel): We care about the communities we live and work in. We plan t…
+- ignored made-up duplicate id 4a44c6df63ad for 'Palantir alums hit $1.35B valuation betting on wha'
+- dropped unverifiable quote (Jan Philipp Haas): Coding is only a small fraction. Call it 10 to 20% of the wo…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 5 kept item(s) carried over to the next run
+- 6 kept item(s) carried over to the next run
+- groq/openai/gpt-oss-120b: garbled tool call
+- groq/openai/gpt-oss-120b: garbled tool call
+- groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing
+- groq/qwen/qwen3.8-27b: garbled tool call
+- groq/qwen/qwen3.8-27b: garbled tool call
+- groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-20b: answer cut off; retrying with more room
+- groq/openai/gpt-oss-20b: answer cut off; retrying with more room
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: 503 (server busy); trying next model
+- gemini/gemini-3.5-flash: 503 (server busy); trying next model
+- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: garbled tool call
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: 503 (server busy); trying next model
+- gemini/gemini-3.5-flash: 503 (server busy); trying next model
+- gemini: 503 (server busy) on several tries; resting it for 2 minutes
