@@ -693,53 +693,76 @@
       "published": "2026-12-10T23:49:47.188Z",
       "via": "Bluesky",
       "kind": "post"
+    },
+    "4ca305deafd7": {
+      "id": "4ca305deafd7",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "person": "Simon Willison",
+      "text": "Unpatched critical vulnerabilities in orjson. Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependent",
+      "published": "2026-12-11T08:30:19+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "86761cf8babb": {
+      "id": "86761cf8babb",
+      "url": "https://latent.space/p/lovable",
+      "person": "swyx",
+      "text": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special. Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian Hedin how his team picks a winner. For someone building a business on Lovable, the test might be whether a customer actually pays. That takes a little longer than running TypeScript. One problem Fabian’s team could test immediately was how much memory each preview used. An engineer proposed rewriting Vite in Rust. Fabian’s first reaction was to open the Vite source code and…",
+      "published": "2026-12-10T21:51:50+00:00",
+      "via": "Latent Space",
+      "kind": "post"
+    },
+    "6426c15cebff": {
+      "id": "6426c15cebff",
+      "url": "https://latent.space/p/decision-models-security",
+      "person": "swyx",
+      "text": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double. Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to hand over some work to decision models , with latency perks, as they quickly pump out probability-based yes/no decisions. Cloudflare lists agent guardrails as a Clef use case , TypeSafe publishes a Jev tool-call safety gate , and Gemini is wired into a set of codelab guardrails . So far, it’s unclear how they compare in action. So in this…",
+      "published": "2026-12-10T14:00:00+00:00",
+      "via": "Latent Space",
+      "kind": "post"
+    },
+    "2e52c287642f": {
+      "id": "2e52c287642f",
+      "url": "https://news.meaww.com/fact-chrck-did-jensen-huang-write-a-post-with-first-letter-of-each-line-spelling-i-love-alice",
+      "person": "Jensen Huang",
+      "text": "Alice Huang’s connection to Jensen Huang reportedly dates back several years BY SAURAV SURESH UPDATED 6 HOURS AGO A viral screenshot claims to show a post by Nvidia CEO Jensen Huang with the first letter of each line spelling ‘I love Alice’ (Getty Photos | Chip Somodevilla) SANTA CLARA, CALIFORNIA: A viral social media post claimed that Nvidia CEO Jensen Huang posted a message with the first letter of each line spelling ‘I love Alice.’ The claim spread amid controversies over Huang's relationship with an alleged Chinese spy, prompting a fact-check of the viral rumor. Claim: Jensen Huang's post includes first letter of each line spelling ‘I love Alice’ The screenshot has garnered a million…",
+      "published": "2026-12-10T16:00:00+00:00",
+      "via": "MEAWW News",
+      "kind": "reported",
+      "headline": "Fact Check: Did Jensen Huang write a post with first letter of each line spelling ‘I love Alice’?"
     }
   },
   "digest": {
-    "written_at": "2026-12-10T12:50:57+00:00",
-    "range": "3 Dec – 10 Dec 2026",
-    "headline": "AI leaders are discussing rapid mathematical breakthroughs, shifts in hiring practices, and new model capabilities.",
+    "written_at": "2026-12-11T09:51:06+00:00",
+    "range": "4 Dec – 11 Dec 2026",
+    "headline": "AI's leading voices discuss unpatched library vulnerabilities, the impact of AI on hiring assessments, and new developments in local and agentic tools.",
     "debates": [
       {
-        "title": "Is AI-driven math progress hitting a singularity?",
-        "summary": "Recent breakthroughs in using AI for mathematical discovery have sparked debate over whether progress is happening at an unprecedented rate and outpacing human capability. Observers are weighing the implications of these rapid advancements for scientific progress and human roles.",
+        "title": "Handling unpatched security flaws in popular libraries",
+        "summary": "Security researchers found unpatched critical vulnerabilities in a widely used Python JSON parsing library, leaving millions of downloads at risk without an official fix from the maintainer.",
         "positions": [
           {
-            "person": "Ethan Mollick",
-            "stance": "Argues that recent mathematical discoveries represent a true singularity, exceeding projected timelines and producing proofs beyond human comprehension.",
+            "person": "Simon Willison",
+            "stance": "Flags that critical vulnerabilities were discovered in the orjson library by Trail of Bits without a patched release from the maintainer, advising developers to remove it or switch to a fork immediately.",
             "posts": [
               {
-                "id": "f3cc0a7f0a90",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4b6ws6ks22a",
-                "via": "Bluesky",
+                "id": "4ca305deafd7",
+                "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+                "via": "Simon Willison",
                 "kind": "post",
-                "date": "2026-12-09"
-              },
-              {
-                "id": "e6e4198e8396",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n45bs23hps25",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-08"
-              },
-              {
-                "id": "586ab41501d9",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3y3qhd6x22k",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-06"
+                "date": "2026-12-11"
               }
             ]
           }
         ]
       },
       {
-        "title": "How does AI change hiring junior candidates?",
-        "summary": "The integration of AI into hiring and candidate evaluation is raising questions about how companies can fairly assess early-career talent. Contributors examine how applicant use of AI alters traditional hiring hurdles and impacts job market entry.",
+        "title": "How AI adoption complicates hiring and evaluation",
+        "summary": "As job applicants increasingly rely on AI tools, traditional hiring pipelines and systems for assessing human capability are breaking down.",
         "positions": [
           {
             "person": "Ethan Mollick",
-            "stance": "Notes that applicant use of AI makes assessing junior candidates more difficult, resulting in harder interviews and fewer early-career hires.",
+            "stance": "Points to research showing that widespread AI usage by applicants complicates the evaluation of junior candidates, resulting in harder interviews and fewer early-career hires.",
             "posts": [
               {
                 "id": "82451129123e",
@@ -755,22 +778,36 @@
     ],
     "standouts": [
       {
-        "id": "82451129123e",
+        "id": "ea26e83e7d3e",
         "person": "Ethan Mollick",
-        "why": "Explores the tangible impact of AI tools on junior candidate assessment and hiring practices.",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g",
+        "why": "Demonstrates the unexpected capability of image models to render full textual scenes at high resolutions in a single shot.",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4driov3hc2h",
         "via": "Bluesky",
         "kind": "post",
-        "title": "For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the…"
+        "title": "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene…"
+      },
+      {
+        "id": "0065d752cf56",
+        "person": "swyx",
+        "why": "Reflects on the evolution and disillusionment surrounding three and a half years of AI engineering discourse.",
+        "url": "https://latent.space/p/aisys",
+        "via": "Latent Space",
+        "kind": "post",
+        "title": "The Case for AI Systems Engineering. Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026 . It’s been 3.5…",
+        "image": "img/voices/0065d752cf56.jpg",
+        "video": "foA3Iio0Uzs"
       }
     ],
     "people": [
-      "Ethan Mollick"
+      "Ethan Mollick",
+      "Simon Willison"
     ],
     "from_posts": 50,
     "reported": 0,
     "portraits": {
-      "Ethan Mollick": "img/people/ethan-mollick.jpg"
+      "Ethan Mollick": "img/people/ethan-mollick.jpg",
+      "Simon Willison": "img/people/simon-willison.jpg",
+      "swyx": "img/people/swyx.jpg"
     },
     "portrait_credits": [
       "Bluesky"
