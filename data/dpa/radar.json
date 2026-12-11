@@ -2966,6 +2966,52 @@
    "rationale": "Could be tested for transcribing earnings calls and investor meetings into research and reporting pipelines, but needs evaluation on financial jargon and custom-term accuracy before hands-on trial.",
    "updated": "2026-12-10",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "guidance-on-responsible-adoption-of-artificial": {
+   "key": "guidance-on-responsible-adoption-of-artificial",
+   "name": "Guidance on Responsible Adoption of Artificial…",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "from": "",
+     "to": "assess",
+     "why": "RBI's voluntary AI guidance introduces accountability standards for financial-services AI systems, requiring DPA to monitor and align data pipelines and automation with emerging regulatory expectations."
+    }
+   ],
+   "evidence": [
+    "dc78a3e837b5"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "RBI's voluntary AI guidance introduces accountability standards for financial-services AI systems, requiring DPA to monitor and align data pipelines and automation with emerging regulatory expectations.",
+   "updated": "2026-12-11",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "claude-duet": {
+   "key": "claude-duet",
+   "name": "Claude Duet",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "from": "",
+     "to": "assess",
+     "why": "Anthropic's standalone proactive AI agent offers a promising opportunity to test multi-step internal research and workflow automation tasks against current prompt pipelines."
+    }
+   ],
+   "evidence": [
+    "162a97a1c877"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "agents",
+   "rationale": "Anthropic's standalone proactive AI agent offers a promising opportunity to test multi-step internal research and workflow automation tasks against current prompt pipelines.",
+   "updated": "2026-12-11",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -2976,6 +3022,7 @@
   "10e9675f3c04",
   "10ea7589f03e",
   "1184d3a025fd",
+  "162a97a1c877",
   "1d0b49e9508f",
   "1f4bef4326a9",
   "21ab7432dba4",
@@ -3122,6 +3169,7 @@
   "d8887a09bc5e",
   "d8f37751f6bb",
   "dbb2285f26a4",
+  "dc78a3e837b5",
   "e1842b672534",
   "ea45337e78bf",
   "ef2f279289bc",
@@ -3137,39 +3185,39 @@
   "fa5252ed6842",
   "fe7dc88f7aef"
  ],
- "updated_at": "2026-12-11T02:21:03+00:00",
+ "updated_at": "2026-12-11T05:20:50+00:00",
  "takeaways": {
-  "written_at": "2026-12-09T08:20:55+00:00",
-  "sig": "claude-code:assess|claude-fable-5-2:assess|ergo:assess|gpt-6-2-astra:assess|microsoft-agent-framework:hold|minimax:hold|muse-ember:assess|muse-personal-ai-agent:assess|narrative:assess|openrouter:assess",
-  "headline": "New AI models and tools open avenues for extraction and agent automation, alongside security vigilance",
+  "written_at": "2026-12-11T05:20:50+00:00",
+  "sig": "claude-code:assess|claude-fable-5-2:assess|ergo:assess|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|microsoft-agent-framework:hold|minimax:hold|muse-ember:assess|muse-personal-ai-agent:assess|narrative:assess",
+  "headline": "New foundation models and agent tools enter assess phase as security risks demand strict controls",
   "items": [
    {
-    "title": "Assessing new models for extraction and research",
-    "meaning": "New foundational models with lower pricing and higher performance could improve accuracy and reduce costs across DPA's document and PDF extraction, financial reporting, and credit research capabilities.",
-    "use": "Test Muse Ember on 100 dense financial PDFs for table and field extraction and compare latency, cost, and accuracy against current small models.",
+    "title": "Testing new models for extraction and research",
+    "meaning": "New foundational models could improve accuracy and cut costs for document extraction, financial reporting, and credit research tasks.",
+    "use": "Run GPT-6.2 Astra, Ergo, and Claude Fable 5.2 on 30 complex private equity fund reports and financial statements to compare accuracy and latency against current production models.",
     "items": [
-     "muse-ember",
      "gpt-6-2-astra",
      "ergo",
      "claude-fable-5-2"
     ]
    },
    {
-    "title": "Evaluating agent tools and human-in-the-loop workflows",
-    "meaning": "Advanced agent tools and open-weight routing could enhance DPA's agentic process automation and team productivity, while requiring human oversight mechanisms and strict access controls.",
-    "use": "Review Narrative's approach to human-in-the-loop regulatory audit trails and compare with our internal agent validation checklists using public data first.",
+    "title": "Evaluating coding assistants and productivity tools",
+    "meaning": "Lower-cost reasoning models and coding tools could assist team productivity and agentic workflows, provided strict access boundaries protect internal codebases.",
+    "use": "Test Muse Ember on 20 standard internal coding tasks, review Narrative's audit trails against internal checklists, and enforce strict .gitignore rules for developer tooling.",
     "items": [
+     "muse-ember",
      "claude-code",
-     "muse-personal-ai-agent",
-     "narrative",
-     "openrouter"
+     "narrative"
     ]
    },
    {
-    "title": "Locking down dependencies and restricting unvetted models",
-    "meaning": "Security incidents involving foreign AI APIs and compromised package repositories highlight the need to protect client data and govern AI risk within data pipelines.",
-    "use": "Immediately audit and lock down all dependencies used in agentic workflow development to prevent credential theft from compromised packages.",
+    "title": "Securing agent workflows and complying with regulations",
+    "meaning": "Emerging financial regulations, data leakage risks, and compromised packages require audited dependencies, strict client data boundaries, and human oversight.",
+    "use": "Immediately audit and lock down all dependencies used in agentic workflow development while restricting unvetted cloud models and foreign APIs.",
     "items": [
+     "guidance-on-responsible-adoption-of-artificial",
+     "muse-personal-ai-agent",
      "minimax",
      "microsoft-agent-framework"
     ]
