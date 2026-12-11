@@ -1,23 +1,5 @@
 {
   "posts": {
-    "fb701bc6c799": {
-      "id": "fb701bc6c799",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
-      "person": "Simon Willison",
-      "text": "Creating tables and data entry in Datasette (Datasette Advent Day 3). Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the",
-      "published": "2026-12-03T23:59:21+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "9ceddafcec44": {
-      "id": "9ceddafcec44",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o",
-      "person": "Simon Willison",
-      "text": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed simonwillison.net/2026/Dec/3/c...",
-      "published": "2026-12-04T00:49:49.948Z",
-      "via": "Bluesky",
-      "kind": "post"
-    },
     "429ca855af8b": {
       "id": "429ca855af8b",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3spraf5rc2z",
@@ -264,16 +246,6 @@
       "published": "2026-12-06T05:37:01+00:00",
       "via": "Latent Space",
       "kind": "post"
-    },
-    "35442a100908": {
-      "id": "35442a100908",
-      "url": "https://in.mashable.com/tech/116885/mark-zuckerberg-dropped-his-spotify-wrapped-with-a-2004-facebook-coding-jam-playlist-know-all-5-song",
-      "person": "Mark Zuckerberg",
-      "text": "4, 2026 via Mark Zuckerberg's tweet on X/Twitter > Tech Mark Zuckerberg posted his Spotify Wrapped, with a playlist from his Harvard days.",
-      "published": "2026-12-04T00:45:00+00:00",
-      "via": "Mashable India",
-      "kind": "reported",
-      "headline": "Mark Zuckerberg Dropped His Spotify Wrapped With A ‘2004 Facebook Coding Jam’ Playlist; Know All 5 Songs"
     },
     "8f1c82b2bf35": {
       "id": "8f1c82b2bf35",
@@ -719,6 +691,33 @@
       "person": "Ethan Mollick",
       "text": "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution. Its all there there, from opening stage directions to the conclusion of the scene, with the famous monologue in the forehead. From an image model!",
       "published": "2026-12-10T21:00:25.109Z",
+      "via": "Bluesky",
+      "kind": "post"
+    },
+    "8d7e6c015853": {
+      "id": "8d7e6c015853",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "person": "Simon Willison",
+      "text": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10). sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Tags: schema-migrations , sqlite , sqlite-utils",
+      "published": "2026-12-10T23:29:13+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "8cfcb627dfb8": {
+      "id": "8cfcb627dfb8",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "person": "Simon Willison",
+      "text": "sqlite-utils 4.3. Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. Having constructed tha",
+      "published": "2026-12-10T23:17:18+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "afc090b40266": {
+      "id": "afc090b40266",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4e2xk72rk2l",
+      "person": "Simon Willison",
+      "text": "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite www.youtube.com/watch?v=cHWT...",
+      "published": "2026-12-10T23:49:47.188Z",
       "via": "Bluesky",
       "kind": "post"
     }
