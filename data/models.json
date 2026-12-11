@@ -1,6 +1,21 @@
 {
   "models": [
     {
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "released": "2026-12-11",
+      "context": 1050000,
+      "price_in": 8.0,
+      "price_out": 40.0,
+      "inputs": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ]
+    },
+    {
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen4 35B A3B",
       "lab": "Alibaba (Qwen)",
@@ -309,20 +324,6 @@
       ]
     },
     {
-      "id": "openai/gpt-6.1-terra-pro",
-      "name": "GPT-6.1 Terra Pro",
-      "lab": "OpenAI",
-      "released": "2026-10-26",
-      "context": 1050000,
-      "price_in": 1.0,
-      "price_out": 5.0,
-      "inputs": [
-        "file",
-        "image",
-        "text"
-      ]
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "lab": "Moonshot AI",
@@ -615,8 +616,8 @@
       "lab": "NVIDIA",
       "released": "2026-08-11",
       "context": 1048576,
-      "price_in": 0.025,
-      "price_out": 0.1,
+      "price_in": 0.05,
+      "price_out": 0.16,
       "inputs": [
         "text"
       ]
@@ -1085,27 +1086,6 @@
   ],
   "changes": [
     {
-      "date": "2026-12-07",
-      "model": "Nemotron 3 Ultra",
-      "lab": "NVIDIA",
-      "kind": "price_cut",
-      "text": "Nemotron 3 Ultra output price cut: $2.15 → $2 per 1M tokens"
-    },
-    {
-      "date": "2026-12-07",
-      "model": "Qwen4 35B A3B (TEE)",
-      "lab": "Alibaba (Qwen)",
-      "kind": "new",
-      "text": "Now available: Qwen4 35B A3B (TEE) ($0.039 in / $0.29 out per 1M tokens)"
-    },
-    {
-      "date": "2026-12-07",
-      "model": "GLM 5.3 Flash",
-      "lab": "Zhipu AI",
-      "kind": "price_rise",
-      "text": "GLM 5.3 Flash input price raised: $0.0356 → $0.0399 per 1M tokens"
-    },
-    {
       "date": "2026-12-08",
       "model": "DeepSeek V4 Pro 0813",
       "lab": "DeepSeek",
@@ -1503,7 +1483,28 @@
       "lab": "Moonshot AI",
       "kind": "price_cut",
       "text": "Kimi K2.6 output price cut: $4 → $3.41 per 1M tokens"
+    },
+    {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "kind": "new",
+      "text": "Now available: GPT-6.3 Astra ($8 in / $40 out per 1M tokens)"
+    },
+    {
+      "date": "2026-12-11",
+      "model": "Nemotron 3.5 Lightning",
+      "lab": "NVIDIA",
+      "kind": "price_rise",
+      "text": "Nemotron 3.5 Lightning input price raised: $0.025 → $0.05 per 1M tokens"
+    },
+    {
+      "date": "2026-12-11",
+      "model": "Nemotron 3.5 Lightning",
+      "lab": "NVIDIA",
+      "kind": "price_rise",
+      "text": "Nemotron 3.5 Lightning output price raised: $0.1 → $0.16 per 1M tokens"
     }
   ],
-  "updated_at": "2026-12-11T18:51:01+00:00"
+  "updated_at": "2026-12-11T21:50:58+00:00"
 }
