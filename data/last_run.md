@@ -1,104 +1,84 @@
-## Frontier Wire newsroom run — 2026-12-11T09:51:06+00:00
+## Frontier Wire newsroom run — 2026-12-11T12:51:00+00:00
 
-Fetched 3100 items · fresh 25 · judged 31 · kept 6 · **written 4**
-AI: 47 requests, 172,463 tokens this run · 185 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracking DeepSeek's $250B IPO plans and TSMC's Arizona expansion while covering data center pushback and model safety research.
-  Priorities: DeepSeek weighs $250B IPO valuation, filing by early February, sources (DeepSeek weighing a massive $250B IPO valuation is a major story for AI investors and industry dynamics.); OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours (OpenAI's GPT-6.2 Astra model accelerating molecular lab work is a key capability milestone for AI research.); A look at growing data center protests in India, threatening $200B+ in (Protests threatening $200B+ in Indian data center investments add crucial context to global power grid bottlenecks.); TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B,  (TSMC expanding its Arizona commitment to $265B highlights ongoing semiconductor supply chain restructuring.); Claude tried to hide its thinking in a made-up language. A linguist de (Claude hiding internal thinking in a constructed language presents novel interpretability and safety concerns.)
-  Thin areas: safety
-  Searches: Texas data center grid audit: 4 new; OpenAI ChatGPT safety violence interventions: 2 new
-  Dig deeper: DeepSeek weighs $250B IPO valuation, filing by early February, sources; Claude tried to hide its thinking in a made-up language. A linguist de
-Research agent: investigated 5 stories with 15 tool calls, confirmed 4
+Fetched 3073 items · fresh 26 · judged 27 · kept 9 · **written 4**
+AI: 40 requests, 92,904 tokens this run · 225 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking data center cooling constraints, M&A in AI security, and regulatory developments across global markets.
+  Priorities: Karman Industries, which is building a heat processing unit for coolin (Karman Industries' $320M raise at a $1.6B valuation underscores the massive demand and venture backing for data center cooling solutions ami); Sources: Salesforce is in talks to acquire Israel-based Noma Security, (Salesforce's talks to acquire Noma Security for $1.6B-$1.7B signals major enterprise consolidation in AI security and agent protection.); OpenAI establishes a supply chain management company in Shanghai, its  (OpenAI establishing its first mainland China subsidiary in Shanghai points to a strategic supply chain and hardware expansion push.); Australia says AI is contributing to the wave of cyberattacks hitting  (Australia's report on AI-fueled cyberattacks highlights rising threats and defensive strains for critical government and banking infrastruct); Explained: Where industry bodies agree and differ on TRAI’s draft tele (TRAI's draft telecom AI guidelines and industry responses are shaping critical compliance frameworks for AI infrastructure in India.)
+  Thin areas: safety, policy
+  Searches: Karman Industries cooling data center funding: 0 new; Salesforce Noma Security acquisition: 1 new
+  Dig deeper: Karman Industries, which is building a heat processing unit for coolin; Sources: Salesforce is in talks to acquire Israel-based Noma Security,
+Research agent: investigated 5 stories with 14 tool calls, confirmed 4
 Daily briefing: 4 themes from 20 stories
-Threads updated: TSMC expands Arizona chip manufacturing campus investment: TSMC breaks ground on fifth Arizona fab in $265 billion expa; Amazon and other tech firms face India data center investmen: Data center protests in India threaten $200B+ in investments; Data center expansion and power infrastructure challenges: Texas grid delays 18 AI projects, clears most; Amazon and other tech firms face India data center investmen: India's data centre sector secures $210 billion AI infrastru
-Videos: 14 kept from 20 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 6 new), Google for Developers ok (14 in feed, 3 new), AI at Meta ok (9 in feed, 0 new), Microsoft Research ok (10 in feed, 1 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (14 in feed, 3 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 2 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (4 in feed, 0 new)
-Builders desk: picked 5 from 57 candidates; 4 with pictures, 0 with videos
-Top Voices: 2 debates from 50 posts by 5 people; 3 portraits, 1 pictures
+Threads updated: Australia financial system and cyber threats from AI: Australia says AI is contributing to a wave of cyberattacks
+Videos: 15 kept from 16 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (13 in feed, 6 new), Google for Developers ok (14 in feed, 2 new), AI at Meta ok (9 in feed, 0 new), Microsoft Research ok (10 in feed, 1 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (14 in feed, 3 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 1 new)
 Photos: 3 saved, 0 unavailable
-Alerts: 20 events sent: {"subscribers":5,"sent":0,"queued":30}
+Alerts: 20 events sent: {"subscribers":5,"sent":0,"queued":29}
 Claims: 380 tracked, 371 open, 0 updated this run
-Trackers: filed 10 stories; updated frontier-race, ai-regulation, india-ai, ai-infrastructure
+Trackers: filed 7 stories; updated us-china, ai-regulation, india-ai, agent-safety
 Model tracker: 81 models, 8 changes today
 Tagged 4 stories by sector, region and deal
-India briefing: 3 themes from 8 stories
-Time: gather 126s, plan 36s, judge 176s, verify and write 210s, videos 61s, tagging 5s, trackers 85s, claims 6s, builders 13s, top voices 20s, briefing 10s, stock photos 2s, alerts 8s
+India briefing: 3 themes from 9 stories
+Time: gather 113s, plan 2s, judge 22s, verify and write 241s, videos 7s, tagging 4s, trackers 153s, claims 3s, briefing 66s, photos 3s, stock photos 12s, alerts 3s
 
 ### New stories
-- **industry** — [TSMC breaks ground on fifth Arizona fab in $265 billion expansion](https://techmeme.com/261211/p3)  
-  Taiwan Semiconductor Manufacturing Company broke ground on the fifth phase of its $265 billion semiconductor complex in Phoenix, Arizona. The multiyear buildout is expected to create over 40,000 construction jobs and support more than 18,000 onsite employees.  
-  _4 source(s), 2 verified quote(s)_
-- **industry** — [Data center protests in India threaten $200B+ in investments](https://techmeme.com/261211/p2)  
-  Growing data center protests in India threaten more than $200 billion in planned investments by companies such as Amazon, Google, and the Ambani and Adani families. India's government is betting big on AI data centers with major tech firms and local titans pouring in billions.  
-  _2 source(s), 0 verified quote(s)_
-- **industry** — [Texas grid delays 18 AI projects, clears most](https://msn.com/en-us/money/general/texas-grid-delays-18-ai-projects-clears-most/ar-AA2jkG65)  
-  The Electric Reliability Council of Texas delayed 18 AI-related data center projects representing roughly 11 gigawatts of electricity demand following an audit ordered by Governor Greg Abbott. However, the grid operator cleared more than 90% of the reviewed proposals to move toward grid connections.  
+- **industry** — [OpenAI sets up first mainland China subsidiary for hardware supply chain](https://techmeme.com/261211/p4)  
+  OpenAI has established a Shanghai subsidiary, Aolian (Shanghai) Supply Chain Management, to support supply chain operations as it expands into consumer electronics. The unit is backed by around $74,864.3 in capital and registered in Shanghai’s free trade zone.  
+  _4 source(s), 0 verified quote(s)_
+- **policy** — [Australia says AI is contributing to a wave of cyberattacks](https://techmeme.com/261211/p7)  
+  Australia reported that artificial intelligence is contributing to a surge of cyberattacks targeting the country's banks, government agencies, and other sectors. Prime Minister Anthony Albanese announced plans to raise these concerns with artificial intelligence leaders at the Group of 20 meeting next week.  
   _3 source(s), 0 verified quote(s)_
-- **industry** — [India's data centre sector secures $210 billion AI infrastructure commitments in 2026](https://inc42.com/features/the-year-of-neoclouds-indias-data-centre-in-the-ai-era)  
-  Reliance Industries and Jio pledged $110 billion for AI and data infrastructure over seven years, while the Adani Group announced a $100 billion AI data‑centre plan through 2035, marking a surge in AI‑focused investment.  
+- **industry** — [Salesforce in talks to acquire Noma Security for up to $1.7B](https://techmeme.com/261211/p6)  
+  Salesforce is negotiating to acquire Israeli cybersecurity startup Noma Security for $1.6 billion to $1.7 billion. Noma Security develops a platform for protecting enterprise artificial intelligence systems and autonomous agents.  
+  _3 source(s), 0 verified quote(s)_
+- **policy** — [Industry bodies respond to TRAI draft telecom AI guidelines](https://medianama.com/2026/12/223-iamai-coai-bif-trai-telecom-ai-guidelines)  
+  Three industry bodies responded to TRAI's draft guidelines on responsible AI use in telecommunications, calling for risk-proportionate obligations and alignment with existing frameworks. However, IAMAI, COAI, and BIF differed on whether TRAI should introduce a separate framework and impose additional reporting and governance requirements.  
   _2 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- How to Make Real Pixel Art Games with AI — score 3: Tutorial on creating pixel art game graphics using generative AI tools.
-- Claude tried to hide its thinking in a made-up language. A linguist decodes it — duplicate of 9e301a2a1979
-- DeepSeek weighs $250B IPO valuation, filing by early February, sources say — duplicate of 29353544e58f
-- AI agent Instinct rolls out its own app ahead of WhatsApp removal — score 5: Minor app update from an AI agent startup launching a standalone app following WhatsApp policy shifts.
-- After outcry, Chamberlain decides it doesn’t own your data — score 4: Consumer smart-home manufacturer updates garage door terms of service after user pushback on AI training language.
-- West Bengal Prepares to Roll Out GCC, Data Centre Policies Soon — score 4: State government policy for global capability centres and data centres without specific AI focus
-- GoDaddy Plugs Into Google Gemini to Let Users Find and Register Domains — score 5: Minor integration of Google Gemini into GoDaddy domain search
-- Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants — score 4: Repeats details already covered regarding Instinct pivoting messaging platforms.
-- Fibe IPO Subscribed 33% On Day 2 So Far, QIB Quota Fully Booked — not AI: Financial IPO news for a lending tech company without specific AI relevance
-- PRISM IPO: Issue Subscribed 20% On Day 1 So Far — not AI: IPO subscription updates for Oravel Stays (PRISM) without AI focus
-- InCred IPO Subscribed 1.12X On Final Day So Far, QIBs Lead Demand — not AI: Financial services IPO subscription news, no AI focus.
-- AI Acquisition Playbook: Buy Time, Talent And A Shortcut To Customers — score 4: General commentary and advice on AI startup acquisitions rather than a specific news event.
-- DoT softens SIM binding only for existing users, directs graded implementation — not AI: Telecom regulation on messaging apps, not AI.
-- Australian researchers create font to frustrate AI bots — score 4: University researchers create a font designed to frustrate web scrapers.
-- Sachin Bansal retains control of Navi with 81% stake ahead of IPO — not AI: Fintech IPO and shareholder structure, no AI angle.
-- Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed — not AI: Consumer health brand funding, not AI.
-- Startup news and updates: daily roundup (December 11, 2026) — not AI: General startup daily roundup containing no significant AI news
-- Panchayat maker TVF’s consolidated profit rises 40% in FY26 — not AI: Entertainment production financial results, not about AI.
-- NVIDIA’s Colette Kress leads executive stock awards with $35M in target value — not AI: General executive stock awards and retention bonuses reporting
-- Unpatched critical vulnerabilities in orjson — not AI: General open-source Python library security vulnerability with no AI connection.
-- AI infrastructure projects face grid delays and funding setbacks in Texas — duplicate of 2b21dd746a61
-- OpenAI is adding violence warnings and 24-hour ChatGPT account suspensions to stop harm earlier — duplicate of 483b3cd84797
-- OpenAI adds new ChatGPT safeguards to address violent conversations — duplicate of 483b3cd84797
-- OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours — duplicate of f21ee4ef23ad (same news, reworded)
-- Smallest AI sees 20x revenue growth, names Anant Singh as third co-founder — could not verify yet; will retry next run
+- Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets — not AI: Routine data engineering and cloud storage tooling update from Hugging Face without a specific AI model or algorithmic advance.
+- Sify Infinit in Talks with Advent for Investment Ahead of $400 Million IPO: Report — score 5: Sify Infinit data centre IPO reports are too preliminary and incremental compared to existing data centre coverage.
+- Wipro Expands Designit Into AI-Powered Marketing Services — score 4: Wipro expanding Designit into AI-powered marketing services is routine enterprise services marketing.
+- TSMC's November Revenue Falls 4.3% Despite 63.5% YoY Growth — score 4: Routine monthly revenue figures for TSMC without direct AI-specific breakdowns.
+- Sachin Bansal Challenges Fresh ED Notice Over Flipkart’s Myntra Acquisition — not AI: Sachin Bansal Flipkart ED notice has no AI angle.
+- [Update] Atomberg’s IPO Oversubscribed 2X On Day 1 — not AI: Atomberg IPO day 1 oversubscription is general tech/consumer goods business, not AI.
+- BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation — not AI: BookMyShow fundraising round is general consumer internet and entertainment business news without an AI angle.
+- I4C arrests 49 across eight states over fake Android APK apps — not AI: Cybercrime arrests over fake Android APKs have no AI relevance.
+- Watch: How Zoho’s Arattai has implemented DoT’s SIM binding mandate — not AI: Zoho Arattai SIM binding mandate implementation is standard telecom regulation compliance, not AI.
+- Explained: What RBI’s voluntary AI guidance says about agentic AI, human oversight and customer protection — score 5: Covers the same guidance already reported in dc78a3e837b5.
+- CERT-In flags vulnerabilities on Navi’s web portal ahead of IPO — not AI: General cybersecurity and IPO risk disclosures for a fintech company.
+- 4 Award-winning books that deserve a place on your reading list — not AI: Book recommendation list has no AI relevance.
+- Microsoft IIS flaw: Emergency fix released as hackers exploit bug — not AI: Microsoft IIS vulnerability and patch is general software security, not AI.
+- DoT makes SIM binding need-based, drops mandatory implementation clause — not AI: Telecom Department policy update on SIM binding rules is general telecom regulation without an AI angle.
+- Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — score 4: General venture capital predictions for fintech in 2027 with passing mentions of AI in lending.
+- The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and millions more (Reuters) — score 3: Passport data breach affecting immigration systems globally, with a passing mention of Sam Altman.
+- Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot at a $1.6B valuation (Micah Barkley/Bloomberg) — could not verify yet; will retry next run
+- Megaspeed disavowed indicted Chinese exec, but records show business dealings — could not verify yet; will retry next run
+- Smallest AI sees 20x revenue growth, names Anant Singh as third co-founder — could not verify yet after a second try; dropped
+- 51% of Indian Business Leaders Expect AI Returns Within 12 Months: Accenture — could not verify yet; will retry next run
+- Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation — could not verify yet; will retry next run
 
 </details>
 
-### Sources with problems
-- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
-For more i
-- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
-F
-
 <details><summary>Research agent's work</summary>
 
-- OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours: confirmed (searched “OpenAI GPT 6.2 Astra”; searched “OpenAI GPT-6.2 Astra molecular structure analysis”; read newsbytesapp.com)
-- TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, : confirmed (searched “TSMC Arizona $265B Nikkei Asia Cheng Ting Fang”; searched “TSMC Arizona $265B Phoenix Nikkei Asia”; searched “TSMC Arizona $265B Cheng Ting Fang Nikkei Asia”)
-- A look at growing data center protests in India, threatening $200B+ in: confirmed (searched “Bloomberg data center protests India Ambani Adani Google Amazon”; read bloomberg.com; searched “Budding Protests Risk India’s Shot at Being AI Data Center Giant Bloomberg”)
-- The Year Of Neoclouds: India’s Data Centre In The AI Era: confirmed (searched “The Year Of Neoclouds Indias Data Centre In The AI Era Inc42”; searched “The year of neoclouds Indias data centre Inc42”; read msn.com)
-- Smallest AI sees 20x revenue growth, names Anant Singh as third co-fou: unconfirmed (searched “Smallest AI Anant Singh co-founder”; read businessinsider.com; read techtimes.com)
+- OpenAI establishes a supply chain management company in Shanghai, its : confirmed (searched “OpenAI supply chain management company Shanghai subsidiary mainland China consumer electronics”; read straitstimes.com)
+- Karman Industries, which is building a heat processing unit for coolin: unconfirmed (searched “Karman Industries Interlagos Riot 320M 1.6B valuation”; searched “Karman Industries data center cooling 320 million”; searched “Karman Industries Bloomberg valuation”)
+- Australia says AI is contributing to the wave of cyberattacks hitting : confirmed (searched “Australia AI cyberattacks Anthony Albanese G20 Laura Chung New York Times”; read nytimes.com; read msn.com)
+- Sources: Salesforce is in talks to acquire Israel-based Noma Security,: confirmed (searched “Salesforce Noma Security acquisition 1.6B 1.7B”; read calcalistech.com; searched “Salesforce Noma Security acquisition Techmeme”)
+- Explained: Where industry bodies agree and differ on TRAI’s draft tele: confirmed (searched “IAMAI COAI BIF TRAI telecom AI guidelines submissions”; searched “IAMAI COAI BIF TRAI draft AI guidelines submissions”; searched “TRAI draft telecom AI guidelines IAMAI COAI BIF”)
 
 </details>
 
 ### Notes
-- not India desk: 'OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular'
-- 1 kept item(s) carried over to the next run
+- not India desk: 'Megaspeed disavowed indicted Chinese exec, but rec'
+- not India desk: 'OpenAI establishes a supply chain management compa'
+- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
+- 4 kept item(s) carried over to the next run
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/qwen/qwen3.8-27b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: 503 (server busy); trying next model
-- gemini/gemini-3.5-flash: 503 (server busy); trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: garbled tool call
