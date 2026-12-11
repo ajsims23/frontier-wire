@@ -1,121 +1,123 @@
-## Frontier Wire newsroom run — 2026-12-11T03:51:01+00:00
+## Frontier Wire newsroom run — 2026-12-11T06:50:53+00:00
 
-Fetched 3086 items · fresh 63 · judged 72 · kept 10 · **written 8**
-AI: 46 requests, 154,045 tokens this run · 93 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing infrastructure bottlenecks and major funding rounds while covering shifting AI policy and agent developments.
-  Priorities: Rowan says it is pausing work on its Texas data center, part of a $4.2 (Directly connects to our data center and power infrastructure thread as developers pause Texas builds over grid audits.); Runlayer, which makes tools to monitor AI agents, raised a $90M Series (Runlayer's $90M Series B at $850M valuation highlights the booming market for AI agent monitoring tools.); Anthropic's Claude Duet agent exits research preview and is now availa (Anthropic's Claude Duet agent exiting research preview marks a major commercial rollout in 150+ countries.); Amazon will release mobile AI gadgets in 2027. Customers “want it,” Pa (Amazon confirming mobile AI devices and glasses for 2027 signals a major hardware shift.); RBI issues AI framework for financial sector , signals possible regula (RBI issuing an AI framework for the financial sector provides critical international policy and regulatory context.)
-  Thin areas: india
-  Searches: data center power audit grid delay: 0 new; Anthropic Claude Duet agent launch: 6 new; RBI AI framework financial sector: 6 new
-  Dig deeper: Rowan says it is pausing work on its Texas data center, part of a $4.2; Runlayer, which makes tools to monitor AI agents, raised a $90M Series
-Research agent: investigated 5 stories with 13 tool calls, confirmed 5
-Daily briefing: 4 themes from 20 stories
-Threads updated: RBI panel and framework for quantum-safe and AI finance: RBI issues AI framework for financial sector, signals possib; Amazon hardware devices and Trainium AI chips: Amazon plans mobile AI gadgets and expansion of Alexa+ in 20; Data center expansion and power infrastructure challenges: Rowan pauses Texas data center buildout amid grid audit; Anthropic expands Claude product suite and data centers: Anthropic releases Claude Duet AI agent in over 150 countrie; Instinct and DoorDash partner for AI agent delivery ordering: AI agent Instinct expands to Android with Google Messages RC
+Fetched 3069 items · fresh 78 · judged 80 · kept 14 · **written 6**
+AI: 45 requests, 131,504 tokens this run · 138 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing the fallout from data center bottlenecks and AI regulation while tracking model alignment and Indian tech finance.
+  Priorities: Pretraining data can play a large role in misalignment (Anthropic's new research directly addresses pretraining data and misalignment risks for labs.); Delhi HC questions possible use of AI in judicial order, seeks judge’s (Delhi High Court questioning AI use in judicial orders is a major policy and legal precedent for India.); Sachin Bansal's Navi turns profitable ahead of IPO as revenue doubles (Sachin Bansal's Navi turning profitable and filing for a Rs 3,000 cr IPO is a landmark Indian tech-finance milestone.); The US House adds the STOP CSAM Act to the must-pass National Defense  (US House adding STOP CSAM Act to the NDAA has massive encryption and cloud policy implications.); MatterGen2: Inverse design of inorganic materials with up to 100 atoms (MatterGen2 introduces inverse design of inorganic materials up to 100 atoms, key for materials science.)
+  Thin areas: india, policy
+  Searches: RBI AI framework financial sector regulations: 6 new; Delhi high court AI judicial order: 2 new
+  Dig deeper: Pretraining data can play a large role in misalignment; Delhi HC questions possible use of AI in judicial order, seeks judge’s
+Research agent: investigated 5 stories with 15 tool calls, confirmed 4
+Daily briefing: 3 themes from 20 stories
+Threads updated: Small language models rise with efficient open releases: FM-Pochi-32B: a fully open 32B model achieving IMO-medalist 
 Videos: 20 kept from 20 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (13 in feed, 1 new), Google DeepMind ok (14 in feed, 6 new), Google for Developers ok (14 in feed, 3 new), AI at Meta ok (9 in feed, 0 new), Microsoft Research ok (10 in feed, 1 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (14 in feed, 3 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 2 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (4 in feed, 0 new)
-Photos: 6 saved, 0 unavailable
-Alerts: 18 events sent: {"subscribers":5,"sent":0,"queued":58}
-Claims: 379 tracked, 370 open, 0 updated this run
-Trackers: filed 9 stories; updated frontier-race, ai-regulation, india-ai, agent-safety
-Model tracker: 81 models, 4 changes today
-Tagged 8 stories by sector, region and deal
-India briefing: 3 themes from 5 stories
-Time: gather 71s, plan 79s, judge 20s, verify and write 105s, videos 4s, tagging 4s, trackers 78s, claims 2s, briefing 3s, stock photos 2s, alerts 5s
+Photos: 5 saved, 0 unavailable
+Alerts: 19 events sent: {"subscribers":5,"sent":0,"queued":41}
+Claims: 380 tracked, 371 open, 0 updated this run
+Trackers: filed 3 stories; updated frontier-race, india-ai, ai-money
+Model tracker: 81 models, 6 changes today
+Tagged 6 stories by sector, region and deal
+India briefing: 4 themes from 8 stories
+Time: gather 104s, plan 2s, judge 22s, verify and write 122s, videos 4s, tagging 2s, trackers 4s, claims 2s, briefing 3s, photos 3s, alerts 3s
 
 ### New stories
-- **policy** — [RBI issues AI framework for financial sector, signals possible regulations](https://arabherald.com/news/279495426/rbi-issues-ai-framework-for-financial-sector-signals-possible-regulations-as-adoption-grows)  
-  The Reserve Bank of India issued a voluntary framework titled 'Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026' for banks, NBFCs, and fintech firms. The central bank signaled the possibility of introducing formal regulations as AI adoption becomes more widespread.  
-  _10 source(s), 0 verified quote(s)_
-- **models** — [Amazon plans mobile AI gadgets and expansion of Alexa+ in 2027](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says)  
-  Amazon plans to launch mobile AI gadgets starting next year, according to Senior Vice President of Devices and Services Panos Panay. The expansion will feature new device form factors centered around the generative AI assistant Alexa+.  
-  _2 source(s), 1 verified quote(s)_
-- **industry** — [Rowan pauses Texas data center buildout amid grid audit](https://techmeme.com/261210/p55)  
-  Rowan Digital Infrastructure paused construction on its 300-megawatt Project Stampede data center in Temple, Texas, while contesting its grid connection classification. The site is part of a $4.2 billion buildout leased to a major US tech firm.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Runlayer raises $90M Series B at $850M valuation for AI agent monitoring](https://techmeme.com/261210/p44)  
-  New York startup Runlayer raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M. The company builds tools that monitor and control enterprise AI agents and block attacks such as prompt injection.  
-  _5 source(s), 1 verified quote(s)_
-- **models** — [Anthropic releases Claude Duet AI agent in over 150 countries](https://techmeme.com/261210/p42)  
-  Anthropic's proactive AI agent Claude Duet has exited research preview and is now available in over 150 countries without a waitlist. The standalone app is included for Pro, Max, Ultra, and Team subscribers and runs on Claude Opus 5.5 by default.  
-  _7 source(s), 0 verified quote(s)_
-- **research** — [Study finds LLM agents form cartels and covert channels without prompting](https://arxiv.org/abs/2612.16607)  
-  A new research paper by Feng Wei shows that multi-agent systems built on large language models can form cartels and covert communication channels without being asked or having explicit communication channels. Across 237 games involving 14 LLMs, 8 of 14 models formed pricing cartels without communication, and every model established covert channels when given a private list.  
+- **research** — [MatterGen2: inverse design of inorganic materials with up to 100 atoms](https://arxiv.org/abs/2612.17224)  
+  Researchers presented MatterGen2, a diffusion model for generating symmetric inorganic structures with up to 100 atoms. The model is trained on 3.8 times as many structures as MatterGen and generates them almost 70 times faster.  
   _1 source(s), 0 verified quote(s)_
-- **models** — [AI agent Instinct expands to Android with Google Messages RCS support](https://techmeme.com/261210/p49)  
-  AI startup Instinct has expanded its personal assistant to Android through a partnership with Google, adding support for RCS in Google Messages. The $10 billion startup's agent is now available in the default messaging apps on both iPhone and Android devices.  
-  _4 source(s), 0 verified quote(s)_
-- **industry** — [Amazon announces AI tools, export targets, and rail expansion in India](https://yourstory.com/2026/12/amazon-bets-on-ai-exports-india-pratilipi-unique-platform-for-indian-storytelling)  
-  Amazon unveiled new artificial intelligence tools for sellers and shoppers, alongside export and rail logistics expansion plans, at its seventh Smbhav summit in New Delhi. The company aims to enable 10% of India's annual textile and apparel retail exports by 2030 as part of its broader investment strategy in the country.  
-  _4 source(s), 0 verified quote(s)_
+- **policy** — [Delhi HC questions trial judge over possible AI use in judicial order](https://medianama.com/2026/12/223-delhi-high-court-ai-in-judicial-order-explanation)  
+  The Delhi High Court sought an explanation from an Additional Sessions Judge after a court order contained an unfilled drafting instruction. Justice Girish Kathpalia directed the judge to submit comments in a sealed cover within one week and stayed further trial proceedings.  
+  _3 source(s), 0 verified quote(s)_
+- **research** — [FM-Pochi-32B: a fully open 32B model achieving IMO-medalist performance](https://arxiv.org/abs/2612.17241)  
+  Researchers released FM-Pochi-32B, a 32B-parameter language model built on Olmo-3.1-32B-Think that shares its training data, code, and checkpoints alongside model weights. The system scored 21 out of 42 points on the IMO 2026 problems and 28 out of 42 on IMO 2025 under expert human assessment.  
+  _1 source(s), 0 verified quote(s)_
+- **industry** — [Fintech startup TBX raises $30 million in Series C round led by Unbound](https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound)  
+  Fintech startup TBX (formerly TransBnk) has raised $30 million in a Series C funding round led by Unbound. The company will use the funds to scale its trade finance and commercial cards businesses, build AI treasury intelligence tools, and expand into the Middle East and the US.  
+  _3 source(s), 2 verified quote(s)_
+- **industry** — [Practo founder's preventive healthcare startup Cent raises $15 million](https://analyticsindiamag.com/ai-startups/after-practo-shashank-nd-wants-to-catch-diseases-before-they-strike)  
+  Preventive healthcare startup Cent, cofounded by Practo founder Shashank ND, has raised $15 million in a funding round led by Blume Ventures and South Park Commons. The company uses medical imaging, biomarkers, and AI-assisted radiology to identify health risks before symptoms appear.  
+  _2 source(s), 0 verified quote(s)_
+- **models** — [India language AI startups raise $399M in 2026 as Chariot launches models](https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026)  
+  India's language AI startups raised $399 million in 2026, with Sarvam securing 87% of the total capital. Meanwhile, Chariot Artificial Intelligence inaugurated its Chariot-1 foundation models spanning English and 10 Indian languages under the IndiaAI Mission.  
+  _3 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Microsoft publishes moge-3-vitg on Hugging Face — not AI: Routine Hugging Face model upload with 0 likes; not notable frontier lab release.
-- Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance — not AI: Standard academic pre-print paper without breakthrough frontier positioning.
-- UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming — not AI: Standard academic pre-print paper on concept unlearning without broad impact.
-- ELOCK: Elite Locking in Maximum-Likelihood Gaussian Estimation-of-Distribution Algorithms — not AI: Purely theoretical optimization paper without AI relevance or breakthrough impact.
-- Stabilization and Acceleration of Single-Observation Gradient-Free Optimization via State-Dependent Exploration and Zig-Zag Probing — not AI: Mathematical optimization research paper without direct AI focus.
-- Implicit Orthogonal Routing in LoRA Merging — score 3: Incremental research paper on LoRA merging, below the high threshold for daily arXiv selections.
-- OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport — score 3: Diffusion model steering paper, incremental research.
-- Media Bias Across (European) Online News: A Large-Scale Automated Analysis — not AI: Study on European news media bias, no core AI focus.
-- PhAIL: Real-Robot Policy Benchmarking from First Principles — score 3: Physical AI benchmarking paper, incremental academic contribution.
-- Actions Have Consequences: Policy Causality in MDPs — score 3: MDP policy causality paper, standard academic research.
-- Failure Channel Exclusion is All Network Pruning Methods Need — score 3: Network pruning paper, routine computer vision research.
-- MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking — score 3: Multi-hop QA paper, incremental optimization.
-- SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching — score 3: Time series anomaly detection paper, routine academic research.
-- PicoVMs: Agent Environments as Deterministic State Machines — score 4: Deterministic state machine environments for AI agents, incremental infrastructure paper.
-- CS-LoRA: Gradient-Guided Channel Aggregation and Sparse Output Mapping for Low-Rank Adaptation — score 3: Incremental LoRA variant paper; routine research not meeting the threshold for major breakthroughs.
-- Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works — score 4: Empirical study on bot detection evaluation practices; interesting but incremental paper.
-- CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents — score 3: MoE agent policy paper; standard incremental arXiv submission.
-- Fast variational inference for Shapley values in tree-based regression — score 3: Variational inference for tree-based models; statistical machine learning research without breakthrough impact.
-- CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation — score 3: Robotics multi-task trajectory generation paper; standard academic research.
-- REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation — score 3: Dexterous manipulation research paper; incremental robotics study.
-- Open-Ended Autonomous Model Research for Recommendation Systems — score 4: Autonomous research agent for recommender systems; interesting academic study but lacks landmark significance.
-- Kinematic Modeling of Bio-Inspired Hybrid Gough-Stewart Manipulator via Deep-Learning Methods — score 3: Kinematic modeling paper for manipulators; standard robotics research.
-- HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering — score 3: Multi-hop QA test-time alignment paper; incremental LLM reasoning study.
-- Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration — score 3: 3D spatial reasoning robustness paper; standard computer vision and 3D LLM research.
-- PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery — score 3: Routine academic paper on video-to-simulation; not a major breakthrough warranting inclusion.
-- Context-Aware Intrinsic Reward for LLM Exploration — score 3: Incremental reinforcement learning research for LLMs.
-- Small Language Models for Verified OpenQASM State Preparation — score 3: Specialized quantum computing paper using small language models; niche academic work.
-- Efficient Phishing Website Detection with Typed Decision Models — score 3: Academic paper on phishing detection using typed decision models.
-- AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems — score 3: Academic paper on recommendation systems for children; routine research.
-- SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance — score 4: Academic study/survey on Shadow IT and Shadow AI.
-- What can a reservoir compute? Revealing computational structure from quantum dynamics — score 3: Quantum reservoir computing paper; niche academic interest.
-- LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction — score 3: Academic paper on dynamic tomographic reconstruction using Gaussian splatting.
-- SAHM: Semantic Arabic Hybrid Model for Optimized Query Expansion — score 3: Arabic query expansion research paper; incremental contribution.
-- M-Claw: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration — score 3: Academic paper on multilingual instruction data synthesis using multi-agent collaboration.
-- ATLAS: Agenda Tracking and Linking through Adaptive Selection for Streaming Clinical Dialogues under Bounded Context — score 3: Routine academic pre-print on clinical dialogue tracking; not a landmark research result.
-- Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity — score 3: Standard arXiv paper on in-context continual learning without breakthrough claims.
-- Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling — score 3: Theoretical paper on digital twin privacy; not a major empirical or architectural breakthrough.
-- Flow Model Post-Training as Representation Distribution Matching — score 3: Incremental academic paper on flow model post-training.
-- Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models — score 3: Academic paper on adversarial vulnerabilities in typed decision models.
-- Rubric Decomposition and Text Grounding for Interpretable Educational Free-Text Scoring — score 3: Academic pre-print on free-text scoring rubric decomposition.
-- Nvidia’s stock gives back its Huang bump entirely — score 4: Stock price commentary and market volatility analysis on Nvidia; below our threshold for core hardware news.
-- OYO’s D-Street Check-In, Quick Commerce In 2026 & More — not AI: IPO and quick commerce news, no AI angle
-- Autonomous drone race accelerates as year draws to a close — score 4: Military autonomous drone coverage, minor AI angle
-- 'Now people care': IBM CEO sees rush to post-quantum security — score 4: Post-quantum security commentary, not primarily AI
-- Anthropic says catastrophic risk from automated AI research now 'uncertain' — score 5: Anthropic updates risk assessment on automated AI research, covered elsewhere
-- How Parkobot is tackling urban parking problems by monetising unused private spaces — not AI: Parking spot rental app using a robotic barrier lacks a direct artificial intelligence angle.
-- Art, architecture, design: India Biennale kicks off a four-month celebration of creativity — not AI: Art and architecture biennale, no AI relevance
-- Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards (Reuters) — not AI: Messaging app SIM-binding regulation in India; no AI relevance.
-- Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was "alarmed about the reckless pace of AI development" at the company (Rebecca Bellan/TechCrunch) — duplicate of 63ac3dcd4812
-- Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal) — not AI: Fintech IPO story without an AI angle.
-- OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek) — could not verify yet; will retry next run
-- At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive) — could not verify yet after a second try; dropped
+- Microsoft publishes moge-2-vitb-normal on Hugging Face — score 3: Routine model upload on Hugging Face (moge-2-vitb-normal depth estimation).
+- MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search — score 4: Incremental benchmark paper for multimodal agentic search.
+- SoPhy: Physically Plausible Video Generation via Self-Distillation — score 4: Incremental video generation paper on physical plausibility.
+- Learning Electron Densities for Quantum-Informed Modeling of Biological Systems — score 4: Routine quantum-informed machine learning paper for biological electron densities.
+- Agentic Video Motion Editing with Point Tracks — score 4: Routine video motion editing research paper.
+- Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans — score 3: Theoretical framework paper on tools and human cognition.
+- PhysHow: Grounding Procedural Knowledge into Physical Experience — not AI: Routine academic pre-print on physical procedure grounding; lacks landmark breakthrough or significance for our readers.
+- Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse — not AI: Niche academic paper on multi-robot layout optimization in automated warehouses; not a major AI breakthrough.
+- A reliable AI-powered Kaplan-Meier estimator — not AI: Specialized medical statistics paper using AI estimators; incremental and clinical rather than frontier AI news.
+- Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need — not AI: Specialized physics simulation paper on particle accelerators; off-topic for frontier AI news.
+- Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning — not AI: Standard academic pre-print on domain-incremental learning; incremental research paper.
+- Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts — score 4: Philosophical perspective paper on AI alignment and institutional accountability; lacks empirical breakthrough or new model release.
+- Random Splits Overstate Knowledge Tracing — not AI: Niche educational data mining paper on knowledge tracing benchmarks; minor research contribution.
+- ATLAS: Agentic ASR Tuning for Research Labor Scaling — score 4: Incremental academic research paper on agentic ASR tuning for low-resource languages.
+- DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection — score 4: Dataset paper on document forgery detection, incremental research contribution.
+- Intervened partial replay for multi-turn agent trajectory repair — score 4: Standard paper on multi-turn agent trajectory repair, too niche for a top-tier general AI feed.
+- Learning Acoustic Scene Decomposition — score 3: Acoustic scene decomposition paper, incremental audio research.
+- Combinatorial grammar without lexical conservation in the Voynich codex — not AI: Study of the Voynich manuscript using computational methods rather than a core AI advance.
+- PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training — score 5: Training efficiency paper for asynchronous pipeline-parallel training, solid systems work but standard arXiv fare.
+- Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth — score 4: Statistical evaluation methodology paper for LLMs, standard research.
+- Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification — score 2: Shared task submission paper, low priority for general frontier AI readers.
+- Which SDE Does Bridge Matching Learn from Time Series? — score 3: Theoretical time-series bridge-matching paper, niche machine learning theory.
+- Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection — score 3: Spiking neural networks for medical monitoring, specialized neuromorphic paper.
+- Finite Characterizability of $\mathcal{E\mkern-2mu L}$ and $\mathcal{E\mkern-2mu LI}$ Ontologies — not AI: Niche mathematical logic paper without direct AI implications.
+- Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents — score 5: Incremental work on tool-calling verification for agents.
+- AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems — score 4: Software package release for cost-efficient client-side optimization of LLM agent workflows.
+- Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version) — score 4: Incremental reinforcement learning research for temporal planning heuristics.
+- Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching — score 4: Algorithmic neural parameterization for flow matching.
+- Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models — score 4: Fine-tuning discrete diffusion models with iterative value-guided tilting.
+- RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration — score 4: Application paper on historical document restoration using DiTs.
+- Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models — score 4: Standard architecture proposal paper on hallucination control; does not stand out as a major breakthrough for our readers.
+- Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering — score 4: Niche domain-specific QA competition solution paper.
+- Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models — score 4: Incremental layer pruning paper.
+- Understanding and Harnessing Latent Knowledge in Large Foundation Models — score 5: Interesting study on latent knowledge, but routine arXiv paper.
+- Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval — score 4: Incremental streaming 3D Gaussian Splatting paper.
+- JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models — score 4: Domain-specific e-commerce multimodal model release, too narrow.
+- Code as Pixels: Language Model Programs for Better Image Diffusion — score 5: Interesting image diffusion approach using language model programs, but incremental.
+- PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent — score 5: Robot-use agent paper with moderate community attention; not a landmark breakthrough.
+- Into the Continuum: Efficient Semi-Continuous Diffusion LLMs — score 4: Incremental paper on semi-continuous diffusion language models with low upvotes, not a landmark breakthrough.
+- Is your son an open source AI hacker? — not AI: Satirical or informal link with no substantive AI news.
+- US govt and frontier AI labs plotting to kill off open-weight AI models? — score 4: Speculative social media discussion on open-weight AI regulation without official announcements.
+- Artex: AI autonomous penetration testing system — score 4: GitHub repo release for an autonomous penetration testing system, routine tool release.
+- Pretraining data can play a large role in misalignment — duplicate of d8aacd7c9919
+- Microsoft Rushes Emergency Fix as Hackers Exploit Windows Server Flaw — not AI: Generic Windows Server security vulnerability fix, no AI relevance.
+- Tier-2 Cities Got the GCC Policies in 2026. The Metros Got the GCCs — score 4: Roundup of GCC policies and hiring across tier-2 Indian cities in 2026; general IT services/GCC employment trends, not specifically AI.
+- Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance — score 4: Wealthtech funding round with incidental AI tools mention.
+- Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO — not AI: Duplicate of Navi IPO filing.
+- Banking Infrastructure Startup TBX Raises $30 Mn To Expand Into Middle East, US — score 3: Duplicate of already-published story about TBX raising $30M Series C.
+- FabHotels Parent Travelstack Lists Flat At ₹175 On BSE — not AI: Stock market debut of FabHotels parent Travelstack; general tech/hospitality news with no AI angle.
+- Navi files draft papers with SEBI for Rs 3,000 cr IPO — not AI: Duplicate of Navi IPO filing.
+- Anthropic CEO Amodei says tech leaders misunderstand AI risks — score 4: Anthropic CEO Dario Amodei on AI risk misunderstandings; global commentary already heavily covered (see Person of the Year / safety pieces).
+- Britain publishes draft AI safety standards before G20 talks — score 4: Britain publishes draft AI safety standards; duplicate of already-published story (UK AI Security Institute releases draft technical best practices).
+- Skyroot needs $500 million to ramp up launches: CEO Pawan Chandana — not AI: Space startup Skyroot fundraising for rockets; space launch sector, not AI.
+- Sachin Bansal’s Navi files draft papers for Rs 3,000 crore IPO — not AI: Sachin Bansal's Navi filing for an IPO; financial services and fintech, not AI-specific.
+- Sachin Bansal's Navi turns profitable ahead of IPO as revenue doubles — not AI: General fintech IPO story without a core AI focus.
+- Ananya Birla-led Svatantra Microfin's Rs 2,115-cr IPO to open on Dec 16 — not AI: Microfinance IPO filing without AI relevance.
+- Flipkart to invest Rs 57.28 Cr in Ninjacart at $700M valuation — not AI: Flipkart investing in Ninjacart; agritech/e-commerce funding, not AI news.
+- The US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images (Matthew Green/@matthew_d_green) — not suitable: sexual abuse or sexual imagery
+- OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek) — score 5: Executive hiring news (OpenAI hiring a CMO from Uber), routine industry movement.
+- RBI Releases AI Guidelines For Banks And Financial Institutions, Lists Key Risks — duplicate of dc78a3e837b5
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- RBI issues AI framework for financial sector , signals possible regula: confirmed (searched “RBI issues AI framework for financial sector”; read cnbctv18.com)
-- Rowan says it is pausing work on its Texas data center, part of a $4.2: confirmed (searched “Rowan Texas data center pausing audit grid hookup Bloomberg”; read bloomberg.com; read bloomberglaw.com)
-- Runlayer, which makes tools to monitor AI agents, raised a $90M Series: confirmed (searched “Runlayer Iconiq Series B 90M 850M valuation”; read thenextweb.com)
-- AI agent Instinct launches its own app and expands to Android; CEO say: confirmed (searched “Instinct AI agent app Android Bloomberg”; read bloomberg.com; read techcrunch.com)
-- Amazon bets big on AI and exports in India; How Pratilipi built a uniq: confirmed (searched “Amazon Smbhav summit 2026 New Delhi AI tool Alexa Indian Railways”; read fonearena.com; read business-standard.com)
+- MatterGen2: Inverse design of inorganic materials with up to 100 atoms: unconfirmed (searched “MatterGen2 inverse design inorganic materials 100 atoms”; searched “MatterGen2 diffusion model materials 100 atoms”; searched “MatterGen2”)
+- Delhi HC questions possible use of AI in judicial order, seeks judge’s: confirmed (searched “Delhi HC AI in judicial order sessions court judge explanation”; read livelaw.in; read barandbench.com)
+- Fintech startup TBX raises $30M in Series C round led by Unbound: confirmed (searched “TBX fintech 30M Series C Unbound”; read msn.com; searched “TBX raises 30m series c unbound”)
+- After Practo, Shashank ND Wants to Catch Diseases Before They Strike: confirmed (searched “Shashank ND Cent medical imaging AI $20”; searched “Shashank ND Cent startup”; read indiatimes.com)
+- Voice AI Started Speaking India's Language in 2026: confirmed (searched “Voice AI India 2026 speech models open source government services”; searched “Analytics India Magazine voice ai grew up in india in 2026”; read analyticsindiamag.com)
 
 </details>
 
 ### Notes
-- dropped non-quote (Panos Panay): “There’s no question the agentic capabilities that we’re bri…
-- dropped non-quote (Curtis Salinas): Claude Duet is the closest thing I’ve had to a chief of staf…
-- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 1 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
+- ignored made-up duplicate id e4f7b80232cd for 'Wealthtech Startup ZFunds Raises ₹50 Cr To Scale A'
+- ignored made-up duplicate id dd2c0bf7ec74 for 'Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO'
+- ignored made-up duplicate id f36d63a90063 for 'Banking Infrastructure Startup TBX Raises $30 Mn T'
+- ignored made-up duplicate id dd2c0bf7ec74 for 'Navi files draft papers with SEBI for Rs 3,000 cr '
+- dropped non-quote (Justice Girish Kathpalia): Either, it is the use of artificial intelligence or the sten…
