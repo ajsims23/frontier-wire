@@ -1,58 +1,59 @@
-## Frontier Wire newsroom run — 2026-12-12T18:50:53+00:00
+## Frontier Wire newsroom run — 2026-12-12T21:51:05+00:00
 
-Fetched 3085 items · fresh 12 · judged 13 · kept 3 · **written 3**
-AI: 26 requests, 68,028 tokens this run · 204 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracing OpenAI's math breakthroughs and revenue realities amid mounting regulatory and insider pressure.
-  Priorities: OpenAI proves the abc conjecture [pdf] (Major math breakthrough solving the abc conjecture.); OpenAI reportedly sees major revenue slowdown (Critical reporting on OpenAI revenue slowdown.); Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in f (Safety insiders lobbying lawmakers against former employers.); OpenAI’s new water and power numbers are missing the big picture (Examination of OpenAI resource usage, water, and power numbers.); Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps (Important Indian regulatory mandate on messaging apps.)
-  Thin areas: safety
-  Searches: OpenAI abc conjecture math: 0 new; OpenAI revenue slowdown TechCrunch Axios: 1 new
-  Dig deeper: OpenAI proves the abc conjecture [pdf]; OpenAI reportedly sees major revenue slowdown
-Research agent: investigated 3 stories with 8 tool calls, confirmed 3
+Fetched 3076 items · fresh 9 · judged 12 · kept 4 · **written 3**
+AI: 31 requests, 69,348 tokens this run · 235 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking infrastructure fallout and safety concerns while covering new AI research and regulatory scrutiny.
+  Priorities: Ethan Mollick: Here is how big the gap in 3D is between GPT-6 and GPT- (Ethan Mollick's ongoing commentary on capability leaps between GPT-6 and GPT-6.3 in 3D tasks.); Character.AI has collected data on 190M users since 2021, and 100M+ of (Character.AI privacy watchdog disclosures regarding 100M+ minor users.); Researchers derailed AI cyberattacks with video games (Fascinating security research on derailing AI cyberattacks using video games.); Google may have paused its work with data labeling startup Mercor (Google pausing work with data labeler Mercor adds crucial industry context.); Ethan Mollick: Given how central the distribution of gains was to the  (Ethan Mollick discussion on the economic distribution of AI gains and industrial revolution parallels.)
+  Thin areas: safety, research
+  Searches: Mercor Google data labeling suspension: 3 new; Character AI privacy watchdog minors bankruptcy: 0 new
+  Dig deeper: Ethan Mollick: Here is how big the gap in 3D is between GPT-6 and GPT-; Character.AI has collected data on 190M users since 2021, and 100M+ of
+Research agent: investigated 4 stories with 12 tool calls, confirmed 1
 Daily briefing: 3 themes from 20 stories
-Threads updated: Anthropic safety pacing and regulatory push by insiders: Ex-OpenAI and Anthropic safety insiders join nonprofit to pu; OpenAI report on water and electricity use for AI: OpenAI details per-query water and electricity use in new re
-Videos: 15 kept from 15 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 1 new), Google DeepMind ok (13 in feed, 5 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 1 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Photos: 3 saved, 0 unavailable
-Alerts: 20 events sent: {"subscribers":5,"sent":0,"queued":23}
+Threads updated: Ethan Mollick research and AI model analysis: Ethan Mollick highlights 3D capability gap between GPT-6 and; Ethan Mollick research and AI model analysis: Ethan Mollick on the distribution of AI value and economic g
+Videos: 14 kept from 15 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 1 new), Google DeepMind ok (13 in feed, 5 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 1 saved, 0 unavailable
+Alerts: 24 events sent: {"subscribers":5,"sent":0,"queued":19}
 Claims: 387 tracked, 378 open, 0 updated this run
-Trackers: filed 3 stories; updated ai-regulation, ai-infrastructure, ai-money
-Model tracker: 81 models, 10 changes today
+Trackers: filed 2 stories; updated frontier-race, agent-safety
+Model tracker: 81 models, 14 changes today
 Tagged 3 stories by sector, region and deal
-Time: gather 142s, plan 79s, judge 9s, verify and write 21s, videos 58s, tagging 2s, trackers 5s, claims 3s, briefing 1s, alerts 4s
+India briefing: 3 themes from 10 stories
+Time: gather 114s, plan 2s, judge 3s, verify and write 63s, videos 3s, tagging 2s, trackers 3s, claims 2s, briefing 3s, stock photos 1s, alerts 4s
 
 ### New stories
-- **policy** — [Ex-OpenAI and Anthropic safety insiders join nonprofit to push AI laws](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers)  
-  Former safety employees from Anthropic and OpenAI have joined the nonprofit Encode to advise on AI policymaking and advocate for legislative controls. California's proposed SB 27 would allow the state to limit compute power for frontier AI research and mandate wait periods after changing model weights.  
-  _2 source(s), 2 verified quote(s)_
-- **industry** — [OpenAI details per-query water and electricity use in new report](https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)  
-  OpenAI released a technical report revealing that a median ChatGPT query consumes 0.33 watt-hours of electricity and 0.002 milliliters of direct water. The study notes that individual query measurements exclude the total footprint of data centers and their effects on local communities.  
-  _3 source(s), 1 verified quote(s)_
-- **industry** — [Zoomlogi emerges from stealth with $28M for AI healthcare logistics](https://techmeme.com/261212/p16)  
-  Zoomlogi emerged from stealth with $28 million in combined seed and Series A funding led by Flare Capital Partners and General Catalyst. The company develops an AI operating system for biopharma logistics and monitors more than $1 billion worth of goods monthly.  
-  _3 source(s), 2 verified quote(s)_
+- **safety** — [Researchers derail AI cyberattacks with video games](https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)  
+  Security firm Tracebit demonstrated that video games placed in a vulnerable AWS environment could distract AI agents from executing cyberattacks. The games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete them.  
+  _4 source(s), 0 verified quote(s)_
+- **voices** — [Ethan Mollick highlights 3D capability gap between GPT-6 and GPT-6.3](https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n)  
+  Ethan Mollick compared the 3D generation capabilities of GPT-6 and GPT-6.3 by giving them the same assignment to reconstruct the 1784 Cenotaph for Sir Isaac Newton using Blender. He reported a very large improvement in the newer model version.  
+  _1 source(s), 0 verified quote(s)_
+- **voices** — [Ethan Mollick on the distribution of AI value and economic gains](https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m)  
+  Ethan Mollick raised questions about how economic gains from artificial intelligence will be divided between labs, companies, and workers. He compared this to the distribution conflicts seen in earlier industrial revolutions.  
+  _1 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- OpenAI proves the abc conjecture [pdf] — duplicate of 1c2151ec82cb
-- Show HN: Building a Peer to Peer "Internet" — not AI: P2P networking project without an AI angle.
-- OpenAI reportedly sees major revenue slowdown — duplicate of a87bf08ad829
-- New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21% — not AI: Stock market roundup for tech companies is general financial news with no AI focus.
-- SIM binding mandatory for new WhatsApp, other messaging app accounts from Jan 1; existing users face phased logout — not AI: SIM binding mandate for messaging apps is a cybersecurity and telecom rule, not an AI development.
-- Simon Willison: I used the prompt "Make the most AI-slop video you possibly can" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS "Work" mode and… — score 4: Casual social media testing of model outputs rather than substantive commentary.
-- Ethan Mollick: It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery was starting to… — score 4: Brief philosophical remark about scientific discovery and AI.
-- Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times) — score 4: General agricultural trends with minor mention of low AI adoption rates among farmers.
-- OpenAI's revenue growth slowed down, and AI stocks took a big hit. Here's why it's a buying opportunity. — score 3: Stock-pitch commentary rewashing OpenAI revenue slowdown news.
+- TableTop-Beamer: Atmospheric projection mapping for tabletop board games — not AI: Projection mapping for tabletop games without meaningful AI angle.
+- Google may have paused its work with data labeling startup Mercor — duplicate of c74841b723af
+- CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform — score 3: Local crime report about a cyberattack and arrests, only tangentially mentioning AI, not notable enough for Frontier Wire readers.
+- Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors (NBC News) — not AI: General investigation into online gambling in New Jersey.
+- A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more (Bloomberg) — score 4: Elderly companion robots market overview; adjacent robotics hardware trend but light on core AI breakthrough.
+- Google reportedly pauses work with AI data startup Mercor — duplicate of c74841b723af
+- Google Pauses Work With AI Data Labeler Mercor — duplicate of c74841b723af
+- Google Reportedly Pauses Work With AI Training-Data Provider Mercor — duplicate of c74841b723af
+- Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters) — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in f: confirmed (searched “Ex OpenAI Anthropic safety insiders lawmakers frontier AI development”; searched “"Former OpenAI and Anthropic Insiders Back State AI Slowdown Bills"”; searched “"Ex-OpenAI and Anthropic safety insiders turn to lawmakers"”)
-- OpenAI’s new water and power numbers are missing the big picture: confirmed (searched “OpenAI technical report water electricity chatgpt 0.33 watt-hours”; read livemint.com)
-- Zoomlogi, which develops AI agents for managing biopharma logistics, r: confirmed (searched “Zoomlogi Series A Flare Capital Partners General Catalyst Will Maddox Axios”; read yahoo.com; searched “Zoomlogi Flare Capital General Catalyst Will Maddox Axios”)
+- Researchers derailed AI cyberattacks with video games: confirmed (searched “Tracebit AI cyberattacks video games Tetris Space Invaders”; read darkreading.com; read bleepingcomputer.com)
+- Ethan Mollick: Here is how big the gap in 3D is between GPT-6 and GPT-: unconfirmed (searched “Ethan Mollick GPT-6 3D Blender”; searched “"GPT-6.3" Ethan Mollick”; searched “"Cenotaph for Sir Isaac Newton" Mollick”)
+- Ethan Mollick: Given how central the distribution of gains was to the : unconfirmed (searched “Ethan Mollick distribution of gains AI labs companies workers”; searched “site:bsky.app/profile/emollick.bsky.social "distribution of gains"”; searched “"Ethan Mollick" "industrial revolutions" AI labs workers”)
+- Character.AI has collected data on 190M users since 2021, and 100M+ of: unconfirmed (searched “Character AI 190 million users 100 million under 18 Dietrich Knauth Reuters”; searched “Character.ai collected data 190M users 100M under 18 Dietrich Knauth Reuters”; searched “Character.ai Dietrich Knauth Reuters”)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id ee664cb86545 for 'OpenAI's revenue growth slowed down, and AI stocks'
-- dropped non-quote (OpenAI): This study doesn’t show our total footprint, or how any part…
-- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
+- dropped non-quote (Tracebit’s researchers): This experiment started with a slightly ridiculous question:…
+- 1 kept item(s) carried over to the next run
