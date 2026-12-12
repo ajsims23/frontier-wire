@@ -3060,6 +3060,29 @@
    "rationale": "High performance and lower cost compared to competitors make GPT-6.3 Astra promising for financial research and coding tasks, though it requires structured evaluation before trial.",
    "updated": "2026-12-12",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "search-smuggling": {
+   "key": "search-smuggling",
+   "name": "search smuggling",
+   "first_seen": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "from": "",
+     "to": "assess",
+     "why": "Search smuggling introduces confirmation bias into research and data QA workflows by making models seed queries with premature guesses. Needs evaluation on DPA-style tasks to see if neutral searches can be forced."
+    }
+   ],
+   "evidence": [
+    "e1872195c96c"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "techniques",
+   "capability": "research",
+   "rationale": "Search smuggling introduces confirmation bias into research and data QA workflows by making models seed queries with premature guesses. Needs evaluation on DPA-style tasks to see if neutral searches can be forced.",
+   "updated": "2026-12-12",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3222,6 +3245,7 @@
   "dbb2285f26a4",
   "dc78a3e837b5",
   "e1842b672534",
+  "e1872195c96c",
   "e9e709dd7903",
   "ea45337e78bf",
   "ef2f279289bc",
@@ -3237,7 +3261,7 @@
   "fa5252ed6842",
   "fe7dc88f7aef"
  ],
- "updated_at": "2026-12-12T02:20:48+00:00",
+ "updated_at": "2026-12-12T14:20:54+00:00",
  "takeaways": {
   "written_at": "2026-12-11T05:20:50+00:00",
   "sig": "claude-code:assess|claude-fable-5-2:assess|ergo:assess|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|microsoft-agent-framework:hold|minimax:hold|muse-ember:assess|muse-personal-ai-agent:assess|narrative:assess",
