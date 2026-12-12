@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-12T15:50:52+00:00",
+  "started_at": "2026-12-12T18:50:53+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -21,7 +21,7 @@
     "mistral-news": "ok (0)",
     "hf-models": "ok (57)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (24)",
+    "hf-papers": "ok (25)",
     "gdelt": "ok (8)",
     "hn": "ok (16)",
     "techcrunch-ai": "ok (20)",
@@ -44,94 +44,136 @@
   },
   "dropped": [
     {
-      "title": "Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO",
-      "reason": "not AI: Marriott invests in OYO parent PRISM's IPO; standard hospitality/IPO finance news without an AI angle."
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "reason": "duplicate of 1c2151ec82cb"
     },
     {
-      "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
-      "reason": "score 4: Indian Unicorn Tracker noting a defense tech entrant; defense and general unicorn tracking rather than a dedicated AI story."
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "reason": "not AI: P2P networking project without an AI angle."
     },
     {
-      "title": "Messaging apps to enforce SIM binding for new and existing accounts from January 1",
-      "reason": "score 4: Messaging apps enforcing SIM binding in India; general telecommunications and security regulation with only a minor, indirect technical impact on messaging apps rather than being an AI story."
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "reason": "duplicate of a87bf08ad829"
     },
     {
-      "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
-      "reason": "score 4: General startup funding conclave in Gujarat covering various sectors from aerospace to AI, but too broad and lacking specific significant AI breakthroughs or milestones."
+      "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
+      "reason": "not AI: Stock market roundup for tech companies is general financial news with no AI focus."
     },
     {
-      "title": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)",
-      "reason": "not AI: Cybersecurity breach at payment processor Apexx affecting airlines; no AI angle."
+      "title": "SIM binding mandatory for new WhatsApp, other messaging app accounts from Jan 1; existing users face phased logout",
+      "reason": "not AI: SIM binding mandate for messaging apps is a cybersecurity and telecom rule, not an AI development."
     },
     {
-      "title": "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites \"remain safe and secure\" (Rachel Millard/Financial Times)",
-      "reason": "not AI: Cyber incident at the UK Atomic Energy Authority; no AI angle."
+      "title": "Simon Willison: I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and…",
+      "reason": "score 4: Casual social media testing of model outputs rather than substantive commentary."
+    },
+    {
+      "title": "Ethan Mollick: It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery was starting to…",
+      "reason": "score 4: Brief philosophical remark about scientific discovery and AI."
+    },
+    {
+      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+      "reason": "score 4: General agricultural trends with minor mention of low AI adoption rates among farmers."
+    },
+    {
+      "title": "OpenAI's revenue growth slowed down, and AI stocks took a big hit. Here's why it's a buying opportunity.",
+      "reason": "score 3: Stock-pitch commentary rewashing OpenAI revenue slowdown news."
     }
   ],
   "written": [
     {
-      "id": "ff36051783de",
-      "headline": "Brain mapping startup Kaon launches with $265 million in funding",
-      "category": "research",
-      "summary": "Brain mapping startup Kaon launched with $265 million in funding led by Andreessen Horowitz and UC Investments. The company aims to develop artificial intelligence models that decode human brain activity.",
-      "url": "https://techmeme.com/261212/p12",
+      "id": "77fc56c4ac3c",
+      "headline": "Ex-OpenAI and Anthropic safety insiders join nonprofit to push AI laws",
+      "category": "policy",
+      "summary": "Former safety employees from Anthropic and OpenAI have joined the nonprofit Encode to advise on AI policymaking and advocate for legislative controls. California's proposed SB 27 would allow the state to limit compute power for frontier AI research and mandate wait periods after changing model weights.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "sources": 2,
+      "quotes": 2
+    },
+    {
+      "id": "f34af1f34ed1",
+      "headline": "OpenAI details per-query water and electricity use in new report",
+      "category": "industry",
+      "summary": "OpenAI released a technical report revealing that a median ChatGPT query consumes 0.33 watt-hours of electricity and 0.002 milliliters of direct water. The study notes that individual query measurements exclude the total footprint of data centers and their effects on local communities.",
+      "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "sources": 3,
-      "quotes": 0
+      "quotes": 1
+    },
+    {
+      "id": "0f3ce293553a",
+      "headline": "Zoomlogi emerges from stealth with $28M for AI healthcare logistics",
+      "category": "industry",
+      "summary": "Zoomlogi emerged from stealth with $28 million in combined seed and Series A funding led by Flare Capital Partners and General Catalyst. The company develops an AI operating system for biopharma logistics and monitors more than $1 billion worth of goods monthly.",
+      "url": "https://techmeme.com/261212/p16",
+      "sources": 3,
+      "quotes": 2
     }
   ],
-  "notes": [],
+  "notes": [
+    "ignored made-up duplicate id ee664cb86545 for 'OpenAI's revenue growth slowed down, and AI stocks'",
+    "dropped non-quote (OpenAI): This study doesn’t show our total footprint, or how any part…"
+  ],
   "mode": "full",
   "timings": {
-    "gather": 101.2,
-    "audit": -0.0,
-    "plan": 41.3,
-    "judge": 2.0,
-    "verify and write": 78.3,
-    "videos": 4.5,
-    "tagging": 0.9,
+    "gather": 141.5,
+    "audit": 0.0,
+    "plan": 78.9,
+    "judge": 8.9,
+    "verify and write": 21.0,
+    "videos": 57.8,
+    "tagging": 1.5,
     "explainers": 0.0,
-    "trackers": 2.2,
-    "claims": 2.1,
-    "model tracker": 0.2,
-    "weekly": -0.0,
-    "builders": -0.0,
-    "top voices": -0.0,
-    "briefing": 1.5,
-    "self-review": -0.0,
-    "photos": -0.0,
-    "stock photos": 5.5,
+    "trackers": 5.0,
+    "claims": 2.6,
+    "model tracker": 0.0,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 1.3,
+    "self-review": 0.0,
+    "photos": 0.7,
+    "stock photos": 0.0,
     "daily email": 0.0,
-    "alerts": 2.8
+    "alerts": 4.5
   },
-  "fetched": 3084,
-  "fresh": 7,
+  "fetched": 3085,
+  "fresh": 12,
   "plan": {
-    "focus": "Tracking major brain-mapping AI startup funding while keeping an eye on security incidents and Indian tech policy shifts.",
+    "focus": "Tracing OpenAI's math breakthroughs and revenue realities amid mounting regulatory and insider pressure.",
     "priorities": [
-      "Brain mapping startup Kaon, which aims to develop AI models that decod (Major $265M funding round for brain mapping AI startup Kaon led by a16z.)",
-      "Messaging apps to enforce SIM binding for new and existing accounts fr (Messaging apps enforcing SIM binding in India starting January 1 impacts AI/tech communications infrastructure.)",
-      "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026 (22 Gujarat startups secure funding at SFIC 2026, relevant to India AI and startup ecosystem growth.)"
+      "OpenAI proves the abc conjecture [pdf] (Major math breakthrough solving the abc conjecture.)",
+      "OpenAI reportedly sees major revenue slowdown (Critical reporting on OpenAI revenue slowdown.)",
+      "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in f (Safety insiders lobbying lawmakers against former employers.)",
+      "OpenAI’s new water and power numbers are missing the big picture (Examination of OpenAI resource usage, water, and power numbers.)",
+      "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps (Important Indian regulatory mandate on messaging apps.)"
     ],
     "thin_areas": [
-      "india",
       "safety"
     ],
     "searches": [
-      "Kaon brain mapping startup Andreessen Horowitz: 0 new"
+      "OpenAI abc conjecture math: 0 new",
+      "OpenAI revenue slowdown TechCrunch Axios: 1 new"
     ],
     "dig_deeper": [
-      "Brain mapping startup Kaon, which aims to develop AI models that decod"
+      "OpenAI proves the abc conjecture [pdf]",
+      "OpenAI reportedly sees major revenue slowdown"
     ]
   },
-  "judged": 7,
-  "kept": 1,
+  "judged": 13,
+  "kept": 3,
   "research": {
-    "investigated": 1,
-    "confirmed": 1,
-    "tool_calls": 3
+    "investigated": 3,
+    "confirmed": 3,
+    "tool_calls": 8
   },
   "research_log": [
-    "Brain mapping startup Kaon, which aims to develop AI models that decod: confirmed (searched “Kaon brain mapping Andreessen Horowitz 265M”; searched “Kaon Axios Will Maddox 265M”; searched “Kaon $265 million Andreessen Horowitz”)"
+    "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in f: confirmed (searched “Ex OpenAI Anthropic safety insiders lawmakers frontier AI development”; searched “\"Former OpenAI and Anthropic Insiders Back State AI Slowdown Bills\"”; searched “\"Ex-OpenAI and Anthropic safety insiders turn to lawmakers\"”)",
+    "OpenAI’s new water and power numbers are missing the big picture: confirmed (searched “OpenAI technical report water electricity chatgpt 0.33 watt-hours”; read livemint.com)",
+    "Zoomlogi, which develops AI agents for managing biopharma logistics, r: confirmed (searched “Zoomlogi Series A Flare Capital Partners General Catalyst Will Maddox Axios”; read yahoo.com; searched “Zoomlogi Flare Capital General Catalyst Will Maddox Axios”)"
+  ],
+  "threads": [
+    "Anthropic safety pacing and regulatory push by insiders: Ex-OpenAI and Anthropic safety insiders join nonprofit to pu",
+    "OpenAI report on water and electricity use for AI: OpenAI details per-query water and electricity use in new re"
   ],
   "videos": {
     "OpenAI": "ok (13 in feed, 0 new)",
@@ -152,23 +194,24 @@
     "Latent Space": "ok (15 in feed, 1 new)",
     "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
     "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 1 new)",
     "Hard Fork": "ok (2 in feed, 0 new)",
     "The Cognitive Revolution": "ok (9 in feed, 0 new)",
     "Lenny's Podcast": "ok (2 in feed, 0 new)",
     "20VC": "ok (5 in feed, 0 new)"
   },
-  "videos_kept": "14 kept from 14 new",
-  "tagged": 1,
-  "trackers": "filed 1 stories; updated ai-money",
-  "claims": "386 tracked, 377 open, 0 updated this run",
-  "model_tracker": "81 models, 8 changes today",
+  "videos_kept": "15 kept from 15 new",
+  "tagged": 3,
+  "trackers": "filed 3 stories; updated ai-regulation, ai-infrastructure, ai-money",
+  "claims": "387 tracked, 378 open, 0 updated this run",
+  "model_tracker": "81 models, 10 changes today",
   "briefing": "3 themes from 20 stories",
-  "photos": "0 saved, 0 unavailable",
-  "stock photos": "1 added",
-  "alerts": "16 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":9}",
-  "ai_requests_run": 14,
-  "ai_tokens_run": 31712,
-  "ai_requests_today": 178,
-  "provider_log": []
+  "photos": "3 saved, 0 unavailable",
+  "alerts": "20 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":23}",
+  "ai_requests_run": 26,
+  "ai_tokens_run": 68028,
+  "ai_requests_today": 204,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model"
+  ]
 }
