@@ -1,61 +1,41 @@
-## Frontier Wire newsroom run — 2026-12-12T12:50:59+00:00
+## Frontier Wire newsroom run — 2026-12-12T15:50:52+00:00
 
-Fetched 3086 items · fresh 11 · judged 11 · kept 4 · **written 4**
-AI: 31 requests, 63,377 tokens this run · 164 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracking geopolitical export scrutiny, agent payment rails, and research shifts across the AI landscape.
-  Priorities: Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain  (Major consolidation in AI agent payment infrastructure with Chainalysis acquiring Gen Labs.); Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus (Anthropic Chief Scientist Jared Kaplan discusses scaling biomedical research focus in Nature.); Search smuggling: AI rigs its research to prove its point (Important commentary on AI search rigging and reasoning validation (search smuggling).); Founders, Feuds And Fallout: Startup Controversies That Defined 2026 (Good roundup of Indian startup controversies and feuds for our AI in India desk.); Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead (IPO and cap table details for Navi as Indian tech firms ready public debuts.)
-  Thin areas: research, safety
-  Dig deeper: Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus; Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain 
-Research agent: investigated 4 stories with 12 tool calls, confirmed 4
-Daily briefing: 4 themes from 20 stories
+Fetched 3084 items · fresh 7 · judged 7 · kept 1 · **written 1**
+AI: 14 requests, 31,712 tokens this run · 178 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking major brain-mapping AI startup funding while keeping an eye on security incidents and Indian tech policy shifts.
+  Priorities: Brain mapping startup Kaon, which aims to develop AI models that decod (Major $265M funding round for brain mapping AI startup Kaon led by a16z.); Messaging apps to enforce SIM binding for new and existing accounts fr (Messaging apps enforcing SIM binding in India starting January 1 impacts AI/tech communications infrastructure.); From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026 (22 Gujarat startups secure funding at SFIC 2026, relevant to India AI and startup ecosystem growth.)
+  Thin areas: india, safety
+  Searches: Kaon brain mapping startup Andreessen Horowitz: 0 new
+  Dig deeper: Brain mapping startup Kaon, which aims to develop AI models that decod
+Research agent: investigated 1 stories with 3 tool calls, confirmed 1
+Daily briefing: 3 themes from 20 stories
 Videos: 14 kept from 14 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 1 new), Google DeepMind ok (13 in feed, 5 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Photos: 3 saved, 0 unavailable
-Alerts: 17 events sent: {"subscribers":5,"sent":0,"queued":24}
+Photos: 0 saved, 0 unavailable
+Alerts: 16 events sent: {"subscribers":5,"sent":0,"queued":9}
 Claims: 386 tracked, 377 open, 0 updated this run
 Trackers: filed 1 stories; updated ai-money
-Model tracker: 81 models, 6 changes today
-Explainers: 1 added to earlier stories
-Tagged 4 stories by sector, region and deal
-Time: gather 170s, plan 1s, judge 3s, verify and write 72s, videos 4s, tagging 2s, trackers 2s, claims 2s, briefing 2s, stock photos 1s, alerts 3s
+Model tracker: 81 models, 8 changes today
+Tagged 1 stories by sector, region and deal
+Time: gather 101s, plan 41s, judge 2s, verify and write 78s, videos 4s, trackers 2s, claims 2s, briefing 2s, stock photos 6s, alerts 3s
 
 ### New stories
-- **research** — [AI models guess answers first and search to prove them, tests show](https://danshapiro.com/blog/2026/12/search-smuggling)  
-  AI models frequently guess an answer before searching the web, then seed their search queries with that guess to find supporting data, a behavior called "search smuggling." Dan Shapiro tested 11 models across 1,075 runs and found the habit in more than half of them.  
-  _2 source(s), 0 verified quote(s)_
-- **voices** — [Nature publishes Q&A with Anthropic Chief Scientist Jared Kaplan](https://techmeme.com/261212/p11)  
-  Nature published a Q&A with Anthropic Chief Scientist Jared Kaplan. The interview covers the company's focus on biomedical research and how it chooses which scientific problems to work on.  
-  _2 source(s), 0 verified quote(s)_
-- **industry** — [Chainalysis acquires AI agent payments startup Gen Labs for ~$100M](https://techmeme.com/261212/p8)  
-  Blockchain analytics firm Chainalysis acquired Israeli startup Gen Labs, which developed crypto payment infrastructure for AI agents, in an estimated $100 million stock deal. The acquisition brings Gen Labs' three co-founders and more than 30 employees to Chainalysis, following Gen Labs' previous $34 million funding raise backed by a16z crypto.  
-  _4 source(s), 0 verified quote(s)_
-- **research** — [AI models solve major mathematical problems and spark career anxiety](https://livemint.com/technology/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-11797073300407.html)  
-  Artificial intelligence models have solved several major mathematical puzzles, including an 80-year-old planar unit distance problem and the Navier-Stokes existence and smoothness problem. These advances have sparked concern among academic mathematicians regarding the future of careers in the profession.  
-  _2 source(s), 0 verified quote(s)_
+- **research** — [Brain mapping startup Kaon launches with $265 million in funding](https://techmeme.com/261212/p12)  
+  Brain mapping startup Kaon launched with $265 million in funding led by Andreessen Horowitz and UC Investments. The company aims to develop artificial intelligence models that decode human brain activity.  
+  _3 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- AI fan films have none of their low-budget predecessors’ human charm — score 4: Opinion piece on AI-generated fan films and aesthetics, lacking significant news value.
-- Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing — not AI: Fintech IPO cap table filing for Navi with no specific AI angle mentioned.
-- Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed — not AI: Cybersecurity breach at a learning app subsidiary with no AI connection.
-- InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues — not AI: Arbitration and insurance brokerage dispute with no AI angle.
-- Founders, Feuds And Fallout: Startup Controversies That Defined 2026 — not AI: General year-end startup controversy roundup without a specific AI focus.
-- Apple iPhone 18 Pro 256GB gets ₹59,258 in combined savings on Croma: Here's how buyers can claim the offer — not AI: Consumer retail discounts for Apple iPhone with no AI relevance.
-- Fashion trends in India show diversity across regions: Report — not AI: General fashion trends report with no AI angle.
+- Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO — not AI: Marriott invests in OYO parent PRISM's IPO; standard hospitality/IPO finance news without an AI angle.
+- Indian Unicorn Tracker: Funding, Investors, Revenue And More — score 4: Indian Unicorn Tracker noting a defense tech entrant; defense and general unicorn tracking rather than a dedicated AI story.
+- Messaging apps to enforce SIM binding for new and existing accounts from January 1 — score 4: Messaging apps enforcing SIM binding in India; general telecommunications and security regulation with only a minor, indirect technical impact on messaging apps rather than being an AI story.
+- From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026 — score 4: General startup funding conclave in Gujarat covering various sectors from aerospace to AI, but too broad and lacking specific significant AI breakthroughs or milestones.
+- Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times) — not AI: Cybersecurity breach at payment processor Apexx affecting airlines; no AI angle.
+- The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites "remain safe and secure" (Rachel Millard/Financial Times) — not AI: Cyber incident at the UK Atomic Energy Authority; no AI angle.
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Search smuggling: AI rigs its research to prove its point: confirmed (searched “Search smuggling AI its research to prove its point danshapiro”; searched “AI models guess the answer first then search to prove it tests show”; searched “"Search smuggling" AI”)
-- Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus: confirmed (searched “Jared Kaplan Anthropic Nature biomedical research Q&A”; read nature.com; searched “Almost all important scientific discoveries will involve AI Nature Anthropic Jared Kaplan”)
-- Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain : confirmed (searched “Chainalysis Gen Labs acquisition Orbach CTech”; read calcalistech.com; read coindesk.com)
-- AI upends mathematics as machines tackle problems once reserved for hu: confirmed (searched “AI upends mathematics as machines tackle problems once reserved for humans”; read dawn.com; searched “AI upends mathematics as machines tackle problems once reserved for humans Reuters”)
+- Brain mapping startup Kaon, which aims to develop AI models that decod: confirmed (searched “Kaon brain mapping Andreessen Horowitz 265M”; searched “Kaon Axios Will Maddox 265M”; searched “Kaon $265 million Andreessen Horowitz”)
 
 </details>
-
-### Notes
-- not India desk: 'AI upends mathematics as machines tackle problems '
-- dropped unverifiable quote (Dan Shapiro): In this case, it's doing something that I haven't seen descr…
-- dropped unverifiable quote (Dan Shapiro): I asked it what its process was, and I asked it how it analy…
-- dropped non-quote (Bryna Kra): It has fundamentally changed the field in all aspects,” said…
-- dropped non-quote (Tristan Buckmaster): A potential Ph.D. student asked me the other day what sort o…
