@@ -1,80 +1,49 @@
-## Frontier Wire newsroom run — 2026-12-12T06:50:53+00:00
+## Frontier Wire newsroom run — 2026-12-12T09:50:56+00:00
 
-Fetched 3090 items · fresh 17 · judged 23 · kept 6 · **written 6**
-AI: 42 requests, 104,120 tokens this run · 125 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracing the intersection of US-China chip export controls, Huawei's scaling milestones, and unfolding supply chain fallout.
-  Priorities: Huawei expects its 2026 business scale to exceed a record ~$150B, and  (Huawei reporting 1M+ Ascend AI chip shipments and $150B business scale signals robust domestic resilience under US export curbs.); Mercor denies selling reasoning "traces" of frontier US models to Chin (Mercor denies selling US model reasoning traces to Chinese labs and winds down its China business amid scrutiny.); OpenAI sets up first mainland China subsidiary (OpenAI setting up its first mainland China subsidiary is a major strategic pivot worth tracking.); A look at SkyVault, which sources say SoftBank sold over concerns abou (SoftBank selling SkyVault over Megaspeed ties, following Jensen Huang's recommendation, connects to Nvidia's broader ecosystem fallout.); Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdle (Razorpay Rize bringing AI to startup incorporation addresses a critical friction point in the Indian ecosystem.)
-  Thin areas: safety, india
-  Searches: Huawei Ascend AI chips 2026: 1 new; OpenAI China subsidiary strategy: 6 new
-  Dig deeper: Mercor denies selling reasoning "traces" of frontier US models to Chin; Huawei expects its 2026 business scale to exceed a record ~$150B, and 
-Research agent: investigated 5 stories with 15 tool calls, confirmed 5
-Daily briefing: 3 themes from 20 stories
-Threads updated: Nvidia legal fallout from Jensen Huang testimony: SoftBank exits data-center startup SkyVault amid security co; India startup council and regulatory developments: Razorpay Rize launches AI-led company registration tool powe; Ethan Mollick research and AI model analysis: Ethan Mollick: National security apparatus acts as primary A
-Videos: no new videos · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
-Builders desk: picked 7 from 56 candidates; 7 with pictures, 0 with videos
-Top Voices: 3 debates from 50 posts by 4 people; 3 portraits, 2 pictures
-Photos: 3 saved, 0 unavailable
-Alerts: 17 events sent: {"subscribers":5,"sent":0,"queued":35}
-Claims: 386 tracked, 377 open, 0 updated this run
-Trackers: filed 8 stories; updated us-china, ai-regulation, india-ai, ai-infrastructure
+Fetched 3080 items · fresh 8 · judged 8 · kept 1 · **written 0**
+AI: 8 requests, 20,154 tokens this run · 133 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking SoftBank's SkyVault exit and Texas grid infrastructure bottlenecks for data centers.
+  Priorities: SoftBank sold data centre startup SkyVault over possible Alice Huang l (Direct development on the SoftBank SkyVault / data center security storyline.); Texas' grid operator: 286 of 429 data center projects seeking grid con (Major update on Texas data center grid capacity and connection delays.); Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain  (Chainalysis acquiring Gen Labs for AI agent payments highlights industry M&A trend.); Zeta Global closes its $525M acquisition of enterprise customer data p (Zeta Global's massive Tealium acquisition signals enterprise customer data consolidation.); Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzi (Qualcomm's acquisition of Ganzin Tech underscores hardware moves in wearables.)
+  Thin areas: safety
+  Searches: SoftBank SkyVault Alice Huang WSJ: 0 new
+  Dig deeper: SoftBank sold data centre startup SkyVault over possible Alice Huang l; Texas' grid operator: 286 of 429 data center projects seeking grid con
+Research agent: investigated 1 stories with 4 tool calls, confirmed 0
+Videos: 14 kept from 15 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 1 new), Google DeepMind ok (13 in feed, 5 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (2 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 0 saved, 0 unavailable
+Alerts: 11 events sent: {"subscribers":5,"sent":0,"queued":0}
+Claims: 386 tracked, 377 open
+Trackers: filed 0 stories; no tracker changed
 Model tracker: 81 models, 4 changes today
-Tagged 6 stories by sector, region and deal
-India briefing: 3 themes from 5 stories
-Time: gather 147s, plan 2s, judge 6s, verify and write 110s, videos 2s, tagging 2s, trackers 7s, claims 2s, builders 11s, top voices 12s, briefing 3s, stock photos 4s, alerts 6s
+Time: gather 102s, plan 2s, judge 2s, verify and write 133s, videos 93s, alerts 1s
 
 ### New stories
-- **industry** — [Mercor denies selling reasoning traces of US models to China](https://techmeme.com/261212/p4)  
-  Mercor denied accusations that it sold reasoning traces of frontier US models to Chinese labs and stated it is winding down its China business. The company's China operations account for less than 1% of its revenue.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Huawei Ascend AI chip shipments top 1 million in 2026](https://techmeme.com/261212/p3)  
-  Huawei announced that its Ascend AI computing product shipments exceeded 1 million units in 2026, beating expectations. Rotating chairperson Xu Zhijun also expects the company's annual revenue to surpass 1 trillion yuan ($149 billion) for the first time.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [SoftBank exits data-center startup SkyVault amid security concerns](https://techmeme.com/261212/p2)  
-  SoftBank sold its shares in US data-center startup SkyVault amid US national security concerns linked to chip firm Megaspeed. SkyVault helped engineer the Stargate data-center site in Ohio, a project involving Oracle and OpenAI.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Google suspends work with AI data labeler Mercor](https://techmeme.com/261212/p5)  
-  Google has suspended its work with AI data labeling startup Mercor, according to sources. The startup was most recently valued at $20 billion.  
-  _2 source(s), 0 verified quote(s)_
-- **industry** — [Razorpay Rize launches AI-led company registration tool powered by RAY](https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated)  
-  Razorpay Rize launched an AI-led company registration service powered by its assistant RAY to help founders register businesses in India. The Ministry of Corporate Affairs registered 3,43,527 new entities in FY26, marking a 37.54% year-on-year increase.  
-  _2 source(s), 0 verified quote(s)_
-- **voices** — [Ethan Mollick: National security apparatus acts as primary AI regulator](https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n)  
-  Ethan Mollick stated on Bluesky that a degree of "soft nationalization" is occurring because the national security apparatus holds the only active regulatory power to control AI. He noted that this is the sole active mechanism for managing the technology right now.  
-  _1 source(s), 1 verified quote(s)_
+- none
 
 <details><summary>Dropped</summary>
 
-- Pixxel Wants to Make 400 Satellites a Year. Bengaluru is Where It Starts — not AI: Satellite manufacturing facility news with no AI angle
-- TCS Unveils Agentic AI Tool for US Health Insurers — score 5: Routine enterprise software/agentic AI announcement by TCS, incremental product update.
-- From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week — not AI: General venture capital roundup covering broad tech startups without an AI-specific focus.
-- Apple's 20th anniversary iPhone could change everything: Four iPhone 20 Pro models reportedly in development — not AI: General consumer smartphone hardware rumors with no AI relevance
-- Popular AI agent Instinct expands from iMessage to Android and own app — duplicate of 76ec6eccf963
-- OpenAI sets up first mainland China subsidiary — duplicate of e4330ac52ef7
-- Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 — score 7: Anthropic joining the Nasdaq 100 is significant financial milestone news for an AI lab
-- Nvidia trades chip sales for rentals, taking on risks of aging hardware — duplicate of 34bd10baf40b
-- Ethan Mollick: Same prompt for a twigl shader of a drowned neogothic city, one year apart. Shaders are a test for AIs because they are procedurally… — score 4: A comparative shader generation example showing coding ability over time; minor demonstration post.
-- Counterpoint: Huawei's HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90 (Iris Deng/South China Morning Post) — score 4: Counterpoint report on Huawei HiSilicon smartphone chipset share, primarily mobile hardware rather than core AI.
-- Australia's largest grocer Woolworths faces store supply shortages after shutting systems and its site this week following a second cyberattack this month (Carmeli Argana/Bloomberg) — not AI: Woolworths grocery supply shortages in Australia following cyberattacks; no AI angle.
-- OpenAI sets up first mainland China subsidiary with supply chain focus - report — duplicate of e4330ac52ef7
-- OpenAI Establishes First Mainland China Subsidiary Amid Expansion Into Consumer Electronics — duplicate of e4330ac52ef7
-- OpenAI opens first mainland China subsidiary for hardware supply chain — duplicate of e4330ac52ef7
-- OpenAI enters China with first subsidiary as ChatGPT remains banned in the country — duplicate of e4330ac52ef7
-- OpenAI sets up its first mainland China subsidiary, focused on supply chains — duplicate of e4330ac52ef7
+- Meesho’s Year Of New Tricks — not AI: Ecommerce feature roundup without AI focus
+- Deloitte hacked: Payroll records and personal data of US employees exposed in cyberattack — not AI: General corporate cyberattack report without AI relevance
+- RadNet says cyber incidents may have exposed patient data, disrupted some services — not AI: General cyber incident report without AI relevance
+- SoftBank sold data centre startup SkyVault over possible Alice Huang link: WSJ report — duplicate of c362d4de0e3b
+- Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand (Naureen S Malik/Bloomberg) — duplicate of 47e945e2688a
+- Zeta Global closes its $525M acquisition of enterprise customer data platform Tealium, with ~$200M more tied to Tealium's financial performance in 2027-2029 (Ali Azhar/HPCwire) — not AI: Customer data platform acquisition without an AI angle
+- Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News) — score 5: Wearable eye-tracking acquisition has only a loose hardware connection to AI smart glasses
+- Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech) — could not verify yet; will retry next run
 
 </details>
-
-### Sources with problems
-- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
-For more i
-- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
-F
 
 <details><summary>Research agent's work</summary>
 
-- Mercor denies selling reasoning "traces" of frontier US models to Chin: confirmed (searched “Mercor reasoning traces Chinese labs Economist”; read economist.com; searched “Mercor Economist reasoning traces China”)
-- Huawei expects its 2026 business scale to exceed a record ~$150B, and : confirmed (searched “Huawei Ascend AI chip 1 million 2026 Bloomberg”; read bloomberg.com; searched “Huawei 2026 business scale exceed 150B Bloomberg”)
-- A look at SkyVault, which sources say SoftBank sold over concerns abou: confirmed (searched “SkyVault SoftBank Megaspeed Jensen Huang”; read msn.com; searched “SoftBank sold data-center startup SkyVault Wall Street Journal”)
-- Sources: Google, one of Mercor's largest customers, has suspended work: confirmed (searched “Google Mercor suspended work Forbes Rashi Shrivastava”; searched “Google Mercor Rashi Shrivastava”; read forbes.com)
-- Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdle: confirmed (searched “Razorpay Rize AI incorporation RAY”; read business-standard.com; searched “Razorpay Rize AI incorporation”)
+- Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain : unconfirmed (searched “Chainalysis Gen Labs acquisition 100M”; read calcalistech.com; read coindesk.com; read financefeeds.com)
 
 </details>
+
+### Notes
+- 1 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: garbled tool call
+- groq/openai/gpt-oss-120b: garbled tool call
+- groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing
