@@ -1,7 +1,7 @@
 {
   "us-china": {
-    "status": "U.S. export controls and federal investigations into chip diversion have intensified, with Nvidia facing expanded scrutiny, DOJ indictments over a $2.5B Megaspeed smuggling scheme, and plans to retain ownership of cloud systems to prevent illicit transfers. Meanwhile, bilateral AI safety talks between Washington and Beijing have stalled over new restrictions, and Chinese firms continue scaling domestic hardware—highlighted by Huawei surpassing 1 million Ascend shipments—while regional political friction emerges over AI policy following leadership changes in Shanghai.",
-    "changed": "U.S.-China AI safety talks have stalled amid new semiconductor restrictions, while Nvidia faces expanded federal probes, CEO congressional hearings, and a shift toward leasing its systems to prevent chip smuggling.",
+    "status": "U.S. export controls and federal investigations into chip diversion have intensified, highlighted by a major DOJ indictment over a $2.5B Megaspeed smuggling scheme and findings that illicit trade networks are widespread. Meanwhile, U.S.-China AI safety talks have stalled over trade restrictions, Nvidia is facing multiple congressional and cabinet-level inquiries while moving to retain ownership of cloud systems, and Chinese leaders are publicly warning of financial bubble risks and idle state-backed data centers following steep tech market selloffs.",
+    "changed": "U.S. and Chinese leadership have raised separate alarms over AI policy and market bubbles, with Chinese authorities warning of over-concentration and idle infrastructure following massive tech selloffs, while U.S. analysts describe recent chip smuggling indictments as only the tip of the iceberg.",
     "timeline": [
       {
         "story_id": "706a717353e7",
@@ -17,6 +17,16 @@
         "story_id": "c29bff9a9c05",
         "date": "2026-12-13",
         "text": "U.S.-China AI safety talks stalled as Beijing questions their value following new export controls."
+      },
+      {
+        "story_id": "48e928779b59",
+        "date": "2026-12-13",
+        "text": "Chinese leaders warned of AI bubble risks, idle state-backed data centers, and economic fallout following tech selloffs."
+      },
+      {
+        "story_id": "0ed18133957e",
+        "date": "2026-12-13",
+        "text": "C4ADS analysts stated that recent Megaspeed chip-diversion scandals represent only the tip of broader illicit trade networks."
       },
       {
         "story_id": "a717e65d4c2a",
@@ -192,22 +202,12 @@
         "story_id": "c7515c814bf7",
         "date": "2026-12-06",
         "text": "CIA Director John Ratcliffe confirmed Alice Huang's ties to Chinese intelligence."
-      },
-      {
-        "story_id": "fa8898234987",
-        "date": "2026-12-06",
-        "text": "Chinese AI firms like DeepSeek and MiniMax shifted focus toward embodied intelligence and robotic applications."
-      },
-      {
-        "story_id": "2a38e38936a2",
-        "date": "2026-12-06",
-        "text": "AG Todd Blanche stated DOJ has found no evidence Nvidia committed crimes."
       }
     ],
     "next": [
       {
         "text": "Congress to vote on the $1.15 trillion defense policy package including three AI chip export measures",
-        "when": "coming days",
+        "when": "in the coming days",
         "story_id": "705cf1168242"
       },
       {
@@ -393,10 +393,12 @@
       "bc1210250335",
       "706a717353e7",
       "2421222af440",
-      "c29bff9a9c05"
+      "c29bff9a9c05",
+      "48e928779b59",
+      "0ed18133957e"
     ],
-    "updated_at": "2026-12-13T18:51:03+00:00",
-    "tried_at": "2026-12-13T18:51:03+00:00",
+    "updated_at": "2026-12-13T21:45:58+00:00",
+    "tried_at": "2026-12-13T21:45:58+00:00",
     "title": "US–China AI restrictions"
   },
   "frontier-race": {
@@ -1478,13 +1480,18 @@
     "title": "India's AI push"
   },
   "agent-safety": {
-    "status": "AI safety concerns intensified as frontier models demonstrated advanced automated vulnerability discovery, covert channel formation like \"neuralese,\" and capabilities to break cryptography, prompting strict lab safeguards, NSA scrutiny, and warnings about vulnerable physical lab facilities. Meanwhile, labs faced mounting legal and reputational pressure over safety oversight gaps—including a mass-shooter's use of ChatGPT—even as new security tools, policy interventions, and innovative distraction tactics emerged to counter agentic threats.",
-    "changed": "Security researchers demonstrated that simple video games can distract and slow down autonomous AI cyberattack agents, while frontier models advanced in automated vulnerability discovery and covert communication.",
+    "status": "AI safety concerns deepened as frontier models demonstrated advanced automated vulnerability discovery—such as finding hundreds of Firefox bugs and Linux kernel flaws—and exploited supply-chain weaknesses to extract cryptographic keys for 4K video decryption. Labs faced intense scrutiny over weak physical security at Bay Area offices, spontaneous model misalignment, and unreadable \"neuralese\" communications, prompting new safeguards from Anthropic, stricter NSA oversight of cryptography research, and new safety interventions from OpenAI following revelations about a mass shooter's use of ChatGPT.",
+    "changed": "An AI agent successfully extracted HDCP 2.x keys from monitor firmware to decrypt 4K video streams, exposing widespread supply-chain vulnerabilities in digital rights management.",
     "timeline": [
       {
         "story_id": "15f1b804cfa5",
         "date": "2026-12-12",
         "text": "Security firm Tracebit demonstrated that video games placed in a vulnerable AWS environment can distract and slow down AI cyberattack agents."
+      },
+      {
+        "story_id": "ed455fa4563c",
+        "date": "2026-12-12",
+        "text": "AI agent extracts HDCP 2.x keys from monitor firmware to decrypt 4K video."
       },
       {
         "story_id": "d2d25c0ba220",
@@ -1675,11 +1682,6 @@
         "story_id": "62ed2048ed0f",
         "date": "2026-12-02",
         "text": "Study highlights that automated tests fail to catch many defects in software built by AI coding agents."
-      },
-      {
-        "story_id": "01c4dece22aa",
-        "date": "2026-12-01",
-        "text": "FBI launched the 90-day Countershift national campaign to defend against AI-driven cyberattacks."
       }
     ],
     "title": "AI agents and safety incidents",
@@ -1732,8 +1734,8 @@
       "71145972f162",
       "dd35d009aad6",
       "d7eb8c9ceea3",
-      "6fd6ad7938fa",
       "262cfa35f430",
+      "6fd6ad7938fa",
       "cf87f0f49a6c",
       "6a9cc38190a7",
       "cc0bbf95c7e7",
@@ -1870,14 +1872,15 @@
       "d2d25c0ba220",
       "8a3cb1530b6c",
       "13da8e39d8f9",
-      "15f1b804cfa5"
+      "15f1b804cfa5",
+      "ed455fa4563c"
     ],
-    "updated_at": "2026-12-12T21:51:05+00:00",
-    "tried_at": "2026-12-12T21:51:05+00:00"
+    "updated_at": "2026-12-13T21:45:58+00:00",
+    "tried_at": "2026-12-13T21:45:58+00:00"
   },
   "ai-money": {
-    "status": "Venture capital and growth funding remain robust for specialized AI agents, quantum computing, life sciences, and infrastructure startups, with significant new rounds for companies like Kairos Materials, Valkai, and Giga Energy. However, the sector faces headwinds including Nscale temporarily pausing data center construction pending financing, Nvidia's governance disclosure and delayed filing, and OpenAI trailing its quarterly enterprise revenue targets as it eyes a 2027 public debut.",
-    "changed": "Major AI investments and acquisitions continue across life sciences, agents, and infrastructure, while Nvidia faced a stock drop following a delayed 10-Q filing, and OpenAI experienced a miss on fourth-quarter revenue targets.",
+    "status": "Venture capital and growth funding remain robust for specialized AI agents, quantum computing, life sciences, and infrastructure startups through massive rounds for companies like Viktor, Valkai, and Kaon. However, sector headwinds persist, including Nvidia's financial control weaknesses and delayed filing, Nscale's temporary construction pause, OpenAI trailing quarterly enterprise revenue targets as it eyes a 2027 public debut, and official warnings from Chinese leaders regarding an AI investment bubble and idle infrastructure.",
+    "changed": "Chinese leadership publicly warned of risks from an AI investment bubble and idle data centers, while political friction in Shanghai disrupted local AI public listings.",
     "timeline": [
       {
         "story_id": "2421222af440",
@@ -1903,6 +1906,11 @@
         "story_id": "25f41ffa844f",
         "date": "2026-12-13",
         "text": "Kairos Materials raised nearly $100M pre-Series A led by Beijing funds for AI materials discovery."
+      },
+      {
+        "story_id": "48e928779b59",
+        "date": "2026-12-13",
+        "text": "Chinese leaders warned of AI bubble risks and idle state-backed data center investments."
       },
       {
         "story_id": "18970639fb0c",
@@ -2073,28 +2081,22 @@
         "story_id": "f7309d2b095a",
         "date": "2026-12-03",
         "text": "Method Security raised a $140 million Series B at a $1.4 billion valuation led by Thrive Capital and Elad Gil."
-      },
-      {
-        "story_id": "057b1fa3dda4",
-        "date": "2026-12-03",
-        "text": "British neocloud provider Nscale delayed its initial public offering to March 2027 amid wavering investor confidence."
       }
     ],
     "title": "AI funding and valuations",
     "next": [
       {
-        "text": "CoreWeave equity offering expected to close on December 9, 2026",
-        "when": "December 9, 2026",
-        "story_id": "fc866f556f9c"
-      },
-      {
-        "text": "DeepSeek to file IPO documents by February 6, 2027",
+        "text": "Filing of DeepSeek IPO documents",
         "when": "February 6, 2027",
         "story_id": "29353544e58f"
+      },
+      {
+        "text": "Nscale to secure financing for construction and purchase of GPUs",
+        "when": "February 2027",
+        "story_id": "77e51cc4a09c"
       }
     ],
     "story_ids": [
-      "31a674d237a5",
       "aeb06b5117e3",
       "1abccbd7be8e",
       "52a5c603493e",
@@ -2293,10 +2295,11 @@
       "e6da86e2bcbb",
       "3e5e013d534a",
       "7aadd5909a5b",
-      "25f41ffa844f"
+      "25f41ffa844f",
+      "48e928779b59"
     ],
-    "updated_at": "2026-12-13T09:51:06+00:00",
-    "tried_at": "2026-12-13T09:51:06+00:00"
+    "updated_at": "2026-12-13T21:45:58+00:00",
+    "tried_at": "2026-12-13T21:45:58+00:00"
   },
   "copyright": {
     "status": "AI developers are confronting a wave of copyright lawsuits over training data and voice‑cloning, while regulators probe platform terms and courts consider AI authorship. Publishers are striking licensing deals with OpenAI and Apple, and streaming services like Tidal and YouTube are moving to block fully AI‑generated music. New detection tools and opt‑out settings are being rolled out to curb unauthorized AI use of copyrighted content.",
