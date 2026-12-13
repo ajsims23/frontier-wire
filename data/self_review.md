@@ -1,52 +1,52 @@
-## Newsroom self-review, 2026-12-12
+## Newsroom self-review, 2026-12-13
 
-Looked at 25 runs over the last 3 days (113 stories written).
+Looked at 25 runs over the last 3 days (108 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **remove source** · `mistral-news`: Remove mistral-news from sources.  
-  _Why:_ Returning nothing in 22 out of 25 runs.
-- [ ] **remove source** · `gdelt-india`: Remove gdelt-india from sources.  
-  _Why:_ Returning nothing in 21 out of 25 runs.
-- [ ] **remove source** · `gdelt`: Remove gdelt from sources.  
-  _Why:_ Returning nothing in 19 out of 25 runs.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
-  _Why:_ Large volume of stories dropped for score 4 (173) while min score is 5. Lowering min score to 4 would capture more valid stories without paid models.
+- [ ] **remove source** · `mistral-news`: Remove mistral-news as a source since it is consistently returning nothing.  
+  _Why:_ Failed in 23 out of 25 runs, providing virtually no content.
+- [ ] **remove source** · `gdelt-india`: Remove gdelt-india due to high failure rate.  
+  _Why:_ Failed in 22 out of 25 runs and provides little coverage for Indian AI news.
+- [ ] **remove source** · `gdelt`: Remove gdelt due to poor reliability across runs.  
+  _Why:_ Failed in 16 out of 25 runs.
+- [ ] **coverage gap** · `xAI / Alibaba (Qwen)`: Add dedicated RSS feeds or primary blog sources for xAI and Alibaba (Qwen) to improve coverage of these labs.  
+  _Why:_ xAI and Alibaba (Qwen) have tracked labs without any stories this week.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
  "runs": 25,
- "stories_written": 113,
+ "stories_written": 108,
  "source_failures": {},
  "sources_returning_nothing": {
-  "mistral-news": "22/25 runs",
-  "gdelt-india": "21/25 runs",
-  "gdelt": "19/25 runs"
+  "mistral-news": "23/25 runs",
+  "gdelt": "16/25 runs",
+  "gdelt-india": "22/25 runs"
  },
  "drop_reasons": {
-  "not AI": 238,
-  "score 4": 173,
-  "score 3": 131,
-  "score 5": 85,
-  "could not verify yet": 42,
-  "variety": 22,
-  "could not verify yet after a second try": 16,
-  "duplicate of 75868dfac9d3": 8
+  "not AI": 192,
+  "score 4": 136,
+  "score 3": 101,
+  "score 5": 62,
+  "could not verify yet": 31,
+  "variety": 16,
+  "could not verify yet after a second try": 13,
+  "duplicate of dc78a3e837b5": 6
  },
  "tracked_labs_without_stories_this_week": [
   "xAI",
   "Alibaba (Qwen)"
  ],
  "provider_notes": [
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
+  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
   "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
   "groq/openai/gpt-oss-120b: garbled tool call",
   "groq/openai/gpt-oss-120b: garbled tool call",
   "groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes"
+  "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,
