@@ -1,17 +1,17 @@
-## Frontier Wire breaking-news check — 2026-12-14T19:40:44+00:00
+## Frontier Wire breaking-news check — 2026-12-14T20:40:46+00:00
 
 Fetched 2571 items · fresh 1 · judged 1 · kept 0 · **written 0**
-AI: 4 requests, 13,762 tokens this run · 287 requests today · providers: gemini, groq, nvidia, cerebras
+AI: 1 requests, 4,138 tokens this run · 288 requests today · providers: gemini, groq, nvidia, cerebras
 Photos: 0 saved, 0 unavailable
-Alerts: 27 events sent: {"subscribers":5,"sent":0,"queued":6}
-Trackers: filed 4 stories; updated ai-regulation, agent-safety
-Time: gather 10s, trackers 25s, alerts 2s
+Alerts: 27 events sent: {"subscribers":5,"sent":0,"queued":0}
+Trackers: filed 0 stories; no tracker changed
+Time: gather 12s, judge 2s, alerts 2s
 
 ### New stories
 - none
 
 <details><summary>Dropped</summary>
 
-- A fresh take on a Windows classic: Meet the new wallpaper collections — not AI: Routine consumer wallpaper update for Windows with no AI relevance.
+- Small AI models sharpen video on Windows PCs, even with limited bandwidth — score 4: Minor feature update on small models for video sharpening on Windows PCs; routine software feature.
 
 </details>
