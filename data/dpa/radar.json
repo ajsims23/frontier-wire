@@ -3153,6 +3153,29 @@
    "rationale": "Malicious repository campaign targets AI agents with credential stealers. DPA must secure repositories and inspect configuration files before letting assistants or agents ingest external project folders.",
    "updated": "2026-12-14",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "skydive": {
+   "key": "skydive",
+   "name": "Skydive",
+   "first_seen": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "from": "",
+     "to": "trial",
+     "why": "Skydive could automate legacy UI workflows and multi-step data retrieval tasks across agentic process automation projects. Worth a time-boxed hands-on trial to evaluate speed, reliability, and error handling."
+    }
+   ],
+   "evidence": [
+    "250fe17bbcbb"
+   ],
+   "ring": "trial",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "agents",
+   "rationale": "Skydive could automate legacy UI workflows and multi-step data retrieval tasks across agentic process automation projects. Worth a time-boxed hands-on trial to evaluate speed, reliability, and error handling.",
+   "updated": "2026-12-14",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3172,6 +3195,7 @@
   "21ab7432dba4",
   "22021bc9b3d4",
   "23f8b2eb41d3",
+  "250fe17bbcbb",
   "255b56db4a4a",
   "25f8ab73ccc5",
   "2848e728094b",
@@ -3335,44 +3359,43 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-14T14:20:49+00:00",
+ "updated_at": "2026-12-14T20:21:01+00:00",
  "takeaways": {
-  "written_at": "2026-12-14T14:20:49+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gpt-6-2-astra:assess|gpt-6-3-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|minimax:hold|muse-ember:assess|muse-personal-ai-agent:assess|narrative:assess",
-  "headline": "DPA eyes new AI models while tightening security and testing cheap agents",
+  "written_at": "2026-12-14T20:21:01+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gpt-6-2-astra:assess|gpt-6-3-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|narrative:assess|skydive:trial",
+  "headline": "New models and desktop tools push automation forward while security risks demand strict controls",
   "items": [
    {
-    "title": "Assess next‑gen models for extraction and research",
-    "meaning": "doc_extraction and research workflows could become faster and cheaper if the newer foundation models outperform current ones.",
-    "use": "Run a benchmark on 30 synthetic private‑equity fund PDFs and 20 research memos using each model; record accuracy, latency and token cost before any client data is used.",
+    "title": "Testing new models for extraction and research",
+    "meaning": "New lower-cost foundation models and open-weight architectures could improve efficiency and reduce expenses across document and PDF extraction, research and analysis, and coding workflows.",
+    "use": "Run GPT-6.2 Astra, Muse Ember, and Ergo on 30 complex private equity fund reports or dense PDFs to compare extraction accuracy, latency, and token costs against current production models.",
     "items": [
      "gpt-6-2-astra",
-     "gpt-6-3-astra",
-     "ergo"
+     "muse-ember",
+     "ergo",
+     "gpt-6-3-astra"
     ]
    },
    {
-    "title": "Strengthen AI security and compliance policies",
-    "meaning": "AI risk and governance must block unsafe repositories and foreign APIs, and align with RBI’s emerging accountability guidance.",
-    "use": "Freeze any agent ingestion of external code repos, audit current configs for secrets, and update the policy checklist to require RBI‑aligned documentation for all AI pipelines.",
+    "title": "Guarding agentic workflows and developer tooling",
+    "meaning": "Advanced desktop control interfaces and autonomous coding agents could automate legacy UI workflows and prototyping, but require strict access controls to prevent credential leaks or IP exfiltration.",
+    "use": "Run Skydive on 10 portal login and statement export tasks to evaluate execution speed, while tightening repository permissions and monitoring for internal developer coding tools.",
+    "items": [
+     "skydive",
+     "claude-code",
+     "muse-personal-ai-agent"
+    ]
+   },
+   {
+    "title": "Securing repositories and complying with regulation",
+    "meaning": "Malicious repository campaigns and emerging financial-sector AI guidance highlight the need to secure internal systems and align data pipelines and automation with regulatory accountability standards.",
+    "use": "Pause and inspect configuration files across internal repositories before letting assistants ingest project folders, while reviewing data pipelines to comply with emerging financial-sector AI accountability standards.",
     "items": [
      "ai-hulud",
-     "minimax",
      "guidance-on-responsible-adoption-of-artificial"
-    ]
-   },
-   {
-    "title": "Pilot low‑cost productivity and agentic tools",
-    "meaning": "Productivity and agentic automation may improve with cheaper models and tools, provided human‑in‑the‑loop safeguards are enforced.",
-    "use": "Start a pilot where Muse Ember handles 100 internal code snippets, Claude Code assists a data‑pipeline visualiser, and Muse personal AI agent runs a simple reporting workflow with Narrative‑style audit logs.",
-    "items": [
-     "muse-ember",
-     "claude-code",
-     "muse-personal-ai-agent",
-     "narrative"
     ]
    }
   ],
-  "model": "groq/openai/gpt-oss-120b"
+  "model": "gemini/gemini-3.5-flash-lite"
  }
 }
