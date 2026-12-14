@@ -1824,3 +1824,15 @@ table.bn-heat { min-width: 640px; }
   .rd-key a { gap: 8px; }
   .rd-ring { margin-left: 0; }
 }
+
+/* Agent trail on story pages, and the editor-in-chief's run on /system/ */
+.reported { margin: 28px 0; padding: 22px 24px; max-width: 64ch; border-radius: var(--r-lg); border: 1px solid var(--line-soft); border-left: 4px solid var(--c, var(--brand)); }
+.reported h2 { display: flex; flex-direction: column; gap: 4px; font-family: var(--serif); font-size: 1.3rem; margin: 0 0 12px; }
+.rep-steps { margin: 0; padding-left: 1.2em; display: grid; gap: 10px; font-size: 15px; }
+.rep-trail { margin: 8px 0 0; padding-left: 1.1em; list-style: lower-alpha; display: grid; gap: 4px; color: var(--muted); font-size: 14px; }
+.rep-trail a { color: inherit; text-decoration: underline; }
+.ed-run { max-width: 72ch; }
+.ed-run p { margin: 0 0 10px; }
+.ed-steps { margin: 12px 0 0; padding-left: 1.3em; display: grid; gap: 6px; font-size: 15px; }
+.brief-how { margin-left: 6px; font-size: 13px; color: var(--muted); white-space: nowrap; }
+@media (max-width: 560px) { .reported { padding: 18px; } }

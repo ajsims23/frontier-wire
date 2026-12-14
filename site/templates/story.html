@@ -103,6 +103,23 @@
     </section>
     {% endif %}
 
+    <section class="reported" aria-labelledby="rep-h">
+      <h2 id="rep-h"><span class="ex-kicker">Agent trail</span>How this story was reported</h2>
+      <ol class="rep-steps">
+        {% if s.editor %}<li><b>Editor-in-chief.</b>{% if s.editor.search %} Found this with its own news search for “{{ s.editor.search }}”.{% endif %}{% if s.editor.priority %} Made it a priority{% if s.editor.why %}: {{ s.editor.why }}{% endif %}.{% endif %}{% if s.editor.dig %} Asked the research desk to dig deeper.{% endif %}</li>{% endif %}
+        {% if s.score %}<li><b>Judge.</b> Scored it {{ s.score }}/10 for how much it matters to our readers.</li>{% endif %}
+        {% if s.research %}<li><b>Research desk.</b> {% if s.research.why == "editor" %}Investigated at the editor-in-chief's request.{% elif s.research.why == "top" %}Dug deeper because it's one of the run's top stories.{% elif s.research.why == "unconfirmed" %}Investigated because the first sources weren't enough to confirm it.{% else %}Investigated the story with search and reading tools.{% endif %}
+          <ol class="rep-trail">
+            {% for a in s.research.trail or [] %}<li>{% if a.do == "search" %}Searched “{{ a.q }}”{% if a.found and a.found != "0" %}, {{ a.found }} result{{ '' if a.found == '1' else 's' }}{% else %}, nothing new{% endif %}{% else %}Read <a href="{{ a.url }}" rel="noopener">{{ a.site }}</a>{% endif %}</li>
+            {% endfor %}{% if not s.research.trail %}<li>{{ s.research.steps }} tool step{{ '' if s.research.steps == 1 else 's' }}, {{ s.research.read }} page{{ '' if s.research.read == 1 else 's' }} read</li>{% endif %}
+            <li>Verdict: {% if s.research.decision == "confirmed" %}confirmed{% if s.research.added %}, adding {{ s.research.added|join(", ") }} as {{ "a source" if s.research.added|length == 1 else "sources" }}{% endif %}{% else %}not independently confirmed; published on its existing sources{% endif %}.{% if s.research.note %} <span class="muted">Agent's note: {{ s.research.note }}</span>{% endif %}</li>
+          </ol>
+        </li>{% endif %}
+        <li><b>Verification.</b> Checked against {{ s.sources|length }} source{{ '' if s.sources|length == 1 else 's' }}: an official source or two independent outlets is required. Quotes must match a source word for word.</li>
+      </ol>
+      <p class="ex-note">Written by the agents themselves, from this run's log. <a href="{{ root }}system/#editor">How the newsroom decided this run</a></p>
+    </section>
+
     <section class="sources-list" aria-labelledby="src-h">
       <h2 id="src-h">Sources</h2>
       <ol>

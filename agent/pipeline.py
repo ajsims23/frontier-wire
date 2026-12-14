@@ -260,10 +260,36 @@ class Newsroom:
     def _priority_clusters(self, clusters: dict[str, list[Item]]) -> set[str]:
         return {cid for cid, ms in clusters.items() if any(m.id in self._priority for m in ms)}
 
+    def _editor_note(self, members: list[Item]) -> dict[str, Any] | None:
+        """What the editor-in-chief did for this story, for the story page."""
+        if not self.plan:
+            return None
+        why = self._why(members)
+        searched = next((getattr(self, "_searched", {}).get(m.url) for m in members if m.url in getattr(self, "_searched", {})), "")
+        note = {k: v for k, v in {
+            "priority": bool(any(m.id in self._priority for m in members)),
+            "why": why,
+            "search": searched,
+            "dig": bool(any(m.id in self._dig for m in members)),
+        }.items() if v}
+        return note or None
+
     def make_plan(self, fresh: list[Item]) -> list[Item]:
         """Ask the editor-in-chief for this run's plan, run its searches, and return the extra items found."""
+        extra: list[Item] = []
+        use_loop = self.cfg.settings.get("chief", {}).get("loop", True)
         try:
-            self.plan = chief.plan_run(self, fresh)
+            if use_loop:
+                try:
+                    self.plan, extra = chief.plan_loop(self, fresh)
+                except (LimitReached, AllProvidersFailed):
+                    raise
+                except Exception as e:  # noqa: BLE001
+                    # the loop didn't finish: fall back to the one-shot plan so the run still has an editor
+                    self.report["notes"].append(f"editor-in-chief loop fell back to a single plan: {type(e).__name__}: {str(e)[:80]}")
+                    use_loop = False
+            if not use_loop:
+                self.plan = chief.plan_run(self, fresh)
         except (LimitReached, AllProvidersFailed) as e:
             self.report["notes"].append(f"editor-in-chief skipped: {e}")
             return []
@@ -274,9 +300,11 @@ class Newsroom:
             return []
         self._priority = {p["id"] for p in self.plan.get("priorities", [])}
         self._dig = set(self.plan.get("dig_deeper", []))
-        extra = chief.run_searches(self, self.plan, {it.url for it in fresh})
+        if not use_loop:
+            extra = chief.run_searches(self, self.plan, {it.url for it in fresh})
+        self._searched = {it.url: it.snippet.split(": ", 1)[-1] for it in extra}
         self._pool = getattr(self, "_pool", []) + extra  # can corroborate other stories too
-        titles = {it.id: it.title for it in fresh}
+        titles = {it.id: it.title for it in fresh + extra}
         self.report["plan"] = {
             "focus": self.plan.get("focus", ""),
             "priorities": [f'{titles.get(p["id"], p["id"])[:70]} ({p["why"]})' if p.get("why") else titles.get(p["id"], p["id"])[:70]
@@ -284,12 +312,16 @@ class Newsroom:
             "thin_areas": self.plan.get("thin_areas", []),
             "searches": [f'{s["query"]}: {s.get("found", 0)} new' for s in self.plan.get("searches", [])],
             "dig_deeper": [titles.get(i, i)[:70] for i in self.plan.get("dig_deeper", [])],
+            "mode": self.plan.get("mode", "single"),
+            "steps": self.plan.get("steps", 1),
+            "research_budget": self.plan.get("research_budget", 0),
+            "reasoning": self.plan.get("reasoning", ""),
         }
         self.store.plan = {**self.plan, "written_at": self.now.isoformat()}
         return extra
 
     # ------------------------------------------------------------ 4. verify
-    def research(self, members: list[Item], sources: list[dict[str, str]], domains: set[str]) -> dict[str, Any]:
+    def research(self, members: list[Item], sources: list[dict[str, str]], domains: set[str], why: str = "") -> dict[str, Any]:
         """Let the research agent investigate; add the independent sources it confirmed."""
         cfg = self.cfg.settings.get("research", {})
         r = Researcher(self.llm, self.fetcher, self.gdelt, getattr(self, "_pool", []),
@@ -312,7 +344,9 @@ class Newsroom:
         self.report.setdefault("research_log", []).append(
             f"{members[0].title[:70]}: {result['decision']} ({'; '.join(result['trail']) or 'no tool use'})")
         self._research_meta[members[0].url] = {"steps": result["steps"], "read": len(result["texts"]),
-                                               "decision": result["decision"]}
+                                               "decision": result["decision"], "why": why,
+                                               "trail": result.get("actions", [])[:8], "note": result.get("note", "")[:200],
+                                               "added": [src["publisher"] for src in result["sources"]][:4]}
         return result
 
     def verify(self, members: list[Item], score: int = 0) -> list[dict[str, str]] | None:
@@ -324,14 +358,19 @@ class Newsroom:
         rcfg = self.cfg.settings.get("research", {})
         confirmed_enough = official or len(domains) >= need
         investigated = (self.report.get("research") or {}).get("investigated", 0)
-        if rcfg.get("enabled", True) and investigated < int(rcfg.get("max_stories", 5)):
+        # the editor-in-chief sets this run's research budget; the config value is the default and the hard cap
+        budget = int(rcfg.get("max_stories", 5))
+        if self.plan.get("research_budget"):
+            budget = min(int(self.plan["research_budget"]), int(rcfg.get("max_budget", 6)))
+        if rcfg.get("enabled", True) and investigated < budget:
             dig = any(m.id in self._dig for m in members)  # the editor-in-chief asked for more reporting
             enrich = confirmed_enough and (dig or (score >= int(rcfg.get("enrich_min_score", 8))
                                                    and self._enriched < int(rcfg.get("enrich_top", 2))))
             if not confirmed_enough or enrich:
                 if enrich and not dig:
                     self._enriched += 1
-                self.research(members, sources, domains)
+                why = "editor" if dig else ("top" if enrich else "unconfirmed")
+                self.research(members, sources, domains, why)
                 return sources if (confirmed_enough or len(domains) >= need) else None
         if confirmed_enough:
             return sources
@@ -462,6 +501,7 @@ class Newsroom:
             "image": next((self._images[s["url"]] for s in sources[:4] if self._images.get(s["url"])), None),
             "sources": sources,
             "research": self._research_meta.get(lead.url),
+            "editor": self._editor_note(members),
             "published_at": min(pub, self.now).isoformat(),
             "created_at": self.now.isoformat(),
         }

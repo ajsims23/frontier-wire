@@ -156,6 +156,7 @@ class Researcher:
         self.allowed = {s["url"] for s in known}
         exclude = set(self.allowed)
         trail: list[str] = []
+        actions: list[dict[str, str]] = []
 
         known_lines = "\n".join(f"- {s['publisher']}: {s['url']}" for s in known)
         messages: list[dict[str, Any]] = [
@@ -185,9 +186,15 @@ class Researcher:
                 elif name == "search_news":
                     trail.append(f"searched “{args.get('query', '')}”")
                     result = self._search(str(args.get("query", "")), exclude)
+                    actions.append({"do": "search", "q": str(args.get("query", ""))[:90],
+                                    "found": str(0 if result.startswith("No results") else result.count("\n") + 1)})
                 elif name == "read_page":
                     trail.append(f"read {domain(str(args.get('url', '')))}")
                     result = self._read(str(args.get("url", "")))
+                    u = canonical_url(str(args.get("url", "")))
+                    meta = self.result_urls.get(u) or {}
+                    if u in self.read:
+                        actions.append({"do": "read", "site": meta.get("publisher") or domain(u), "url": u})
                 else:
                     result = "Unknown tool."
                 messages.append({"role": "tool", "tool_call_id": c["id"], "content": result})
@@ -210,5 +217,6 @@ class Researcher:
             "images": {u: i for u, i in self.images.items() if i},
             "note": str(verdict.get("note") or "")[:300],
             "trail": trail,
+            "actions": actions,
             "steps": len(trail),
         }

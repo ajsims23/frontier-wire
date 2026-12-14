@@ -29,6 +29,23 @@
     </ol>
   </section>
 
+  {% if st.editor %}
+  <section class="block" id="editor" aria-labelledby="ed-h">
+    <div class="block-head"><h2 id="ed-h">The editor-in-chief's latest run</h2><p>Before anything is judged, the editor-in-chief agent decides what to chase. It works in steps: it searches, looks at what came back, opens items to check them, searches again if it needs to, and then sets the plan, including how many stories the research desk investigates. {% if st.loop_plans %}{{ st.loop_plans }} of {{ st.plans }} plans this week were made this way.{% endif %}</p></div>
+    <div class="ed-run">
+      <p class="ed-focus"><span class="ex-kicker">Focus</span> {{ st.editor.focus }}</p>
+      {% if st.editor.reasoning %}<p class="ed-why"><span class="ex-kicker">Why</span> {{ st.editor.reasoning }}</p>{% endif %}
+      {% if st.editor.log %}
+      <ol class="ed-steps">
+        {% for e in st.editor.log %}<li>{% if e.action == "search" %}<b>Searched</b> “{{ e.query }}”{% if e.purpose %} <span class="muted">({{ e.purpose }})</span>{% endif %}: {% if e.failed %}search unavailable{% else %}{{ e.found }} new item{{ '' if e.found == 1 else 's' }}{% endif %}{% elif e.action == "open" %}<b>Opened</b> “{{ e.title }}” to check it{% elif e.action == "plan" %}<b>Set the plan</b>: {{ e.priorities }} priorit{{ 'y' if e.priorities == 1 else 'ies' }}, {{ e.dig }} stor{{ 'y' if e.dig == 1 else 'ies' }} to dig into{% if e.budget %}, research budget {{ e.budget }}{% endif %}{% endif %}</li>
+        {% endfor %}
+      </ol>
+      {% endif %}
+      <p class="ex-note">{% if st.editor.mode == "loop" %}{{ st.editor.steps }} AI step{{ '' if st.editor.steps == 1 else 's' }}{% else %}A single planning call{% endif %}{% if st.editor.written_at %}, {{ st.editor.written_at[:16]|replace("T", " ") }} UTC{% endif %}. Every story page shows how that story was reported.</p>
+    </div>
+  </section>
+  {% endif %}
+
   <div class="desk-charts">
     {{ m.hbars(drop_bars, "Why items were dropped", "{:,}".format(st.dropped) ~ " items, last " ~ st.days ~ " days") }}
     <figure class="news-chart">

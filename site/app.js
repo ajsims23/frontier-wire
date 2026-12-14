@@ -288,7 +288,8 @@
     if (pl && pl.focus) {
       const when = pl.updated_at ? ` (${ago(pl.updated_at)})` : "";
       const extra = (pl.searches || []).length ? ` Chasing: ${pl.searches.map(esc).join(", ")}.` : "";
-      plEl.innerHTML = `<span class="ex-kicker">Editor-in-chief${esc(when)}</span> ${esc(pl.focus)}${extra}`;
+      const how = pl.mode === "loop" && pl.steps ? ` <a class="brief-how" href="system/#editor">${esc(String(pl.steps))} steps, ${esc(String((pl.searches || []).length))} searches${pl.research_budget ? `, ${esc(String(pl.research_budget))} stories sent to research` : ""}</a>` : "";
+      plEl.innerHTML = `<span class="ex-kicker">Editor-in-chief${esc(when)}</span> ${esc(pl.focus)}${extra}${how}`;
     }
     const w = data.weekly;
     $("brief-weekly").innerHTML = w && /^\d{4}-W\d{2}$/.test(w.key || "") ? `<a class="weekly-link" href="weekly/${w.key}/"><span class="ex-kicker">Weekly deep dive, ${esc(w.range)}</span><span class="strong">${esc(w.title)}</span><span class="wl-go">Read the week's five biggest shifts</span></a>` : "";

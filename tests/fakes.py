@@ -277,7 +277,26 @@ def research_turn(body: dict) -> dict:
     return tool_call("finish", {"decision": "unconfirmed", "sources": []}, n)
 
 
-PLAN: dict = {}  # tests can set PLAN["answer"] to script the editor-in-chief
+PLAN: dict = {}  # tests can set PLAN["answer"] to script the editor-in-chief (and PLAN["open"] = an item id to open)
+
+DEFAULT_PLAN = {"focus": "Covering the Nova 2 launch.", "priorities": [], "thin_areas": [], "searches": [], "dig_deeper": []}
+
+
+def chief_turn(body: dict) -> dict:
+    """A stand-in editor-in-chief agent: runs the scripted searches one per step, opens an item if asked, then submits."""
+    msgs = body["messages"]
+    n = len(msgs)
+    answer = PLAN.get("answer") or DEFAULT_PLAN
+    if isinstance(body.get("tool_choice"), dict):
+        return tool_call("submit_plan", {k: v for k, v in answer.items() if k != "searches"}, n)
+    done = [json.loads(c["function"]["arguments"]) for m in msgs for c in (m.get("tool_calls") or [])]
+    ran = [d.get("query") for d in done if "query" in d]
+    for srch in answer.get("searches") or []:
+        if srch.get("query") not in ran:
+            return tool_call("run_search", {"purpose": "", **srch}, n)
+    if PLAN.get("open") and not any("id" in d and "focus" not in d for d in done):
+        return tool_call("open_item", {"id": PLAN["open"]}, n)
+    return tool_call("submit_plan", {k: v for k, v in answer.items() if k != "searches"}, n)
 
 
 def newsroom_handler(calls: list[dict]):
@@ -286,6 +305,8 @@ def newsroom_handler(calls: list[dict]):
         calls.append(body)
         if any(t["function"]["name"] == "search_news" for t in body.get("tools", [])):
             return httpx.Response(200, json=research_turn(body))
+        if any(t["function"]["name"] == "run_search" for t in body.get("tools", [])):
+            return httpx.Response(200, json=chief_turn(body))
         name = body["tools"][0]["function"]["name"]
         prompt = body["messages"][1]["content"]
         data = {"submit_decisions": judge, "submit_story": story, "submit_matches": verify,
@@ -295,8 +316,7 @@ def newsroom_handler(calls: list[dict]):
                     {"title": f"Shift {i}", "text": "Labs shipped new models.", "story_ids": re.findall(r'<story id="([^"]+)"', p)[i:i + 1]}
                     for i in range(4)]},
                 "submit_ratings": lambda p: {"ratings": []},
-                "submit_plan": lambda p: PLAN.get("answer") or {"focus": "Covering the Nova 2 launch.", "priorities": [],
-                                                                 "thin_areas": [], "searches": [], "dig_deeper": []},
+                "submit_plan": lambda p: PLAN.get("answer") or DEFAULT_PLAN,
                 "submit_filing": lambda p: {"filed": [{"id": i, "trackers": ["frontier-race"] if "model" in t.lower() else []}
                                                       for i, t in re.findall(r'<story id="([^"]+)">([^<]*)', p)]},
                 "submit_tracker": lambda p: {"status": "Labs keep shipping new models.", "changed": "",

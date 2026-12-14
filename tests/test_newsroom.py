@@ -1105,3 +1105,78 @@ def test_topics_the_site_does_not_run():
     out = scrub(data, {"bad"})
     assert len(out["themes"]) == 1 and out["themes"][0]["stories"] == [{"id": "ok"}]
     assert out["status"] == "Nvidia changed course. Rules tightened." and out["ids"] == ["ok"]
+
+
+def test_editor_in_chief_works_as_an_agent_loop(tmp_path):
+    """The editor searches, sees what came back, opens an item, then plans; it sets the research budget (capped)."""
+    from agent.text import stable_id
+    from . import fakes
+    council = stable_id(canonical_url("https://technews.example.com/council-ai"))
+    fakes.PLAN["answer"] = {
+        "focus": "Chase the bus rules.",
+        "priorities": [{"id": council, "why": "local policy readers care"}],
+        "thin_areas": ["policy"],
+        "searches": [{"query": "regulator inquiry AI hiring", "purpose": "policy gap"},
+                     {"query": "regulator inquiry AI hiring"}],   # repeat: refused, not run twice
+        "dig_deeper": [council],
+        "research_budget": 50,                                    # over the cap: clamped
+        "reasoning": "Policy is thin and the council vote is fresh.",
+    }
+    fakes.PLAN["open"] = council
+    try:
+        room, calls = make(tmp_path)
+        report = room.run()
+    finally:
+        fakes.PLAN.clear()
+    plan = room.plan
+    assert plan["mode"] == "loop" and plan["steps"] >= 3
+    assert [s["query"] for s in plan["searches"]] == ["regulator inquiry AI hiring"]
+    assert [e["action"] for e in plan["log"]] == ["search", "open", "plan"]
+    assert plan["research_budget"] == room.cfg.settings["research"]["max_budget"]
+    turns = [c for c in calls if any(t["function"]["name"] == "run_search" for t in c.get("tools", []))]
+    assert any(m.get("role") == "tool" and "<item" in (m.get("content") or "") for c in turns for m in c["messages"])  # it saw results
+    # the plan, its reasoning and its steps reach the site
+    site = json.loads((tmp_path / "site.json").read_text())
+    assert site["plan"]["mode"] == "loop" and site["plan"]["reasoning"].startswith("Policy is thin")
+    assert [e["action"] for e in site["plan"]["log"]] == ["search", "open", "plan"]
+    # each story says how it was reported
+    stories = {s["headline"]: s for s in json.loads((tmp_path / "stories.json").read_text())}
+    c = stories["City council approves AI rules for public buses"]
+    assert c["editor"] == {"priority": True, "why": "local policy readers care", "dig": True}
+    assert c["research"]["why"] == "editor" and c["research"]["trail"] and c["research"]["trail"][0]["do"] == "search"
+    assert report["plan"]["mode"] == "loop"
+
+
+def test_editor_loop_falls_back_to_a_single_plan(tmp_path, monkeypatch):
+    from agent import chief
+
+    def broken(*a, **k):
+        raise RuntimeError("the editor never submitted a plan")
+    monkeypatch.setattr(chief, "plan_loop", broken)
+    room, _ = make(tmp_path)
+    report = room.run()
+    assert room.plan["mode"] == "single" and report["written"]
+    assert any("fell back to a single plan" in n for n in report["notes"])
+
+
+def test_story_page_shows_how_it_was_reported(tmp_path):
+    from agent.build import build
+    from agent.text import stable_id
+    from . import fakes
+    council = stable_id(canonical_url("https://technews.example.com/council-ai"))
+    fakes.PLAN["answer"] = {"focus": "Chase the bus rules.", "priorities": [{"id": council, "why": "local readers care"}],
+                            "thin_areas": [], "searches": [], "dig_deeper": [council], "research_budget": 3,
+                            "reasoning": "A quiet day; the council vote leads."}
+    try:
+        room, _ = make(tmp_path / "data")
+        room.run()
+    finally:
+        fakes.PLAN.clear()
+    stories = {s["headline"]: s for s in json.loads((tmp_path / "data" / "stories.json").read_text())}
+    out = tmp_path / "site"
+    build(out, data_dir=tmp_path / "data", now=NOW + timedelta(hours=1))
+    page = (out / "story" / stories["City council approves AI rules for public buses"]["id"] / "index.html").read_text()
+    assert "How this story was reported" in page
+    assert "local readers care" in page and "Searched" in page and "Verdict" in page
+    system = (out / "system" / "index.html").read_text()
+    assert "A quiet day; the council vote leads." in system

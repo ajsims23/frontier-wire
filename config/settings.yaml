@@ -74,11 +74,19 @@ guardrails:
 # Off by default: stories publish automatically (the repository variable REVIEW_MODE overrides this).
 review_mode: false
 
+# Editor-in-chief agent: plans each run in steps (search, look at results, open items, re-plan, then submit).
+chief:
+  loop: true              # false = the older single-call plan
+  max_steps: 4            # AI turns for the plan (each resends the context, so keep it small: tokens)
+  max_searches: 3         # news searches it can run
+  max_opens: 2            # items it can open and read before deciding
+
 # Research agent: investigates stories with tools (search news, read pages) before they're written.
 research:
   enabled: true
   max_steps: 4            # tool steps per story
-  max_stories: 5          # stories investigated per run (keeps runs short)
+  max_stories: 5          # default stories investigated per run, when the editor-in-chief doesn't set a budget
+  max_budget: 6           # hard cap on the editor-in-chief's research budget (keeps runs short)
   enrich_top: 1           # also dig into this many top stories per run that are already confirmed
   enrich_min_score: 8
   page_chars: 2500        # how much of each page the agent reads

@@ -53,6 +53,24 @@ def _median(xs: list[float]) -> float | None:
     return round(statistics.median(xs), 1) if xs else None
 
 
+def _latest_plan(data: Any) -> dict[str, Any] | None:
+    """The editor-in-chief's most recent plan, with its step-by-step log, for the System page."""
+    path = data / "plan.json"
+    if not path.exists():
+        return None
+    try:
+        plan = json.loads(path.read_text())
+    except ValueError:
+        return None
+    if not plan.get("focus"):
+        return None
+    return {"focus": plan["focus"], "reasoning": plan.get("reasoning", ""), "mode": plan.get("mode", "single"),
+            "steps": plan.get("steps", 1), "research_budget": plan.get("research_budget", 0),
+            "written_at": plan.get("written_at", ""), "log": plan.get("log", []),
+            "searches": [{"query": x.get("query", ""), "found": x.get("found", 0), "purpose": x.get("purpose", "")}
+                         for x in plan.get("searches", [])]}
+
+
 def stats(cfg: Any, stories: list[dict], now: datetime, days: int = 7) -> dict[str, Any]:
     data = cfg.data_dir
     since = now - timedelta(days=days)
@@ -119,6 +137,8 @@ def stats(cfg: Any, stories: list[dict], now: datetime, days: int = 7) -> dict[s
         "fresh": sum_("fresh"), "judged": sum_("judged"), "kept": sum_("kept"), "written": written,
         "dropped": sum(drops.values()), "drops": sorted(drops.items(), key=lambda kv: -kv[1]),
         "research": research, "plans": len(plans), "searches": sum(len(p.get("searches", [])) for p in plans),
+        "loop_plans": sum(1 for p in plans if p.get("mode") == "loop"),
+        "editor": _latest_plan(data),
         "quotes_removed": sum(1 for x in notes if x.startswith(("dropped unverifiable quote", "dropped non-quote"))),
         "benchmarks_removed": sum(1 for x in notes if x.startswith("dropped unverifiable benchmark")),
         "made_up_ids": sum(1 for x in notes if x.startswith("ignored made-up duplicate id")),
