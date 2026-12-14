@@ -1,73 +1,62 @@
-## Frontier Wire newsroom run — 2026-12-13T21:45:58+00:00
+## Frontier Wire newsroom run — 2026-12-14T00:51:01+00:00
 
-Fetched 3093 items · fresh 16 · judged 19 · kept 6 · **written 4**
-AI: 36 requests, 98,705 tokens this run · 197 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing geopolitical chip export fallout, major model releases, and emerging AI bubble warnings.
-  Priorities: OpenAI unveils GPT - 6 . 3 Astra as it seeks to keep pace with Anthrop (OpenAI unveils GPT-6.3 Astra, marking a key milestone in the race against Anthropic.); C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the  (Extends our Megaspeed / Nvidia chip smuggling coverage with new C4ADS findings on Foxconn-linked intermediaries.); Xi Jinping and other Chinese leaders warn of AI bubble risks, from a U (Xi Jinping and Chinese leaders warning of AI bubble risks and idle data centers.); Ethan Mollick: There are many founders selling AI products to industry (Ethan Mollick testing GPT-6.3 Astra on industry transformation.); AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors (Fascinating agentic security breakthrough cracking HDCP 2.x encryption.)
-  Thin areas: india
-  Searches: Megaspeed C4ADS Foxconn chip smuggling: 0 new; GPT 6.3 Astra OpenAI: 4 new
-  Dig deeper: C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the ; OpenAI unveils GPT - 6 . 3 Astra as it seeks to keep pace with Anthrop
-Research agent: investigated 5 stories with 12 tool calls, confirmed 3
-Daily briefing: 3 themes from 18 stories
-Threads updated: Ethan Mollick research and AI model analysis: Ethan Mollick uses GPT-6.3 Astra to map AI industry transfor
-Videos: 12 kept from 13 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 5 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Fetched 3092 items · fresh 11 · judged 17 · kept 4 · **written 3**
+AI: 37 requests, 98,881 tokens this run · 37 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Tracking major math proofs from OpenAI, Chinese Blackwell GPU access, and new developer workflows with GPT-6.3 Astra.
+  Priorities: OpenAI releases twelve manuscripts claiming solutions to long-standing (OpenAI publishing 12 math proofs with Lean verification is a massive milestone for model capabilities.); Analysis: Tencent and Alibaba models carry fingerprints of Blackwell G (Deepens the Megaspeed / Nvidia export control evasion narrative with Tencent and Alibaba evidence.); Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D mode (Provides developer validation for GPT-6.3 Astra capabilities in video and 3D.); Sources: Samsung is considering a ~$226M investment in South Korean AI (Major strategic investment by Samsung in Rebellions highlights Asian AI chip supply chain shifts.); Doubt abounds in Asias once-hot AI trade as governments step in (Fills our India desk with crucial context on regulatory and market skepticism in the Asian AI trade.)
+  Thin areas: india, models
+  Searches: OpenAI math proofs abc conjecture Lean: 5 new; Tencent Alibaba Blackwell GPUs fingerprint: 1 new
+  Dig deeper: Analysis: Tencent and Alibaba models carry fingerprints of Blackwell G; OpenAI releases twelve manuscripts claiming solutions to long-standing
+Research agent: investigated 4 stories with 11 tool calls, confirmed 4
+Daily briefing: 3 themes from 20 stories
+Threads updated: Nvidia chip fingerprints found in Chinese AI models: Analysis links Tencent and Alibaba models to Blackwell GPU f; South Korea chip exports and state support investments: Samsung considers $226M investment in AI chip startup Rebell
+Videos: 13 kept from 13 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 4 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Builders desk: picked 5 from 58 candidates; 5 with pictures, 0 with videos
+Top Voices: 2 debates from 50 posts by 5 people; 3 portraits, 4 pictures
+Daily self-check: coverage 73% of 15 significant stories; 4 missed, 0 added to this run; 2 lesson(s) for the editor
 Photos: 3 saved, 0 unavailable
-Alerts: 18 events sent: {"subscribers":5,"sent":0,"queued":35}
-Claims: 390 tracked, 381 open, 0 updated this run
-Trackers: filed 4 stories; updated us-china, agent-safety, ai-money
-Model tracker: 81 models, 8 changes today
-Tagged 4 stories by sector, region and deal
-India briefing: 3 themes from 3 stories
-Time: gather 176s, plan 2s, judge 4s, verify and write 71s, videos 98s, tagging 8s, trackers 12s, claims 3s, briefing 4s, stock photos 2s, alerts 8s
+Alerts: 9 events sent: {"subscribers":5,"sent":0,"queued":24}
+Claims: 391 tracked, 382 open, 0 updated this run
+Trackers: filed 4 stories; updated us-china, frontier-race, ai-infrastructure, ai-money
+Model tracker: 81 models, 2 changes today
+Tagged 3 stories by sector, region and deal
+Self-review written (see the newsroom issue)
+Time: gather 52s, audit 3s, plan 126s, judge 4s, verify and write 239s, videos 3s, tagging 2s, trackers 5s, claims 2s, builders 9s, top voices 9s, briefing 2s, self-review 23s, alerts 2s
 
 ### New stories
-- **policy** — [Chinese leaders warn of AI bubble risks and economic fallout](https://techmeme.com/261213/p17)  
-  President Xi Jinping and other Chinese leaders warned of risks from a potential AI investment bubble, citing threats to exports and local government-backed data centers sitting idle. Senior officials placed AI concerns and job impacts at the top of their economic agenda for 2027 following a months-long selloff that wiped out $1.7 trillion in market value across three tech-focused indexes between June and November.  
-  _4 source(s), 1 verified quote(s)_
-- **research** — [AI agent extracts HDCP 2.x keys from monitor firmware to decrypt 4K video](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models)  
-  A security researcher used an AI agent to analyze 814 monitor firmware files across 303 models, recovering 12 private HDCP 2.x keys and a shared global secret. The extracted credentials allowed a programmable FPGA board to authenticate and decrypt protected 4K HDMI streams, including Netflix in Safari.  
+- **research** — [OpenAI releases twelve manuscripts with proofs for long-standing math problems](https://techmeme.com/261213/p20)  
+  OpenAI added twelve manuscripts to its public mathematics repository, claiming solutions to longstanding problems including the abc conjecture and the extended Riemann hypothesis. The papers were generated by an unreleased internal model and include some Lean-verified proofs, though none have been peer-reviewed.  
+  _8 source(s), 0 verified quote(s)_
+- **industry** — [Analysis links Tencent and Alibaba models to Blackwell GPU fingerprints](https://techmeme.com/261213/p21)  
+  An Unemployment Labs analysis found initialization patterns matching Nvidia Blackwell GPUs in models from Tencent and Alibaba, bringing the total number of identified Chinese AI labs to six. The report estimates that Chinese operators can access about 126,000 Blackwell chips, with Alibaba logs pointing to locations in Ulanqab and Shanghai.  
   _3 source(s), 0 verified quote(s)_
-- **voices** — [Ethan Mollick uses GPT-6.3 Astra to map AI industry transformations](https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f)  
-  Ethan Mollick used GPT-6.3 Astra to generate AI transformation concepts across 1,012 NAICS industries and published the results in an online atlas. The project aims to inspire new ways of applying artificial intelligence to transform traditional sectors.  
-  _1 source(s), 1 verified quote(s)_
-- **industry** — [C4ADS calls Megaspeed chip-diversion report the "tip of the iceberg"](https://techmeme.com/261213/p18)  
-  The nonprofit C4ADS stated that recent reporting on the Singapore-based chip-diversion scandal involving Nvidia and Megaspeed represents only a fraction of broader illicit trade networks. C4ADS analysts tracked chip-diversion routes involving 50 export shipments worth about $13.4 million moving through countries like Vietnam, India, and Malaysia between 2023 and 2025.  
-  _2 source(s), 0 verified quote(s)_
+- **industry** — [Samsung considers $226M investment in AI chip startup Rebellions](https://techmeme.com/261213/p19)  
+  Samsung is considering a ~$226 million investment in South Korean AI chip startup Rebellions through its US subsidiary. The deal is expected to push Rebellions' valuation to ~$3.8 billion ahead of its planned initial public offering.  
+  _4 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Pakistan , Huawei discuss cooperation in AI , connectivity — score 4: Routine bilateral tech talks between Pakistan and Huawei without specific major AI project details.
-- NVIDIA ROIC Hits 80 %: Why Its 2027 Growth Story Isnt Over — score 4: Stock performance and financial metrics analysis for Nvidia, which is standard analyst commentary rather than breaking industry news.
-- Media advisory - Government of Canada advances AI literacy for Canadians — score 3: Standard government media advisory on routine AI literacy programs.
-- How AI is transforming holiday gift shopping this season — score 3: Consumer-facing shopping advice rather than frontier AI developments.
-- OpenAI unveils GPT - 6 . 3 Astra as it seeks to keep pace with Anthropic — duplicate of 8176e92ea46f
-- Trump to host G20 summit with US - China trade and AI rivalry in the spotlight — score 4: General diplomatic summit preview focusing broadly on trade and geopolitics.
-- EXPOSED : The Human Cost of Artificial Education and the Limits of AI Safety Standards — score 4: Opinion piece on the limits of AI safety and education with no concrete news value.
-- Britain Burnham heads to G20 with ambitious AI aims — score 5: Vague political report on G20 AI policy aims without concrete details or announcements.
-- Deterministic BitTorrent Infohashes for Open-Weight Models — score 5: Technical discussion on BitTorrent infohashes for open-weight models; too niche and low score for general frontier wire readers.
-- OpenAI releases GPT-6.3 Astra — duplicate of 8176e92ea46f
-- OpenAI makes 3x usage permanent for GPT-6.3 Astra, TestingCatalog reports — duplicate of 8176e92ea46f
-- OpenAI's New Flagship GPT-6.3 Astra Trails Older OpenAI Models and Cheaper Rivals on the DualEntry Accounting AI Benchmark — duplicate of 8176e92ea46f
-- GPT-6.3 Astra launch: OpenAI rolls out audio-video AI; safety review flags permission risks — duplicate of 8176e92ea46f
-- AI is writing the equivalent of the public internet every 15 days — could not verify yet; will retry next run
-- Claude users’ biggest request is AI safety — could not verify yet; will retry next run
+- AI is writing the equivalent of the public internet every 15 days — score 4: Hacker News discussion pointer without primary research or new data.
+- In 2027, Apple could launch smart glasses and so many iPhones — duplicate of 35a12b640e10
+- Claude users’ biggest request is AI safety — score 5: Routine user survey results from Anthropic, low on actionable news.
+- Doubt abounds in Asias once-hot AI trade as governments step in — score 4: Broad commentary on Asia's AI trade and regulatory skepticism without specific new developments relevant to Frontier Wire's audience
+- shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) — not AI: Developer tool update for shot-scraper video, not core AI news.
+- Simon Willison: Today's video covers "shot-scraper video" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a… — not AI: Developer tooling update for shot-scraper video, off-topic.
+- Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/... — duplicate of 1e0e00092e48 (same news, reworded)
 
 </details>
+
+### Sources with problems
+- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
+For more i
+- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
+F
 
 <details><summary>Research agent's work</summary>
 
-- Xi Jinping and other Chinese leaders warn of AI bubble risks, from a U: confirmed (searched “Xi Jinping China AI bubble risks Bloomberg”; read yahoo.com)
-- AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors: confirmed (searched “AI agent cracks HDCP 2 x encryption monitors”; read tomshardware.com)
-- Ethan Mollick: There are many founders selling AI products to industry: unconfirmed (searched “Ethan Mollick GPT-6.3 Astra industrial atlas”; searched “industrial-atlas.netlify.app”; searched “Ethan Mollick industrial atlas”)
-- C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the : confirmed (searched “C4ADS TechCrunch Megaspeed Foxconn”; read techcrunch.com)
-- AI is writing the equivalent of the public internet every 15 days: unconfirmed (searched “AI is writing the equivalent of the public internet every 15 days”; searched “llm output vs human text sid ai”; searched “AI writing the equivalent of the public internet”)
+- OpenAI releases twelve manuscripts claiming solutions to long-standing: confirmed (searched “OpenAI twelve manuscripts math problems abc Schanuel conjectures”; read businessinsider.com; read officechai.com)
+- Analysis: Tencent and Alibaba models carry fingerprints of Blackwell G: confirmed (searched “Will DePue Tencent Alibaba Blackwell GPUs”; searched “Will DePue Tencent Alibaba Blackwell”; searched “"Will DePue" Tencent Alibaba Blackwell”)
+- Sources: Samsung is considering a ~$226M investment in South Korean AI: confirmed (searched “Samsung Rebellions investment 300 billion won 226 million”; read bloomberg.com; read koreatimes.co.kr)
+- Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D mode: confirmed (searched “GPT-6.3 Astra video creation 3D modeling”; read theverge.com)
 
 </details>
-
-### Notes
-- dropped non-quote (Varun Vira): one of the most impactful behind-the-scenes organizations th…
-- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 2 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
