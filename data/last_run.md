@@ -1,62 +1,69 @@
-## Frontier Wire newsroom run — 2026-12-14T00:51:01+00:00
+## Frontier Wire newsroom run — 2026-12-14T03:51:03+00:00
 
-Fetched 3092 items · fresh 11 · judged 17 · kept 4 · **written 3**
-AI: 37 requests, 98,881 tokens this run · 37 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Tracking major math proofs from OpenAI, Chinese Blackwell GPU access, and new developer workflows with GPT-6.3 Astra.
-  Priorities: OpenAI releases twelve manuscripts claiming solutions to long-standing (OpenAI publishing 12 math proofs with Lean verification is a massive milestone for model capabilities.); Analysis: Tencent and Alibaba models carry fingerprints of Blackwell G (Deepens the Megaspeed / Nvidia export control evasion narrative with Tencent and Alibaba evidence.); Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D mode (Provides developer validation for GPT-6.3 Astra capabilities in video and 3D.); Sources: Samsung is considering a ~$226M investment in South Korean AI (Major strategic investment by Samsung in Rebellions highlights Asian AI chip supply chain shifts.); Doubt abounds in Asias once-hot AI trade as governments step in (Fills our India desk with crucial context on regulatory and market skepticism in the Asian AI trade.)
-  Thin areas: india, models
-  Searches: OpenAI math proofs abc conjecture Lean: 5 new; Tencent Alibaba Blackwell GPUs fingerprint: 1 new
-  Dig deeper: Analysis: Tencent and Alibaba models carry fingerprints of Blackwell G; OpenAI releases twelve manuscripts claiming solutions to long-standing
-Research agent: investigated 4 stories with 11 tool calls, confirmed 4
-Daily briefing: 3 themes from 20 stories
-Threads updated: Nvidia chip fingerprints found in Chinese AI models: Analysis links Tencent and Alibaba models to Blackwell GPU f; South Korea chip exports and state support investments: Samsung considers $226M investment in AI chip startup Rebell
+Fetched 3074 items · fresh 15 · judged 16 · kept 6 · **written 5**
+AI: 36 requests, 82,431 tokens this run · 73 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing AI hardware financing fallout and model safety transparency while monitoring regional AI infrastructure developments.
+  Priorities: Dario Amodei says Anthropic has no models considered too dangerous to  (Dario Amodei on Anthropic model risk and Model 7 transparency.); How CSOP's SK Hynix 2x leveraged ETF surged 1,300%+ in six months to n (SK Hynix leveraged ETF surge and crash triggering regulatory responses in Asia.); Ethan Mollick: I fed drone footage of a construction site into 6.3 Ast (Ethan Mollick showcasing GPT-6.3 Astra video safety annotation.); An Azure Storage failure takes down 12+ Azure services globally; Micro (Global Microsoft Azure outage affecting AI and cloud services.); Anthropic CEO Dario Amodei warns 'we don't know how' AI models work (Anthropic CEO Dario Amodei on the interpretability black box problem.)
+  Thin areas: models, india
+  Searches: Anthropic Model 7 safety report Bloomberg: 1 new
+  Dig deeper: Dario Amodei says Anthropic has no models considered too dangerous to ; How CSOP's SK Hynix 2x leveraged ETF surged 1,300%+ in six months to n
+Research agent: investigated 5 stories with 15 tool calls, confirmed 5
+Daily briefing: 4 themes from 20 stories
+Threads updated: Anthropic updates risk assessments and AI safety: Anthropic CEO says no company models are too dangerous to re; Ethan Mollick research and AI model analysis: OpenAI launches GPT-6.3 Astra with direct motion and audio p; South Korea chip exports and state support investments: SK Hynix leveraged ETF crashes after 1,300% surge, prompting
 Videos: 13 kept from 13 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 4 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Builders desk: picked 5 from 58 candidates; 5 with pictures, 0 with videos
-Top Voices: 2 debates from 50 posts by 5 people; 3 portraits, 4 pictures
-Daily self-check: coverage 73% of 15 significant stories; 4 missed, 0 added to this run; 2 lesson(s) for the editor
-Photos: 3 saved, 0 unavailable
-Alerts: 9 events sent: {"subscribers":5,"sent":0,"queued":24}
+Photos: 5 saved, 0 unavailable
+Alerts: 16 events sent: {"subscribers":5,"sent":0,"queued":31}
 Claims: 391 tracked, 382 open, 0 updated this run
-Trackers: filed 4 stories; updated us-china, frontier-race, ai-infrastructure, ai-money
-Model tracker: 81 models, 2 changes today
-Tagged 3 stories by sector, region and deal
-Self-review written (see the newsroom issue)
-Time: gather 52s, audit 3s, plan 126s, judge 4s, verify and write 239s, videos 3s, tagging 2s, trackers 5s, claims 2s, builders 9s, top voices 9s, briefing 2s, self-review 23s, alerts 2s
+Trackers: filed 2 stories; updated frontier-race, ai-money
+Model tracker: 81 models, 7 changes today
+Tagged 5 stories by sector, region and deal
+Time: gather 107s, plan 2s, judge 4s, verify and write 79s, videos 4s, tagging 2s, trackers 42s, claims 3s, briefing 2s, photos 2s, alerts 7s
 
 ### New stories
-- **research** — [OpenAI releases twelve manuscripts with proofs for long-standing math problems](https://techmeme.com/261213/p20)  
-  OpenAI added twelve manuscripts to its public mathematics repository, claiming solutions to longstanding problems including the abc conjecture and the extended Riemann hypothesis. The papers were generated by an unreleased internal model and include some Lean-verified proofs, though none have been peer-reviewed.  
-  _8 source(s), 0 verified quote(s)_
-- **industry** — [Analysis links Tencent and Alibaba models to Blackwell GPU fingerprints](https://techmeme.com/261213/p21)  
-  An Unemployment Labs analysis found initialization patterns matching Nvidia Blackwell GPUs in models from Tencent and Alibaba, bringing the total number of identified Chinese AI labs to six. The report estimates that Chinese operators can access about 126,000 Blackwell chips, with Alibaba logs pointing to locations in Ulanqab and Shanghai.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Samsung considers $226M investment in AI chip startup Rebellions](https://techmeme.com/261213/p19)  
-  Samsung is considering a ~$226 million investment in South Korean AI chip startup Rebellions through its US subsidiary. The deal is expected to push Rebellions' valuation to ~$3.8 billion ahead of its planned initial public offering.  
+- **voices** — [Anthropic CEO says no company models are too dangerous to release](https://techmeme.com/261213/p26)  
+  Anthropic CEO Dario Amodei stated that the company has no AI models considered too dangerous or unpredictable to release. Meanwhile, the company reported that its internal Model 7 was hard to assess and noted an increase in catastrophic risk.  
   _4 source(s), 0 verified quote(s)_
+- **voices** — [Anthropic CEO Dario Amodei warns AI models are unpredictable and opaque](https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms)  
+  Anthropic CEO Dario Amodei stated that the artificial intelligence industry does not know what happens inside AI models because they learn from large datasets in a self-organizing way. He told CBS News program '60 Minutes' that working with AI is more like growing a plant than designing a bridge.  
+  _4 source(s), 2 verified quote(s)_
+- **voices** — [OpenAI launches GPT-6.3 Astra with direct motion and audio perception](https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n)  
+  OpenAI introduced its flagship GPT-6.3 Astra model, which features the ability to perceive motion and sound directly. User testing by Ethan Mollick showed the model analyzing construction site drone footage to determine safety policy changes and annotate the video.  
+  _2 source(s), 1 verified quote(s)_
+- **industry** — [SK Hynix leveraged ETF crashes after 1,300% surge, prompting new rules](https://techmeme.com/261213/p23)  
+  CSOP's SK Hynix 2x leveraged ETF surged more than 1,300% in six months to nearly $17 billion in assets before plunging over 80%. The rise and fall of the world's biggest single-stock leveraged fund prompted new rules in South Korea and Hong Kong.  
+  _2 source(s), 1 verified quote(s)_
+- **industry** — [Opmed raises $30M Series B to expand hospital AI operations platform](https://techmeme.com/261213/p25)  
+  Opmed raised a $30M Series B funding round led by Viola Growth, bringing its total funding to $45M. The company builds AI agents for hospital operations, including demand forecasting, staffing, and resource allocation.  
+  _3 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- AI is writing the equivalent of the public internet every 15 days — score 4: Hacker News discussion pointer without primary research or new data.
-- In 2027, Apple could launch smart glasses and so many iPhones — duplicate of 35a12b640e10
-- Claude users’ biggest request is AI safety — score 5: Routine user survey results from Anthropic, low on actionable news.
-- Doubt abounds in Asias once-hot AI trade as governments step in — score 4: Broad commentary on Asia's AI trade and regulatory skepticism without specific new developments relevant to Frontier Wire's audience
-- shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) — not AI: Developer tool update for shot-scraper video, not core AI news.
-- Simon Willison: Today's video covers "shot-scraper video" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a… — not AI: Developer tooling update for shot-scraper video, off-topic.
-- Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/... — duplicate of 1e0e00092e48 (same news, reworded)
+- Young viewers are losing interest in AI-made content — score 4: General audience preference shift regarding AI-generated content; lacks specific industry or technical depth for core readers.
+- I’m leaving Canonical and planning to support open source software in Namibia — not AI: Canonical departure and open source support in Namibia; no AI relevance.
+- Native macOS on OnePlus Pad 2 Pro — not AI: Native macOS port on a tablet; no AI relevance.
+- How Meesho Got Going, Feuds And Fallouts Of 2026 & More — not AI: General ecommerce business roundup for Meesho.
+- Australia PM to tell AI leaders humans must stay in control — score 4: Routine comments by Australia's Prime Minister on AI governance ahead of G20 talks.
+- Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored — not AI: Cloud infrastructure outage without a specific AI focus in the source text.
+- This woman entrepreneur is rethinking pregnancy nutrition with PlusPlus Lifesciences — not AI: Profile of a health and nutrition startup founder with no AI connection.
+- What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir — not AI: Weekly startup funding roundup dominated by fintech.
+- An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with "no evidence of a cybersecurity event" (Simon Sharwood/The Register) — score 5: Global Azure storage outage impacting cloud and AI services; routine infrastructure incident without a dedicated AI breakthrough angle.
+- Beacon Photonics, which builds high-performance lasers on silicon for AI and quantum computers, emerges from stealth with a $20M seed led by Playground Global (Mike Wheatley/SiliconANGLE) — could not verify yet; will retry next run
 
 </details>
-
-### Sources with problems
-- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
-For more i
-- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
-F
 
 <details><summary>Research agent's work</summary>
 
-- OpenAI releases twelve manuscripts claiming solutions to long-standing: confirmed (searched “OpenAI twelve manuscripts math problems abc Schanuel conjectures”; read businessinsider.com; read officechai.com)
-- Analysis: Tencent and Alibaba models carry fingerprints of Blackwell G: confirmed (searched “Will DePue Tencent Alibaba Blackwell GPUs”; searched “Will DePue Tencent Alibaba Blackwell”; searched “"Will DePue" Tencent Alibaba Blackwell”)
-- Sources: Samsung is considering a ~$226M investment in South Korean AI: confirmed (searched “Samsung Rebellions investment 300 billion won 226 million”; read bloomberg.com; read koreatimes.co.kr)
-- Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D mode: confirmed (searched “GPT-6.3 Astra video creation 3D modeling”; read theverge.com)
+- Dario Amodei says Anthropic has no models considered too dangerous to : confirmed (searched “Dario Amodei Anthropic Model 7 Bloomberg”; searched “"too dangerous to release" "Model 7" Anthropic”; searched “site:bloomberg.com "Dario Amodei" "Model 7"”)
+- Anthropic CEO Dario Amodei warns 'we don't know how' AI models work: confirmed (searched “Anthropic CEO Dario Amodei 60 Minutes we don't know how ai models work”; read cbsnews.com; read cbsnews.com)
+- Ethan Mollick: I fed drone footage of a construction site into 6.3 Ast: confirmed (searched “Ethan Mollick Astra 6.3 construction site drone footage”; searched “"3n4lztexvr22n"”; read openai.com)
+- How CSOP's SK Hynix 2x leveraged ETF surged 1,300%+ in six months to n: confirmed (searched “CSOP SK Hynix leveraged ETF Charlotte Yang Bloomberg”; searched “CSOP SK Hynix 2x leveraged ETF Bloomberg Charlotte Yang”; searched “"Charlotte Yang" Bloomberg SK Hynix”)
+- Opmed, which built an agentic platform that helps health systems forec: confirmed (searched “Opmed Series B Viola Growth 30M”; read mobihealthnews.com; read thenextweb.com)
 
 </details>
+
+### Notes
+- not India desk: 'Anthropic CEO Dario Amodei warns 'we don't know ho'
+- dropped non-quote (Dario Amodei): No.…
+- dropped unverifiable quote (Thomas Xie): If I'd bought SK Hynix shares, I could have ridden it out, b…
+- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
+- 1 kept item(s) carried over to the next run
