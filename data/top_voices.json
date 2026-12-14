@@ -1,14 +1,5 @@
 {
   "posts": {
-    "ebacc5aff535": {
-      "id": "ebacc5aff535",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-      "person": "Simon Willison",
-      "text": "A web app for running live transcription through Cohere Transcribe 2. Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on",
-      "published": "2026-12-07T21:46:56+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
     "1087f03a13c9": {
       "id": "1087f03a13c9",
       "url": "https://simonwillison.net/2026/Dec/7/llm",
@@ -635,47 +626,74 @@
       "published": "2026-12-14T03:50:51.661Z",
       "via": "Bluesky",
       "kind": "post"
+    },
+    "9dfd42f21d79": {
+      "id": "9dfd42f21d79",
+      "url": "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "person": "Nathan Lambert",
+      "text": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty. 155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models , we’re seeing the biggest wave of anti-open source AI regulation in the last few years. It’s important to note that this isn’t dramatically more egregious behavior, as there have been many seasons with proposals that would harm the open ecosystem in the past (e.g. the SB 1047 debate , which is now well more than two years old). Two federal bills led the conversation last week and rallied…",
+      "published": "2026-12-14T13:46:03+00:00",
+      "via": "Interconnects",
+      "kind": "post"
+    },
+    "d937ab532d87": {
+      "id": "d937ab532d87",
+      "url": "https://newsweek.com/anthropic-ceo-dario-amodei-ai-wipeout-humanity-12821869",
+      "person": "Dario Amodei",
+      "text": "Anthropic CEO Dario Amodei has rejected one of his own researchers' estimates that artificial intelligence (AI) has a more than 10 percent chance of killing every human within a decade, saying the real figure is \"much lower than that.\" Amodei was responding to a question during an interview with CBS News' 60 Minutes that aired on Sunday, when he was asked about a September post on X by Evan Hubinger, an Alignment Science lead at Anthropic. The interview also put Amodei at odds with Jacob Coxon, the Anthropic researcher who resigned in September after accusing frontier labs of \"gambling with our lives.\" Coxon wrote that the people building AI earnestly believe it could kill everyone by the…",
+      "published": "2026-12-14T03:32:00+00:00",
+      "via": "Newsweek",
+      "kind": "reported",
+      "headline": "Anthropic CEO Dario Amodei Corrects Chances of AI Wiping Out Humanity"
     }
   },
   "digest": {
-    "written_at": "2026-12-14T00:51:01+00:00",
+    "written_at": "2026-12-14T21:51:09+00:00",
     "range": "7 Dec – 14 Dec 2026",
-    "headline": "The AI community evaluates GPT-6.3 Astra's performance jumps while debating regulation, economics, and decentralized tooling.",
+    "headline": "The AI community debates new regulatory threats to open weights, evaluates OpenAI's latest flagship model, and examines workforce impacts.",
     "debates": [
       {
-        "title": "Assessing the capabilities of GPT-6.3 Astra",
-        "summary": "OpenAI's newly released GPT-6.3 Astra has sparked widespread discussion across the AI community for its major leaps in reasoning, cost efficiency, 3D modeling, and steerability. Observers are evaluating how it stacks up against previous versions and competing models like Gemini and Claude.",
+        "title": "Are new regulations threatening the open AI ecosystem?",
+        "summary": "New legislative proposals are targeting open-source AI models with strict identification and tracking requirements. This raises concerns about the future viability of the open model economy and international collaboration.",
         "positions": [
           {
-            "person": "Simon Willison",
-            "stance": "Highlights GPT-6.3 Astra's impressive capabilities in 2D and 3D animation, noting it can even follow prompts to generate intentional AI slop.",
+            "person": "Nathan Lambert",
+            "stance": "Warns that the open model ecosystem is facing its largest wave of anti-open source regulation in years, driven by new federal bills.",
             "posts": [
               {
-                "id": "ee9a46c1cdca",
-                "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-                "via": "Simon Willison",
+                "id": "9dfd42f21d79",
+                "url": "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+                "via": "Interconnects",
                 "kind": "post",
-                "date": "2026-12-13"
-              },
-              {
-                "id": "fd148a2597df",
-                "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-13"
-              },
-              {
-                "id": "59c9987527c9",
-                "url": "https://bsky.app/profile/simonwillison.net/post/3n4ijrrlntc2q",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-12"
+                "date": "2026-12-14"
               }
             ]
           },
           {
             "person": "swyx",
-            "stance": "Points out that OpenAI launched GPT-6.3 Astra to counter mixed reviews of GPT-6.2 and competition from Neon, bringing major cost reductions and performance gains.",
+            "stance": "Points out that proposed legislation like the TRACE Act would require government IDs and extensive personal details for downloading open foundation weights derived from foreign entities.",
+            "posts": [
+              {
+                "id": "5355003ce5c8",
+                "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+                "via": "Latent Space",
+                "kind": "post",
+                "date": "2026-12-12"
+              }
+            ]
+          }
+        ],
+        "image": "img/voices/9dfd42f21d79.jpg",
+        "image_credit": "Interconnects",
+        "video": "35ZWesLrv5A"
+      },
+      {
+        "title": "How does OpenAI's latest model shift the competitive landscape?",
+        "summary": "The release of OpenAI's latest flagship model has sparked widespread discussion regarding its improved capabilities, lower costs, and competitive positioning against rival labs. Analysts and users are evaluating how these advancements shift the balance in the AI landscape.",
+        "positions": [
+          {
+            "person": "swyx",
+            "stance": "Notes that OpenAI's new model delivers a major correction with significantly cheaper task costs and strong multimodal features following mixed reviews of earlier versions.",
             "posts": [
               {
                 "id": "b4ac807f8d77",
@@ -688,141 +706,110 @@
           },
           {
             "person": "Ethan Mollick",
-            "stance": "Notes that GPT-6.3 Astra is a massive improvement in steerability over GPT-6.2 and shows huge leaps in 3D reconstruction and procedural generation.",
+            "stance": "Highlights the impressive visual understanding, advanced 3D modeling, and superior steerability of OpenAI's latest model.",
             "posts": [
+              {
+                "id": "f9fc4e764801",
+                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n",
+                "via": "Bluesky",
+                "kind": "post",
+                "date": "2026-12-14"
+              },
               {
                 "id": "5a2875a6e06f",
                 "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
                 "via": "Bluesky",
                 "kind": "post",
                 "date": "2026-12-11"
-              },
-              {
-                "id": "0a051554ec80",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-12"
-              }
-            ]
-          }
-        ],
-        "image": "img/voices/ee9a46c1cdca.jpg",
-        "image_credit": "Simon Willison",
-        "video": "35ZWesLrv5A"
-      },
-      {
-        "title": "Navigating the broader societal and regulatory impacts of AI",
-        "summary": "As AI tools and decentralized protocols weave deeper into daily technical workflows, researchers and builders are weighing the broader socio-economic and regulatory impacts. Conversations range from new decentralized data-sharing methods to government tracking proposals and the widening gap between model capabilities and economic adoption.",
-        "positions": [
-          {
-            "person": "Simon Willison",
-            "stance": "Highlights dbshare.town as a novel platform for sharing SQLite databases directly on your personal data server using the AT Protocol.",
-            "posts": [
-              {
-                "id": "9a633cb62f88",
-                "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
-                "via": "Simon Willison",
-                "kind": "post",
-                "date": "2026-12-09"
-              },
-              {
-                "id": "885ad9191755",
-                "url": "https://bsky.app/profile/simonwillison.net/post/3n4bay4opkc2b",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-09"
               }
             ]
           },
           {
-            "person": "Ethan Mollick",
-            "stance": "Worries about the distribution of AI economic gains, the emergence of soft nationalization through national security apparatuses, and the decade-long capability overhang in the economy.",
+            "person": "Simon Willison",
+            "stance": "Observes that the new flagship model offers top-tier benchmark performance and strong 2D/3D animation capabilities at a fraction of the cost of competing models.",
             "posts": [
               {
-                "id": "07e4187fb7e6",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n",
-                "via": "Bluesky",
+                "id": "ee9a46c1cdca",
+                "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+                "via": "Simon Willison",
                 "kind": "post",
-                "date": "2026-12-12"
+                "date": "2026-12-13"
               },
+              {
+                "id": "65d9fa73708d",
+                "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+                "via": "Simon Willison",
+                "kind": "post",
+                "date": "2026-12-11"
+              }
+            ]
+          }
+        ],
+        "image": "img/voices/b4ac807f8d77.jpg",
+        "image_credit": "Latent Space"
+      },
+      {
+        "title": "How will AI reshape labor markets and economic gains?",
+        "summary": "As AI capabilities expand rapidly, experts are questioning how the resulting economic value will be divided and how traditional hiring and career paths will adapt. These integration challenges highlight a growing gap between technological progress and economic adaptation.",
+        "positions": [
+          {
+            "person": "Ethan Mollick",
+            "stance": "Argues that the distribution of economic gains among AI labs, deploying companies, and workers is a crucial issue that receives too little attention.",
+            "posts": [
               {
                 "id": "b1ecd3b28496",
                 "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m",
                 "via": "Bluesky",
                 "kind": "post",
                 "date": "2026-12-12"
-              },
-              {
-                "id": "7d0f7d4662a1",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-12"
-              }
-            ]
-          },
-          {
-            "person": "swyx",
-            "stance": "Points out that the proposed TRACE Act would impose strict government identification and tracking requirements for downloading open-weight models.",
-            "posts": [
-              {
-                "id": "5355003ce5c8",
-                "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-                "via": "Latent Space",
-                "kind": "post",
-                "date": "2026-12-12"
               }
             ]
           }
-        ],
-        "image": "img/voices/5355003ce5c8.jpg",
-        "image_credit": "Latent Space"
+        ]
       }
     ],
     "standouts": [
       {
+        "id": "9dfd42f21d79",
+        "person": "Nathan Lambert",
+        "why": "Provides a direct look at the growing wave of regulatory pressure facing open-source AI models.",
+        "url": "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+        "via": "Interconnects",
+        "kind": "post",
+        "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid…"
+      },
+      {
         "id": "b4ac807f8d77",
         "person": "swyx",
-        "why": "Provides a comprehensive market rundown of OpenAI's GPT-6.3 Astra launch amidst competitive pressure.",
+        "why": "Offers a comprehensive breakdown of OpenAI's major model release and its market context.",
         "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
         "via": "Latent Space",
         "kind": "post",
         "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video,…",
-        "image": "img/voices/b4ac807f8d77.jpg",
         "video": "35ZWesLrv5A"
       },
       {
-        "id": "ee9a46c1cdca",
-        "person": "Simon Willison",
-        "why": "Shares early humorous and experimental tests pushing OpenAI's newest flagship model to its creative limits.",
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-        "via": "Simon Willison",
+        "id": "82451129123e",
+        "person": "Ethan Mollick",
+        "why": "Highlights the very real friction AI introduces into early-career hiring and candidate assessment.",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g",
+        "via": "Bluesky",
         "kind": "post",
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling. It's only been generally available for about 48 hours, but…"
-      },
-      {
-        "id": "9a633cb62f88",
-        "person": "Simon Willison",
-        "why": "Explores a creative integration of SQLite databases with the decentralized AT Protocol and Bluesky ecosystem.",
-        "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
-        "via": "Simon Willison",
-        "kind": "post",
-        "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky. dbshare.town by Alex Garcia is a neat new…",
-        "image": "img/voices/9a633cb62f88.jpg"
+        "title": "For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the…"
       }
     ],
     "people": [
       "Ethan Mollick",
+      "Nathan Lambert",
       "Simon Willison",
       "swyx"
     ],
     "from_posts": 50,
     "reported": 0,
     "portraits": {
-      "Simon Willison": "img/people/simon-willison.jpg",
+      "Ethan Mollick": "img/people/ethan-mollick.jpg",
       "swyx": "img/people/swyx.jpg",
-      "Ethan Mollick": "img/people/ethan-mollick.jpg"
+      "Simon Willison": "img/people/simon-willison.jpg"
     },
     "portrait_credits": [
       "Bluesky"

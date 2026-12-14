@@ -1,6 +1,98 @@
 [
   {
     "explainer": {
+      "what_it_means": "Programmatic Inference translates user requests into Python programs equipped with automated checks and model judgments. When a check fails, the program automatically retries the call with feedback before returning the final output.",
+      "terms": [
+        {
+          "term": "Programmatic Inference (ProgInf)",
+          "meaning": "A technique that translates a user prompt into a script containing programmatic logic and model calls to verify and correct outputs."
+        },
+        {
+          "term": "Mellea",
+          "meaning": "An open-source Python library used by the program generator to support model calls, checks, and repair."
+        },
+        {
+          "term": "LoRA adapter",
+          "meaning": "A parameter-efficient fine-tuning method used to train the program generator."
+        }
+      ],
+      "watch_next": []
+    },
+    "benchmarks": [
+      {
+        "model": "Granite 4.1 (3B) with ProgInf",
+        "benchmark": "instruction-following benchmarks",
+        "score": "42.1"
+      },
+      {
+        "model": "Granite 4.1 (8B) direct",
+        "benchmark": "instruction-following benchmarks",
+        "score": "41.0"
+      }
+    ],
+    "audiences": {
+      "builders": "Developers can use Programmatic Inference to incorporate automated checks and retries into AI applications and agents via the Mellea library.",
+      "business": "Enterprises can achieve higher instruction-following performance with smaller base models, as demonstrated by the 3B model matching direct 8B performance.",
+      "investors": "IBM Research is developing training and inference recipes like ProgInf to improve model reliability without full retraining."
+    },
+    "id": "91f25bb73689",
+    "headline": "IBM Research introduces Programmatic Inference for self-verifying programs",
+    "summary": "IBM Research has introduced Programmatic Inference (ProgInf), a training and inference recipe that compiles requests into Python programs with self-verifying checks. Demonstrated with Granite 4.1 (3B and 8B), the approach raised average instruction-following scores by 4.7 and 5.3 points compared to direct answering.",
+    "why_it_matters": "By automating the detection and correction of checkable requirements during inference, ProgInf reduces the need for external application harnesses to manage retries and revisions.",
+    "category": "research",
+    "lab": "IBM Research",
+    "model_name": "Granite 4.1",
+    "model_type": "Language",
+    "tags": [
+      "Programmatic Inference",
+      "Granite 4.1",
+      "IBM Research",
+      "Mellea",
+      "LoRA"
+    ],
+    "quotes": [
+      {
+        "text": "ProgInf is a training and inference recipe that can be applied to different models.",
+        "speaker": "Sung An",
+        "speaker_role": "Researcher",
+        "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+      }
+    ],
+    "score": 6,
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "source_id": "huggingface",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+    "sources": [
+      {
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "publisher": "Hugging Face blog",
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs"
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2026-12-14T21:49:44+00:00",
+    "created_at": "2026-12-14T21:51:09+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 0
+    },
+    "cover": "Granite 4.1",
+    "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "The UK competition regulator has ordered Meta to let competing artificial intelligence tools operate on WhatsApp while it investigates whether the company unfairly favored its own assistant, Muse. This temporary measure keeps access open under previous terms until the investigation concludes.",
       "terms": [
         {
@@ -185,6 +277,113 @@
   },
   {
     "explainer": {
+      "what_it_means": "Users can now use natural language descriptions to instruct the Claude AI chatbot to design custom home screen widgets for iPhones, iPads, and Android devices. These widgets display information pulled from approved websites or connected apps and refresh automatically every 15 to 60 minutes.",
+      "terms": [
+        {
+          "term": "Widget",
+          "meaning": "A small software application or component displayed on a device's home screen that provides quick access to information or specific app functions."
+        },
+        {
+          "term": "App connection",
+          "meaning": "The ability for an AI model to interact with external applications, databases, or services to retrieve or send information."
+        },
+        {
+          "term": "Beta",
+          "meaning": "A testing phase where a new feature is released to a subset of users before a full public rollout."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers and mobile engineers can note that Claude now generates functional UI components pulling from connected apps and websites, while consuming user plan usage limits for recurring background refreshes.",
+      "business": "Executives and product teams see mobile AI integration expanding into home screen interfaces, creating new engagement loops that compete with native apps and other platform-level AI features.",
+      "investors": "Valuation and market position for Anthropic are reinforced as they bundle advanced customization features into higher-tier subscriptions (Pro, Max, Ultra) to drive tier adoption."
+    },
+    "id": "a44d7caa93a3",
+    "headline": "Anthropic adds custom mobile home screen widget creation to Claude",
+    "summary": "Anthropic updated Claude to let users build custom home screen widgets for iPhone, iPad, and Android devices using natural language prompts. The feature is available in beta for Pro, Max, and Ultra subscribers.",
+    "why_it_matters": "The feature brings conversational AI generation directly to mobile home screens, allowing users to build live interfaces like scoreboards and work dashboards without writing code.",
+    "category": "models",
+    "lab": "Anthropic",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "iOS",
+      "Android",
+      "Widgets"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://techmeme.com/261214/p38",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?resize=1200,628",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261214/p38",
+        "publisher": "techmeme.com",
+        "title": "Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans (Claude)"
+      },
+      {
+        "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets",
+        "publisher": "9to5Mac",
+        "title": "Claude has a clever new trick for your iPhone Home Screen"
+      },
+      {
+        "url": "https://engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices",
+        "publisher": "Engadget",
+        "title": "Claude can build widgets for iOS and Android devices"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Anthropic Claude custom widgets iPhone iPad Android home screen",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets"
+        }
+      ],
+      "note": "Independent reputable tech outlets including 9to5Mac, Engadget, and Digital Trends report that Anthropic has launched a beta feature allowing Pro, Max, and Ultra users to ask Claude to build custom wi",
+      "added": [
+        "9to5Mac",
+        "Engadget"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Anthropic introducing custom widget building for mobile home screens expands agentic integration into everyday devices."
+    },
+    "published_at": "2026-12-14T18:10:00+00:00",
+    "created_at": "2026-12-14T21:51:09+00:00",
+    "thread": "t-954bcbcf2b41",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 0
+    },
+    "cover": "Claude",
+    "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "OpenAI released a macOS interface called Skydive that allows users to control their computers using voice or text prompts. Instead of analyzing static screenshots sequentially, the system processes a live video feed and audio stream directly through the GPT-6.1 Terra model to execute computer tasks faster.",
       "terms": [
         {
@@ -304,6 +503,77 @@
   },
   {
     "explainer": {
+      "what_it_means": "As frontier AI models become more powerful, policymakers and researchers are discussing how independent third-party assessments should be used to govern the industry. The core challenge is balancing strict oversight to ensure safety against avoiding heavy burdens that could slow down innovation and harm startups.",
+      "terms": [
+        {
+          "term": "FDA-like approval process",
+          "meaning": "An approach to governance where regulators approve products before release, similar to how the Food and Drug Administration approves drugs."
+        },
+        {
+          "term": "Regulatory capture",
+          "meaning": "The risk that regulators write rules that benefit large incumbent firms at the expense of startups."
+        },
+        {
+          "term": "Downside exposure",
+          "meaning": "The problem where regulators face blame for failures but receive no reward for successes, leading to overly cautious rules."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Top-down regulation or advisory assessments could impact how frontier AI models are built, tested, and deployed.",
+      "business": "Debates around independent third-party technical assessments highlight tensions between government oversight, regulatory capture, and startup competition.",
+      "investors": "Regulatory frameworks and potential FDA-like approval processes could alter market dynamics, affecting industry incumbents and new entrants."
+    },
+    "id": "6b47347d51fb",
+    "headline": "Evaluating third-party technical assessment and governance for frontier AI",
+    "summary": "OpenAI published a post by Dean Ball examining the role of independent third-party technical assessments in frontier AI governance. The piece explores the challenges of balancing government oversight, regulatory capture, and industry innovation.",
+    "why_it_matters": "How policymakers decide to structure third-party assessments will directly determine whether safety oversight stifles startup competition or remains too weak to prevent harm.",
+    "category": "safety",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "AI governance",
+      "regulation",
+      "third-party assessment"
+    ],
+    "quotes": [],
+    "score": 6,
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source_id": "openai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+    "sources": [
+      {
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "publisher": "OpenAI",
+        "title": "Is insurance the answer?"
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2026-12-14T18:00:00+00:00",
+    "created_at": "2026-12-14T21:51:09+00:00",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 0,
+      "business": 3,
+      "investors": 0
+    },
+    "cover": "Dean Ball",
+    "trackers": [
+      "ai-regulation"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Applied Digital has filed a lawsuit against Tom Burke, the Chief Revenue Officer of competitor Nscale, accusing him of stealing trade secrets for a year after leaving his position as Applied Digital's CRO in 2025.",
       "terms": [],
       "watch_next": []
@@ -405,6 +675,229 @@
       "via": "Wikimedia"
     },
     "trackers": []
+  },
+  {
+    "explainer": {
+      "what_it_means": "Apple CEO John Ternus stated that he uses AI tools multiple times daily for tasks such as locating photos and messages, using visual intelligence, and answering queries. He defended the company's strategy of focusing on privacy and security rather than releasing technology hastily.",
+      "terms": [
+        {
+          "term": "Siri AI",
+          "meaning": "Apple's virtual assistant upgraded with artificial intelligence features."
+        },
+        {
+          "term": "visual intelligence",
+          "meaning": "Apple's feature allowing users to use the device camera to ask questions about their surroundings."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Apple devices are positioned as hardware platforms intended to support third-party AI tools alongside its own Siri AI.",
+      "business": "Apple defends its deliberate AI rollout speed, prioritizing privacy and security features over rapid feature releases while facing competition from Google, Microsoft, and Meta.",
+      "investors": "Apple avoids heavy spending on proprietary foundational AI models while its devices remain positioned as hubs for diverse AI tools."
+    },
+    "id": "179742684c55",
+    "headline": "Apple CEO John Ternus says he uses AI daily and defends strategy",
+    "summary": "Apple CEO John Ternus defended the company's artificial intelligence strategy on the OMR Podcast, stating that he uses Siri AI many times a day. He emphasized that Apple aims to build features people love while protecting privacy and security rather than shipping technology for its own sake.",
+    "why_it_matters": "The comments provide insight into Apple's internal adoption of its own virtual assistant features amidst ongoing industry scrutiny over its competitive position against rivals like Google and Microsoft.",
+    "category": "voices",
+    "lab": "Apple",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Apple",
+      "John Ternus",
+      "Siri AI",
+      "artificial intelligence"
+    ],
+    "quotes": [
+      {
+        "text": "I don’t think we’re taking on a passive role",
+        "speaker": "John Ternus",
+        "speaker_role": "CEO of Apple",
+        "source_url": "https://theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
+      }
+    ],
+    "score": 7,
+    "url": "https://theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "source_id": "verge-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0%2C5.2063996553462%2C100%2C78.524215886627&w=1200",
+    "sources": [
+      {
+        "url": "https://theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+        "publisher": "The Verge AI",
+        "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri"
+      },
+      {
+        "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for",
+        "publisher": "9to5Mac",
+        "title": "John Ternus highlights two things he uses Siri AI for"
+      },
+      {
+        "url": "https://finance.yahoo.com/markets/stocks/article/apple-ceo-john-ternus-calls-ai-profoundly-important-but-wont-ship-technology-for-technologys-sake-171743414.html",
+        "publisher": "Yahoo Finance",
+        "title": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake"
+      },
+      {
+        "url": "https://msn.com/en-us/technology/tech-companies/apple-ceo-john-ternus-hit-back-at-endless-siri-criticism-and-claims-it-s-behind-in-the-ai-race/ar-AA2jwixs",
+        "publisher": "Insider on MSN",
+        "title": "Apple CEO John Ternus hit back at endless Siri criticism and claims it's behind in the AI race"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "John Ternus AI OMR podcast Apple",
+          "found": "7"
+        },
+        {
+          "do": "read",
+          "site": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for"
+        }
+      ],
+      "note": "Multiple independent outlets (including 9to5Mac, Yahoo Finance, and The Verge) report on Apple CEO John Ternus's statements during his appearance on the German OMR Podcast regarding Apple's approach t",
+      "added": [
+        "9to5Mac",
+        "Yahoo Finance",
+        "Insider on MSN"
+      ]
+    },
+    "editor": null,
+    "published_at": "2026-12-14T17:37:01+00:00",
+    "created_at": "2026-12-14T21:51:09+00:00",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 0,
+      "business": 3,
+      "investors": 0
+    },
+    "cover": "John Ternus",
+    "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "NVIDIA is taking a minority ownership stake in LTN Compute, an artificial intelligence infrastructure subsidiary of Larsen and Toubro (L&T). The funding is intended to help LTN Compute build and deploy specialized data center infrastructure in India to serve businesses and research labs.",
+      "terms": [
+        {
+          "term": "AI factory",
+          "meaning": "Specialized data centers designed to process massive amounts of data to train and run artificial intelligence models."
+        },
+        {
+          "term": "Compute infrastructure",
+          "meaning": "Processing power required to run heavy AI workloads and computations."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers and engineers can expect broader availability of high-performance compute infrastructure as LTN Compute rolls out AI factory infrastructure in India.",
+      "business": "Enterprises, hyperscalers, neoclouds, and frontier labs in India gain a new domestic provider for high-performance compute infrastructure through NVIDIA's stake in LTN Compute.",
+      "investors": "NVIDIA is expanding its financial footprint in India's sovereign AI market, which is projected to become a $126 billion opportunity by 2030."
+    },
+    "id": "a56c2778c533",
+    "headline": "Nvidia to acquire 14% stake in L&T AI subsidiary LTN Compute",
+    "summary": "NVIDIA has agreed to acquire up to a 14.04% stake in LTN Compute, an artificial intelligence infrastructure subsidiary of Larsen and Toubro (L&T), for ₹218.6 Cr. The investment will enable LTN Compute to roll out AI factory infrastructure in India and offer compute resources to enterprises.",
+    "why_it_matters": "The deal strengthens local capacity for sovereign AI infrastructure in India as domestic conglomerates and international chipmakers compete for market share.",
+    "category": "industry",
+    "lab": "NVIDIA",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "NVIDIA",
+      "L&T",
+      "India",
+      "AI infrastructure",
+      "LTN Compute"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr",
+    "source_id": "inc42",
+    "desk": "india",
+    "ai_relevance": "core",
+    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/nvidia-gpu-social.jpg",
+    "sources": [
+      {
+        "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr",
+        "publisher": "Inc42",
+        "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr"
+      },
+      {
+        "url": "https://msn.com/en-in/news/other/nvidia-picks-up-14-stake-in-l-t-s-ai-infra-arm-for-rs-219-cr/ar-AA2jxV2u",
+        "publisher": "The Times of India on MSN",
+        "title": "Nvidia picks up 14% stake in L&T’s AI infra arm for Rs 219 cr"
+      },
+      {
+        "url": "https://marketscreener.com/news/ltn-compute-private-limited-announced-that-it-expects-to-receive-inr-14-571-billion-in-funding-from-ce7850deda8df02c",
+        "publisher": "MarketScreener",
+        "title": "Ltn Compute Private Limited announced that it expects to receive INR 14.571 billion in funding from NVIDIA Corporation, Vyoma.AI Limited"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "NVIDIA LTN Compute stake L&T 219 Cr",
+          "found": "4"
+        },
+        {
+          "do": "search",
+          "q": "Nvidia LTN Compute stake L&T Rs 219 cr",
+          "found": "2"
+        },
+        {
+          "do": "read",
+          "site": "The Times of India on MSN",
+          "url": "https://msn.com/en-in/news/other/nvidia-picks-up-14-stake-in-l-t-s-ai-infra-arm-for-rs-219-cr/ar-AA2jxV2u"
+        }
+      ],
+      "note": "Multiple reputable news outlets, including The Times of India and Inc42, report that Nvidia is acquiring up to a 14.04% stake in L&T's AI infrastructure subsidiary LTN Compute for approximately ₹219 c",
+      "added": [
+        "The Times of India on MSN",
+        "MarketScreener"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Nvidia takes a 14% stake in L&T's AI infrastructure arm, marking a significant hardware and cloud play in India.",
+      "dig": true
+    },
+    "published_at": "2026-12-14T17:35:25+00:00",
+    "created_at": "2026-12-14T21:51:09+00:00",
+    "sectors": [],
+    "regions": [
+      "india"
+    ],
+    "deal": {
+      "type": "investment",
+      "company": "NVIDIA",
+      "amount": "₹218.6 Cr",
+      "usd": null
+    },
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 3
+    },
+    "cover": "14%",
+    "photo_local": true
   },
   {
     "explainer": {
