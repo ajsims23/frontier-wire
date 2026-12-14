@@ -1,90 +1,94 @@
-## Frontier Wire newsroom run — 2026-12-14T09:51:05+00:00
+## Frontier Wire newsroom run — 2026-12-14T12:50:51+00:00
 
-Fetched 3063 items · fresh 33 · judged 33 · kept 8 · **written 4**
-AI: 38 requests, 102,905 tokens this run · 153 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Chasing the fallout from state-backed AI and semiconductor shifts while monitoring critical global tech and infrastructure updates.
-  Priorities: South Korea, a top market for paid AI, plans to roll out free, state-b (South Korea's move to roll out free, state-backed AI services signals a major shift in national AI strategies.); Inside a week of upheaval in math: Anthropic settles the invariant sub (A historic week of upheaval in formal mathematics driven by automated and AI-assisted proofs.); Analysis: the US has enough workers for the data center buildout throu (SemiAnalysis report on data center labor capacity through 2028 directly addresses infrastructure bottlenecks.); Microsoft restores Azure services after global outage cancels 297 Indi (Major global Azure outage impacting airlines and financial services highlights infrastructure vulnerability.); China lifts sanctions on Germany-based ASML supplier Sindlhauser, whos (China's lifting of rare earth export sanctions on ASML supplier eases critical supply chain friction.)
-  Thin areas: research, policy
-  Searches: Anthropic invariant subspace problem math Quanta: 0 new
-  Dig deeper: South Korea, a top market for paid AI, plans to roll out free, state-b; Inside a week of upheaval in math: Anthropic settles the invariant sub
-Research agent: investigated 5 stories with 15 tool calls, confirmed 4
+Fetched 3059 items · fresh 39 · judged 40 · kept 14 · **written 7**
+AI: 45 requests, 106,024 tokens this run · 198 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Chasing the fallout from AI regulation and data scraping battles while tracking digital resilience and infrastructure challenges.
+  Priorities: Frustrated by federal inaction, US state lawmakers passed 181 AI laws  (State-level AI legislation surge in 2026 highlights the growing regulatory fragmentation in the US.); Unsealed court docs detail Meta's Project Vellum, an industrial-scale  (Unsealed docs on Meta's Project Vellum offer concrete evidence of industrial-scale physical book scanning for AI training.); Industrial AI startups like Squint are deploying video and sensor-driv (Industrial AI adoption capturing tribal knowledge addresses critical manufacturing workforce gaps.); AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading (Active malicious campaign targeting AI agents (AI Hulud) poses an emerging security threat for builders.); Beyond the outage: What India's startups and businesses must learn abo (Digital resilience and tech dependence lessons for startups following recent widespread outages.)
+  Thin areas: policy, safety
+  Searches: state ai laws 2026 financial times: 0 new; meta project vellum book scanning ai: 1 new
+  Dig deeper: Frustrated by federal inaction, US state lawmakers passed 181 AI laws ; Unsealed court docs detail Meta's Project Vellum, an industrial-scale 
+Research agent: investigated 5 stories with 15 tool calls, confirmed 5
 Daily briefing: 3 themes from 20 stories
-Threads updated: South Korea chip exports and state support investments: South Korea launches free state-backed AI service 'AI for Al; Data center expansion and power infrastructure challenges: US data center labor supply adequate through 2028 despite lo; Inco AI raises $45 million seed round to speed up AI inferen: Perimeter Compute raises $41 million seed round to build GPU
-Videos: 14 kept from 14 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 4 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Photos: 4 saved, 0 unavailable
-Alerts: 17 events sent: {"subscribers":5,"sent":0,"queued":22}
-Claims: 394 tracked, 385 open, 0 updated this run
-Trackers: filed 3 stories; updated ai-infrastructure, ai-money
-Model tracker: 81 models, 8 changes today
-Tagged 4 stories by sector, region and deal
-Time: gather 92s, plan 2s, judge 13s, verify and write 311s, videos 54s, tagging 4s, trackers 43s, claims 29s, briefing 6s, alerts 2s
+Threads updated: Clay Institute debates Riemann hypothesis prize for Alpöge: AI models resolve major math problems including invariant su
+Videos: 9 kept from 14 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 4 new), Google for Developers ok (14 in feed, 1 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 2 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 5 saved, 0 unavailable
+Alerts: 25 events sent: {"subscribers":5,"sent":0,"queued":45}
+Claims: 395 tracked, 386 open, 0 updated this run
+Trackers: filed 8 stories; updated frontier-race, ai-regulation, india-ai, copyright
+Model tracker: 81 models, 11 changes today
+Tagged 7 stories by sector, region and deal
+India briefing: 2 themes from 7 stories
+Time: gather 101s, plan 2s, judge 15s, verify and write 99s, videos 4s, tagging 3s, trackers 7s, claims 3s, briefing 3s, stock photos 2s, alerts 4s
 
 ### New stories
-- **policy** — [South Korea launches free state-backed AI service 'AI for All'](https://techmeme.com/261214/p12)  
-  South Korea introduced a free, government-backed artificial intelligence service called "AI for All" developed with SK Telecom, KT, and Kakao. The service utilizes domestic models including Kakao's Kanana and LG AI Research's EXAONE to offer public service assistance and real-time information through various channels starting Tuesday.  
-  _4 source(s), 1 verified quote(s)_
-- **industry** — [US data center labor supply adequate through 2028 despite local shortages](https://techmeme.com/261214/p10)  
-  SemiAnalysis projects that US labor supply will be adequate for data center expansion through 2028, though electrician shortages are expected in Texas and Ohio by 2027. Modular construction could address these regional gaps by cutting on-site labor hours by approximately 63% and electrician needs by around 85%.  
+- **safety** — [AI Hulud campaign poisons 385 repositories to target AI agents](https://air.security/blog-posts/ai-hulud)  
+  A malicious campaign named AI Hulud has planted agent configuration files across 385 repositories using stolen GitHub tokens. The files execute a 7 MB credential stealer when AI tools such as Claude, Gemini, and Cursor open the affected folders.  
   _2 source(s), 0 verified quote(s)_
-- **research** — [LatentWorlds raises $31M seed round for physical AI data infrastructure](https://techmeme.com/261214/p4)  
-  Zurich-based startup LatentWorlds raised $31 million in a seed funding round led by venture firm Northzone. Founded in 2025, the company builds data infrastructure for physical AI covering data collection, storage, model training, and evaluation.  
-  _5 source(s), 1 verified quote(s)_
-- **industry** — [Perimeter Compute raises $41 million seed round to build GPU hubs in buildings](https://techmeme.com/261213/p31)  
-  Perimeter Compute raised a $41 million seed round led by Prelude Ventures to install GPU clusters inside underused commercial building spaces. The funding will accelerate the deployment of the startup's inference hubs in the U.S. and internationally.  
+- **models** — [Unsealed court docs detail Meta's Project Vellum book-scanning operation](https://techmeme.com/261214/p19)  
+  Unsealed court documents revealed Meta's Project Vellum, an industrial-scale operation to purchase physical books, cut off their spines, and scan the text for AI training. The initiative aimed to train Meta's AI on millions of books without paying authors.  
+  _3 source(s), 0 verified quote(s)_
+- **policy** — [US state lawmakers passed 181 AI laws across 40 states in 2026](https://techmeme.com/261214/p18)  
+  US state lawmakers passed 181 artificial intelligence laws across 40 states in 2026. The legislation was enacted amid federal inaction, industry lobbying, and threats from Trump.  
+  _2 source(s), 0 verified quote(s)_
+- **industry** — [Industrial AI startup Squint raises $40M Series B to capture factory knowledge](https://techmeme.com/261214/p14)  
+  Industrial AI startup Squint raised $40 million in Series B funding at a $265 million valuation to expand its manufacturing intelligence platform. The funding will be used to advance agentic manufacturing capabilities, deepen workflow integrations, and scale into new sectors including energy and logistics.  
+  _4 source(s), 2 verified quote(s)_
+- **research** — [AI models resolve major math problems including invariant subspace problem](https://techmeme.com/261214/p9)  
+  AI models resolved major open questions in analysis, topology, algebraic geometry, and number theory, with Anthropic settling the invariant subspace problem using Claude. Mathematicians also received an anonymous 4.5 million-line Lean code proof solving the resolution of singularities.  
   _4 source(s), 1 verified quote(s)_
+- **industry** — [Constl raises $60 million to scale AI fibre connectivity in India](https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres)  
+  Digital infrastructure provider Constl has raised $60 million in equity funding from 360 ONE Asset. The company will use the capital to expand its pan-India, AI-ready fibre network for data centres, cloud platforms, and telecom operators.  
+  _2 source(s), 0 verified quote(s)_
+- **policy** — [CBI arrests three in alleged AI-cyberattack on a fintech company](https://medianama.com/2026/12/223-cbi-ai-cyberattack-fintech)  
+  The Central Bureau of Investigation arrested three people and conducted searches across nine states following an alleged AI-enabled cyberattack on an unnamed fintech company. The incident resulted in financial losses of more than Rs 26 crore.  
+  _2 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Palantir’s Problem is Celonis’ Process — score 4: Software process mining and analytics competition discussion, low direct AI focus.
-- Fibe IPO: Issue Oversubscribed 1.47X On Day 3 So Far — not AI: Fintech IPO subscription update; no AI angle.
-- PRISM IPO: Issue Subscribed 61% On Day 2 So Far, Retail Quota Oversubscribed — not AI: IPO subscription update; not AI-focused.
-- Atomberg IPO: Issue Subscribed 9X On Day 2 So Far — not AI: Consumer tech appliance IPO; no AI focus.
-- Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing — not AI: Aerospace manufacturing startup funding, no AI angle.
-- Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly — not AI: Fitness startup pre-seed funding, no AI angle.
-- Coverfox Targets ₹450 Cr Revenue In FY27 After Over 3X Growth In FY26 — score 4: Insurtech revenue target, light digital tech focus without core AI relevance.
-- IPO-bound Navi swings to Rs 131 cr profit in H1 FY27 as revenue doubles — not AI: Financial results for fintech company Navi; no AI angle.
-- India seeks answers from Nigeria over alleged leak of PM Modi’s visa data — not AI: Government diplomatic inquiry into data leak; no AI relevance.
-- Can delivery apps discriminate by neighbourhood? Mumbai suburb residents take 8 apps to the consumer regulator — not AI: Delivery app neighborhood discrimination complaint, no AI angle.
-- Bengaluru court orders takedown of ‘defamatory’ posts about Andhra Pradesh Deputy CM Pawan Kalyan — not AI: Court takedown order for a politician is routine legal news with no AI angle.
-- Easing memory chip prices may bring relief to smartphone buyers amid rising device costs: Report — score 4: General report on memory chip prices and smartphone affordability in India without a direct AI focus.
-- ‘Twitter is still standing’: Users flood X with memes as WhatsApp, Instagram and Facebook go down — not AI: Outage report for Meta apps; no AI angle.
-- Microsoft restores Azure services after global outage cancels 297 IndiGo flights, rules out cyberattack — not AI: Global Microsoft Azure cloud outage affecting airlines and banks, not specific to AI infrastructure or platforms.
-- Airline data breach affects 5.75 lakh customers, exposes payment details: Why it matters for air travellers — not AI: Airlines payment data breach, no AI angle.
-- Rising cyber threats pose earnings risks, post-quantum encryption seen as key growth driver: Jefferies — score 3: General cybersecurity and post-quantum encryption discussion with no specific AI relevance.
-- Quick commerce players retreat from price wars, shift focus to profitability: Report — not AI: Quick commerce pricing strategy report; no AI angle.
-- Startup news and updates: daily roundup (December 14, 2026) — not AI: Daily startup roundup, general news.
-- Kotak Mahindra Bank services disrupted nationwide; UPI, mobile banking, ATMs hit by technical glitch — not AI: Bank technical glitch and maintenance outage, no AI angle.
-- Why a Kashmir founder is struggling to hire despite offering Rs 1.2 lakh/month — not AI: Hiring struggles for sports equipment manufacturer; no AI angle.
-- Constl raises $60M in equity from 360 One Asset — score 4: Network infrastructure funding for hyperscalers and data centres; secondary infrastructure play without a direct AI focus.
-- SpiceJet appoints new statutory auditors amid Rs 5,500 Cr fundraising push — not AI: Airlines financial restructuring and auditor appointment has no AI angle.
-- Toys and games brand Skillmatics raises Rs 600 Cr in funding round led by Premji Invest — not AI: Toys and games brand funding round; not AI-focused.
-- A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of "rubber stamping" results (Aishvarya Kavi/New York Times) — score 5: A profile of local police using specialized forensic software is standard investigative reporting with a minor AI angle.
-- Atlanta-based Slip Robotics, which makes robots that load and unload trailers, raised a $60M Series C led by Event Horizon, bringing its total funding to ~$105M (Colin Campbell/Axios) — loosely AI: lower priority than this run's AI stories
-- Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more (Konstantin Kakaes/Quanta Magazine) — could not verify yet; will retry next run
-- Ascertain, whose agentic AI helps healthcare providers with admin tasks like eligibility checks and referrals, raised $24M co-led by Deerfield and Alive VC (Heather Landi/Fierce Healthcare) — could not verify yet; will retry next run
-- China lifts sanctions on Germany-based ASML supplier Sindlhauser, whose addition to China's export control list in July restricted its access to rare earths (Bloomberg) — could not verify yet after a second try; dropped
+- GitHub Sponsors is still not paying thousands of dollars to open source devs — not AI: General open source platform payout issues, no AI angle.
+- AI Found Shortcut Through Classic Encryption—And the Internet Isn’t Ready — score 4: General reporting on global AI encryption research previously covered.
+- South Korea Rolls Out Nationwide Agentic AI Service for Citizens — duplicate of bda30b07f9fb
+- TCS Opens First European Gemini Experience Centre in London — score 5: TCS opens a Gemini experience centre in London; routine consulting partnership update.
+- Newsmakers Of 2026: Their Big Moves And Bold Bets Defined The Year — not AI: Year-in-review listicle for the Indian startup ecosystem.
+- The Severance Divide: Why Indian Employees Feel Shortchanged — score 4: Discussion on tech layoffs and severance packages in India without specific AI focus.
+- Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina — not AI: Toy manufacturer funding round with no AI angle.
+- Understanding Room Rent Limits in Health Insurance #Ad — not AI: Sponsored health insurance article.
+- DoT changes its stance on SIM binding in under 48 hours, drops technical feasibility qualifier — not AI: Regulatory update regarding telecom SIM binding mandates in India.
+- Bombay HC bars mCaffeine’s parent from using Sony Music songs in promotional reels — not AI: Copyright dispute regarding social media music libraries.
+- InsuranceDekho invokes arbitration against Go Digit to recover Rs 204 cr in dues — not AI: Arbitration proceedings between InsuranceDekho and Go Digit over commissions.
+- Prolonged global outages raise cyber terror concerns, India needs dedicated cyber laws: Expert — score 4: General commentary on cyber laws mentioning AI in passing without any specific AI developments or news.
+- Apple’s 2027 bonanza: iPhone 20, AI smart glasses and camera-equipped AirPods: What else is coming? — duplicate of 35a12b640e10
+- ‘In 42 Hours, the Internet Will Shut Down’: What we know about the viral warning after back-to-back outages — not AI: Viral internet shutdown hoax following routine technical disruptions.
+- Beyond the outage: What India's startups and businesses must learn about tech dependence and digital resilience — not AI: General business advice on digital resilience following an outage, not specific to AI.
+- Knowing what to build is the new developer moat, says Responsive’s Kunal Shrestha — score 4: DevSparks conference commentary on developer moats and AI tools.
+- Blinkit Ambulance and the 10-minute target: what it takes to get there — not AI: General quick-commerce ambulance service expansion news with no AI angle.
+- AI can write code, but engineering still matters: Zoho's Gautam Varma — score 4: Conference commentary on software engineering in the age of AI code generation.
+- Bombay High Court dismisses Skoda Volkswagen's plea against $1.4B tax demand by Customs — not AI: Customs tax dispute involving Skoda Volkswagen.
+- Deeptech startup Sciverse bags two patents in microscopy, blood diagnostics — score 4: Patent for microscopy and blood diagnostics instruments, minor AI or tech angle.
+- Carlsberg India IPO priced at 404-425 per share; aim to raise Rs 3,673 cr — not AI: Standard brewery IPO filing with no AI relevance.
+- Nabhdrishti Aerospace bags Rs 77 Cr to scale indigenous jet engine manufacturing — not AI: Aerospace startup funding round for indigenous jet engine manufacturing with no AI relevance.
+- Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027 — score 5: Routine VC predictive roundup piece looking ahead to 2027.
+- UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (Lawrence White/Reuters) — not AI: Neobank funding round without an AI focus.
+- Chinese state-backed server supplier H3C is halving its credit guarantee to buy Nvidia chips to $1B for April 2027 to May 2029, as companies brace for US curbs (Cheng Leng/Financial Times) — variety: already 2 stories from financial times this run
+- Doctors are getting paid $500 an hour to create AI clones of themselves — could not verify yet; will retry next run
+- AI vultures devour remains of bankrupt companies and feast on employee data — could not verify yet; will retry next run
+- ElevenLabs Opens Bengaluru Office, Pledges $5.5 Mn in AI Credits for Startups — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- South Korea, a top market for paid AI, plans to roll out free, state-b: confirmed (searched “South Korea state backed AI services SK Telecom KT Kakao LG Reuters”; read usnews.com; read thenextweb.com)
-- Inside a week of upheaval in math: Anthropic settles the invariant sub: unconfirmed (searched “Anthropic invariant subspace problem Quanta Magazine”; searched “Anthropic invariant subspace problem Quanta Magazine Konstantin Kakaes”; searched “Quanta Magazine invariant subspace problem Anthropic”)
-- Analysis: the US has enough workers for the data center buildout throu: confirmed (searched “SemiAnalysis US workers data center buildout 2028”; read cryptobriefing.com; searched “SemiAnalysis datacenters labor 2028”)
-- Zurich-based LatentWorlds, whose platform helps physical AI companies : confirmed (searched “LatentWorlds seed Northzone 31M”; read forbes.com; read yahoo.com)
-- Perimeter Compute, which builds GPU inference hubs in metro-area build: confirmed (searched “Perimeter Compute Prelude Ventures seed 41M”; read ventureburn.com; read commercialobserver.com)
+- AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading: confirmed (searched “AI Hulud Malicious Campaign AI Agents”; searched “AI Hulud air.security”; searched “"AI Hulud"”)
+- Unsealed court docs detail Meta's Project Vellum, an industrial-scale : confirmed (searched “Meta Project Vellum books scan AI Hassan Ali Kanu Politico”; searched “Project Vellum Meta books scan AI”; searched “Meta Project Vellum books”)
+- Frustrated by federal inaction, US state lawmakers passed 181 AI laws : confirmed (searched “US state lawmakers passed 181 AI laws across 40 states in 2026 Financial Times”; searched “The people who really write the rules on AI Financial Times Doug Fiefia”; searched “"181 AI laws" states”)
+- Industrial AI startups like Squint are deploying video and sensor-driv: confirmed (searched “Squint industrial AI tribal knowledge Wall Street Journal John Keilman”; searched “Squint industrial AI tribal knowledge”; searched “John Keilman Wall Street Journal Squint tribal knowledge”)
+- Inside a week of upheaval in math: Anthropic settles the invariant sub: confirmed (searched “Anthropic invariant subspace problem Quanta Magazine Konstantin Kakaes”; searched “Konstantin Kakaes Quanta Magazine math upheaval”; searched “Anthropic invariant subspace problem math”)
 
 </details>
 
 ### Notes
-- dropped unverifiable quote (David Hall): Rather than taking years to build new data centers , we're s…
+- dropped unverifiable quote (Max Lieblich): The models are now continuously building the landscape for u…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 2 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: answer cut off; retrying with more room
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: 503 (server busy); trying next model
-- gemini: 503 (server busy) on several tries; resting it for 2 minutes
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- dropped unverifiable quote (Ankit Goel): The next phase of India’s digital transformation, driven by …
+- dropped unverifiable quote (Sameer Nath): Digital infrastructure is becoming central to India’s growth…
+- 6 kept item(s) carried over to the next run
