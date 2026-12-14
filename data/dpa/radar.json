@@ -3130,6 +3130,29 @@
    "rationale": "LiteLLM could be evaluated for managing API routing, model fallback, and cost governance across our internal automation pipelines.",
    "updated": "2026-12-14",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "ai-hulud": {
+   "key": "ai-hulud",
+   "name": "AI Hulud",
+   "first_seen": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "from": "",
+     "to": "hold",
+     "why": "Malicious repository campaign targets AI agents with credential stealers. DPA must secure repositories and inspect configuration files before letting assistants or agents ingest external project folders."
+    }
+   ],
+   "evidence": [
+    "146a1428f803"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "Malicious repository campaign targets AI agents with credential stealers. DPA must secure repositories and inspect configuration files before letting assistants or agents ingest external project folders.",
+   "updated": "2026-12-14",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3140,6 +3163,7 @@
   "10e9675f3c04",
   "10ea7589f03e",
   "1184d3a025fd",
+  "146a1428f803",
   "162a97a1c877",
   "1d0b49e9508f",
   "1e0e00092e48",
@@ -3311,44 +3335,44 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-14T08:20:56+00:00",
+ "updated_at": "2026-12-14T14:20:49+00:00",
  "takeaways": {
-  "written_at": "2026-12-14T05:20:51+00:00",
-  "sig": "claude-code:assess|ergo:assess|gpt-6-2-astra:assess|gpt-6-3-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|microsoft-agent-framework:hold|minimax:hold|muse-ember:assess|muse-personal-ai-agent:assess|narrative:assess",
-  "headline": "New frontier models and developer tooling demand rigorous evaluation and strict security controls",
+  "written_at": "2026-12-14T14:20:49+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gpt-6-2-astra:assess|gpt-6-3-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|minimax:hold|muse-ember:assess|muse-personal-ai-agent:assess|narrative:assess",
+  "headline": "DPA eyes new AI models while tightening security and testing cheap agents",
   "items": [
    {
-    "title": "Evaluating new models for cost and extraction efficiency",
-    "meaning": "New foundation models could lower operating costs and boost capabilities across document extraction, coding assistants, and financial research workflows.",
-    "use": "Run GPT-6.2 Astra and Muse Ember on 30 public or synthetic private equity reports and coding tasks to compare accuracy and latency against current models.",
+    "title": "Assess next‑gen models for extraction and research",
+    "meaning": "doc_extraction and research workflows could become faster and cheaper if the newer foundation models outperform current ones.",
+    "use": "Run a benchmark on 30 synthetic private‑equity fund PDFs and 20 research memos using each model; record accuracy, latency and token cost before any client data is used.",
     "items": [
      "gpt-6-2-astra",
-     "muse-ember",
-     "ergo",
-     "gpt-6-3-astra"
+     "gpt-6-3-astra",
+     "ergo"
     ]
    },
    {
-    "title": "Securing developer tools and agent dependencies",
-    "meaning": "Autonomous coding assistants and agent frameworks carry risks of secret exposure and dependency compromise, threatening engineering infrastructure security.",
-    "use": "Audit all internal agent dependencies immediately and configure strict .gitignore rules to prevent accidental credential leaks when testing coding tools on public projects.",
+    "title": "Strengthen AI security and compliance policies",
+    "meaning": "AI risk and governance must block unsafe repositories and foreign APIs, and align with RBI’s emerging accountability guidance.",
+    "use": "Freeze any agent ingestion of external code repos, audit current configs for secrets, and update the policy checklist to require RBI‑aligned documentation for all AI pipelines.",
     "items": [
-     "claude-code",
-     "microsoft-agent-framework"
-    ]
-   },
-   {
-    "title": "Aligning agent governance with regulatory compliance standards",
-    "meaning": "Emerging regulatory standards and data leakage risks require strict controls on foreign APIs and automated audit trails for financial reporting.",
-    "use": "Review internal data protection policies against emerging financial-sector AI frameworks and ensure all cloud API usage remains restricted to vetted vendors using public test data.",
-    "items": [
-     "guidance-on-responsible-adoption-of-artificial",
-     "muse-personal-ai-agent",
+     "ai-hulud",
      "minimax",
+     "guidance-on-responsible-adoption-of-artificial"
+    ]
+   },
+   {
+    "title": "Pilot low‑cost productivity and agentic tools",
+    "meaning": "Productivity and agentic automation may improve with cheaper models and tools, provided human‑in‑the‑loop safeguards are enforced.",
+    "use": "Start a pilot where Muse Ember handles 100 internal code snippets, Claude Code assists a data‑pipeline visualiser, and Muse personal AI agent runs a simple reporting workflow with Narrative‑style audit logs.",
+    "items": [
+     "muse-ember",
+     "claude-code",
+     "muse-personal-ai-agent",
      "narrative"
     ]
    }
   ],
-  "model": "gemini/gemini-3.5-flash-lite"
+  "model": "groq/openai/gpt-oss-120b"
  }
 }
