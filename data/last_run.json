@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-14T17:20:42+00:00",
+  "started_at": "2026-12-14T18:51:06+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -8,7 +8,7 @@
     "cerebras"
   ],
   "sources": {
-    "openai": "ok (1460)",
+    "openai": "ok (1461)",
     "deepmind": "ok (100)",
     "google-ai": "ok (20)",
     "huggingface": "ok (937)",
@@ -17,36 +17,330 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (11)",
+    "gdelt": "ok (16)",
+    "hn": "ok (11)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (28)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "reason": "score 3: Holiday marketing feature with NORAD in ChatGPT, low significance for frontier AI followers."
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "reason": "score 5: A customer case study or testimonial blog post rather than a standalone product launch or research breakthrough."
+    },
+    {
+      "title": "Chipotle Stock Falls 7 % After Naming Graham Ganssle First VP Of AI And Architecture",
+      "reason": "not AI: Stock movement reporting based on a routine executive appointment."
+    },
+    {
+      "title": "Cybersecurity Stocks on Track for a Record Year on AI Hacking Fears",
+      "reason": "score 4: General round-up on cybersecurity stocks driven by AI fears, lacking new specific information."
+    },
+    {
+      "title": "Could AI Find Signs Of Heart And Kidney Risk In Routine CT Scans ?",
+      "reason": "score 4: Speculative healthcare article discussing potential medical AI imaging applications without a concrete new release."
+    },
+    {
+      "title": "CEP , IIT Delhi opens admissions to the fourth batch of Executive Programme in Robotics",
+      "reason": "score 2: Standard academic course admissions announcement."
+    },
+    {
+      "title": "Jamii LLM : Breaking language barriers , unlocking opportunities",
+      "reason": "score 4: Routine promotional article about a regional language model initiative."
+    },
+    {
+      "title": "The maths skills artificial intelligence cant replace in industry",
+      "reason": "score 4: General commentary on math skills and AI, standard industry rehash."
+    },
+    {
+      "title": "Q & A How Is Taipei Fubon Bank Scaling AI With Human Oversight ?",
+      "reason": "score 4: Bank case study on AI scaling with human oversight, incremental and routine."
+    },
+    {
+      "title": "WhalesBot Explores the Future of AI - Powered Play for the Next Generation ...",
+      "reason": "not AI: Children's educational toys, not core AI news."
+    },
+    {
+      "title": "Should You Buy Anthropic Stock Before the Year Ends ?",
+      "reason": "score 3: Stock-price commentary and 'should you buy' listicle."
+    },
+    {
+      "title": "How AI Is Changing Holiday Shopping and What to Know",
+      "reason": "score 3: Retail consumer trends for holiday shopping, general AI commentary."
+    },
+    {
+      "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June . Could A Nvidia Forecast Cut Be The Turning Point ?",
+      "reason": "score 4: Stock market commentary and analyst price speculation."
+    },
+    {
+      "title": "Making the most of AI is a huge opportunity for the department – Defra perm sec Paul Kissack looks ahead to 2027",
+      "reason": "score 3: Civil service leadership outlook for 2027, routine government commentary."
+    },
+    {
+      "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025 ?",
+      "reason": "score 3: Stock-price commentary and 'is it a buy' analysis."
+    },
+    {
+      "title": "Caleb Yuhasz plans to solve AI environmental problems | News",
+      "reason": "not AI: Local piece on an individual solving AI environmental problems without substance."
+    },
+    {
+      "title": "GPUI Kit 1.0",
+      "reason": "not AI: UI toolkit release without direct AI relevance."
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "reason": "score 3: Opinion piece on internet memes and political imagery."
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "reason": "score 5: Incremental iOS software update expanding Siri AI features."
+    },
+    {
+      "title": "Another Microsoft outage? Azure glitch affects 365 apps - Teams, Outlook and OneDrive",
+      "reason": "not AI: General cloud service disruption affecting Microsoft 365 apps has no AI dimension."
+    },
+    {
+      "title": "Microsoft Azure outage disrupts flights, payments in India, showing cloud’s perils",
+      "reason": "not AI: General IT and cloud outage affecting Indian airlines and banks lacks an AI connection."
+    },
+    {
+      "title": "ElevenLabs sets up its first India office to support 1,000 Karnataka startups",
+      "reason": "duplicate of 1bdab5c0cc8a"
+    },
+    {
+      "title": "India's unicorn creation hits a four-year high in 2026",
+      "reason": "score 4: Broad macro survey of India's startup unicorn creation across multiple tech sectors with only generic mention of AI."
+    },
+    {
+      "title": "Trump Media stockholders approve the company's merger with privately held nuclear fusion company TAE Technologies, expected to formally close by week's end (Matthew Goldstein/New York Times)",
+      "reason": "not AI: Trump Media merging with TAE Technologies nuclear fusion company; no direct AI angle."
+    },
+    {
+      "title": "Patreon CEO Jack Conte says the company has paid out $13B+ to musicians, podcasters, and other creatives since it launched in 2013, up from $10B in 2025 (Todd Spangler/Variety)",
+      "reason": "not AI: Patreon payout milestone update for creators; general creator economy news."
+    },
+    {
+      "title": "EU countries agree on new Russia sanctions targeting crypto and payment companies, and Rassvet, a state-backed project to create a Russian version of Starlink (Reuters)",
+      "reason": "not AI: EU sanctions targeting Russian crypto, payment firms, and a satellite project; not AI news."
+    },
+    {
+      "title": "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains (Greg Otto/CyberScoop)",
+      "reason": "not AI: Europol and Eurojust law enforcement operation against the Akira ransomware group."
+    },
+    {
+      "title": "JPMorgan: ASML could lose ~$8.5B in revenue, or ~10% of its projected 2028 total, under a worst-case MATCH Act scenario; ASML's China sales were €9.52B in 2025 (Jiyoung Sohn/Wall Street Journal)",
+      "reason": "score 5: Analyst projection on potential long-term revenue loss for ASML under a hypothetical MATCH Act scenario is speculative financial commentary rather than definitive news."
+    },
+    {
+      "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Micron AI boom faces twin threats : Peak memory prices and China rival CXMT",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "written": [],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "bb59e66f80eb",
+      "headline": "Google updates Gemini agent and adds agentic features to Gemini Live",
+      "category": "models",
+      "summary": "Google updated its Gemini agent with a continuous conversation thread and added agentic background capabilities to Gemini Live across Android and iOS. The features integrate with apps like Gmail, Calendar, and Drive to handle research, shopping, and phone calls in over 70 languages.",
+      "url": "https://techmeme.com/261214/p34",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "3237881aceea",
+      "headline": "Perplexity closes financing round at $35B valuation with Nvidia backing",
+      "category": "industry",
+      "summary": "Perplexity closed a financing round at a $35 billion valuation with substantial backing from Nvidia, up from a $20 billion valuation in August. CEO Aravind Srinivas announced the year-end milestone alongside metrics showing revenue up 4.5 times year over year.",
+      "url": "https://techmeme.com/261214/p33",
+      "sources": 4,
+      "quotes": 2
+    },
+    {
+      "id": "82de00138c00",
+      "headline": "UK CMA imposes interim order requiring Meta to keep rival AI agents on WhatsApp",
+      "category": "policy",
+      "summary": "The UK Competition and Markets Authority issued an interim order requiring Meta to allow rival AI agents to continue operating on WhatsApp. The action is part of an ongoing antitrust probe into whether Meta favoured its own Muse assistant over competitors.",
+      "url": "https://techmeme.com/261214/p41",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "1ba7a6b656d9",
+      "headline": "Applied Digital sues Nscale CRO Tom Burke over trade secret theft allegations",
+      "category": "industry",
+      "summary": "Applied Digital filed a lawsuit against Nscale Chief Revenue Officer Tom Burke, alleging he stole trade secrets for a year following his dismissal as Applied Digital CRO in 2025. The lawsuit accuses the executive of ongoing corporate espionage.",
+      "url": "https://techmeme.com/261214/p35",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "eb9bca867294",
+      "headline": "Google announces free Gemini agent with continuous conversation and proactive help",
+      "category": "models",
+      "summary": "Google introduced the Gemini agent, a free proactive assistant featuring a continuous conversation thread and multi-step capabilities. The agent is rolling out in the US, Canada, Australia, and South Korea.",
+      "url": "https://techmeme.com/261214/p31",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "66e80d2f5af1",
+      "headline": "Google launches updated Gemini AI agent with continuous conversations",
+      "category": "models",
+      "summary": "Google released a revamped Gemini AI agent featuring a new \"Agent\" tab, a continuous conversation thread, and multi-app integrations across Gmail, Calendar, and Drive. The updated tool is rolling out on mobile, web, and desktop in the US, Canada, Australia, and South Korea.",
+      "url": "https://theverge.com/tech/1055733/google-gemini-ai-agent",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "6ee152967892",
+      "headline": "Apple delays Siri Recap and Live Rewind features for Apple Watch",
+      "category": "models",
+      "summary": "Apple has delayed the public release of its Siri Recap and Live Rewind features for the Apple Watch Series 12 and Ultra 4, which were scheduled to launch this year. The features, which generate AI conversation summaries and 15-second transcripts using the S11 chip, will remain in developer and public betas.",
+      "url": "https://techmeme.com/261214/p40",
+      "sources": 2,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "dropped non-quote (Nikki Rothberg): We are delaying the public release of Siri Recap and Live Re…",
+    "8 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 10.1,
-    "judge": 7.5,
-    "verify and write": 0.0,
-    "tagging": 0.0,
-    "trackers": 0.0,
-    "photos": 0.1,
-    "stock photos": -0.0,
-    "alerts": 2.4
+    "gather": 81.1,
+    "audit": -0.0,
+    "plan": 1.5,
+    "judge": 55.8,
+    "verify and write": 350.2,
+    "videos": 9.3,
+    "tagging": 3.1,
+    "explainers": -0.0,
+    "trackers": 8.5,
+    "claims": 5.2,
+    "model tracker": 0.1,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 1.9,
+    "self-review": -0.0,
+    "photos": 1.3,
+    "stock photos": 10.1,
+    "daily email": 0.0,
+    "alerts": 11.1
   },
-  "fetched": 2569,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "20 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 3966,
-  "ai_requests_today": 236,
-  "provider_log": []
+  "fetched": 3077,
+  "fresh": 46,
+  "plan": {
+    "focus": "Perplexity hits a $35B valuation backed by Nvidia, while Google unveils its new Gemini agent and agentic Live capabilities.",
+    "priorities": [
+      "Aravind Srinivas says Perplexity closed a financing deal \"with substan (Perplexity's $35B valuation with Nvidia backing marks a massive leap in AI search financing.)",
+      "Google announces new agentic capabilities for Gemini Live on Android a (Google's rollout of the Gemini agent and agentic Live features represents a major shift toward proactive AI assistants.)",
+      "The UK CMA imposes an interim order requiring Meta to keep rival AI ag (UK CMA's interim order against Meta over WhatsApp AI preferential treatment highlights growing regulatory scrutiny.)",
+      "Applied Digital sues Nscale Chief Revenue Officer Tom Burke, alleging  (Applied Digital suing its former CRO for stealing trade secrets exposes fierce talent and IP wars in data center infrastructure.)",
+      "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr (NVIDIA taking a 14% stake in L&T's AI infra arm deepens hardware-infrastructure ties in India.)"
+    ],
+    "thin_areas": [
+      "india",
+      "safety"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Aravind Srinivas says Perplexity closed a financing deal \"with substan",
+      "Google announces new agentic capabilities for Gemini Live on Android a",
+      "Applied Digital sues Nscale Chief Revenue Officer Tom Burke, alleging "
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "Today's incoming items feature major valuation milestones for Perplexity, massive agent rollouts from Google, and critical regulatory and legal battles in AI infrastructure and platforms."
+  },
+  "judged": 46,
+  "kept": 15,
+  "research": {
+    "investigated": 4,
+    "confirmed": 4,
+    "tool_calls": 11
+  },
+  "research_log": [
+    "Google announces new agentic capabilities for Gemini Live on Android a: confirmed (searched “Google Gemini Live agentic capabilities Gemini 4 Live model Android iOS”; searched “9to5google Gemini Live agentic capabilities Gemini 4 Live”; searched “site:9to5google.com \"Gemini Live\" \"agentic\"”)",
+    "Aravind Srinivas says Perplexity closed a financing deal \"with substan: confirmed (searched “Perplexity Nvidia valuation 35 billion Aravind Srinivas Bloomberg”; read yahoo.com)",
+    "The UK CMA imposes an interim order requiring Meta to keep rival AI ag: confirmed (searched “UK CMA interim order Meta WhatsApp AI agents rival”; searched “site:reuters.com CMA interim order Meta WhatsApp rival AI agents”; read miragenews.com)",
+    "Applied Digital sues Nscale Chief Revenue Officer Tom Burke, alleging : confirmed (searched “Applied Digital sues Nscale Tom Burke trade secrets”; read ft.com; read msn.com)"
+  ],
+  "threads": [
+    "Google Gemini and healthcare AI model rollouts: Google updates Gemini agent and adds agentic features to Gem",
+    "UK CMA antitrust probe into Meta WhatsApp AI: UK CMA imposes interim order requiring Meta to keep rival AI",
+    "Google Cloud global Gemini agent rollout: Google announces free Gemini agent with continuous conversat"
+  ],
+  "videos": {
+    "OpenAI": "ok (13 in feed, 2 new)",
+    "Anthropic": "ok (12 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 2 new)",
+    "Google for Developers": "ok (13 in feed, 1 new)",
+    "AI at Meta": "ok (8 in feed, 0 new)",
+    "Microsoft Research": "ok (10 in feed, 0 new)",
+    "NVIDIA": "ok (13 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 0 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (4 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (1 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (5 in feed, 0 new)"
+  },
+  "videos_kept": "12 kept from 12 new",
+  "tagged": 7,
+  "trackers": "filed 1 stories; updated ai-money",
+  "claims": "400 tracked, 391 open, 0 updated this run",
+  "model_tracker": "81 models, 19 changes today",
+  "briefing": "4 themes from 20 stories",
+  "photos": "6 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "33 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":41}",
+  "ai_requests_run": 37,
+  "ai_tokens_run": 107865,
+  "ai_requests_today": 273,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+  ]
 }
