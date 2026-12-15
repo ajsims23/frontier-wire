@@ -289,6 +289,359 @@
   },
   {
     "explainer": {
+      "what_it_means": "Anthropic, OpenAI, and Meta revealed that a Moscow-based front company used their AI tools and platforms to trick job-seekers in low-income countries into fighting in Ukraine. The recruitment network targeted economically vulnerable individuals in places like Zimbabwe, the Democratic Republic of Congo, and Ecuador with false promises of noncombat work.",
+      "terms": [
+        {
+          "term": "Threat Intelligence",
+          "meaning": "Automated systems designed to identify and flag policy violations or malicious activities on a platform."
+        },
+        {
+          "term": "AI models",
+          "meaning": "Software models capable of generating text and assisting with tasks, which were misused in this operation."
+        }
+      ],
+      "watch_next": [
+        "Anthropic, OpenAI, and Meta shared case details to help other platforms recognize similar activity and support coordinated responses."
+      ]
+    },
+    "audiences": {
+      "builders": "AI companies shared details about how generative tools were exploited by foreign recruitment networks, offering insight into misuse patterns.",
+      "business": "Platforms and organizations face security risks as malicious actors use commercial AI services for deceptive recruitment operations.",
+      "investors": "Compliance and threat-intelligence capabilities are increasingly critical as AI services become targets for deceptive recruitment networks."
+    },
+    "id": "ee2ec75db625",
+    "headline": "Anthropic, OpenAI, and Meta detail Russian AI recruitment drive",
+    "summary": "Anthropic, OpenAI, and Meta reported that a Russian network used AI tools and social media platforms to deceive job-seekers in Africa and other regions into frontline military service in Ukraine. The recruitment operation targeted economically vulnerable individuals with false promises of noncombat work and high pay.",
+    "why_it_matters": "The joint disclosure highlights how commercial AI models and digital platforms are actively exploited by coordinated networks for transnational deceptive recruitment.",
+    "category": "safety",
+    "lab": "Anthropic",
+    "model_name": "Claude",
+    "model_type": "Language",
+    "tags": [
+      "safety",
+      "ai misuse",
+      "russia",
+      "ukraine"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techmeme.com/261215/p35",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261215/p35",
+        "publisher": "techmeme.com",
+        "title": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine (New York Times)"
+      },
+      {
+        "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "publisher": "Anthropic",
+        "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+      },
+      {
+        "url": "https://nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+        "publisher": "The New York Times",
+        "title": "How Russian Operators Use A.I. to Lure Foreigners Into War"
+      },
+      {
+        "url": "https://miamiherald.com/news/nation-world/world/article318568183.html",
+        "publisher": "Miami Herald",
+        "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say"
+      },
+      {
+        "url": "https://yahoo.com/news/world/articles/ai-labs-down-russian-military-175501843.html",
+        "publisher": "Yahoo",
+        "title": "AI labs take down Russian military recruiting scam"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Anthropic OpenAI Meta Russian recruitment AI Ukraine New York Times",
+          "found": "7"
+        },
+        {
+          "do": "read",
+          "site": "Anthropic",
+          "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        }
+      ],
+      "note": "Anthropic, OpenAI, Meta, and multiple news outlets including the New York Times have jointly detailed and reported on a Russian recruitment drive utilizing AI tools to deceptively recruit foreign nati",
+      "added": [
+        "Anthropic",
+        "The New York Times",
+        "Miami Herald",
+        "Yahoo"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Anthropic, OpenAI, and Meta jointly expose covert AI-driven military recruitment operations.",
+      "dig": true
+    },
+    "published_at": "2026-12-15T17:50:04+00:00",
+    "created_at": "2026-12-15T18:51:05+00:00",
+    "sectors": [
+      "defense"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 1,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "AI recruitment",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "The model takes supplied evidence, a question and a list of options, then returns a JSON object with the selected option and probabilities. Because it does not generate free‑form text, it can be faster and easier to integrate into automated workflows. Developers can fine‑tune it with LoRA or full‑model training to match specific decision tasks.",
+      "terms": [
+        {
+          "term": "context window",
+          "meaning": "Maximum number of tokens the model can process in a single read, set to 131,072 (128 K) tokens."
+        },
+        {
+          "term": "throughput mode",
+          "meaning": "A setting where the evidence is encoded once and applied to multiple questions, reducing processing time but potentially lowering accuracy."
+        },
+        {
+          "term": "NVFP4",
+          "meaning": "NVIDIA’s 4‑bit floating‑point format used for model weights to reduce memory while keeping performance."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Provides a fast, open‑weight model that can be served on NVIDIA GPUs and fine‑tuned for custom decision tasks.",
+      "business": "Enables cost‑effective routing, triage and tool‑selection services, improving efficiency without needing larger language models.",
+      "investors": "Shows NVIDIA expanding its open‑model portfolio into specialized agent workloads, opening new revenue opportunities."
+    },
+    "id": "18c6a384615a",
+    "headline": "Nvidia launches open 8.5B Nemotron 3.5 Decision model for AI agents",
+    "summary": "Nvidia released Nemotron 3.5 Decision, an open 8.49‑billion‑parameter decision model built on Mistral with a 128K token context window. The model returns structured JSON choices in fast or accurate modes and is available as BF16 and NVFP4 checkpoints.",
+    "why_it_matters": "It gives developers a lightweight, high‑throughput alternative to large language models for routing, triage and tool selection, lowering compute costs and latency for AI agents.",
+    "category": "models",
+    "lab": "NVIDIA Corporation",
+    "model_name": "Nemotron 3.5 Decision",
+    "model_type": "Agent",
+    "tags": [],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techmeme.com/261215/p34",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://www.unite.ai/wp-content/uploads/2026/12/nvidia-releases-nemotron-3-5-decision-for-structured-agent-choices.webp",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261215/p34",
+        "publisher": "techmeme.com",
+        "title": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes (Frederic Lardinois/The New Stack)"
+      },
+      {
+        "url": "https://unite.ai/nvidia-releases-nemotron-3-5-decision-for-structured-agent-choices",
+        "publisher": "Unite.AI",
+        "title": "NVIDIA Releases Nemotron 3.5 Decision for Structured Agent Choices"
+      },
+      {
+        "url": "https://blockchain.news/news/nvidia-nemotron-3-5-decision-ai-agents",
+        "publisher": "Blockchain News",
+        "title": "NVIDIA Nemotron 3.5 Decision Accelerates AI Agent Efficiency"
+      },
+      {
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+        "publisher": "huggingface.co",
+        "title": "Nvidia-Nemotron-3.5-Decision-8B-NVFP4"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 0,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Nvidia Nemotron 3.5 Decision Mistral",
+          "found": "8"
+        },
+        {
+          "do": "search",
+          "q": "Nvidia Nemotron 3.5 Decision The New Stack Frederic Lardinois",
+          "found": "5"
+        },
+        {
+          "do": "search",
+          "q": "\"Nemotron 3.5 Decision\"",
+          "found": "9"
+        }
+      ],
+      "note": "Independent coverage from outlets like Unite.AI, Blockchain News, and Hugging Face confirms Nvidia's release of Nemotron 3.5 Decision.",
+      "added": [
+        "Unite.AI",
+        "Blockchain News",
+        "huggingface.co"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B decision model with 128K context."
+    },
+    "published_at": "2026-12-15T17:25:00+00:00",
+    "created_at": "2026-12-15T18:51:05+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "8.5B Nemotron",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Goodfire plans to dissect the Qwen model to see how its internal components produce outputs, a process called mechanistic interpretability. By mapping the model’s inner logic, researchers hope to identify failure modes and improve alignment. The effort is similar to taking apart a watch to understand which gears drive the hands.",
+      "terms": [
+        {
+          "term": "mechanistic interpretability",
+          "meaning": "A research approach that studies the internal circuitry of AI models to explain how specific outputs are generated."
+        },
+        {
+          "term": "interpretability scaling laws",
+          "meaning": "Proposed rules describing how the ability to understand a model improves predictably as compute resources increase."
+        },
+        {
+          "term": "frontier model",
+          "meaning": "A large, highly capable AI model that represents the state of the art in performance."
+        }
+      ],
+      "watch_next": [
+        "Spend over $10 million to reverse‑engineer the open‑weight Qwen language model.",
+        "Continue the Human Genome Project for AI to establish interpretability scaling laws."
+      ]
+    },
+    "audiences": {
+      "builders": "The funding may lead to new tools and methods for probing model internals, useful for developers building safer AI systems.",
+      "business": "The large valuation and investment highlight growing commercial interest in AI safety and interpretability solutions.",
+      "investors": "The $200 million round and $2.1 billion valuation signal strong market confidence in companies tackling AI alignment challenges."
+    },
+    "id": "3a0db965b578",
+    "headline": "Goodfire raises $200 million Series C, targets $10 million Qwen model reverse-engineering",
+    "summary": "AI interpretability startup Goodfire announced a $200 million Series C round led by NEA, valuing the company at $2.1 billion. The funding will support a larger team, more compute and a $10 million‑plus effort to reverse‑engineer Alibaba’s open‑weight Qwen language model.",
+    "why_it_matters": "Understanding the inner workings of frontier models like Qwen could help make future AI systems safer and more controllable.",
+    "category": "research",
+    "lab": "Goodfire",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techmeme.com/261215/p33",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/15124846/library-goodfire-raises-200m-series-c-to-build-tools-for-underst.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261215/p33",
+        "publisher": "techmeme.com",
+        "title": "AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model (Reed Albergotti/Semafor)"
+      },
+      {
+        "url": "https://cryptobriefing.com/goodfire-raises-200m-series-c-ai-interpretability",
+        "publisher": "Crypto Briefing",
+        "title": "Goodfire raises $200M Series C to build tools for understanding AI models"
+      },
+      {
+        "url": "https://unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability",
+        "publisher": "Unite.AI",
+        "title": "Goodfire Raises $200M Series C to Solve AI Interpretability"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 2,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Goodfire $200 million funding NEA Qwen model reverse-engineer",
+          "found": "3"
+        },
+        {
+          "do": "read",
+          "site": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/goodfire-raises-200m-series-c-ai-interpretability"
+        },
+        {
+          "do": "read",
+          "site": "Unite.AI",
+          "url": "https://unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability"
+        }
+      ],
+      "note": "Confirmed. Multiple independent outlets (Crypto Briefing, Unite.AI) report the same event: Goodfire raised a $200M Series C led by NEA at a $2.1B post-money valuation, with plans to spend $10M+ revers",
+      "added": [
+        "Crypto Briefing",
+        "Unite.AI"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Goodfire secures a $2.1B valuation to reverse-engineer frontier models for interpretability.",
+      "dig": true
+    },
+    "published_at": "2026-12-15T17:15:01+00:00",
+    "created_at": "2026-12-15T18:51:05+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": {
+      "type": "funding",
+      "company": "Goodfire",
+      "amount": "$200 million",
+      "usd": 200000000.0
+    },
+    "relevance": {
+      "builders": 2,
+      "business": 2,
+      "investors": 3
+    },
+    "cover": "$200 million",
+    "trackers": [
+      "ai-money"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Google will be able to use New York Times articles to improve its language models and to generate on‑demand news summaries for users. The Times receives compensation for the use of its journalism, and readers may see AI‑generated excerpts that are licensed rather than scraped without permission.",
       "terms": [
         {

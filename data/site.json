@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:20:41+00:00",
+  "updated_at": "2026-12-15T18:51:05+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Google will be able to use New York Times articles to improve its language models and to generate on‑demand news summaries for users. The Times receives compensation for the use of its journalism, and readers may see AI‑generated excerpts that are licensed rather than scraped without permission.",
@@ -407,6 +407,359 @@
       "trackers": [
         "frontier-race",
         "agent-safety"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Anthropic, OpenAI, and Meta revealed that a Moscow-based front company used their AI tools and platforms to trick job-seekers in low-income countries into fighting in Ukraine. The recruitment network targeted economically vulnerable individuals in places like Zimbabwe, the Democratic Republic of Congo, and Ecuador with false promises of noncombat work.",
+        "terms": [
+          {
+            "term": "Threat Intelligence",
+            "meaning": "Automated systems designed to identify and flag policy violations or malicious activities on a platform."
+          },
+          {
+            "term": "AI models",
+            "meaning": "Software models capable of generating text and assisting with tasks, which were misused in this operation."
+          }
+        ],
+        "watch_next": [
+          "Anthropic, OpenAI, and Meta shared case details to help other platforms recognize similar activity and support coordinated responses."
+        ]
+      },
+      "audiences": {
+        "builders": "AI companies shared details about how generative tools were exploited by foreign recruitment networks, offering insight into misuse patterns.",
+        "business": "Platforms and organizations face security risks as malicious actors use commercial AI services for deceptive recruitment operations.",
+        "investors": "Compliance and threat-intelligence capabilities are increasingly critical as AI services become targets for deceptive recruitment networks."
+      },
+      "id": "ee2ec75db625",
+      "headline": "Anthropic, OpenAI, and Meta detail Russian AI recruitment drive",
+      "summary": "Anthropic, OpenAI, and Meta reported that a Russian network used AI tools and social media platforms to deceive job-seekers in Africa and other regions into frontline military service in Ukraine. The recruitment operation targeted economically vulnerable individuals with false promises of noncombat work and high pay.",
+      "why_it_matters": "The joint disclosure highlights how commercial AI models and digital platforms are actively exploited by coordinated networks for transnational deceptive recruitment.",
+      "category": "safety",
+      "lab": "Anthropic",
+      "model_name": "Claude",
+      "model_type": "Language",
+      "tags": [
+        "safety",
+        "ai misuse",
+        "russia",
+        "ukraine"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261215/p35",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261215/p35",
+          "publisher": "techmeme.com",
+          "title": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine (New York Times)"
+        },
+        {
+          "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "publisher": "Anthropic",
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+        },
+        {
+          "url": "https://nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+          "publisher": "The New York Times",
+          "title": "How Russian Operators Use A.I. to Lure Foreigners Into War"
+        },
+        {
+          "url": "https://miamiherald.com/news/nation-world/world/article318568183.html",
+          "publisher": "Miami Herald",
+          "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say"
+        },
+        {
+          "url": "https://yahoo.com/news/world/articles/ai-labs-down-russian-military-175501843.html",
+          "publisher": "Yahoo",
+          "title": "AI labs take down Russian military recruiting scam"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Anthropic OpenAI Meta Russian recruitment AI Ukraine New York Times",
+            "found": "7"
+          },
+          {
+            "do": "read",
+            "site": "Anthropic",
+            "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia"
+          }
+        ],
+        "note": "Anthropic, OpenAI, Meta, and multiple news outlets including the New York Times have jointly detailed and reported on a Russian recruitment drive utilizing AI tools to deceptively recruit foreign nati",
+        "added": [
+          "Anthropic",
+          "The New York Times",
+          "Miami Herald",
+          "Yahoo"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Anthropic, OpenAI, and Meta jointly expose covert AI-driven military recruitment operations.",
+        "dig": true
+      },
+      "published_at": "2026-12-15T17:50:04+00:00",
+      "created_at": "2026-12-15T18:51:05+00:00",
+      "sectors": [
+        "defense"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 1,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "AI recruitment",
+      "trackers": [
+        "agent-safety"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "The model takes supplied evidence, a question and a list of options, then returns a JSON object with the selected option and probabilities. Because it does not generate free‑form text, it can be faster and easier to integrate into automated workflows. Developers can fine‑tune it with LoRA or full‑model training to match specific decision tasks.",
+        "terms": [
+          {
+            "term": "context window",
+            "meaning": "Maximum number of tokens the model can process in a single read, set to 131,072 (128 K) tokens."
+          },
+          {
+            "term": "throughput mode",
+            "meaning": "A setting where the evidence is encoded once and applied to multiple questions, reducing processing time but potentially lowering accuracy."
+          },
+          {
+            "term": "NVFP4",
+            "meaning": "NVIDIA’s 4‑bit floating‑point format used for model weights to reduce memory while keeping performance."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Provides a fast, open‑weight model that can be served on NVIDIA GPUs and fine‑tuned for custom decision tasks.",
+        "business": "Enables cost‑effective routing, triage and tool‑selection services, improving efficiency without needing larger language models.",
+        "investors": "Shows NVIDIA expanding its open‑model portfolio into specialized agent workloads, opening new revenue opportunities."
+      },
+      "id": "18c6a384615a",
+      "headline": "Nvidia launches open 8.5B Nemotron 3.5 Decision model for AI agents",
+      "summary": "Nvidia released Nemotron 3.5 Decision, an open 8.49‑billion‑parameter decision model built on Mistral with a 128K token context window. The model returns structured JSON choices in fast or accurate modes and is available as BF16 and NVFP4 checkpoints.",
+      "why_it_matters": "It gives developers a lightweight, high‑throughput alternative to large language models for routing, triage and tool selection, lowering compute costs and latency for AI agents.",
+      "category": "models",
+      "lab": "NVIDIA Corporation",
+      "model_name": "Nemotron 3.5 Decision",
+      "model_type": "Agent",
+      "tags": [],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261215/p34",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/nvidia-releases-nemotron-3-5-decision-for-structured-agent-choices.webp",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261215/p34",
+          "publisher": "techmeme.com",
+          "title": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes (Frederic Lardinois/The New Stack)"
+        },
+        {
+          "url": "https://unite.ai/nvidia-releases-nemotron-3-5-decision-for-structured-agent-choices",
+          "publisher": "Unite.AI",
+          "title": "NVIDIA Releases Nemotron 3.5 Decision for Structured Agent Choices"
+        },
+        {
+          "url": "https://blockchain.news/news/nvidia-nemotron-3-5-decision-ai-agents",
+          "publisher": "Blockchain News",
+          "title": "NVIDIA Nemotron 3.5 Decision Accelerates AI Agent Efficiency"
+        },
+        {
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+          "publisher": "huggingface.co",
+          "title": "Nvidia-Nemotron-3.5-Decision-8B-NVFP4"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed",
+        "why": "unconfirmed",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Nvidia Nemotron 3.5 Decision Mistral",
+            "found": "8"
+          },
+          {
+            "do": "search",
+            "q": "Nvidia Nemotron 3.5 Decision The New Stack Frederic Lardinois",
+            "found": "5"
+          },
+          {
+            "do": "search",
+            "q": "\"Nemotron 3.5 Decision\"",
+            "found": "9"
+          }
+        ],
+        "note": "Independent coverage from outlets like Unite.AI, Blockchain News, and Hugging Face confirms Nvidia's release of Nemotron 3.5 Decision.",
+        "added": [
+          "Unite.AI",
+          "Blockchain News",
+          "huggingface.co"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B decision model with 128K context."
+      },
+      "published_at": "2026-12-15T17:25:00+00:00",
+      "created_at": "2026-12-15T18:51:05+00:00",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "8.5B Nemotron",
+      "trackers": [
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Goodfire plans to dissect the Qwen model to see how its internal components produce outputs, a process called mechanistic interpretability. By mapping the model’s inner logic, researchers hope to identify failure modes and improve alignment. The effort is similar to taking apart a watch to understand which gears drive the hands.",
+        "terms": [
+          {
+            "term": "mechanistic interpretability",
+            "meaning": "A research approach that studies the internal circuitry of AI models to explain how specific outputs are generated."
+          },
+          {
+            "term": "interpretability scaling laws",
+            "meaning": "Proposed rules describing how the ability to understand a model improves predictably as compute resources increase."
+          },
+          {
+            "term": "frontier model",
+            "meaning": "A large, highly capable AI model that represents the state of the art in performance."
+          }
+        ],
+        "watch_next": [
+          "Spend over $10 million to reverse‑engineer the open‑weight Qwen language model.",
+          "Continue the Human Genome Project for AI to establish interpretability scaling laws."
+        ]
+      },
+      "audiences": {
+        "builders": "The funding may lead to new tools and methods for probing model internals, useful for developers building safer AI systems.",
+        "business": "The large valuation and investment highlight growing commercial interest in AI safety and interpretability solutions.",
+        "investors": "The $200 million round and $2.1 billion valuation signal strong market confidence in companies tackling AI alignment challenges."
+      },
+      "id": "3a0db965b578",
+      "headline": "Goodfire raises $200 million Series C, targets $10 million Qwen model reverse-engineering",
+      "summary": "AI interpretability startup Goodfire announced a $200 million Series C round led by NEA, valuing the company at $2.1 billion. The funding will support a larger team, more compute and a $10 million‑plus effort to reverse‑engineer Alibaba’s open‑weight Qwen language model.",
+      "why_it_matters": "Understanding the inner workings of frontier models like Qwen could help make future AI systems safer and more controllable.",
+      "category": "research",
+      "lab": "Goodfire",
+      "model_name": "",
+      "model_type": "",
+      "tags": [],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261215/p33",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/15124846/library-goodfire-raises-200m-series-c-to-build-tools-for-underst.jpg",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261215/p33",
+          "publisher": "techmeme.com",
+          "title": "AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model (Reed Albergotti/Semafor)"
+        },
+        {
+          "url": "https://cryptobriefing.com/goodfire-raises-200m-series-c-ai-interpretability",
+          "publisher": "Crypto Briefing",
+          "title": "Goodfire raises $200M Series C to build tools for understanding AI models"
+        },
+        {
+          "url": "https://unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability",
+          "publisher": "Unite.AI",
+          "title": "Goodfire Raises $200M Series C to Solve AI Interpretability"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 2,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Goodfire $200 million funding NEA Qwen model reverse-engineer",
+            "found": "3"
+          },
+          {
+            "do": "read",
+            "site": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/goodfire-raises-200m-series-c-ai-interpretability"
+          },
+          {
+            "do": "read",
+            "site": "Unite.AI",
+            "url": "https://unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability"
+          }
+        ],
+        "note": "Confirmed. Multiple independent outlets (Crypto Briefing, Unite.AI) report the same event: Goodfire raised a $200M Series C led by NEA at a $2.1B post-money valuation, with plans to spend $10M+ revers",
+        "added": [
+          "Crypto Briefing",
+          "Unite.AI"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Goodfire secures a $2.1B valuation to reverse-engineer frontier models for interpretability.",
+        "dig": true
+      },
+      "published_at": "2026-12-15T17:15:01+00:00",
+      "created_at": "2026-12-15T18:51:05+00:00",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": {
+        "type": "funding",
+        "company": "Goodfire",
+        "amount": "$200 million",
+        "usd": 200000000.0
+      },
+      "relevance": {
+        "builders": 2,
+        "business": 2,
+        "investors": 3
+      },
+      "cover": "$200 million",
+      "trackers": [
+        "ai-money"
       ],
       "photo_local": true
     },
@@ -6020,330 +6373,6 @@
         "ai-money"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "LiteLLM offers an open-source tool that helps companies route requests to different artificial intelligence providers and keep track of their spending. As businesses adopt multiple AI models and tools, managing costs and access across different vendors has become a major challenge.",
-        "terms": [
-          {
-            "term": "LiteLLM",
-            "meaning": "An open-source proxy and gateway that sits between production applications and AI models to route requests and manage spending."
-          },
-          {
-            "term": "Self-hosted",
-            "meaning": "Software running on a company's own cloud or servers rather than an external vendor's infrastructure."
-          }
-        ],
-        "watch_next": [
-          "The company plans to invest in tools for monitoring AI usage, automatically routing requests and evaluating model performance."
-        ]
-      },
-      "audiences": {
-        "builders": "LiteLLM provides a single open-source API gateway that lets developers connect to over 140 AI providers and manage model routing and access.",
-        "business": "Enterprises such as AT&T, NASA, and Pfizer use LiteLLM to track spending, set budgets, and govern employee and AI agent access across multiple providers.",
-        "investors": "LiteLLM raised $24.7 million in seed and Series A funding led by Kleiner Perkins and reached $25 million in annual recurring revenue."
-      },
-      "id": "fedfedecce3e",
-      "headline": "LiteLLM raises $24.7M and hits $25M in annual recurring revenue",
-      "summary": "Open-source AI routing service LiteLLM raised $24.7 million across seed and Series A rounds led by Kleiner Perkins. The company also announced it has surpassed $25 million in annual recurring revenue.",
-      "why_it_matters": "The funding highlights how enterprise spending governance and multi-model routing have become critical infrastructure as companies scale their use of artificial intelligence.",
-      "category": "industry",
-      "lab": "LiteLLM",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "LiteLLM",
-        "Kleiner Perkins",
-        "Funding",
-        "AI Gateway",
-        "Open Source"
-      ],
-      "quotes": [
-        {
-          "text": "AI went from an experiment to a line item faster than the tools for managing it could keep up. The question we hear most from engineering leaders is, ‘Am I going to get a crazy bill in production?’ A spend total should be a number you can act on, and right now, for most companies, it isn’t.",
-          "speaker": "Krrish Dholakia",
-          "speaker_role": "Co-Founder And CEO",
-          "source_url": "https://pulse2.com/litellm-raises-24-7-million-led-by-kleiner-perkins-to-expand-enterprise-ai-gateway"
-        },
-        {
-          "text": "Developers adopted LiteLLM because it made calling any model simple; enterprises adopted it because it made AI governable. Being open source means our customers can see exactly what’s running inside their infrastructure, and thousands of contributors help us support every new model the day it ships.",
-          "speaker": "Ishaan Jaffer",
-          "speaker_role": "Co-Founder And CTO",
-          "source_url": "https://pulse2.com/litellm-raises-24-7-million-led-by-kleiner-perkins-to-expand-enterprise-ai-gateway"
-        }
-      ],
-      "score": 8,
-      "url": "https://techmeme.com/261213/p30",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2021/06/network-3537389_1920-geralt-pixabay.jpeg",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261213/p30",
-          "publisher": "techmeme.com",
-          "title": "Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue (Lucinda Shen/Axios)"
-        },
-        {
-          "url": "https://pulse2.com/litellm-raises-24-7-million-led-by-kleiner-perkins-to-expand-enterprise-ai-gateway",
-          "publisher": "Pulse 2.0",
-          "title": "LiteLLM Raises $24.7 Million Led By Kleiner Perkins To Expand Enterprise AI Gateway"
-        },
-        {
-          "url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending",
-          "publisher": "SiliconANGLE",
-          "title": "LiteLLM raises $24.7M to help companies control AI access and spending"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-14T04:35:00+00:00",
-      "created_at": "2026-12-14T06:50:56+00:00",
-      "sectors": [
-        "software"
-      ],
-      "regions": [
-        "us"
-      ],
-      "deal": {
-        "type": "funding",
-        "company": "LiteLLM",
-        "amount": "",
-        "usd": null
-      },
-      "relevance": {
-        "builders": 3,
-        "business": 2,
-        "investors": 3
-      },
-      "cover": "$24.7M",
-      "trackers": [
-        "ai-money"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Anthropic CEO Dario Amodei discussed AI safety risks and regulation during a 60 Minutes interview. He stated that the risk of AI wiping out humanity is much lower than 10%, which was a figure previously cited by an Anthropic researcher.",
-        "terms": [
-          {
-            "term": "alignment science",
-            "meaning": "The science and techniques used to make artificial intelligence safe and aligned with human values."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Anthropic CEO Dario Amodei says development of some AI models has at times been slowed for safety reasons.",
-        "business": "Anthropic recently staged the largest initial stock offering in history.",
-        "investors": "Anthropic staged the largest initial stock offering in history last month."
-      },
-      "id": "01ad08d31248",
-      "headline": "Dario Amodei discusses AI risks and regulation on 60 Minutes",
-      "summary": "Anthropic CEO Dario Amodei stated in an interview that the risk of AI wiping out humanity is much lower than 10%. He also noted that Anthropic has at times slowed the development of some AI models for safety reasons.",
-      "why_it_matters": "The remarks highlight differing internal perspectives on existential risk within top AI labs as companies weigh rapid commercial scaling against safety guardrails.",
-      "category": "voices",
-      "lab": "Anthropic",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Dario Amodei",
-        "Anthropic",
-        "60 Minutes",
-        "AI safety"
-      ],
-      "quotes": [
-        {
-          "text": "My view is the chance is much lower than that,",
-          "speaker": "Dario Amodei",
-          "speaker_role": "CEO of Anthropic",
-          "source_url": "https://cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes"
-        },
-        {
-          "text": "And, two, I don't think probabilities are the right way to think about this.",
-          "speaker": "Dario Amodei",
-          "speaker_role": "CEO of Anthropic",
-          "source_url": "https://cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes"
-        }
-      ],
-      "score": 8,
-      "url": "https://techmeme.com/261213/p28",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/13/33f90269-ffd8-43cb-b079-d5bf6157e976/thumbnail/1200x630/60fab83e1b4fd7e14ee0dd485b581004/dario8.jpg",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261213/p28",
-          "publisher": "techmeme.com",
-          "title": "An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more (Ross Douthat/CBS News)"
-        },
-        {
-          "url": "https://techmeme.com/261213/p29",
-          "publisher": "techmeme.com",
-          "title": "Dario Amodei says \"traditional technology\" people don't \"understand the nature\" of AI, that he uses Claude for decisions and there's no \"Dario-only\" model of it (Joe Walsh/CBS News)"
-        },
-        {
-          "url": "https://cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes",
-          "publisher": "CBS News",
-          "title": "Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10%"
-        },
-        {
-          "url": "https://msn.com/en-us/news/other/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/ar-AA2juf3y",
-          "publisher": "Mediaite on MSN",
-          "title": "60 Minutes’ Ross Douthat asks Anthropic CEO Dario Amodei if AI industry is committing treason against the human race?"
-        },
-        {
-          "url": "https://yahoo.com/news/videos/anthropics-amodei-china-dont-think-171749194.html",
-          "publisher": "Yahoo",
-          "title": "Anthropic's Amodei on China: \"I don't think we should allow dictatorships to lead\" in AI race"
-        },
-        {
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms",
-          "publisher": "ET Tech",
-          "title": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-14T04:10:00+00:00",
-      "created_at": "2026-12-14T06:50:56+00:00",
-      "thread": "t-467fbdda33b7",
-      "sectors": [],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 2,
-        "investors": 1
-      },
-      "cover": "10%",
-      "trackers": [],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "OpenAI's new model can now process video and audio directly, allowing users to input media like construction site footage for analysis. Early testing shows the model can identify safety policy issues and automatically add visual annotations to the footage.",
-        "terms": [
-          {
-            "term": "Motion and sound perception",
-            "meaning": "An artificial intelligence model that can process and understand both audio and video inputs directly."
-          },
-          {
-            "term": "Benchmarks",
-            "meaning": "Standardized tests used to measure the performance of artificial intelligence models across various tasks."
-          }
-        ],
-        "watch_next": []
-      },
-      "benchmarks": [
-        {
-          "model": "GPT-6.3 Astra",
-          "benchmark": "Vals Index v2.3 (Professional work)",
-          "score": "71.7%"
-        },
-        {
-          "model": "GPT-6.3 Astra",
-          "benchmark": "AA Intelligence Index v5.0.2 (General capabilities)",
-          "score": "64.0"
-        },
-        {
-          "model": "GPT-6.3 Astra",
-          "benchmark": "Terminal-Bench 4.1 (Agentic coding)",
-          "score": "67.3%"
-        },
-        {
-          "model": "GPT-6.3 Astra",
-          "benchmark": "FrontierCode-AA 2.0 (Agentic coding)",
-          "score": "48.4%"
-        },
-        {
-          "model": "GPT-6.3 Astra",
-          "benchmark": "Vals Code Migration v1.1 (Agentic coding)",
-          "score": "89.6%"
-        },
-        {
-          "model": "GPT-6.3 Astra",
-          "benchmark": "Terminal-Bench-Science 0.1 (Scientific research)",
-          "score": "78.9%"
-        }
-      ],
-      "audiences": {
-        "builders": "GPT-6.3 Astra is available via API with 25% faster serving speeds for standard and fast modes, and scores 67.3% on Terminal-Bench 4.1 at $4.40 per task.",
-        "business": "OpenAI is increasing GPT-6.3 Astra usage limits by 3x for ChatGPT Plus, Pro, and Business users.",
-        "investors": "GPT-6.3 Astra is positioned as OpenAI's new flagship model, offering higher benchmark scores than competitors at lower costs per task."
-      },
-      "id": "f9fc4e764801",
-      "headline": "OpenAI launches GPT-6.3 Astra with direct motion and audio perception",
-      "summary": "OpenAI introduced its flagship GPT-6.3 Astra model, which features the ability to perceive motion and sound directly. User testing by Ethan Mollick showed the model analyzing construction site drone footage to determine safety policy changes and annotate the video.",
-      "why_it_matters": "The model's ability to directly process motion and sound represents an upgrade over processing only transcripts or still frames, while undercutting competitor costs on several benchmarks.",
-      "category": "voices",
-      "lab": "OpenAI",
-      "model_name": "GPT-6.3 Astra",
-      "model_type": "Multimodal",
-      "tags": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "multimodal AI",
-        "benchmarks"
-      ],
-      "quotes": [
-        {
-          "text": "I fed drone footage of a construction site into 6.3 Astra & asked it to determine needed changes to safety policies and annotate the video with the results.",
-          "speaker": "Ethan Mollick",
-          "speaker_role": "User / Researcher",
-          "source_url": "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n"
-        }
-      ],
-      "score": 8,
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n",
-      "source_id": "bluesky",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
-      "sources": [
-        {
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n",
-          "publisher": "Ethan Mollick on Bluesky",
-          "title": "Ethan Mollick: I fed drone footage of a construction site into 6.3 Astra & asked it to determine needed changes to safety policies and annotate the video…"
-        },
-        {
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "publisher": "OpenAI",
-          "title": "Introducing GPT‑6.3 Astra"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 1,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-14T03:50:51.661000+00:00",
-      "created_at": "2026-12-14T03:51:03+00:00",
-      "thread": "t-c4b96abe3e96",
-      "sectors": [],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 2,
-        "investors": 2
-      },
-      "cover": "GPT-6.3 Astra",
-      "trackers": [
-        "frontier-race"
-      ],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -6536,110 +6565,12 @@
     }
   ],
   "briefing": {
-    "written_at": "2026-12-15T15:51:03+00:00",
-    "one_line": "AI labs and infrastructure firms close large funding and compute deals as agents expand into daily tasks.",
+    "written_at": "2026-12-15T18:51:05+00:00",
+    "one_line": "Anthropic validates math proofs, AI agents scale; massive infrastructure deals; US-China export clash; startup funding surges.",
     "themes": [
       {
-        "title": "AI infrastructure spending accelerates",
-        "text": "Perplexity closed a round at a $35B valuation with Nvidia backing, Cloudflare signed an $8.6B infrastructure deal with an unnamed U.S. AI lab, and Anthropic agreed to subsidize interest on a $5.25B TeraWulf data center bond. Oracle reported Q2 revenue up 38% to $22.1B, said its AI build-out is fully funded through fiscal 2030, completed an OpenAI data center in Abilene ahead of schedule, and resold an abandoned Microsoft GPU cluster at a 12% premium.",
-        "stories": [
-          {
-            "id": "3237881aceea",
-            "headline": "Perplexity closes financing round at $35B valuation with Nvidia backing",
-            "url": "https://techmeme.com/261214/p33"
-          },
-          {
-            "id": "a56c2778c533",
-            "headline": "Nvidia to acquire 14% stake in L&T AI subsidiary LTN Compute",
-            "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr"
-          },
-          {
-            "id": "a709f5a27f23",
-            "headline": "Cloudflare signs $8.6B infrastructure deal with unnamed US AI lab",
-            "url": "https://techmeme.com/261214/p52"
-          },
-          {
-            "id": "0be77d79a2be",
-            "headline": "Anthropic to subsidize interest on $5.25B TeraWulf data center bond",
-            "url": "https://techmeme.com/261214/p53"
-          },
-          {
-            "id": "360068855866",
-            "headline": "Oracle reports Q2 revenue up 38% to $22.1B as cloud revenue surges 80%",
-            "url": "https://techmeme.com/261214/p49"
-          },
-          {
-            "id": "375bba7ee0e5",
-            "headline": "Oracle states AI build-out is fully funded through fiscal 2030",
-            "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out"
-          },
-          {
-            "id": "d95fd55f2717",
-            "headline": "Oracle completes OpenAI data center in Abilene ahead of schedule",
-            "url": "https://techmeme.com/261215/p11"
-          },
-          {
-            "id": "d5074dade46d",
-            "headline": "Oracle resells abandoned Microsoft AI GPUs at a 12% premium",
-            "url": "https://livemint.com/technology/tech-news/oracle-resells-microsofts-abandoned-ai-gpus-at-12-premium-finds-new-customer-in-just-6-5-hours-11797305454895.html"
-          }
-        ]
-      },
-      {
-        "title": "Agents expand into daily tasks",
-        "text": "Google added agentic background capabilities to Gemini Live across Android and iOS, and OpenAI released Skydive, a macOS interface that controls computers via voice or text. Anthropic reported that 100-agent Claude teams reached 95% of their final research score about 10 times faster than 10-agent teams, and All Purpose raised $180M at a valuation above $1B for its multi-agent orchestration platform.",
-        "stories": [
-          {
-            "id": "bb59e66f80eb",
-            "headline": "Google updates Gemini agent and adds agentic features to Gemini Live",
-            "url": "https://techmeme.com/261214/p34"
-          },
-          {
-            "id": "250fe17bbcbb",
-            "headline": "OpenAI launches Skydive interface for macOS computer control",
-            "url": "https://openai.com/index/meet-skydive"
-          },
-          {
-            "id": "8a6ff6fe0e79",
-            "headline": "Anthropic report finds 100-agent Claude teams reach results 10 times faster",
-            "url": "https://techmeme.com/261215/p20"
-          },
-          {
-            "id": "697a0a94ea25",
-            "headline": "All Purpose raises $180 million, valued at over $1 billion for AI agent orchestration",
-            "url": "https://techmeme.com/261215/p24"
-          }
-        ]
-      },
-      {
-        "title": "China export restrictions tighten",
-        "text": "Nvidia suspended shipments of four export-compliant AI chips to China, disrupting orders including more than 3 million RTX Pro 5500 cards from ByteDance, Alibaba, and Tencent. Senator Josh Hawley introduced legislation to ban AI technology exports to China with fines up to $100M, and DNI Jay Clayton connected Nvidia's counsel to a Vance aide amid a push for Jensen Huang's return. Nvidia shares fell 3.1% to their lowest close since May 2025.",
-        "stories": [
-          {
-            "id": "2e863b47999b",
-            "headline": "Nvidia halts shipments of export-compliant AI chips to China",
-            "url": "https://techmeme.com/261215/p5"
-          },
-          {
-            "id": "d9cd723f0ddf",
-            "headline": "Hawley proposes China AI export ban and research fines up to $100M",
-            "url": "https://klif.com/2026/12/14/national-security-over-tech-profits-hawley-proposes-china-ai-export-ban-research-fines-up-to-100m"
-          },
-          {
-            "id": "82a788cd6e5b",
-            "headline": "DNI Clayton connected Nvidia counsel to Vance aide amid Huang return push",
-            "url": "https://techmeme.com/261214/p54"
-          },
-          {
-            "id": "4e28f7ad3d7f",
-            "headline": "Nvidia shares fall to lowest close since May 2025",
-            "url": "https://techmeme.com/261215/p17"
-          }
-        ]
-      },
-      {
-        "title": "Verification, licensing, and regulation",
-        "text": "MIT mathematician Andrew Sutherland and the Lean and Mathlib communities independently verified 41 number theory proofs created with Claude, spanning over 14 million lines of Lean code. The New York Times expanded its AI licensing deal with Google, the UK CMA ordered Meta to keep rival AI agents on WhatsApp, and OpenAI pledged to help Australia counter cyberattacks with its most advanced security models.",
+        "title": "Anthropic validates math proofs",
+        "text": "Independent checks confirmed 41 number‑theory proofs generated with Claude, covering over 14 million lines of Lean code, while internal tests showed 100‑agent Claude teams achieve research scores ten times faster than smaller teams.",
         "stories": [
           {
             "id": "1135b00329c4",
@@ -6647,19 +6578,62 @@
             "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
           },
           {
-            "id": "98dac67e270d",
-            "headline": "New York Times expands AI licensing deal with Google",
-            "url": "https://techmeme.com/261215/p29"
+            "id": "8a6ff6fe0e79",
+            "headline": "Anthropic report finds 100-agent Claude teams reach results 10 times faster",
+            "url": "https://techmeme.com/261215/p20"
+          }
+        ]
+      },
+      {
+        "title": "AI infrastructure spending accelerates",
+        "text": "Oracle reported a 38% revenue jump and an 80% surge in cloud revenue, while Cloudflare signed an $8.6 billion seven‑year deal to provide dedicated AI compute infrastructure for an unnamed U.S. lab.",
+        "stories": [
+          {
+            "id": "360068855866",
+            "headline": "Oracle reports Q2 revenue up 38% to $22.1B as cloud revenue surges 80%",
+            "url": "https://techmeme.com/261214/p49"
           },
           {
-            "id": "82de00138c00",
-            "headline": "UK CMA imposes interim order requiring Meta to keep rival AI agents on WhatsApp",
-            "url": "https://techmeme.com/261214/p41"
+            "id": "a709f5a27f23",
+            "headline": "Cloudflare signs $8.6B infrastructure deal with unnamed US AI lab",
+            "url": "https://techmeme.com/261214/p52"
+          }
+        ]
+      },
+      {
+        "title": "US-China AI export tensions",
+        "text": "Senator Josh Hawley introduced a bill banning AI exports to China and imposing fines up to $100 million, and Nvidia halted shipments of export‑compliant AI chips to Chinese customers, affecting major orders.",
+        "stories": [
+          {
+            "id": "d9cd723f0ddf",
+            "headline": "Hawley proposes China AI export ban and research fines up to $100M",
+            "url": "https://klif.com/2026/12/14/national-security-over-tech-profits-hawley-proposes-china-ai-export-ban-research-fines-up-to-100m"
           },
           {
-            "id": "80d6ffb7143a",
-            "headline": "OpenAI pledges to help Australia fight cyberattacks",
-            "url": "https://techmeme.com/261215/p6"
+            "id": "2e863b47999b",
+            "headline": "Nvidia halts shipments of export-compliant AI chips to China",
+            "url": "https://techmeme.com/261215/p5"
+          }
+        ]
+      },
+      {
+        "title": "AI startup fundraising hits billions",
+        "text": "Funding rounds this week gave All Purpose $180 million, Irregular $200 million, and Goodfire $200 million, pushing each company’s valuation to the billion‑dollar level.",
+        "stories": [
+          {
+            "id": "697a0a94ea25",
+            "headline": "All Purpose raises $180 million, valued at over $1 billion for AI agent orchestration",
+            "url": "https://techmeme.com/261215/p24"
+          },
+          {
+            "id": "6266ff0f6735",
+            "headline": "Irregular raises $200 million series B at $1.5 billion valuation",
+            "url": "https://techmeme.com/261215/p27"
+          },
+          {
+            "id": "3a0db965b578",
+            "headline": "Goodfire raises $200 million Series C, targets $10 million Qwen model reverse-engineering",
+            "url": "https://techmeme.com/261215/p33"
           }
         ]
       }
@@ -6667,21 +6641,31 @@
     "from_stories": 20
   },
   "plan": {
-    "focus": "Google strikes a multiyear AI training and content deal with the New York Times as high-stakes funding and agent startups surge.",
-    "updated_at": "2026-12-15T15:51:03+00:00",
+    "focus": "Major labs jointly expose Russian AI recruitment scams, Goodfire hits $2.1B valuation, and Google launches Lyria 4.",
+    "updated_at": "2026-12-15T18:51:05+00:00",
     "thin_areas": [
       "safety",
-      "AI in India"
+      "model releases"
     ],
     "searches": [],
     "mode": "loop",
-    "steps": 1,
+    "steps": 4,
     "found": 0,
     "research_budget": 4,
-    "reasoning": "We focus on the major Google-NYT licensing agreement, massive funding rounds for agent startups (All Purpose, Irregular), and regulatory/safety governance moves by OpenAI. We'll ensure our coverage spans industry, business, and policy developments.",
+    "reasoning": "We are prioritizing major cross-lab security revelations regarding deceptive recruitment, massive venture rounds in interpretability, and significant new music and decision model releases.",
     "log": [
       {
         "step": 1,
+        "action": "open",
+        "title": "AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuati"
+      },
+      {
+        "step": 2,
+        "action": "open",
+        "title": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools "
+      },
+      {
+        "step": 3,
         "action": "plan",
         "priorities": 5,
         "dig": 3,
@@ -6690,97 +6674,97 @@
     ]
   },
   "builders": {
-    "written_at": "2026-12-14T21:51:09+00:00",
-    "intro": "Here are the most practical and inventive AI builds across open-source tools, agent workflows, and developer stacks right now.",
+    "written_at": "2026-12-15T18:51:05+00:00",
+    "intro": "Today's builds lean into agents that act on your screen, plus local-first and niche tooling.",
     "picks": [
       {
-        "name": "Grad",
-        "what": "An open-source post-training stack that uses anonymized production LLM traces to fine-tune small open-weight models.",
-        "why": "Essential for teams looking to continuously train custom models directly on real-world production data.",
-        "kind": "open-source",
-        "for": "builders",
-        "url": "https://github.com/gradiated/grad",
-        "discussion": "https://news.ycombinator.com/item?id=50893397",
-        "source": "Show HN",
-        "signal": "109 points, 14 comments on Hacker News",
-        "image": "img/builders/a23d8ac84e77.jpg",
-        "video": null
-      },
-      {
-        "name": "SKILL.md Linter",
-        "what": "An open-source MIT linter with 61 rules that validates agent skills for Claude Code, Codex, and Cursor, quoting specs for each rule.",
-        "why": "Crucial for catching insecure practices like piped downloads and missing instructions in agent skill definitions.",
+        "name": "freefall",
+        "what": "A voice + screen agent for macOS that works with any model, letting you talk to it and have it click through your apps.",
+        "why": "A fast-rising open-source alternative to OpenAI Skydive that's model-agnostic, useful for anyone building or evaluating computer-use agents.",
         "kind": "tool",
         "for": "builders",
-        "url": "https://github.com/skillland-io/skill-validator",
-        "discussion": "https://news.ycombinator.com/item?id=50889337",
-        "source": "Show HN",
-        "signal": "25 points, 2 comments on Hacker News",
-        "image": "img/builders/83b57e48f808.jpg",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "discussion": "",
+        "source": "GitHub",
+        "signal": "4,896 stars since 15 Dec, written in Python",
+        "image": "img/builders/b3e2e463e3f2.jpg",
         "video": null
       },
       {
-        "name": "DroidPod",
-        "what": "Turns a spare Android phone into a remote MCP server via a single APK with no PC or root required.",
-        "why": "A clever, low-cost way to give your AI agents physical device control and automation capabilities.",
-        "kind": "app",
+        "name": "localdive",
+        "what": "An open-source, fully local audio computer-use agent for Mac, Windows and Linux that talks, clicks, listens and answers on your machine.",
+        "why": "A privacy-first, cross-platform take on voice-driven computer control that runs entirely on-device, good for builders and investors watching local AI.",
+        "kind": "tool",
         "for": "builders",
-        "url": "https://github.com/HyunSeob/droidpod",
+        "url": "https://github.com/EschatiaLabs/localdive",
         "discussion": "",
         "source": "GitHub",
-        "signal": "248 stars since 10 Dec, written in Java",
-        "image": "img/builders/fa8ced3cde6f.jpg",
+        "signal": "161 stars since 15 Dec, written in Python",
+        "image": "img/builders/105411298a1f.jpg",
         "video": null
       },
       {
-        "name": "CorpDock",
-        "what": "A lightweight self-hosted enterprise AI agent workbench with Docker deployment, DingTalk/Feishu integration, and human-in-the-loop approvals.",
-        "why": "A turnkey solution for small and medium enterprises wanting a unified, secure internal AI agent platform.",
-        "kind": "app",
-        "for": "business",
-        "url": "https://github.com/corpdock-ai/corpdock",
+        "name": "omega",
+        "what": "An open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0).",
+        "why": "Aims at durable, multi-agent orchestration rather than one-shot tasks, relevant to teams building agent infrastructure.",
+        "kind": "tool",
+        "for": "builders",
+        "url": "https://github.com/future-agi/omega",
         "discussion": "",
         "source": "GitHub",
-        "signal": "145 stars since 9 Dec, written in TypeScript",
-        "image": "img/builders/a71024fee4ad.jpg",
+        "signal": "808 stars since 10 Dec, written in TypeScript",
+        "image": "img/builders/d8ce408c4034.jpg",
         "video": null
       },
       {
-        "name": "Pomar",
-        "what": "A small system programming language built with instant build times and AI-friendly syntax, compilation, and memory tracking.",
-        "why": "Represents an emerging class of foundational software designed specifically to make code generation and auditing reliable for AI agents.",
-        "kind": "open-source",
-        "for": "investors",
-        "url": "https://bbodi.github.io/pomarlang",
-        "discussion": "https://news.ycombinator.com/item?id=50891170",
+        "name": "claude-watch-video",
+        "what": "Lets Claude (or Codex, Cursor) watch a YouTube video, Loom link or MP4 and answer with timestamps, no account needed.",
+        "why": "A small, practical plugin that turns video into queryable context inside coding agents, handy for developers.",
+        "kind": "tool",
+        "for": "builders",
+        "url": "https://github.com/clipy-recorder/claude-watch-video",
+        "discussion": "",
+        "source": "GitHub",
+        "signal": "435 stars since 6 Dec, written in PowerShell",
+        "image": "img/builders/3b7854aaa16a.jpg",
+        "video": null
+      },
+      {
+        "name": "owlr-ai",
+        "what": "Watches Claude Code and Codex edit your code live in VS Code, replaying every edit grouped by prompt.",
+        "why": "Gives developers a live, per-prompt view of what coding agents are changing, useful for reviewing agent work.",
+        "kind": "tool",
+        "for": "builders",
+        "url": "https://github.com/JJordan0C/owlr-ai",
+        "discussion": "",
+        "source": "GitHub",
+        "signal": "550 stars since 7 Dec, written in Rust",
+        "image": "img/builders/0409aa7346bd.jpg",
+        "video": null
+      },
+      {
+        "name": "TabRetake",
+        "what": "Re-records web app demos from a few lines of JSON (or a sentence to Codex/Claude Code) using Playwright and FFmpeg.",
+        "why": "Solves the tedious task of re-recording product demos after every update, a concrete time-saver for maintainers.",
+        "kind": "tool",
+        "for": "builders",
+        "url": "https://github.com/gnawbit/tabretake",
+        "discussion": "https://news.ycombinator.com/item?id=50890206",
         "source": "Show HN",
-        "signal": "51 points, 57 comments on Hacker News",
-        "image": "img/builders/53b1b3682669.jpg",
-        "video": null
-      },
-      {
-        "name": "Meeting-Me",
-        "what": "A native macOS Swift AI meeting assistant featuring local GPU transcription, bilingual translation, and local micro-RAG.",
-        "why": "An impressive local-first alternative for real-time meeting transcription and Q&A without cloud dependencies.",
-        "kind": "app",
-        "for": "everyone",
-        "url": "https://github.com/Zonghang-FU/Meeting-Me",
-        "discussion": "",
-        "source": "GitHub",
-        "signal": "50 stars since 7 Dec, written in Swift",
-        "image": "img/builders/18a07ebdfbb1.jpg",
+        "signal": "52 points, 1 comments on Hacker News",
+        "image": "img/builders/f142e0ed76ae.jpg",
         "video": null
       }
     ]
   },
   "top_voices": {
-    "written_at": "2026-12-14T21:51:09+00:00",
-    "headline": "The AI community debates new regulatory threats to open weights, evaluates OpenAI's latest flagship model, and examines workforce impacts.",
-    "range": "7 Dec – 14 Dec 2026",
+    "written_at": "2026-12-15T18:51:05+00:00",
+    "headline": "Open models face regulatory pressure while GPT-6.3 Astra impresses but sparks debate on competitive standing.",
+    "range": "8 Dec – 15 Dec 2026",
     "debates": [
       {
-        "title": "Are new regulations threatening the open AI ecosystem?",
-        "summary": "New legislative proposals are targeting open-source AI models with strict identification and tracking requirements. This raises concerns about the future viability of the open model economy and international collaboration.",
+        "title": "Is the open model ecosystem facing existential regulatory threat?",
+        "summary": "Nathan Lambert warns of the biggest wave of anti-open-source AI regulation in years, with two federal bills and the TRACE Act proposing government ID requirements for downloading model weights. The concern is shared across the open model community as Hugging Face download metrics also show a slowdown.",
         "image": "img/voices/9dfd42f21d79.jpg",
         "video": "35ZWesLrv5A",
         "people": [
@@ -6795,8 +6779,8 @@
         ]
       },
       {
-        "title": "How does OpenAI's latest model shift the competitive landscape?",
-        "summary": "The release of OpenAI's latest flagship model has sparked widespread discussion regarding its improved capabilities, lower costs, and competitive positioning against rival labs. Analysts and users are evaluating how these advancements shift the balance in the AI landscape.",
+        "title": "Has GPT-6.3 Astra closed the gap with Gemini and Claude?",
+        "summary": "OpenAI's new GPT-6.3 Astra draws praise for 3D, video, and coding capabilities at lower cost, but benchmark comparisons show mixed results. The debate centers on whether the model has truly caught up to competitors or merely narrowed the distance.",
         "image": "img/voices/b4ac807f8d77.jpg",
         "video": "",
         "people": [
@@ -6805,18 +6789,18 @@
             "photo": "img/people/swyx.jpg"
           },
           {
-            "name": "Ethan Mollick",
-            "photo": "img/people/ethan-mollick.jpg"
-          },
-          {
             "name": "Simon Willison",
             "photo": "img/people/simon-willison.jpg"
+          },
+          {
+            "name": "Ethan Mollick",
+            "photo": "img/people/ethan-mollick.jpg"
           }
         ]
       },
       {
-        "title": "How will AI reshape labor markets and economic gains?",
-        "summary": "As AI capabilities expand rapidly, experts are questioning how the resulting economic value will be divided and how traditional hiring and career paths will adapt. These integration challenges highlight a growing gap between technological progress and economic adaptation.",
+        "title": "Who captures the value from AI productivity gains?",
+        "summary": "Ethan Mollick highlights extreme productivity gains — Anthropic reports month-long research tasks now take an afternoon — and a Stanford survey showing 83% of users see AI as positive. He argues the industry isn't discussing how that value will be divided among labs, deployers, and workers.",
         "image": "",
         "video": "",
         "people": [
@@ -7477,6 +7461,14 @@
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
     },
     {
+      "lab": "NVIDIA Corporation",
+      "model": "Nemotron 3.5 Decision",
+      "type": "Agent",
+      "date": "2026-12-15T17:25:00+00:00",
+      "story_id": "18c6a384615a",
+      "url": "https://techmeme.com/261215/p34"
+    },
+    {
       "lab": "Google",
       "model": "Google launches Gemini Agent to manage emails, calendars and errands",
       "type": "Other",
@@ -7932,8 +7924,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 492,
-    "model_releases_this_month": 69,
-    "labs_tracked": 59
+    "stories_this_month": 495,
+    "model_releases_this_month": 70,
+    "labs_tracked": 60
   }
 }
