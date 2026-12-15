@@ -1,14 +1,5 @@
 {
   "posts": {
-    "1087f03a13c9": {
-      "id": "1087f03a13c9",
-      "url": "https://simonwillison.net/2026/Dec/7/llm",
-      "person": "Simon Willison",
-      "text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7). The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be.…",
-      "published": "2026-12-07T23:57:32+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
     "6654282cf4c5": {
       "id": "6654282cf4c5",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h",
@@ -36,30 +27,12 @@
       "via": "Bluesky",
       "kind": "post"
     },
-    "a8432a9cc1f1": {
-      "id": "a8432a9cc1f1",
-      "url": "https://interconnects.ai/p/rsis-human-factors",
-      "person": "Nathan Lambert",
-      "text": "RSI's human factors. This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page ), or our new merch , which I worked on for a while to only create stuff that is high-quality and will last. I appreciate you all, and I’m back to writing more after a busy fall. The AI industry has a blindspot for how crucial humans are to building the leading models. There’s a much bigger blindspot for how hard it is to arrange large groups of humans into functional organizations building models. This has been a personal interest of mine for years, making sense of the little information…",
-      "published": "2026-12-07T22:01:39+00:00",
-      "via": "Interconnects",
-      "kind": "post"
-    },
     "4fe9823ebd8f": {
       "id": "4fe9823ebd8f",
       "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
       "person": "swyx",
       "text": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report. The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year. On our best-papers episode with alphaXiv , we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks. Rehaan Ahmad picked Finetuning with Sampling . The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning. Lino Le Van picked LeJEPA . It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target…",
       "published": "2026-12-08T04:26:52+00:00",
-      "via": "Latent Space",
-      "kind": "post"
-    },
-    "4292ab1b15c5": {
-      "id": "4292ab1b15c5",
-      "url": "https://latent.space/p/multiply",
-      "person": "swyx",
-      "text": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs. “Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when the batch size stays at one ? We visited Fred Parietti , cofounder and CEO of Multiply Labs, to see the robots he’s building to answer that question. Fred earned his robotics PhD at MIT and started out building robots for personalized capsules with pharmaceutical scientist Alice Melocchi. MIT tells their origin story here. Watch the factory tour on YouTube…",
-      "published": "2026-12-07T22:44:03+00:00",
       "via": "Latent Space",
       "kind": "post"
     },
@@ -645,6 +618,51 @@
       "via": "Newsweek",
       "kind": "reported",
       "headline": "Anthropic CEO Dario Amodei Corrects Chances of AI Wiping Out Humanity"
+    },
+    "6d9e85c50382": {
+      "id": "6d9e85c50382",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "person": "Simon Willison",
+      "text": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14). Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube , datasette , sqlite-utils",
+      "published": "2026-12-14T23:52:55+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "9225170b8e4b": {
+      "id": "9225170b8e4b",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "person": "Simon Willison",
+      "text": "Quoting Sarah Drasner. AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
+      "published": "2026-12-14T23:01:10+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "12f4fbba9e3c": {
+      "id": "12f4fbba9e3c",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "person": "Simon Willison",
+      "text": "sqlite-utils 4.4. Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "published": "2026-12-14T22:41:58+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "7eef519837e2": {
+      "id": "7eef519837e2",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4o6kpzyts2z",
+      "person": "Simon Willison",
+      "text": "New in Datasette: \"extract columns\" - a tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table Here's the demo video datasette.io/videos/day-1...",
+      "published": "2026-12-15T00:20:49.458Z",
+      "via": "Bluesky",
+      "kind": "post"
+    },
+    "4611ed2cc0b1": {
+      "id": "4611ed2cc0b1",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4o7b7t2hk2m",
+      "person": "Ethan Mollick",
+      "text": "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up. I just want to be able to swap it out for any other AI agent at this point.",
+      "published": "2026-12-15T00:33:24.207Z",
+      "via": "Bluesky",
+      "kind": "post"
     }
   },
   "digest": {

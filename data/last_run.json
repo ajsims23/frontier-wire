@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-14T23:20:42+00:00",
+  "started_at": "2026-12-15T00:51:04+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -8,7 +8,7 @@
     "cerebras"
   ],
   "sources": {
-    "openai": "ok (1464)",
+    "openai": "ok (1465)",
     "deepmind": "ok (100)",
     "google-ai": "ok (20)",
     "huggingface": "ok (937)",
@@ -17,52 +17,258 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (12)",
+    "gdelt": "ok (16)",
+    "hn": "ok (18)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (28)",
+    "auto-techmeme.com": "ok (15)"
   },
-  "dropped": [],
+  "dropped": [
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "reason": "score 5: Routine customer case study / marketing post from OpenAI about MIXI building with Codex."
+    },
+    {
+      "title": "Micron AI boom faces twin threats : Peak memory prices and China rival CXMT",
+      "reason": "score 5: Title snippet is extremely brief and vague about Micron AI memory market risks; lacks substance for a full story."
+    },
+    {
+      "title": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+      "reason": "score 3: Snippet is empty/blank, impossible to evaluate proper news content."
+    },
+    {
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "reason": "not AI: Hardware/security curiosity about MacBooks, no direct AI angle."
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "reason": "not AI: Personal security anecdote, no AI relevance."
+    },
+    {
+      "title": "The AI clone economy",
+      "reason": "score 4: Newsletter overview teaser about AI clones, lacks hard news or original deep reporting."
+    },
+    {
+      "title": "Microsoft Suffers Second Outage In Less Than 24 Hours",
+      "reason": "not AI: This is a general Microsoft cloud and Outlook service outage report with no AI connection."
+    },
+    {
+      "title": "Dessert brand Creme Castle raises $5M in Series A led by Sharrp Ventures",
+      "reason": "not AI: This funding news is about a dessert brand and has no relevance to AI."
+    },
+    {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "reason": "not AI: Datasette tool update, minor relevance to AI workflow."
+    },
+    {
+      "title": "Quoting Sarah Drasner",
+      "reason": "score 4: General commentary on WASM and toolchains quoting Sarah Drasner."
+    },
+    {
+      "title": "sqlite-utils 4.4",
+      "reason": "score 4: Minor software release notes mentioning a feature suggested by GPT-6.3."
+    },
+    {
+      "title": "Simon Willison: New in Datasette: \"extract columns\" - a tool for refactoring denormalized tables by extracting one or more columns out into a separate…",
+      "reason": "not AI: Social post about Datasette feature."
+    },
+    {
+      "title": "Ethan Mollick: I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good…",
+      "reason": "score 4: Routine social media commentary about Apple Siri limitations, not substantive enough."
+    },
+    {
+      "title": "Source: Jensen Huang is expected to attend a dinner with President Trump and other leaders, including President Xi Jinping, on Monday at the G20 summit (Jennifer A Dlouhy/Bloomberg)",
+      "reason": "variety: already 2 stories from bloomberg this run"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta (Wendy Davis/MediaPost)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Sources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended (Reuters)",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
   "written": [
     {
-      "id": "763f7b94f118",
-      "headline": "OpenAI proposes shared limits and safety safeguards for superintelligence",
-      "category": "safety",
-      "summary": "OpenAI leaders Sam Altman and Greg Brockman proposed shared industry standards to limit superintelligence capabilities relative to humans and require safeguards before crossing capability thresholds. OpenAI suggested using perplexity as a measure of model intelligence and reported pausing training on its most capable models in September.",
-      "url": "https://openai.com/index/preserving-human-understanding",
+      "id": "82a788cd6e5b",
+      "headline": "DNI Clayton connected Nvidia counsel to Vance aide amid Huang return push",
+      "category": "policy",
+      "summary": "Director of National Intelligence Jay Clayton connected Nvidia's counsel to JD Vance's national security adviser as President Trump pushed for Jensen Huang's return. The national security adviser stated that Huang was not a national security threat.",
+      "url": "https://techmeme.com/261214/p54",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "0be77d79a2be",
+      "headline": "Anthropic to subsidize interest on $5.25B TeraWulf data center bond",
+      "category": "industry",
+      "summary": "Anthropic agreed to subsidize interest costs above an 8.6% yield on a $5.25 billion junk bond issued to fund a data center leased by TeraWulf Inc. The three-building campus in Hawesville, Kentucky, is slated for a 20-year lease with Anthropic.",
+      "url": "https://techmeme.com/261214/p53",
       "sources": 4,
       "quotes": 0
+    },
+    {
+      "id": "a709f5a27f23",
+      "headline": "Cloudflare signs $8.6B infrastructure deal with unnamed US AI lab",
+      "category": "industry",
+      "summary": "Cloudflare signed a seven-year agreement worth more than $8.6 billion with an unnamed U.S. AI lab for dedicated CPU computing infrastructure, software, and services. The deal includes $7.9 billion for dedicated hardware and requires Cloudflare to invest about $2.3 billion in capital expenditures.",
+      "url": "https://techmeme.com/261214/p52",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "360068855866",
+      "headline": "Oracle reports Q2 revenue up 38% to $22.1B as cloud revenue surges 80%",
+      "category": "industry",
+      "summary": "Oracle reported second-quarter revenue of $22.1 billion, a 38% increase year-over-year, alongside an 80% jump in cloud revenue to $14.3 billion. Both figures beat analyst estimates, and the company issued stronger-than-expected revenue guidance for the current period.",
+      "url": "https://techmeme.com/261214/p49",
+      "sources": 4,
+      "quotes": 1
     }
   ],
   "notes": [
-    "dropped non-quote (Sam Altman and Greg Brockman): We would rather never build superintelligence than build it …"
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "4 kept item(s) carried over to the next run"
   ],
-  "mode": "breaking",
+  "mode": "full",
   "timings": {
-    "gather": 12.9,
-    "judge": 1.8,
-    "verify and write": 22.9,
-    "tagging": 0.8,
-    "trackers": 7.3,
-    "photos": 0.2,
-    "stock photos": 0.0,
-    "alerts": 1.8
+    "gather": 119.1,
+    "audit": 6.1,
+    "plan": 8.9,
+    "judge": 75.3,
+    "verify and write": 142.1,
+    "videos": 125.1,
+    "tagging": 2.0,
+    "explainers": 0.0,
+    "trackers": 17.4,
+    "claims": 2.2,
+    "model tracker": 0.1,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 8.3,
+    "self-review": 1.1,
+    "photos": 0.9,
+    "stock photos": 0.3,
+    "daily email": 0.0,
+    "alerts": 3.2
   },
-  "fetched": 2573,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 1,
+  "fetched": 3089,
+  "fresh": 22,
+  "audit": "coverage 100% of 4 significant stories; 0 missed, 0 added to this run",
+  "plan": {
+    "focus": "Massive data center financing, custom cloud deals, and Oracle's surging AI revenue dominate infrastructure markets.",
+    "priorities": [
+      "Sources: in a first, Anthropic agreed to subsidize financing for a dat (Anthropic subsidizing a data center junk bond marks a new financing model for AI infrastructure.)",
+      "Cloudflare, in its first agreement dedicating hardware to one customer (Cloudflare's massive $8.6B dedicated hardware deal with an unnamed US AI lab signals scaling cloud commitments.)",
+      "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80 (Oracle's stellar Q2 earnings and $22.1B revenue beat confirm massive AI buildout demand.)",
+      "Sources: as Trump pushed for Huang's return, DNI Clayton connected Nvi (Geopolitical and national security pressure surrounds Nvidia and Jensen Huang's diplomacy at the G20.)",
+      "Kara raises $8.2M to cool AI chips with lab-grown diamonds (Kara's $8.2M raise for lab-grown diamond chip cooling highlights emerging thermal engineering solutions.)"
+    ],
+    "thin_areas": [
+      "safety",
+      "india"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Sources: in a first, Anthropic agreed to subsidize financing for a dat",
+      "Cloudflare, in its first agreement dedicating hardware to one customer",
+      "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "This run brings major infrastructure, data center financing, and cloud deals that are critical for industry and business readers."
+  },
+  "judged": 22,
+  "kept": 9,
   "research": {
-    "investigated": 1,
-    "confirmed": 1,
-    "tool_calls": 2
+    "investigated": 4,
+    "confirmed": 4,
+    "tool_calls": 12
   },
   "research_log": [
-    "Preserving human understanding in the age of superintelligence: confirmed (searched “OpenAI Preserving human understanding superintelligence”; read thenextweb.com)"
+    "Sources: as Trump pushed for Huang's return, DNI Clayton connected Nvi: confirmed (searched “Jay Clayton Cliff Sims Nvidia Jensen Huang Vance”; read nytimes.com; searched “How the White House Persuaded Nvidia to Bring Back Jensen Huang New York Times”)",
+    "Sources: in a first, Anthropic agreed to subsidize financing for a dat: confirmed (searched “Anthropic TeraWulf junk bond Bloomberg”; read bloomberg.com; read cryptopolitan.com)",
+    "Cloudflare, in its first agreement dedicating hardware to one customer: confirmed (searched “Cloudflare seven year 8.6 billion deal AI lab Elena Eisenstadt Bloomberg”; searched “Cloudflare Elena Eisenstadt Bloomberg AI infrastructure deal 8.6 billion”; read yahoo.com)",
+    "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80: confirmed (searched “Oracle Q2 revenue 22.1B cloud 14.3B Jordan Novet CNBC”; read cnbc.com; searched “Oracle Q2 revenue 22.1 billion cloud 14.3 billion December 2026”)"
   ],
-  "tagged": 1,
-  "trackers": "filed 4 stories; updated frontier-race, india-ai, agent-safety, ai-infrastructure",
-  "photos": "1 saved, 0 unavailable",
-  "alerts": "28 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":15}",
-  "ai_requests_run": 12,
-  "ai_tokens_run": 31602,
-  "ai_requests_today": 333,
-  "provider_log": []
+  "threads": [
+    "Nvidia chip access rules and US-China legal fallout: DNI Clayton connected Nvidia counsel to Vance aide amid Huan",
+    "Anthropic expands Claude product suite and data centers: Anthropic to subsidize interest on $5.25B TeraWulf data cent"
+  ],
+  "videos": {
+    "OpenAI": "ok (14 in feed, 2 new)",
+    "Anthropic": "ok (12 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 3 new)",
+    "Google for Developers": "ok (13 in feed, 2 new)",
+    "AI at Meta": "ok (8 in feed, 0 new)",
+    "Microsoft Research": "ok (10 in feed, 0 new)",
+    "NVIDIA": "ok (13 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 0 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (4 in feed, 2 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (0 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (5 in feed, 0 new)"
+  },
+  "videos_kept": "12 kept from 15 new",
+  "tagged": 4,
+  "trackers": "filed 4 stories; updated us-china, ai-infrastructure",
+  "claims": "403 tracked, 394 open, 0 updated this run",
+  "model_tracker": "81 models, 6 changes today",
+  "briefing": "4 themes from 20 stories",
+  "self_review": "17 lines written to data/self_review.md",
+  "photos": "3 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "12 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":28}",
+  "ai_requests_run": 37,
+  "ai_tokens_run": 118255,
+  "ai_requests_today": 37,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+  ]
 }
