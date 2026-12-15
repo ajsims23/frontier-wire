@@ -1,0 +1,426 @@
+{
+  "started_at": "2026-12-15T09:51:07+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1466)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (937)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (8)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (18)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (28)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "reason": "score 4: Incremental academic paper on humanoid robot control; not a landmark breakthrough."
+    },
+    {
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "reason": "not AI: Control theory and structural mechanics paper with no AI relevance."
+    },
+    {
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "reason": "score 4: Academic preprint on agentic robot harnessing; incremental research contribution."
+    },
+    {
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "reason": "score 4: Academic paper proposing provenance tracing for world models (DreamPrint); incremental research preprint."
+    },
+    {
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "reason": "score 4: Academic preprint studying physical premise completion in language models; standard research paper."
+    },
+    {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "reason": "score 4: Academic preprint on agentic world models; incremental research paper."
+    },
+    {
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "reason": "score 4: Academic paper studying multi-turn failures in LLMs; standard research preprint."
+    },
+    {
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "reason": "score 4: Academic preprint on mixture-of-experts serving optimization; routine systems paper."
+    },
+    {
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "reason": "score 4: Academic paper introducing Zevo for autonomous model development; interesting but standard preprint."
+    },
+    {
+      "title": "The minimax regret of convex bandits on an interval",
+      "reason": "not AI: Pure mathematics/online learning theory paper with no AI connection."
+    },
+    {
+      "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+      "reason": "score 4: Incremental paper analyzing catastrophic forgetting mechanisms in actor-critic reinforcement learning."
+    },
+    {
+      "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+      "reason": "score 4: Routine paper examining shared parameter drift in parameter-efficient fine-tuning (PEFT) architectures."
+    },
+    {
+      "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+      "reason": "score 3: Niche medical application using system identification methods for ECG signal analysis."
+    },
+    {
+      "title": "Automated discovery of quantum-enhanced telescopes",
+      "reason": "score 3: Applied paper using automated optimization for quantum optical telescope design."
+    },
+    {
+      "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+      "reason": "score 3: Niche medical imaging paper on bone model registration for computer-assisted orthopedic surgery."
+    },
+    {
+      "title": "Unified Weakly Modular Function Guarantees",
+      "reason": "score 4: Theoretical machine learning paper on weakly submodular function guarantees for active learning."
+    },
+    {
+      "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+      "reason": "score 3: Applied physics paper applying reinforcement learning to magnetic skyrmion transport."
+    },
+    {
+      "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
+      "reason": "score 4: Empirical NLP paper investigating emergence of code-switching in bilingual language models."
+    },
+    {
+      "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+      "reason": "score 5: Standard benchmark paper introducing DeepPCB to test AI model performance on PCB layout tasks."
+    },
+    {
+      "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+      "reason": "score 4: Empirical research analyzing routing upper bounds for small language models up to 4.3B parameters."
+    },
+    {
+      "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+      "reason": "score 3: arXiv paper on substructural logic; too niche for daily frontier coverage."
+    },
+    {
+      "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+      "reason": "score 3: arXiv paper on interpretability and behavior; standard academic paper."
+    },
+    {
+      "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+      "reason": "score 4: arXiv paper introducing ConstructionBench for collaborative agent visual construction; incremental benchmark."
+    },
+    {
+      "title": "Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks",
+      "reason": "score 3: arXiv paper on robot behavior monitoring; niche academic research."
+    },
+    {
+      "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+      "reason": "score 3: arXiv paper on interactive simulation benchmark for diagnosis; standard academic work."
+    },
+    {
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "reason": "score 5: arXiv paper on Operator Language Model for PDEs; interesting numerical solver world model but falls below threshold."
+    },
+    {
+      "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
+      "reason": "score 3: arXiv paper on AI-integrated optimization framework; niche algorithmic research."
+    },
+    {
+      "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+      "reason": "score 5: arXiv paper on KV-Cheese, proactive learned KV eviction for long-horizon agents; interesting engineering technique but standard paper."
+    },
+    {
+      "title": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
+      "reason": "score 3: arXiv paper evaluating process consistency filtering in RLVR; standard academic evaluation."
+    },
+    {
+      "title": "Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction",
+      "reason": "score 3: arXiv paper on synthetic outcome-augmented recursive learning; theoretical machine learning paper."
+    },
+    {
+      "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+      "reason": "score 4: Benchmark paper for preference-aware planning; routine academic contribution."
+    },
+    {
+      "title": "Last-Iterate Convergence with Optimal Regret from Action Counts Alone",
+      "reason": "score 4: Theoretical game theory paper on regret minimization; narrow academic focus."
+    },
+    {
+      "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+      "reason": "score 4: Technical paper on robotic epistemic control under depth drift; routine robotics research."
+    },
+    {
+      "title": "When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri",
+      "reason": "score 3: Machine translation study focused on low-resource language Bribri; narrow scope."
+    },
+    {
+      "title": "Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya",
+      "reason": "score 4: Safety alignment paper on Romanized Hindi and Hinglish in Tiny Aya; minor academic contribution."
+    },
+    {
+      "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+      "reason": "score 5: Exploratory paper using LLM inference as an optimizer for weight adaptation; routine research."
+    },
+    {
+      "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+      "reason": "score 4: Specialized paper on constraint-adaptive molecular editing; routine AI for science work."
+    },
+    {
+      "title": "Weight-Space Programming Needs a Standard Library",
+      "reason": "score 4: Presents an open-source toolkit for weight-space programming; minor tool paper."
+    },
+    {
+      "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+      "reason": "score 4: User study examining responses to silent LLM assistant updates; minor academic paper."
+    },
+    {
+      "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+      "reason": "score 4: Academic paper examining tool discovery and retrieval for LLM agents; routine research."
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "reason": "not AI: Simple developer calculator tool, not a news story."
+    },
+    {
+      "title": "IndigoEdge’s Shivakumar Ramaswami On AI’s Funding Boom, Startup Corrections And Capital Discipline",
+      "reason": "score 4: General venture capital roundup and startup IPO trends without specific AI focus."
+    },
+    {
+      "title": "Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion",
+      "reason": "not AI: Traditional home and kitchen appliances brand funding round, no AI angle."
+    },
+    {
+      "title": "OYO Parent PRISM’s IPO Crosses Full Subscription On Final Day",
+      "reason": "not AI: Hospitality/travel company IPO update, no AI relevance."
+    },
+    {
+      "title": "RBI proposes 30-day limit for grievance redressal, centralised complaint management system",
+      "reason": "not AI: RBI banking grievance redressal proposal has no AI relevance."
+    },
+    {
+      "title": "Explained: MeitY relaxes hardware replacement rules for certified CCTV cameras",
+      "reason": "not AI: MeitY procurement rule changes for CCTV camera hardware do not involve AI."
+    },
+    {
+      "title": "NVIDIA picks up 14% stake in L&T’s AI compute arm",
+      "reason": "duplicate of a56c2778c533"
+    },
+    {
+      "title": "Instagram restores Wayanad Literature Festival post in India without explaining why it was restricted",
+      "reason": "not AI: General social media content moderation issue involving a literature festival in India, no AI relevance."
+    },
+    {
+      "title": "Voice AI in education needs to move beyond chatbots, focus on authentication and infrastructure: Report",
+      "reason": "score 4: Routine industry report on voice AI implementation in educational institutions."
+    },
+    {
+      "title": "Apple iOS 27.3 update adds new Siri AI features but introduces daily usage limits: All you need to know",
+      "reason": "score 5: Incremental iOS update detailing Siri feature limits and secondary app additions."
+    },
+    {
+      "title": "Lava Bold N4 Pro with 7,000mAh battery goes on sale on Amazon at ₹9,499: Check features",
+      "reason": "not AI: Budget smartphone launch with no AI relevance."
+    },
+    {
+      "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
+      "reason": "score 4: Long-range speculative market forecast on 2028 memory chip pricing."
+    },
+    {
+      "title": "Nvidia offers Amazon up to a year to pay for AI chips: FT",
+      "reason": "score 3: Duplicate of already published story about Nvidia offering extended payment terms to Amazon and Meta (29cbdbe4c01c)."
+    },
+    {
+      "title": "ABB to spend $200 million expanding factories for data centres, electrification components",
+      "reason": "score 5: ABB expanding circuit breaker and electrical component factories in Europe to support data center growth, but light on specific AI details."
+    },
+    {
+      "title": "Recovery readiness: What cloud-native businesses test and what they miss",
+      "reason": "not AI: Corporate panel discussion on enterprise disaster recovery testing without AI content."
+    },
+    {
+      "title": "Startup news and updates: daily roundup (December 15, 2026)",
+      "reason": "not AI: Generic daily Indian startup roundup without substantial AI focus."
+    },
+    {
+      "title": "Y Combinator backed Kara raises $8.2M in seed funding",
+      "reason": "duplicate of 159b9c9c724d"
+    },
+    {
+      "title": "InsurTech platform Probus raises Rs 65 Cr from Pentara Capital",
+      "reason": "not AI: InsurTech funding round with no specific AI angle mentioned."
+    },
+    {
+      "title": "Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share (Alexander Lee/GamesBeat)",
+      "reason": "not AI: General gaming and advertising news without an AI focus."
+    },
+    {
+      "title": "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Moved to Copilots and Governance",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tech",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "India is becoming an AI laboratory for the world, says Google’s Wilson White",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Software engineer Riley Walz reflects on enrolling an AI agent at an accredited online college and earning an associate degree \"without learning a single thing\" (Riley Walz/New York Times)",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "India’s GCCs Will Pay a Premium for AI Talent. Just Not Their Own",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "NYC-based NetBox Labs, which provides open-source software for managing data center networks, raised an $85M Series C led by Lead Edge Capital (Maria Deutscher/SiliconANGLE)",
+      "reason": "could not verify yet after a second try; dropped"
+    }
+  ],
+  "written": [],
+  "notes": [
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "6 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 101.9,
+    "audit": 0.0,
+    "plan": 1.4,
+    "judge": 206.8,
+    "verify and write": 36.8,
+    "videos": 9.4,
+    "tagging": 0.0,
+    "explainers": 0.0,
+    "trackers": 36.5,
+    "claims": -0.0,
+    "model tracker": 0.0,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 0.0,
+    "self-review": 0.0,
+    "photos": 0.0,
+    "stock photos": 0.0,
+    "daily email": 0.0,
+    "alerts": 2.6
+  },
+  "fetched": 3070,
+  "fresh": 69,
+  "plan": {
+    "focus": "Nvidia acquires a stake in L&T's AI compute arm as Indian markets and GCC hiring adapt to copilot automation.",
+    "priorities": [
+      "NVIDIA picks up 14% stake in L&T’s AI compute arm (Nvidia takes a 14% stake in L&T's AI compute arm, deepening hardware integration in India.)",
+      "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Mov (Examining how 2026 tech layoffs and GCC hiring shifted toward copilots and governance in India.)",
+      "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tec (ASTRM Intelligence Labs secures $8.3M for AI-powered battlefield technology development.)"
+    ],
+    "thin_areas": [
+      "india",
+      "business"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "NVIDIA picks up 14% stake in L&T’s AI compute arm",
+      "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Mov",
+      "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tec"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 2,
+    "reasoning": "Filling our under-covered AI in India desk with strategic investments, defense tech, and shifting GCC employment dynamics."
+  },
+  "judged": 69,
+  "kept": 9,
+  "research": {
+    "investigated": 2,
+    "confirmed": 1,
+    "tool_calls": 7
+  },
+  "research_log": [
+    "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Mov: confirmed (searched “AI layoffs reskilling GCC hiring 2026 Analytics India Magazine”; searched “AI layoffs and reskilling in 2026 what tech workers faced Analytics India Magazine”; read analyticsindiamag.com)",
+    "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tec: unconfirmed (searched “ASTRM Intelligence Labs 8.3M Uddeshya Upadhyay”; searched “ASTRM Intelligence Labs”; read business-standard.com; read indiatimes.com)"
+  ],
+  "videos": {
+    "OpenAI": "ok (14 in feed, 0 new)",
+    "Anthropic": "ok (12 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 3 new)",
+    "Google for Developers": "ok (13 in feed, 2 new)",
+    "AI at Meta": "ok (8 in feed, 0 new)",
+    "Microsoft Research": "ok (10 in feed, 0 new)",
+    "NVIDIA": "ok (13 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 0 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
+    "No Priors": "ok (4 in feed, 2 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (0 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (5 in feed, 0 new)"
+  },
+  "videos_kept": "12 kept from 12 new",
+  "trackers": "filed 1 stories; updated ai-regulation",
+  "claims": "404 tracked, 395 open",
+  "model_tracker": "81 models, 12 changes today",
+  "photos": "0 saved, 0 unavailable",
+  "alerts": "15 events sent: {\"subscribers\":5,\"sent\":0,\"queued\":5}",
+  "ai_requests_run": 23,
+  "ai_tokens_run": 92588,
+  "ai_requests_today": 128,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini: 503 (server busy) on several tries; resting it for 2 minutes",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
+  ]
+}

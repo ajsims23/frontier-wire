@@ -1,118 +1,103 @@
-## Frontier Wire newsroom run — 2026-12-15T06:50:56+00:00
+## Frontier Wire newsroom run — 2026-12-15T09:51:07+00:00
 
-Fetched 3071 items · fresh 67 · judged 67 · kept 9 · **written 5**
-AI: 38 requests, 114,574 tokens this run · 105 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Oracle resells Microsoft's abandoned AI GPUs at a premium as Nvidia halts specific chip shipments to China amid tightening export rules.
-  Priorities: Oracle confirms Microsoft wound down a large cloud contract, saying it (Oracle confirms reselling a large Microsoft GPU cluster at a 12% premium, highlighting robust AI infrastructure demand.); Sources: Nvidia tells Chinese customers it is halting shipments of L20 (Nvidia reportedly halts shipments of four US-compliant chips to Chinese customers, escalating export curbs.); OpenAI pledges to help Australia fight cyberattacks, offering its most (OpenAI partners with Australia on cyber defense and security model reviews.); India is becoming an AI laboratory for the world, says Google’s Wilson (Google executive notes India is becoming an AI laboratory for the world.)
-  Thin areas: india, safety
-  Dig deeper: Oracle confirms Microsoft wound down a large cloud contract, saying it; Sources: Nvidia tells Chinese customers it is halting shipments of L20; OpenAI pledges to help Australia fight cyberattacks, offering its most
-Research agent: investigated 4 stories with 12 tool calls, confirmed 3
-Daily briefing: 3 themes from 20 stories
-Threads updated: Australia financial system and cyber threats from AI: OpenAI pledges to help Australia fight cyberattacks; Nvidia chip access rules and US-China legal fallout: Nvidia halts shipments of export-compliant AI chips to China
-Videos: 2 kept from 2 new · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI ok (1 in feed, 0 new), Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors ok (4 in feed, 2 new), Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
-Photos: 3 saved, 0 unavailable
-Alerts: 17 events sent: {"subscribers":5,"sent":0,"queued":30}
-Claims: 404 tracked, 395 open, 0 updated this run
-Trackers: filed 2 stories; updated us-china, ai-infrastructure
-Model tracker: 81 models, 10 changes today
-Tagged 5 stories by sector, region and deal
-Time: gather 101s, plan 2s, judge 23s, verify and write 188s, videos 4s, tagging 5s, trackers 4s, claims 4s, briefing 3s, stock photos 16s, alerts 5s
+Fetched 3070 items · fresh 69 · judged 69 · kept 9 · **written 0**
+AI: 23 requests, 92,588 tokens this run · 128 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Nvidia acquires a stake in L&T's AI compute arm as Indian markets and GCC hiring adapt to copilot automation.
+  Priorities: NVIDIA picks up 14% stake in L&T’s AI compute arm (Nvidia takes a 14% stake in L&T's AI compute arm, deepening hardware integration in India.); AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Mov (Examining how 2026 tech layoffs and GCC hiring shifted toward copilots and governance in India.); ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tec (ASTRM Intelligence Labs secures $8.3M for AI-powered battlefield technology development.)
+  Thin areas: india, business
+  Dig deeper: NVIDIA picks up 14% stake in L&T’s AI compute arm; AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Mov; ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tec
+Research agent: investigated 2 stories with 7 tool calls, confirmed 1
+Videos: 12 kept from 12 new · OpenAI ok (14 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 3 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 0 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 2 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (0 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 0 saved, 0 unavailable
+Alerts: 15 events sent: {"subscribers":5,"sent":0,"queued":5}
+Claims: 404 tracked, 395 open
+Trackers: filed 1 stories; updated ai-regulation
+Model tracker: 81 models, 12 changes today
+Time: gather 102s, plan 1s, judge 207s, verify and write 37s, videos 9s, trackers 36s, alerts 3s
 
 ### New stories
-- **policy** — [OpenAI pledges to help Australia fight cyberattacks](https://techmeme.com/261215/p6)  
-  OpenAI pledged to assist Australia in countering a wave of cyberattacks by providing its most advanced security models and reviewing how hackers exploit models. Chief Global Affairs Officer Chris Lehane announced the initiative in a letter to Prime Minister Anthony Albanese.  
-  _4 source(s), 0 verified quote(s)_
-- **industry** — [Nvidia halts shipments of export-compliant AI chips to China](https://techmeme.com/261215/p5)  
-  Nvidia has suspended shipments of four AI chips compliant with US export rules—the L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D—to customers in China. The suspension disrupts massive orders, including more than 3 million RTX Pro 5500 cards ordered by ByteDance, Alibaba, and Tencent.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [Nvidia gave Amazon and Meta extended payment terms for AI chips](https://techmeme.com/261215/p2)  
-  Nvidia signed a contract giving Amazon 364 days to pay for AI chip deliveries and gave Meta a 90-day window. These terms allowed Nvidia to recognize the chip sales as 2026 revenue despite the delayed payments.  
-  _3 source(s), 0 verified quote(s)_
-- **research** — [Study finds optimizer agents fall behind offline sweeps in VLA post-training](https://arxiv.org/abs/2612.22083)  
-  Researchers Zirui Li, Ziwei Liu, and Chen Lv evaluated agent-in-the-loop optimizers for vision-language-action post-training using the OPAL package across LIBERO benchmarks. Started from a default recipe, the agent optimizer ended 14.8 to 34.8 points below a learning rate selected by a single offline sweep.  
-  _1 source(s), 0 verified quote(s)_
-- **research** — [QuantModelBench tests whether AI agents build generalizable financial models](https://arxiv.org/abs/2612.22068)  
-  Researchers introduced QuantModelBench to evaluate whether AI agents can independently construct financial research pipelines that generalize beyond development data. Across 5,325 trials spanning 213 cases, five agent-model systems all trailed traditional baselines in factor timing and stock selection.  
-  _1 source(s), 0 verified quote(s)_
+- none
 
 <details><summary>Dropped</summary>
 
-- FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift — score 3: Standard incremental federated learning paper; does not represent a landmark breakthrough for frontier models.
-- Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents — score 3: arXiv paper on context management plugins; routine research preprint.
-- When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials — score 3: arXiv preprint on clinical virtual control arms; routine research.
-- The Round Complexity of Exact Sampling with Interval Weights — not AI: Mathematical paper on exact sampling with interval weights with no direct AI connection.
-- Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks — score 3: Theoretical neural network research paper; routine arXiv preprint.
-- STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams — score 3: arXiv paper on multimodal social media depression detection; incremental research.
-- Kirchhoff-inspired Graph Neural Network for Building Energy Modeling — score 3: Graph neural network paper for building energy modeling; routine applied research.
-- Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid — score 4: Incremental academic paper on federated chatbot architectures; does not meet the high bar for daily arXiv picks.
-- Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communication — score 3: Telecom channel prediction paper using transformers; peripheral AI application.
-- Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls — score 4: Academic preprint on AI coding agent security controls; standard research paper.
-- A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate — score 4: Paper on specification-driven legacy software modernization using AI agents; standard academic preprint.
-- COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models — score 4: Research preprint on blocking hallucination propagation in multimodal LLMs; academic paper.
-- GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms — score 3: Engineering paper applying reinforcement learning to wind farm layout optimization.
-- Enhancement of Physical Models with Rashomon-Set-Controlled Deep Learning for Robust Inference and Extrapolation — score 3: Academic paper on hybrid physical and data-driven models; routine research.
-- FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting — score 4: Academic benchmark paper for AI-generated image detection; standard arXiv preprint.
-- Probing the DistPFN methods for mitigating label shift — score 3: Narrow arXiv paper probing label shift mitigation in tabular foundation models.
-- Language Models Reject Claims Made in Their Own Explanations — score 5: Interesting theoretical paper on LLMs rejecting claims in their own explanations, but below the top-tier threshold for daily arXiv highlights.
-- Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks — score 4: Routine academic paper on medical imaging adaptation.
-- Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations — score 3: Niche academic paper on neural operators.
-- Self-Supervised Hierarchical Representation Learning for Neurological Outcome Prediction from Single-Timepoint EEG After Cardiac Arrest — score 3: Specialized clinical EEG prediction paper.
-- Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery — score 3: Academic paper on nonparametric instrumental variables regression.
-- Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning — score 3: Niche academic paper on dynamic recommendation graphs.
-- Scaling Electronic Structure Prediction via Chemistry-Aware Graph Parallelism — score 3: Specialized chemistry graph parallelism paper.
-- AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems — score 4: Academic paper on multi-agent token efficiency.
-- Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models — score 3: Routine academic paper on knowledge graph embedding models, low significance for our readers.
-- MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems — score 3: Standard academic paper on multimodal sensor fusion frameworks, incremental and not a major breakthrough.
-- When to Remember: Working-Set Scheduling for Agentic RL Rollouts — score 4: Niche paper on working-set scheduling for agentic RL rollouts, too specialized for general frontier AI coverage.
-- ExperienceCompiler: Grounding Agent Experience in Verified Instances — score 4: Academic paper on grounding agent experience, incremental research contribution.
-- Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry — score 3: Academic security telemetry paper, not a major AI research milestone.
-- No Labels, Some Problems: Continual Adaptation in Data Streams with Label Proportions — score 3: Standard machine learning paper on learning from label proportions, lacks broad frontier impact.
-- The role of failure and tacit knowledge in scientific research — score 3: Short essay on failure and tacit knowledge in scientific research, more philosophical than a concrete AI breakthrough.
-- Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents — score 4: Nanbeige4.3-3B is a minor compact model release from a non-frontier lab, below our threshold for model coverage.
-- Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets — score 3: Niche applied research paper combining graph RAG and space robotics, too specialized.
-- Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution — score 3: Applied UAV wildfire monitoring system paper, incremental application rather than a frontier AI advance.
-- Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model — not AI: Incremental paper on tabular foundation models; does not meet the threshold for significance.
-- Novelty and Correctness: Task-Aligned Uncertainty Estimation in Vision-Language Models — score 4: Routine VLM uncertainty estimation paper.
-- Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023-2024 Israel-Hamas War — score 3: Application of NLP sentiment analysis to social media; not a core AI research breakthrough.
-- Perplexity AI Hits $35 Bn Valuation With NVIDIA’s Backing — duplicate of 3237881aceea
-- Cloudflare Signs AI Deal Worth $8.6 Billion to Supply Dedicated CPU Infrastructure — duplicate of a709f5a27f23
-- NVIDIA Invests ₹218.6 Crore in L&T Subsidiary to Build AI Infrastructure in India — duplicate of a56c2778c533
-- OpenAI Unveils Skydive to Control Computers Through Voice in Real Time — duplicate of 250fe17bbcbb
-- Gemini Can Now Call Businesses, Book Services and Buy Things for You — duplicate of eb9bca867294
-- India's GCC Hiring Map 2026: Cloud and Security Up, Testing Down — score 4: General GCC hiring trends in India covering cloud, security and SAP, lacking a specific AI focus.
-- Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal — not AI: Online travel M&A with no AI angle.
-- Navi Gains UPI Market Share In November, Google Pay And Paytm Slip — not AI: UPI market share update with no AI angle.
-- The Promise And Perils Of Grocery Subscriptions — not AI: Grocery delivery subscription shutdown with no AI angle.
-- The Year Enterprise AI Moved From Copilots To Agents — score 6: Year-end retrospective on Indian enterprise AI adoption moving from copilots to agents.
-- Andhra Pradesh Police arrest two over posts on Pawan Kalyan, PM Modi; seek X user data — not AI: General police arrests over political social media posts; no AI angle.
-- Google India cannot be held liable for allegedly defamatory YouTube content: Karnataka HC — not AI: Legal ruling on defamation for Google India regarding YouTube search; no direct AI connection.
-- ixigo to acquire majority stake in Yatra in Rs 1,408 cr deal — not AI: Travel portals ixigo and Yatra merger/acquisition deal; general corporate tech/travel news with no AI rationale stated.
-- Cloudflare signs $8.6 billion AI deal, raises revenue forecasts — duplicate of a709f5a27f23
-- Australian regulators urge financial firms to bolster cyber defences as attacks mount — not AI: General cyber defense advice by Australian regulators, no specific AI angle.
-- Macquarie Technology signs Anthropic lease for $709.5 million data centre — score 8: Macquarie Technology signs 15-year, $709.5 million data center lease deal in Sydney with Anthropic.
-- Listen, gather, move: Serendipity Arts Festival kicks off 11th edition in Goa — not AI: Arts festival photo essay, completely off-topic.
-- G20 summit opens with leaders split on AI governance, trade and Ukraine — score 4: General G20 summit coverage with split views on AI governance, not sufficiently focused on AI.
-- Kitchen appliances brand Solara raises Rs 250 Cr in growth equity from Faering Capital — not AI: Kitchen appliances funding with no AI angle.
-- Ethan Mollick: Now Astra 6.3's turn: "Make a game about Imminence. Something very big, very strange is happening...." Single shot, shows 6.3's strengths… — score 5: Ethan Mollick sharing a quick test of GPT-6.3 Astra; follow-on commentary to recent major releases already covered.
-- Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to Microsoft's rate (Julie Bort/TechCrunch) — duplicate of d5074dade46d
-- A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase — variety: already 2 stories from arxiv.org this run
-- India is becoming an AI laboratory for the world, says Google’s Wilson White — could not verify yet; will retry next run
+- SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning — score 4: Incremental academic paper on humanoid robot control; not a landmark breakthrough.
+- Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis — not AI: Control theory and structural mechanics paper with no AI relevance.
+- AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots — score 4: Academic preprint on agentic robot harnessing; incremental research contribution.
+- Provenance Tracing for World Models: Was This Agent Trained in My World Model? — score 4: Academic paper proposing provenance tracing for world models (DreamPrint); incremental research preprint.
+- Silent Completion: What Language Models Do with Unstated Physical Premises — score 4: Academic preprint studying physical premise completion in language models; standard research paper.
+- Just-in-Time Worlds: An Agentic World Model That Grows Where You Go — score 4: Academic preprint on agentic world models; incremental research paper.
+- The Metacognitive Anatomy of Multi-Turn Failures in LLMs — score 4: Academic paper studying multi-turn failures in LLMs; standard research preprint.
+- BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching — score 4: Academic preprint on mixture-of-experts serving optimization; routine systems paper.
+- From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo — score 4: Academic paper introducing Zevo for autonomous model development; interesting but standard preprint.
+- The minimax regret of convex bandits on an interval — not AI: Pure mathematics/online learning theory paper with no AI connection.
+- Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning — score 4: Incremental paper analyzing catastrophic forgetting mechanisms in actor-critic reinforcement learning.
+- Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT — score 4: Routine paper examining shared parameter drift in parameter-efficient fine-tuning (PEFT) architectures.
+- A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection — score 3: Niche medical application using system identification methods for ECG signal analysis.
+- Automated discovery of quantum-enhanced telescopes — score 3: Applied paper using automated optimization for quantum optical telescope design.
+- Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative — score 3: Niche medical imaging paper on bone model registration for computer-assisted orthopedic surgery.
+- Unified Weakly Modular Function Guarantees — score 4: Theoretical machine learning paper on weakly submodular function guarantees for active learning.
+- Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning — score 3: Applied physics paper applying reinforcement learning to magnetic skyrmion transport.
+- Code-Switching Ability Emerges From Bilingual Pre-Training — score 4: Empirical NLP paper investigating emergence of code-switching in bilingual language models.
+- DeepPCB: Can AI Models Function as Practical PCB Co-Designers? — score 5: Standard benchmark paper introducing DeepPCB to test AI model performance on PCB layout tasks.
+- Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B — score 4: Empirical research analyzing routing upper bounds for small language models up to 4.3B parameters.
+- Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors — score 3: arXiv paper on substructural logic; too niche for daily frontier coverage.
+- Interpretability (Propositional and Mechanistic) Needs Behavior — score 3: arXiv paper on interpretability and behavior; standard academic paper.
+- ConstructionBench: How Does Collaborative Visual Construction Scale? — score 4: arXiv paper introducing ConstructionBench for collaborative agent visual construction; incremental benchmark.
+- Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks — score 3: arXiv paper on robot behavior monitoring; niche academic research.
+- An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems — score 3: arXiv paper on interactive simulation benchmark for diagnosis; standard academic work.
+- Operator Language Model: a world model of PDEs with the precision of numerical solvers — score 5: arXiv paper on Operator Language Model for PDEs; interesting numerical solver world model but falls below threshold.
+- Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization — score 3: arXiv paper on AI-integrated optimization framework; niche algorithmic research.
+- KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents — score 5: arXiv paper on KV-Cheese, proactive learned KV eviction for long-horizon agents; interesting engineering technique but standard paper.
+- Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR — score 3: arXiv paper evaluating process consistency filtering in RLVR; standard academic evaluation.
+- Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction — score 3: arXiv paper on synthetic outcome-augmented recursive learning; theoretical machine learning paper.
+- PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs — score 4: Benchmark paper for preference-aware planning; routine academic contribution.
+- Last-Iterate Convergence with Optimal Regret from Action Counts Alone — score 4: Theoretical game theory paper on regret minimization; narrow academic focus.
+- Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents — score 4: Technical paper on robotic epistemic control under depth drift; routine robotics research.
+- When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri — score 3: Machine translation study focused on low-resource language Bribri; narrow scope.
+- Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya — score 4: Safety alignment paper on Romanized Hindi and Hinglish in Tiny Aya; minor academic contribution.
+- LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback — score 5: Exploratory paper using LLM inference as an optimizer for weight adaptation; routine research.
+- FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization — score 4: Specialized paper on constraint-adaptive molecular editing; routine AI for science work.
+- Weight-Space Programming Needs a Standard Library — score 4: Presents an open-source toolkit for weight-space programming; minor tool paper.
+- Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated — score 4: User study examining responses to silent LLM assistant updates; minor academic paper.
+- ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution — score 4: Academic paper examining tool discovery and retrieval for LLM agents; routine research.
+- LLM Memory Calculator — not AI: Simple developer calculator tool, not a news story.
+- IndigoEdge’s Shivakumar Ramaswami On AI’s Funding Boom, Startup Corrections And Capital Discipline — score 4: General venture capital roundup and startup IPO trends without specific AI focus.
+- Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion — not AI: Traditional home and kitchen appliances brand funding round, no AI angle.
+- OYO Parent PRISM’s IPO Crosses Full Subscription On Final Day — not AI: Hospitality/travel company IPO update, no AI relevance.
+- RBI proposes 30-day limit for grievance redressal, centralised complaint management system — not AI: RBI banking grievance redressal proposal has no AI relevance.
+- Explained: MeitY relaxes hardware replacement rules for certified CCTV cameras — not AI: MeitY procurement rule changes for CCTV camera hardware do not involve AI.
+- NVIDIA picks up 14% stake in L&T’s AI compute arm — duplicate of a56c2778c533
+- Instagram restores Wayanad Literature Festival post in India without explaining why it was restricted — not AI: General social media content moderation issue involving a literature festival in India, no AI relevance.
+- Voice AI in education needs to move beyond chatbots, focus on authentication and infrastructure: Report — score 4: Routine industry report on voice AI implementation in educational institutions.
+- Apple iOS 27.3 update adds new Siri AI features but introduces daily usage limits: All you need to know — score 5: Incremental iOS update detailing Siri feature limits and secondary app additions.
+- Lava Bold N4 Pro with 7,000mAh battery goes on sale on Amazon at ₹9,499: Check features — not AI: Budget smartphone launch with no AI relevance.
+- Memory chip prices set to slide from 2028 as supply outpaces demand — score 4: Long-range speculative market forecast on 2028 memory chip pricing.
+- Nvidia offers Amazon up to a year to pay for AI chips: FT — score 3: Duplicate of already published story about Nvidia offering extended payment terms to Amazon and Meta (29cbdbe4c01c).
+- ABB to spend $200 million expanding factories for data centres, electrification components — score 5: ABB expanding circuit breaker and electrical component factories in Europe to support data center growth, but light on specific AI details.
+- Recovery readiness: What cloud-native businesses test and what they miss — not AI: Corporate panel discussion on enterprise disaster recovery testing without AI content.
+- Startup news and updates: daily roundup (December 15, 2026) — not AI: Generic daily Indian startup roundup without substantial AI focus.
+- Y Combinator backed Kara raises $8.2M in seed funding — duplicate of 159b9c9c724d
+- InsurTech platform Probus raises Rs 65 Cr from Pentara Capital — not AI: InsurTech funding round with no specific AI angle mentioned.
+- Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share (Alexander Lee/GamesBeat) — not AI: General gaming and advertising news without an AI focus.
+- AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Moved to Copilots and Governance — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- OpenAI pledges to help Australia fight cyberattacks, offering its most: confirmed (searched “OpenAI Australia cyberattacks Anthony Albanese Gabrielle Ng Bloomberg”; searched “OpenAI pledges to help Australia fight cyberattacks Gabrielle Ng Bloomberg”; read bloomberglaw.com)
-- Sources: Nvidia tells Chinese customers it is halting shipments of L20: confirmed (searched “Nvidia halting shipments L20 RTX Pro 5000 5500 6000D Chinese customers Reuters”; searched “"Nvidia" "L20" "RTX Pro" China shipments Reuters”; read cnbc.com)
-- Sources: Nvidia signed a contract earlier this year that gave Amazon 3: confirmed (searched “Nvidia Amazon 364 days pay chip deliveries Financial Times”; read ft.com; read yahoo.com)
-- India is becoming an AI laboratory for the world, says Google’s Wilson: unconfirmed (searched “Wilson White Google India AI laboratory Momentum by Google YourStory”; searched “Wilson White India AI laboratory Momentum by Google”; searched “"Wilson White" Google YourStory”)
+- AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Mov: confirmed (searched “AI layoffs reskilling GCC hiring 2026 Analytics India Magazine”; searched “AI layoffs and reskilling in 2026 what tech workers faced Analytics India Magazine”; read analyticsindiamag.com)
+- ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tec: unconfirmed (searched “ASTRM Intelligence Labs 8.3M Uddeshya Upadhyay”; searched “ASTRM Intelligence Labs”; read business-standard.com; read indiatimes.com)
 
 </details>
 
 ### Notes
-- dropped non-quote (Chris Lehane): most advanced cybersecurity models to help keep Australian c…
-- dropped unverifiable quote (Chris Lehane): Where the Australian government has alerted us to the risk o…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 3 kept item(s) carried over to the next run
+- 6 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
 - gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
