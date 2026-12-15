@@ -1,81 +1,118 @@
-## Frontier Wire newsroom run — 2026-12-15T03:51:05+00:00
+## Frontier Wire newsroom run — 2026-12-15T06:50:56+00:00
 
-Fetched 3094 items · fresh 26 · judged 26 · kept 8 · **written 5**
-AI: 30 requests, 79,670 tokens this run · 67 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Oracle resells abandoned AI GPUs, Hawley proposes strict China AI export bans, and Kara secures funding to cool AI chips with lab-grown diamonds.
-  Priorities: Oracle resells Microsoft's abandoned AI GPUs at 12% premium, finds new (Oracle reselling Microsoft's abandoned AI GPUs at a premium highlights shifting capacity dynamics in cloud infrastructure.); National Security Over Tech Profit : Hawley Proposes China AI Export B (Senator Hawley's proposed China AI export ban and heavy research fines signal intensifying US-China tech policy friction.); Kara raises $8.2M to cool AI chips with lab-grown diamonds (Kara's $8.2M funding for lab-grown diamond chip cooling addresses critical physical bottlenecks in data center thermal management.); Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2 (Oracle's assertion that it is fully funded through 2030 underscores aggressive, long-term capital commitments in the AI buildout.)
-  Thin areas: safety, india
-  Dig deeper: Oracle resells Microsoft's abandoned AI GPUs at 12% premium, finds new; National Security Over Tech Profit : Hawley Proposes China AI Export B; Kara raises $8.2M to cool AI chips with lab-grown diamonds
-Research agent: investigated 4 stories with 8 tool calls, confirmed 4
+Fetched 3071 items · fresh 67 · judged 67 · kept 9 · **written 5**
+AI: 38 requests, 114,574 tokens this run · 105 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Oracle resells Microsoft's abandoned AI GPUs at a premium as Nvidia halts specific chip shipments to China amid tightening export rules.
+  Priorities: Oracle confirms Microsoft wound down a large cloud contract, saying it (Oracle confirms reselling a large Microsoft GPU cluster at a 12% premium, highlighting robust AI infrastructure demand.); Sources: Nvidia tells Chinese customers it is halting shipments of L20 (Nvidia reportedly halts shipments of four US-compliant chips to Chinese customers, escalating export curbs.); OpenAI pledges to help Australia fight cyberattacks, offering its most (OpenAI partners with Australia on cyber defense and security model reviews.); India is becoming an AI laboratory for the world, says Google’s Wilson (Google executive notes India is becoming an AI laboratory for the world.)
+  Thin areas: india, safety
+  Dig deeper: Oracle confirms Microsoft wound down a large cloud contract, saying it; Sources: Nvidia tells Chinese customers it is halting shipments of L20; OpenAI pledges to help Australia fight cyberattacks, offering its most
+Research agent: investigated 4 stories with 12 tool calls, confirmed 3
 Daily briefing: 3 themes from 20 stories
-Threads updated: Nvidia chip access rules and US-China legal fallout: Hawley proposes China AI export ban and research fines up to; Data center expansion and power infrastructure challenges: Oracle states AI build-out is fully funded through fiscal 20; Karman Industries raises $320M to cool AI data centers: Kara raises $8.2M seed round to cool AI chips with diamond
-Videos: 12 kept from 12 new · OpenAI ok (14 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 3 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (10 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 0 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 2 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (0 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Photos: 5 saved, 0 unavailable
-Alerts: 15 events sent: {"subscribers":5,"sent":0,"queued":29}
+Threads updated: Australia financial system and cyber threats from AI: OpenAI pledges to help Australia fight cyberattacks; Nvidia chip access rules and US-China legal fallout: Nvidia halts shipments of export-compliant AI chips to China
+Videos: 2 kept from 2 new · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI ok (1 in feed, 0 new), Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors ok (4 in feed, 2 new), Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
+Photos: 3 saved, 0 unavailable
+Alerts: 17 events sent: {"subscribers":5,"sent":0,"queued":30}
 Claims: 404 tracked, 395 open, 0 updated this run
-Trackers: filed 4 stories; updated us-china, ai-infrastructure
-Model tracker: 81 models, 8 changes today
+Trackers: filed 2 stories; updated us-china, ai-infrastructure
+Model tracker: 81 models, 10 changes today
 Tagged 5 stories by sector, region and deal
-Time: gather 186s, plan 11s, judge 12s, verify and write 97s, videos 7s, tagging 2s, trackers 4s, claims 8s, briefing 2s, alerts 6s
+Time: gather 101s, plan 2s, judge 23s, verify and write 188s, videos 4s, tagging 5s, trackers 4s, claims 4s, briefing 3s, stock photos 16s, alerts 5s
 
 ### New stories
-- **policy** — [Hawley proposes China AI export ban and research fines up to $100M](https://klif.com/2026/12/14/national-security-over-tech-profits-hawley-proposes-china-ai-export-ban-research-fines-up-to-100m)  
-  U.S. Senator Josh Hawley introduced legislation to ban artificial intelligence technology exports to China and impose research violation fines of up to $100 million. The No AI Chips to China Act follows a federal indictment alleging a conspiracy to divert restricted Nvidia technology to China.  
+- **policy** — [OpenAI pledges to help Australia fight cyberattacks](https://techmeme.com/261215/p6)  
+  OpenAI pledged to assist Australia in countering a wave of cyberattacks by providing its most advanced security models and reviewing how hackers exploit models. Chief Global Affairs Officer Chris Lehane announced the initiative in a letter to Prime Minister Anthony Albanese.  
   _4 source(s), 0 verified quote(s)_
-- **industry** — [Oracle states AI build-out is fully funded through fiscal 2030](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out)  
-  Oracle announced it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding debt refinancing, alongside completing its gigawatt-scale AI data center in Abilene, Texas. The company reported a 38% increase in quarterly revenue to $22.1 billion and a negative free cash flow of $24.4 billion.  
+- **industry** — [Nvidia halts shipments of export-compliant AI chips to China](https://techmeme.com/261215/p5)  
+  Nvidia has suspended shipments of four AI chips compliant with US export rules—the L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D—to customers in China. The suspension disrupts massive orders, including more than 3 million RTX Pro 5500 cards ordered by ByteDance, Alibaba, and Tencent.  
   _3 source(s), 0 verified quote(s)_
-- **industry** — [Oracle resells abandoned Microsoft AI GPUs at a 12% premium](https://livemint.com/technology/tech-news/oracle-resells-microsofts-abandoned-ai-gpus-at-12-premium-finds-new-customer-in-just-6-5-hours-11797305454895.html)  
-  Oracle resold a large GPU cluster previously leased by Microsoft at a 12% premium after Microsoft decided not to renew its contract. Oracle secured a new customer and handed over the re-provisioned hardware within 6.5 hours.  
+- **industry** — [Nvidia gave Amazon and Meta extended payment terms for AI chips](https://techmeme.com/261215/p2)  
+  Nvidia signed a contract giving Amazon 364 days to pay for AI chip deliveries and gave Meta a 90-day window. These terms allowed Nvidia to recognize the chip sales as 2026 revenue despite the delayed payments.  
   _3 source(s), 0 verified quote(s)_
-- **research** — [Kara raises $8.2M seed round to cool AI chips with diamond](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds)  
-  Startup Kara raised $8.2 million in a seed round led by Initialized Capital to cool AI computing chips using lab-grown diamond heat spreaders. The company plans to establish a U.S. facility to grow diamond via chemical vapor deposition and bond it directly to silicon chips.  
-  _2 source(s), 1 verified quote(s)_
-- **models** — [Ollive AI uses OpenAI Decisions API and Codex for AI liability](https://openai.com/business/customer-stories/ollive-ai-decisions-api)  
-  Ollive AI is using OpenAI's Decisions API to flag potential violations and Codex to test fixes as part of its insurance layer for AI liability. The startup works with US healthcare and legal companies to evaluate agent conversations against regulatory requirements and contract terms.  
-  _1 source(s), 2 verified quote(s)_
+- **research** — [Study finds optimizer agents fall behind offline sweeps in VLA post-training](https://arxiv.org/abs/2612.22083)  
+  Researchers Zirui Li, Ziwei Liu, and Chen Lv evaluated agent-in-the-loop optimizers for vision-language-action post-training using the OPAL package across LIBERO benchmarks. Started from a default recipe, the agent optimizer ended 14.8 to 34.8 points below a learning rate selected by a single offline sweep.  
+  _1 source(s), 0 verified quote(s)_
+- **research** — [QuantModelBench tests whether AI agents build generalizable financial models](https://arxiv.org/abs/2612.22068)  
+  Researchers introduced QuantModelBench to evaluate whether AI agents can independently construct financial research pipelines that generalize beyond development data. Across 5,325 trials spanning 213 cases, five agent-model systems all trailed traditional baselines in factor timing and stock selection.  
+  _1 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- CPS to block Google AI tools for students — score 4: Local school district blocking AI tools is a minor institutional policy update, not major AI policy.
-- G20 summit opens with leaders split on AI governance , trade and Ukraine — score 4: G20 summit discussions on broad global issues with AI as one of several topics lack specific AI depth.
-- Humans must remain in charge : Albanese warns of looming AI and cyber risks , calls for action at G20 — score 4: General political remarks by leaders on AI cyber risks at summits are routine commentary rather than hard news.
-- AI reality check shifts Asia 2027 IPO spotlight to safer bets — score 4: Broader Asia IPO market trends reflecting general tech sentiment are too peripheral to core AI developments.
-- Cyberattacks target US government agencies with AI - driven exploitation — score 3: Vague reports of cyberattacks targeting government agencies lack specific technical or AI breakthroughs.
-- Cambridge Preprint Maps 18 Shared Data - or - Labor Suppliers Between OpenAI and Google — score 5: Academic preprint mapping shared data or labor suppliers between major labs is incremental research analysis.
-- Wait till AI turns its attention to papers in the humanities and social sciences — not AI: Hacker News comment thread about social science papers, no specific AI news or development.
-- The Severance Shortfall, Skillmatics Nets ₹600 Cr & More — not AI: Roundup of general tech news and severance trends without significant AI focus.
-- Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand — not AI: D2C dessert brand funding round with no AI relevance.
-- Google launches Gemini AI assistant to handle emails and errands — duplicate of eb9bca867294
-- Apple delays some AI smartwatch features over privacy concerns — duplicate of 6ee152967892
-- Elon Musk's SpaceX faces mass litigation over AI-generated child sexual abuse images — not suitable: sexual abuse or sexual imagery
-- Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say — score 4: General cybersecurity vulnerability report mentioning AI agents only in passing.
-- ixigo to acquire controlling stake in Yatra for up to Rs 1,408 crore — not AI: Travel portal acquisition with no AI angle.
-- Beyond mapping: NeoGeo is using geospatial intelligence to solve complex problems — score 4: General geospatial intelligence startup profiling, minor AI relevance.
-- Digital India’s day of disruptions; Free AI for all citizens? — not AI: General technology outages with no specific AI angle.
-- Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico) — not AI: Cyberattack targeting government agencies via a Microsoft .NET flaw; no AI angle.
-- A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting (Marshall Cohen/CNN) — not AI: Bipartisan state lawsuit against the CFTC over prediction market sports betting rules; not AI news.
-- Macquarie Technology signs Anthropic lease for $709.5 million data centre — could not verify yet; will retry next run
-- Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta (Wendy Davis/MediaPost) — could not verify yet after a second try; dropped
-- Sources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended (Reuters) — could not verify yet after a second try; dropped
+- FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift — score 3: Standard incremental federated learning paper; does not represent a landmark breakthrough for frontier models.
+- Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents — score 3: arXiv paper on context management plugins; routine research preprint.
+- When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials — score 3: arXiv preprint on clinical virtual control arms; routine research.
+- The Round Complexity of Exact Sampling with Interval Weights — not AI: Mathematical paper on exact sampling with interval weights with no direct AI connection.
+- Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks — score 3: Theoretical neural network research paper; routine arXiv preprint.
+- STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams — score 3: arXiv paper on multimodal social media depression detection; incremental research.
+- Kirchhoff-inspired Graph Neural Network for Building Energy Modeling — score 3: Graph neural network paper for building energy modeling; routine applied research.
+- Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid — score 4: Incremental academic paper on federated chatbot architectures; does not meet the high bar for daily arXiv picks.
+- Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communication — score 3: Telecom channel prediction paper using transformers; peripheral AI application.
+- Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls — score 4: Academic preprint on AI coding agent security controls; standard research paper.
+- A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate — score 4: Paper on specification-driven legacy software modernization using AI agents; standard academic preprint.
+- COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models — score 4: Research preprint on blocking hallucination propagation in multimodal LLMs; academic paper.
+- GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms — score 3: Engineering paper applying reinforcement learning to wind farm layout optimization.
+- Enhancement of Physical Models with Rashomon-Set-Controlled Deep Learning for Robust Inference and Extrapolation — score 3: Academic paper on hybrid physical and data-driven models; routine research.
+- FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting — score 4: Academic benchmark paper for AI-generated image detection; standard arXiv preprint.
+- Probing the DistPFN methods for mitigating label shift — score 3: Narrow arXiv paper probing label shift mitigation in tabular foundation models.
+- Language Models Reject Claims Made in Their Own Explanations — score 5: Interesting theoretical paper on LLMs rejecting claims in their own explanations, but below the top-tier threshold for daily arXiv highlights.
+- Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks — score 4: Routine academic paper on medical imaging adaptation.
+- Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations — score 3: Niche academic paper on neural operators.
+- Self-Supervised Hierarchical Representation Learning for Neurological Outcome Prediction from Single-Timepoint EEG After Cardiac Arrest — score 3: Specialized clinical EEG prediction paper.
+- Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery — score 3: Academic paper on nonparametric instrumental variables regression.
+- Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning — score 3: Niche academic paper on dynamic recommendation graphs.
+- Scaling Electronic Structure Prediction via Chemistry-Aware Graph Parallelism — score 3: Specialized chemistry graph parallelism paper.
+- AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems — score 4: Academic paper on multi-agent token efficiency.
+- Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models — score 3: Routine academic paper on knowledge graph embedding models, low significance for our readers.
+- MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems — score 3: Standard academic paper on multimodal sensor fusion frameworks, incremental and not a major breakthrough.
+- When to Remember: Working-Set Scheduling for Agentic RL Rollouts — score 4: Niche paper on working-set scheduling for agentic RL rollouts, too specialized for general frontier AI coverage.
+- ExperienceCompiler: Grounding Agent Experience in Verified Instances — score 4: Academic paper on grounding agent experience, incremental research contribution.
+- Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry — score 3: Academic security telemetry paper, not a major AI research milestone.
+- No Labels, Some Problems: Continual Adaptation in Data Streams with Label Proportions — score 3: Standard machine learning paper on learning from label proportions, lacks broad frontier impact.
+- The role of failure and tacit knowledge in scientific research — score 3: Short essay on failure and tacit knowledge in scientific research, more philosophical than a concrete AI breakthrough.
+- Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents — score 4: Nanbeige4.3-3B is a minor compact model release from a non-frontier lab, below our threshold for model coverage.
+- Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets — score 3: Niche applied research paper combining graph RAG and space robotics, too specialized.
+- Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution — score 3: Applied UAV wildfire monitoring system paper, incremental application rather than a frontier AI advance.
+- Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model — not AI: Incremental paper on tabular foundation models; does not meet the threshold for significance.
+- Novelty and Correctness: Task-Aligned Uncertainty Estimation in Vision-Language Models — score 4: Routine VLM uncertainty estimation paper.
+- Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023-2024 Israel-Hamas War — score 3: Application of NLP sentiment analysis to social media; not a core AI research breakthrough.
+- Perplexity AI Hits $35 Bn Valuation With NVIDIA’s Backing — duplicate of 3237881aceea
+- Cloudflare Signs AI Deal Worth $8.6 Billion to Supply Dedicated CPU Infrastructure — duplicate of a709f5a27f23
+- NVIDIA Invests ₹218.6 Crore in L&T Subsidiary to Build AI Infrastructure in India — duplicate of a56c2778c533
+- OpenAI Unveils Skydive to Control Computers Through Voice in Real Time — duplicate of 250fe17bbcbb
+- Gemini Can Now Call Businesses, Book Services and Buy Things for You — duplicate of eb9bca867294
+- India's GCC Hiring Map 2026: Cloud and Security Up, Testing Down — score 4: General GCC hiring trends in India covering cloud, security and SAP, lacking a specific AI focus.
+- Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal — not AI: Online travel M&A with no AI angle.
+- Navi Gains UPI Market Share In November, Google Pay And Paytm Slip — not AI: UPI market share update with no AI angle.
+- The Promise And Perils Of Grocery Subscriptions — not AI: Grocery delivery subscription shutdown with no AI angle.
+- The Year Enterprise AI Moved From Copilots To Agents — score 6: Year-end retrospective on Indian enterprise AI adoption moving from copilots to agents.
+- Andhra Pradesh Police arrest two over posts on Pawan Kalyan, PM Modi; seek X user data — not AI: General police arrests over political social media posts; no AI angle.
+- Google India cannot be held liable for allegedly defamatory YouTube content: Karnataka HC — not AI: Legal ruling on defamation for Google India regarding YouTube search; no direct AI connection.
+- ixigo to acquire majority stake in Yatra in Rs 1,408 cr deal — not AI: Travel portals ixigo and Yatra merger/acquisition deal; general corporate tech/travel news with no AI rationale stated.
+- Cloudflare signs $8.6 billion AI deal, raises revenue forecasts — duplicate of a709f5a27f23
+- Australian regulators urge financial firms to bolster cyber defences as attacks mount — not AI: General cyber defense advice by Australian regulators, no specific AI angle.
+- Macquarie Technology signs Anthropic lease for $709.5 million data centre — score 8: Macquarie Technology signs 15-year, $709.5 million data center lease deal in Sydney with Anthropic.
+- Listen, gather, move: Serendipity Arts Festival kicks off 11th edition in Goa — not AI: Arts festival photo essay, completely off-topic.
+- G20 summit opens with leaders split on AI governance, trade and Ukraine — score 4: General G20 summit coverage with split views on AI governance, not sufficiently focused on AI.
+- Kitchen appliances brand Solara raises Rs 250 Cr in growth equity from Faering Capital — not AI: Kitchen appliances funding with no AI angle.
+- Ethan Mollick: Now Astra 6.3's turn: "Make a game about Imminence. Something very big, very strange is happening...." Single shot, shows 6.3's strengths… — score 5: Ethan Mollick sharing a quick test of GPT-6.3 Astra; follow-on commentary to recent major releases already covered.
+- Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to Microsoft's rate (Julie Bort/TechCrunch) — duplicate of d5074dade46d
+- A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase — variety: already 2 stories from arxiv.org this run
+- India is becoming an AI laboratory for the world, says Google’s Wilson White — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- National Security Over Tech Profit : Hawley Proposes China AI Export B: confirmed (searched “Hawley China AI export ban research fines 100M”; read ibtimes.com)
-- Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2: confirmed (searched “Oracle fully funded AI build out 2030 remaining performance obligations”; read cryptobriefing.com)
-- Oracle resells Microsoft's abandoned AI GPUs at 12% premium, finds new: confirmed (searched “Oracle resells Microsoft AI GPUs 12 percent premium”; read techcrunch.com)
-- Kara raises $8.2M to cool AI chips with lab-grown diamonds: confirmed (searched “Kara raises 8.2M AI chips lab grown diamonds”; read unite.ai)
+- OpenAI pledges to help Australia fight cyberattacks, offering its most: confirmed (searched “OpenAI Australia cyberattacks Anthony Albanese Gabrielle Ng Bloomberg”; searched “OpenAI pledges to help Australia fight cyberattacks Gabrielle Ng Bloomberg”; read bloomberglaw.com)
+- Sources: Nvidia tells Chinese customers it is halting shipments of L20: confirmed (searched “Nvidia halting shipments L20 RTX Pro 5000 5500 6000D Chinese customers Reuters”; searched “"Nvidia" "L20" "RTX Pro" China shipments Reuters”; read cnbc.com)
+- Sources: Nvidia signed a contract earlier this year that gave Amazon 3: confirmed (searched “Nvidia Amazon 364 days pay chip deliveries Financial Times”; read ft.com; read yahoo.com)
+- India is becoming an AI laboratory for the world, says Google’s Wilson: unconfirmed (searched “Wilson White Google India AI laboratory Momentum by Google YourStory”; searched “Wilson White India AI laboratory Momentum by Google”; searched “"Wilson White" Google YourStory”)
 
 </details>
 
 ### Notes
-- not India desk: 'Oracle resells Microsoft's abandoned AI GPUs at 12'
-- not India desk: 'Macquarie Technology signs Anthropic lease for $70'
-- dropped non-quote (Josh Hawley): “This is a matter of putting our national security over the …
-- dropped non-quote (Josh Hawley): “China is our biggest adversary. The way to 'win the AI race…
-- dropped non-quote (Clay Magouyrk): Microsoft was our first multi-cloud partner, and Oracle was …
-- dropped non-quote (Aarin Jhaveri): that one of the most extraordinary materials known to humani…
+- dropped non-quote (Chris Lehane): most advanced cybersecurity models to help keep Australian c…
+- dropped unverifiable quote (Chris Lehane): Where the Australian government has alerted us to the risk o…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 1 kept item(s) carried over to the next run
+- 3 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
