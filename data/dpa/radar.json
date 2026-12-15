@@ -822,6 +822,7 @@
     }
    ],
    "evidence": [
+    "8a6ff6fe0e79",
     "54555716425b",
     "f991ba256218",
     "d8887a09bc5e",
@@ -830,9 +831,9 @@
    "ring": "assess",
    "proposed": "",
    "quadrant": "models",
-   "capability": "agents",
-   "rationale": "Claude remains on assess as overcaution in long tasks, memory architectures, and shifting market conditions require continued evaluation before deeper integration into multi-step financial agent workflows.",
-   "updated": "2026-11-28",
+   "capability": "research",
+   "rationale": "Multi-agent scaling could accelerate research workflows, but overcaution in long tasks and stock volatility require continued evaluation before deeper integration into DPA pipelines.",
+   "updated": "2026-12-15",
    "model": "gemini/gemini-3.5-flash-lite",
    "aliases": [
     "anthropic-claude"
@@ -3304,6 +3305,7 @@
   "84a41c24a3f1",
   "853b24ff0d6e",
   "88d7432c1d48",
+  "8a6ff6fe0e79",
   "8c5d30bc595d",
   "8c9d6e96813e",
   "8ccea7e89b70",
@@ -3383,38 +3385,37 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-14T23:20:56+00:00",
+ "updated_at": "2026-12-15T14:21:17+00:00",
  "takeaways": {
-  "written_at": "2026-12-15T02:21:06+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gpt-6-2-astra:assess|gpt-6-3-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|programmatic-inference:assess|skydive:trial",
-  "headline": "Evaluating new models, desktop control, and repository security across DPA workflows",
+  "written_at": "2026-12-15T14:21:17+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|claude:assess|ergo:assess|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|programmatic-inference:assess|skydive:trial",
+  "headline": "New models, agent interfaces, and security threats shape DPA's automation strategy",
   "items": [
    {
-    "title": "Model evaluations for extraction and research",
-    "meaning": "New high-efficiency models and open-weight architectures could reduce operating costs and improve accuracy across document extraction, financial reporting, and credit research tasks.",
-    "use": "Test GPT-6.2 Astra, Muse Ember, Ergo, and GPT-6.3 Astra on sample dense financial PDFs and benchmark tasks to compare accuracy, latency, and token costs against current production models.",
+    "title": "Evaluating models for extraction and research",
+    "meaning": "New models, open-weight architectures, and programmatic inference could improve document extraction, credit research, and data pipeline self-verification, but require benchmarking for accuracy and cost efficiency.",
+    "use": "Run GPT-6.2 Astra and Muse Ember on 30 sample private equity reports and financial PDFs to compare extraction accuracy, latency, and cost against current production models.",
     "items": [
      "gpt-6-2-astra",
      "muse-ember",
      "ergo",
-     "gpt-6-3-astra"
+     "claude"
     ]
    },
    {
-    "title": "Agentic tools and self-verifying pipelines",
-    "meaning": "Desktop control tools, coding assistants, and self-verifying checks could automate legacy UI workflows and improve data pipelines, but require careful boundary setting.",
-    "use": "Run Skydive on portal login tasks, test Programmatic Inference on messy PDF extractions, and establish strict access boundaries and monitoring for engineering developer tooling.",
+    "title": "Testing desktop agents and coding tools safely",
+    "meaning": "Desktop automation tools and coding assistants could accelerate legacy portal workflows and prototype development, but carry risks of credential leaks and IP exfiltration.",
+    "use": "Run Skydive on 10 internal portal login and statement export tasks on synthetic data to evaluate execution speed, reliability, and error handling.",
     "items": [
      "skydive",
      "claude-code",
-     "muse-personal-ai-agent",
-     "programmatic-inference"
+     "muse-personal-ai-agent"
     ]
    },
    {
-    "title": "Repository security and regulatory compliance",
-    "meaning": "Supply chain attacks on AI repositories and emerging financial sector AI guidance require tighter security practices and compliance alignment across data pipelines.",
-    "use": "Pause to inspect repository configuration files and secure internal codebases before letting assistants ingest project folders, while factoring RBI guidelines into automation.",
+    "title": "Securing repositories and aligning with regulations",
+    "meaning": "Malicious repository campaigns and emerging financial sector AI guidelines require strict checks on codebases and data pipelines to maintain security and compliance.",
+    "use": "Inspect internal repository configuration files and check that `.gitignore` rules prevent credential exposure before allowing developer tools to ingest external folders.",
     "items": [
      "ai-hulud",
      "guidance-on-responsible-adoption-of-artificial"
