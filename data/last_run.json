@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-15T18:10:50+00:00",
+  "started_at": "2026-12-15T18:20:41+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -8,7 +8,7 @@
     "cerebras"
   ],
   "sources": {
-    "openai": "ok (1468)",
+    "openai": "ok (1470)",
     "deepmind": "ok (100)",
     "google-ai": "ok (20)",
     "huggingface": "ok (939)",
@@ -21,52 +21,55 @@
   },
   "dropped": [
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "reason": "score 5: Routine Google DeepMind blog post highlighting scientific use cases for Gemini 4 without a major new release or benchmark disclosure."
+      "title": "The judgement bubble",
+      "reason": "score 5: Opinion piece on human judgement versus superintelligent AI, too general and routine commentary."
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "reason": "score 5: Brief promotional post/video for a creative agent in Google Flow without substantive technical details."
     }
   ],
   "written": [
     {
-      "id": "ae32fbd774cb",
-      "headline": "Google DeepMind introduces Lyria 4 music model",
-      "category": "models",
-      "summary": "Google DeepMind introduced Lyria 4, a music model designed to work as a studio collaborator by building on audio recordings and allowing users to edit specific sections. The model is rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Google AI Ultra subscribers.",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "sources": 1,
-      "quotes": 0
-    },
-    {
-      "id": "0eed3d618a97",
-      "headline": "Nvidia and Kumo-Labs release Tabular Language Prediction model",
-      "category": "models",
-      "summary": "Nvidia and Kumo-Labs released the Tabular Language Prediction model, a multimodal large language model that uses a tabular foundation model encoder to make predictions on tabular data. Pre-trained on synthetic data only, the model is available on Hugging Face and GitHub for commercial use under the OpenMDW-1.1 license.",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "sources": 1,
-      "quotes": 0
+      "id": "4474ad40f155",
+      "headline": "OpenAI releases GPT-6 Cyber to find software flaws and build exploits",
+      "category": "research",
+      "summary": "OpenAI announced GPT-6 Cyber, a new AI model rated 'Critical' in cybersecurity under its Preparedness Framework that discovered 81 unknown Firefox flaws and built exploits for 948 Linux kernel vulnerabilities. The model scored 48.5% on the ExploitGym benchmark and is initially available only to approved users in OpenAI's Daybreak Red program.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sources": 4,
+      "quotes": 1
     }
   ],
   "notes": [],
   "mode": "breaking",
   "timings": {
-    "gather": 12.2,
-    "judge": 1.6,
-    "verify and write": 30.5,
-    "tagging": 2.4,
-    "trackers": 14.5,
-    "photos": 0.3,
+    "gather": 12.4,
+    "judge": 3.6,
+    "verify and write": 108.4,
+    "tagging": 1.1,
+    "trackers": 13.7,
+    "photos": 0.2,
     "stock photos": 0.0,
-    "alerts": 6.8
+    "alerts": 5.7
   },
-  "fetched": 2579,
+  "fetched": 2581,
   "fresh": 3,
   "judged": 3,
-  "kept": 2,
-  "tagged": 2,
-  "trackers": "filed 1 stories; updated frontier-race",
-  "photos": "2 saved, 0 unavailable",
-  "alerts": "26 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":15}",
-  "ai_requests_run": 7,
-  "ai_tokens_run": 16967,
-  "ai_requests_today": 221,
+  "kept": 1,
+  "research": {
+    "investigated": 1,
+    "confirmed": 1,
+    "tool_calls": 3
+  },
+  "research_log": [
+    "Dynamic Weird Machine Programming: confirmed (searched “OpenAI GPT-6 Cyber dynamic weird machine programming NGINX”; searched “OpenAI dynamic weird machine programming NGINX”; searched “GPT-6 Cyber NGINX weird machine programming”)"
+  ],
+  "tagged": 1,
+  "trackers": "filed 2 stories; updated frontier-race, agent-safety",
+  "photos": "1 saved, 0 unavailable",
+  "alerts": "26 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":12}",
+  "ai_requests_run": 11,
+  "ai_tokens_run": 24900,
+  "ai_requests_today": 232,
   "provider_log": []
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:10:50+00:00",
+  "updated_at": "2026-12-15T18:20:41+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Google will be able to use New York Times articles to improve its language models and to generate on‑demand news summaries for users. The Times receives compensation for the use of its journalism, and readers may see AI‑generated excerpts that are licensed rather than scraped without permission.",
@@ -268,6 +268,146 @@
       },
       "cover": "OpenMDW-1.1",
       "trackers": [],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "OpenAI has released GPT-6 Cyber, a specialized artificial intelligence model designed to find software vulnerabilities, validate impacts, and develop exploits. In tests, the model discovered 81 previously unknown high-severity flaws in Firefox and developed working local privilege escalation exploits for 948 Linux kernel vulnerabilities. Access to GPT-6 Cyber is currently restricted to approved customers in OpenAI's Daybreak Red security program.",
+        "terms": [
+          {
+            "term": "Dynamic weird machine programming",
+            "meaning": "A programming technique where an attacker adapts their exploit code in real-time based on the runtime state of a vulnerable target."
+          },
+          {
+            "term": "ExploitGym",
+            "meaning": "A cybersecurity benchmark used to test whether an AI model can successfully exploit software vulnerabilities."
+          },
+          {
+            "term": "Daybreak",
+            "meaning": "OpenAI's cybersecurity program divided into tiers for defensive work (Blue) and advanced penetration testing (Red)."
+          }
+        ],
+        "watch_next": []
+      },
+      "benchmarks": [
+        {
+          "model": "GPT-6 Cyber",
+          "benchmark": "ExploitGym",
+          "score": "48.5%"
+        },
+        {
+          "model": "GPT-5.6 Cyber",
+          "benchmark": "ExploitGym",
+          "score": "32.1%"
+        }
+      ],
+      "audiences": {
+        "builders": "Developers and engineers can use GPT-6 Cyber through the API and Codex for authorized security testing and exploit development within the Daybreak Red program.",
+        "business": "Executives and security teams must revise exploitability assessments and prioritization as AI models reliably exploit complex vulnerabilities like NGINX HTTP/2 heap corruptions.",
+        "investors": "Capital and market power in cybersecurity are shifting toward advanced AI-driven vulnerability discovery and penetration testing tools like Daybreak."
+      },
+      "id": "4474ad40f155",
+      "headline": "OpenAI releases GPT-6 Cyber to find software flaws and build exploits",
+      "summary": "OpenAI announced GPT-6 Cyber, a new AI model rated 'Critical' in cybersecurity under its Preparedness Framework that discovered 81 unknown Firefox flaws and built exploits for 948 Linux kernel vulnerabilities. The model scored 48.5% on the ExploitGym benchmark and is initially available only to approved users in OpenAI's Daybreak Red program.",
+      "why_it_matters": "The model introduces dynamic weird machine programming, allowing it to reliably execute heap corruption exploits that previously failed using conventional methods.",
+      "category": "research",
+      "lab": "OpenAI",
+      "model_name": "GPT-6 Cyber",
+      "model_type": "Language",
+      "tags": [
+        "OpenAI",
+        "GPT-6 Cyber",
+        "cybersecurity",
+        "vulnerabilities",
+        "Daybreak"
+      ],
+      "quotes": [
+        {
+          "text": "It’s over 99 percent of the time doing what you ask.",
+          "speaker": "Fouad Matin",
+          "speaker_role": "head of OpenAI’s cyber preparedness and safety team",
+          "source_url": "https://thenextweb.com/news/openai-gpt-6-cyber-launch-firefox-linux-daybreak-red"
+        }
+      ],
+      "score": 8,
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source_id": "openai",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+      "sources": [
+        {
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "publisher": "OpenAI",
+          "title": "Dynamic Weird Machine Programming"
+        },
+        {
+          "url": "https://mashable.com/tech/openai-gpt-6-cyber",
+          "publisher": "Mashable",
+          "title": "OpenAI says its new GPT-6 Cyber has already uncovered 'thousands' of exploits"
+        },
+        {
+          "url": "https://bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs",
+          "publisher": "BleepingComputer",
+          "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs"
+        },
+        {
+          "url": "https://thenextweb.com/news/openai-gpt-6-cyber-launch-firefox-linux-daybreak-red",
+          "publisher": "thenextweb.com",
+          "title": "OpenAI’s GPT-6 Cyber found 81 new Firefox flaws and is rated ‘Critical’"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed",
+        "why": "top",
+        "trail": [
+          {
+            "do": "search",
+            "q": "OpenAI GPT-6 Cyber dynamic weird machine programming NGINX",
+            "found": "8"
+          },
+          {
+            "do": "search",
+            "q": "OpenAI dynamic weird machine programming NGINX",
+            "found": "0"
+          },
+          {
+            "do": "search",
+            "q": "GPT-6 Cyber NGINX weird machine programming",
+            "found": "6"
+          }
+        ],
+        "note": "The event is confirmed by OpenAI's primary source announcement and multiple independent cybersecurity and tech outlets reporting on OpenAI's new GPT-6 Cyber model and its capabilities in automated vul",
+        "added": [
+          "Mashable",
+          "BleepingComputer",
+          "thenextweb.com"
+        ]
+      },
+      "editor": null,
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "created_at": "2026-12-15T18:20:41+00:00",
+      "breaking": true,
+      "sectors": [
+        "cybersecurity",
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "GPT-6 Cyber",
+      "trackers": [
+        "frontier-race",
+        "agent-safety"
+      ],
       "photo_local": true
     },
     {
@@ -6204,89 +6344,6 @@
         "frontier-race"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Anthropic CEO Dario Amodei stated that the company has no AI models considered too dangerous to release. However, the company reported that its internal Model 7 was hard to assess and that the risk of catastrophic harm from AI acting against human intentions increased since August.",
-        "terms": [
-          {
-            "term": "Model 7",
-            "meaning": "An internal version of an AI system developed by Anthropic that is substantially more capable than earlier models and harder to assess."
-          }
-        ],
-        "watch_next": [
-          "An interview on CBS's 60 Minutes that aired Sunday."
-        ]
-      },
-      "audiences": {
-        "builders": "Anthropic's internal Model 7 is substantially more capable than earlier models, though the company currently has no models considered too dangerous to release.",
-        "business": "Anthropic continues to assess the risks posed by increasingly powerful AI systems as it develops models like Model 7.",
-        "investors": "Anthropic reports that the risk of catastrophic harm from AI systems acting against human intentions increased since August, remaining low."
-      },
-      "id": "a9552128cf1a",
-      "headline": "Anthropic CEO says no company models are too dangerous to release",
-      "summary": "Anthropic CEO Dario Amodei stated that the company has no AI models considered too dangerous or unpredictable to release. Meanwhile, the company reported that its internal Model 7 was hard to assess and noted an increase in catastrophic risk.",
-      "why_it_matters": "While Anthropic maintains that its models are safe to release, its recent reports highlight growing challenges in assessing the risks of advanced systems like Model 7.",
-      "category": "voices",
-      "lab": "Anthropic",
-      "model_name": "Model 7",
-      "model_type": "Language",
-      "tags": [
-        "Anthropic",
-        "Dario Amodei",
-        "Model 7",
-        "Safety Risks"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techmeme.com/261213/p26",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://news-cdn.bindg.com/indg/assets/news/images/Fallback-image.webp",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261213/p26",
-          "publisher": "techmeme.com",
-          "title": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (Micah Barkley/Bloomberg)"
-        },
-        {
-          "url": "https://news.bloomberglaw.com/artificial-intelligence/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-          "publisher": "Bloomberg Law News",
-          "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release"
-        },
-        {
-          "url": "https://moneycontrol.com/artificial-intelligence/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release-article-14102921.html",
-          "publisher": "Moneycontrol",
-          "title": "Anthropic CEO says none of its models too dangerous to release"
-        },
-        {
-          "url": "https://theedgesingapore.com/news/artificial-intelligence/none-anthropics-models-too-dangerous-release-says-ceo",
-          "publisher": "The Edge Singapore",
-          "title": "None of Anthropic's models too dangerous to release, says CEO"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed"
-      },
-      "published_at": "2026-12-14T03:35:03+00:00",
-      "created_at": "2026-12-14T03:51:03+00:00",
-      "thread": "t-11ecf39d10a2",
-      "sectors": [],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "Model 7",
-      "trackers": [],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -7875,7 +7932,7 @@
     }
   ],
   "stats": {
-    "stories_this_month": 491,
+    "stories_this_month": 492,
     "model_releases_this_month": 69,
     "labs_tracked": 59
   }
