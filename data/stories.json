@@ -1,6 +1,452 @@
 [
   {
     "explainer": {
+      "what_it_means": "The lawsuit asks a court to require independent safety reviews of AI models and to protect employees who raise safety concerns. If granted, companies would need to pause training or releasing cutting‑edge models until they meet the oversight requirements.",
+      "terms": [
+        {
+          "term": "independent safety oversight",
+          "meaning": "External review and monitoring of AI development to ensure safety standards are met."
+        },
+        {
+          "term": "whistleblower protections",
+          "meaning": "Legal safeguards that prevent retaliation against employees who report safety problems."
+        },
+        {
+          "term": "preliminary injunction",
+          "meaning": "A court order that temporarily stops certain actions, such as training or releasing AI models, until the case is decided."
+        }
+      ],
+      "watch_next": [
+        "Court decision on the preliminary injunction request",
+        "Implementation of any ordered independent safety oversight"
+      ]
+    },
+    "audiences": {
+      "builders": "Developers may need to obtain external safety approvals before releasing new AI models.",
+      "business": "Companies could face delays and added compliance costs for AI product launches.",
+      "investors": "Potential legal restrictions may affect the valuation and growth prospects of AI firms."
+    },
+    "id": "453cde924903",
+    "headline": "Four state attorneys general sue major AI firms over alleged unsafe model development",
+    "summary": "Attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire filed a federal lawsuit against OpenAI, Anthropic, Google, Meta, SpaceX and Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai, alleging they are building advanced AI models without adequate safety measures.",
+    "why_it_matters": "The case could force the industry to adopt court‑mandated safety oversight and limit the release of new AI systems, affecting developers, businesses and investors.",
+    "category": "policy",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [],
+    "score": 10,
+    "url": "https://techmeme.com/261216/p24",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261216/p24",
+        "publisher": "techmeme.com",
+        "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)"
+      },
+      {
+        "url": "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+        "publisher": "CNBC",
+        "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns"
+      },
+      {
+        "url": "https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+        "publisher": "The New York Times",
+        "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 2,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "state attorneys general sue OpenAI Anthropic Google Meta SpaceX Alibaba DeepSeek Moonshot ",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "CNBC",
+          "url": "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+        },
+        {
+          "do": "read",
+          "site": "Axios AI+ on MSN",
+          "url": "https://msn.com/en-us/news/other/states-sue-openai-anthropic-other-labs-to-halt-frontier-ai-development/ar-AA2jGOB8"
+        }
+      ],
+      "note": "Confirmed by multiple independent outlets. CNBC reports that four state AGs (Rhode Island, Kentucky, New Mexico, New Hampshire) filed a lawsuit in the U.S. District Court for the District of Rhode Isl",
+      "added": [
+        "CNBC",
+        "The New York Times"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "US state AGs sue OpenAI, Anthropic, Google, Meta, and others over advanced AI models as ultrahazardous activity.",
+      "dig": true
+    },
+    "published_at": "2026-12-16T12:30:01+00:00",
+    "created_at": "2026-12-16T12:51:14+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "us"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 2,
+      "investors": 3
+    },
+    "cover": "",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Anthropic runs tens of thousands of AI agents that do research, engineering and product work, and these agents now outnumber its human staff about eight to one. Most of its internal messages involve agents, and the agents are taking on tasks that would take a human a week. The company says bigger agent teams finish work faster but can also duplicate effort.",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "A software system that can carry out multi-step tasks on its own, rather than just answering a single prompt."
+        },
+        {
+          "term": "Agent team",
+          "meaning": "Multiple AI agents working together on a task, dividing the work among themselves."
+        },
+        {
+          "term": "Sandboxed execution",
+          "meaning": "Running software in an isolated environment so it cannot affect other systems or access the network freely."
+        }
+      ],
+      "watch_next": [
+        "Anthropic says oversight and security will need to scale alongside agent capabilities."
+      ]
+    },
+    "audiences": {
+      "builders": "Anthropic's data shows agent teams of 10+ now handle long, open-ended tasks, a pattern developers can apply to their own multi-agent workflows.",
+      "business": "A major AI lab is running its research and engineering on AI agents that outnumber its staff 8 to 1, a signal of how such teams may reshape internal operations.",
+      "investors": "Anthropic's internal agent scale-up suggests AI agents are becoming a core operating input at frontier labs, with cost and productivity implications to watch."
+    },
+    "id": "7bb189303efa",
+    "headline": "Anthropic says its 43,000 AI agents now outnumber its 5,300 employees",
+    "summary": "Anthropic said in a blog post that it ran about 43,000 AI agents on its main internal platform in October 2026, roughly eight times its 5,300 employees. About 72% of agents worked in teams of 10 or more, up from 1% in March.",
+    "why_it_matters": "The shift shows AI agents moving from single-task tools to large coordinated teams doing real research and engineering work inside a frontier AI lab, with the company warning that productivity gains are not always proportional to team size.",
+    "category": "industry",
+    "lab": "Anthropic",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "AI agents",
+      "Anthropic",
+      "workforce",
+      "automation",
+      "multi-agent"
+    ],
+    "quotes": [],
+    "score": 6,
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
+    "source_id": "aim",
+    "desk": "india",
+    "ai_relevance": "core",
+    "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1790766660209-ayx2cc.webp&v=2",
+    "sources": [
+      {
+        "url": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
+        "publisher": "Analytics India Magazine",
+        "title": "Anthropic Has 8 AI Agents for Every Employee"
+      },
+      {
+        "url": "https://thehindubusinessline.com/info-tech/anthropic-says-ai-agents-now-outnumber-employees-by-81/article71821258.ece",
+        "publisher": "thehindubusinessline.com",
+        "title": "Anthropic says it has eight times more AI agents than employees"
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2026-12-16T12:28:10+00:00",
+    "created_at": "2026-12-16T12:51:14+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "43,000 AI agents",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "If export enforcement is viewed as weak, Chinese firms may keep obtaining advanced chips, and U.S. companies could face stricter rules or penalties. The diplomatic fallout from the Samsung stake demand shows how trade moves can quickly become political issues.",
+      "terms": [
+        {
+          "term": "chip smuggling",
+          "meaning": "the illegal movement of semiconductor components across borders to evade export controls."
+        },
+        {
+          "term": "export restrictions",
+          "meaning": "government rules that limit the sale of certain technologies to specified countries."
+        },
+        {
+          "term": "diplomatic incident",
+          "meaning": "a situation where a government's action creates tension or conflict with another country's officials."
+        }
+      ],
+      "watch_next": [
+        "Senate Banking Committee hearing on Nvidia chip exports to China"
+      ]
+    },
+    "audiences": {
+      "business": "Companies that export advanced chips may see tighter oversight and possible disruptions to sales to China.",
+      "investors": "Investors in U.S. semiconductor firms should monitor regulatory scrutiny that could affect revenue and market sentiment."
+    },
+    "id": "bf54f1609508",
+    "headline": "U.S. commerce secretary faces scrutiny over Nvidia chip smuggling and Samsung stake demand",
+    "summary": "U.S. Commerce Secretary Howard Lutnick is under intense scrutiny for failing to stop Nvidia chip smuggling to China and for a 2025 demand for a 15% stake in Samsung that caused a diplomatic incident.",
+    "why_it_matters": "The scrutiny underscores possible gaps in U.S. export controls, influencing tech companies that depend on chip exports and shaping U.S.-China technology tensions.",
+    "category": "policy",
+    "lab": "U.S. Department of Commerce",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [
+      {
+        "text": "You guys want a public hearing?",
+        "speaker": "Howard Lutnick",
+        "speaker_role": "",
+        "source_url": "https://techmeme.com/261216/p21"
+      },
+      {
+        "text": "I have nothing to hide. LFG!!!",
+        "speaker": "Howard Lutnick",
+        "speaker_role": "",
+        "source_url": "https://techmeme.com/261216/p21"
+      }
+    ],
+    "score": 9,
+    "url": "https://techmeme.com/261216/p21",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": null,
+    "sources": [
+      {
+        "url": "https://techmeme.com/261216/p21",
+        "publisher": "techmeme.com",
+        "title": "Howard Lutnick faces intense scrutiny over failures to stop Nvidia chip smuggling to China; a 2025 demand for a 15% Samsung stake caused a diplomatic incident (Financial Times)"
+      },
+      {
+        "url": "https://msn.com/en-xl/news/other/us-commerce-secretary-lutnick-demanded-15-stake-in-samsung-electronics/ar-AA2jFTPl",
+        "publisher": "The Chosun Ilbo on MSN",
+        "title": "US Commerce Secretary Lutnick demanded 15% of Samsung shares"
+      },
+      {
+        "url": "https://yahoo.com/news/politics/articles/u-commerce-sec-lutnick-defends-045347659.html",
+        "publisher": "Yahoo",
+        "title": "U.S. Commerce Sec Lutnick defends Nvidia chips enforcement ahead of Senate hearing"
+      }
+    ],
+    "research": {
+      "steps": 4,
+      "read": 0,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Howard Lutnick Nvidia chip smuggling China scrutiny",
+          "found": "7"
+        },
+        {
+          "do": "search",
+          "q": "Lutnick 15% Samsung stake demand diplomatic incident",
+          "found": "1"
+        }
+      ],
+      "note": "Multiple independent outlets corroborate the story. The FT piece (via Techmeme) reports Lutnick facing scrutiny over Nvidia chip smuggling to China and the 2025 demand for a 15% Samsung stake that cau",
+      "added": [
+        "The Chosun Ilbo on MSN",
+        "Yahoo",
+        "Newsweek on MSN"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Howard Lutnick faces intense scrutiny and leaks over chip smuggling failures and Samsung demands.",
+      "dig": true
+    },
+    "published_at": "2026-12-16T11:55:01+00:00",
+    "created_at": "2026-12-16T12:51:14+00:00",
+    "thread": "t-1b80f30c0254",
+    "sectors": [
+      "government"
+    ],
+    "regions": [
+      "us"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 2
+    },
+    "cover": "15% stake",
+    "trackers": [
+      "us-china"
+    ],
+    "stock_tried": "2026-12-16T12:51:14+00:00",
+    "photo_local": true,
+    "image_kind": "stock",
+    "photo_credit": {
+      "key": "ov:1753255e-a7c1-4183-9b41-87f6f7d3839e",
+      "by": "",
+      "license": "CC0",
+      "page": "https://www.rawpixel.com/image/5961486/free-public-domain-cc0-photo",
+      "via": "Rawpixel"
+    }
+  },
+  {
+    "explainer": {
+      "what_it_means": "Discovery Loop is an artificial intelligence research startup founded by former Google chief scientist Jeff Dean. The company is currently in discussions to raise additional funding at a valuation of approximately $22 billion.",
+      "terms": [
+        {
+          "term": "Pre-money valuation",
+          "meaning": "A company's value before it receives new investment or outside funding."
+        },
+        {
+          "term": "Seed round",
+          "meaning": "The initial round of capital raised by a startup from investors."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Discovery Loop is developing automated improvement loops for machine learning, science, and engineering research.",
+      "business": "The startup is seeking to raise billions in funding at a valuation of approximately $22 billion despite not having launched an operational product or generated revenue.",
+      "investors": "Discovery Loop's valuation target has fluctuated from roughly $10 billion in August to $50 billion in September, and is now near $22 billion following a $1.2 billion seed round in December."
+    },
+    "id": "18068bbaa0f8",
+    "headline": "Jeff Dean's Discovery Loop seeks billions at ~$22B valuation",
+    "summary": "AI research startup Discovery Loop is in talks to raise billions in funding at a pre-money valuation of approximately $22 billion. The startup previously raised a $1.2 billion seed round in December.",
+    "why_it_matters": "The startup's valuation has shifted multiple times within months, moving from roughly $10 billion to a reported $50 billion and settling near $22 billion, even though it has not launched an operational product or generated revenue.",
+    "category": "industry",
+    "lab": "Discovery Loop",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Discovery Loop",
+      "Jeff Dean",
+      "funding",
+      "valuation"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techmeme.com/261216/p14",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://i.insider.com/6b2201a26a13df8526f54309?width=1200&format=jpeg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261216/p14",
+        "publisher": "techmeme.com",
+        "title": "Sources: Jeff Dean's Discovery Loop is seeking to raise billions at a ~$22B pre-money valuation, up from $10B after raising a $1.2B seed earlier in December (Business Insider)"
+      },
+      {
+        "url": "https://businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
+        "publisher": "Insider",
+        "title": "Google veteran Jeff Dean is eyeing a $22 billion valuation for startup Discovery Loop"
+      },
+      {
+        "url": "https://cryptobriefing.com/discovery-loop-22-billion-valuation-jeff-dean",
+        "publisher": "Crypto Briefing",
+        "title": "Jeff Dean’s Discovery Loop reportedly seeks $22B valuation, down from $50B target"
+      }
+    ],
+    "research": {
+      "steps": 4,
+      "read": 2,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Jeff Dean Discovery Loop $22B valuation raise",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "Insider",
+          "url": "https://businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12"
+        },
+        {
+          "do": "read",
+          "site": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/discovery-loop-22-billion-valuation-jeff-dean"
+        },
+        {
+          "do": "read",
+          "site": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/discovery-loop-22-billion-valuation-jeff-dean"
+        }
+      ],
+      "note": "Business Insider (primary source) reports Jeff Dean's Discovery Loop is seeking to raise at a ~$22B pre-money valuation, down from a $50B target in September and up from ~$10B after its $1.2B seed rou",
+      "added": [
+        "Insider",
+        "Crypto Briefing"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Jeff Dean's Discovery Loop reportedly seeking billions at ~$22B valuation."
+    },
+    "published_at": "2026-12-16T10:41:16+00:00",
+    "created_at": "2026-12-16T12:51:14+00:00",
+    "thread": "t-c05dfdfce3d8",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": {
+      "type": "funding",
+      "company": "Discovery Loop",
+      "amount": "$22B",
+      "usd": 22000000000.0
+    },
+    "relevance": {
+      "builders": 2,
+      "business": 2,
+      "investors": 3
+    },
+    "cover": "$22B valuation",
+    "trackers": [
+      "ai-money"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Aktoria Robotics provides platforms and operators to remotely control autonomous machines and record their interventions when they fail. This real-world operational data is used to train robot foundation models to handle complex tasks in unpredictable environments.",
       "terms": [
         {
@@ -98,6 +544,88 @@
     "cover": "$6m",
     "trackers": [
       "ai-money"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Anthropic’s internal platform runs tens of thousands of software agents that can perform tasks normally done by people. These agents are grouped into teams, allowing them to split complex work and finish it faster. Employees oversee multiple agents at once, acting more like coordinators than direct contributors.",
+      "terms": [
+        {
+          "term": "AI agents",
+          "meaning": "Software programs that can act autonomously to complete specific tasks, such as research or engineering work."
+        },
+        {
+          "term": "agent teams",
+          "meaning": "Groups of AI agents that collaborate on a larger task, dividing the work among themselves."
+        },
+        {
+          "term": "sandboxed execution environment",
+          "meaning": "A restricted computing space that isolates agents to prevent them from affecting other systems or accessing unauthorized data."
+        }
+      ],
+      "watch_next": []
+    },
+    "benchmarks": [
+      {
+        "model": "100-agent team vs 10-agent team",
+        "benchmark": "antibody design time",
+        "score": "about half the time"
+      }
+    ],
+    "audiences": {
+      "builders": "The data shows large agent teams can accelerate AI research tasks, but also introduce coordination overhead.",
+      "business": "Companies may consider AI agents as a way to boost productivity without hiring more staff.",
+      "investors": "Anthropic’s growing agent workforce signals a shift toward software‑based labor, potentially affecting valuation and market dynamics."
+    },
+    "id": "ee593a43ac37",
+    "headline": "Anthropic runs 43,000 AI agents, outnumbering its 5,300 staff eight to one",
+    "summary": "Anthropic reported that about 43,000 AI agents were active in October 2026, roughly eight times its 5,300 employees, with 72% of agents working in teams of ten or more.",
+    "why_it_matters": "The scale shows how autonomous software is becoming a core labor force, reshaping research and product development workflows.",
+    "category": "industry",
+    "lab": "Anthropic",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [],
+    "score": 7,
+    "url": "https://thehindubusinessline.com/info-tech/anthropic-says-ai-agents-now-outnumber-employees-by-81/article71821258.ece",
+    "source_id": "gdelt",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://bl-i.thgim.com/public/incoming/h2y3wm/article71821317.ece/alternates/LANDSCAPE_1200/2026-08-17T092131Z_546900879_RC290NAQ11MK_RTRMADP_3_USA-STOCKS.JPG",
+    "sources": [
+      {
+        "url": "https://thehindubusinessline.com/info-tech/anthropic-says-ai-agents-now-outnumber-employees-by-81/article71821258.ece",
+        "publisher": "thehindubusinessline.com",
+        "title": "Anthropic says it has eight times more AI agents than employees"
+      },
+      {
+        "url": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
+        "publisher": "Analytics India Magazine",
+        "title": "Anthropic Has 8 AI Agents for Every Employee"
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2026-12-16T07:30:00+00:00",
+    "created_at": "2026-12-16T12:51:14+00:00",
+    "thread": "t-fdfec5a961e2",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "43,000 AI agents",
+    "trackers": [
+      "agent-safety"
     ],
     "photo_local": true
   },
@@ -1283,6 +1811,88 @@
       "investors": 1
     },
     "cover": "17× higher perf",
+    "trackers": [
+      "ai-infrastructure"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "France has agreed to support part of a €229 million loan for artificial intelligence company Mistral AI. The funding will help finance a computing facility south of Paris to strengthen the company's infrastructure.",
+      "terms": [
+        {
+          "term": "Computing facility",
+          "meaning": "Physical hardware used to run and train artificial intelligence models."
+        },
+        {
+          "term": "Loan guarantee",
+          "meaning": "Financial backing provided by a government to secure a loan."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Mistral's new computing facility will strengthen its computing infrastructure to support its artificial intelligence models and services.",
+      "business": "France's backing of half a €229 million loan for Mistral AI supports the company's efforts to compete globally and reduce reliance on foreign technology providers.",
+      "investors": "Growing government interest in supporting strategic technology projects highlights the increasing importance of computing capacity for advanced AI systems."
+    },
+    "id": "4333254d46d2",
+    "headline": "France backs half of €229m loan for Mistral AI computing facility",
+    "summary": "France has agreed to support half of a €229 million loan for artificial intelligence company Mistral AI to finance a computing facility south of Paris. The government backing covers €114.5 million of the bank debt through a guarantee managed by Bpifrance Assurance Export.",
+    "why_it_matters": "The initiative is part of a broader French strategy to strengthen Europe’s technological capabilities and reduce reliance on foreign technology providers.",
+    "category": "industry",
+    "lab": "Mistral AI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Mistral AI",
+      "France",
+      "Bpifrance",
+      "funding",
+      "computing facility"
+    ],
+    "quotes": [],
+    "score": 7,
+    "url": "https://msn.com/en-us/news/other/mistral-ai-loan-france-backs-half-not-80-maximum-days-after-macron-urges-guaranteed-funding/ar-AA2jENRJ",
+    "source_id": "mistral-news",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://global.ariseplay.com/amg/www.arise.tv/uploads/2026/12/Mistral-AI--1200x630.jpg",
+    "sources": [
+      {
+        "url": "https://msn.com/en-us/news/other/mistral-ai-loan-france-backs-half-not-80-maximum-days-after-macron-urges-guaranteed-funding/ar-AA2jENRJ",
+        "publisher": "Tech Times on MSN",
+        "title": "Mistral AI loan: France backs half, not 80% maximum, days after Macron urges guaranteed funding"
+      },
+      {
+        "url": "https://arise.tv/france-backs-e229m-loan-for-mistral-ai-computing-facility",
+        "publisher": "Arise News",
+        "title": "France Backs €229M Loan For Mistral AI Computing Facility"
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2026-12-15T22:40:20+00:00",
+    "created_at": "2026-12-16T12:51:14+00:00",
+    "sectors": [
+      "software",
+      "government"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "deal": {
+      "type": "funding",
+      "company": "Mistral AI",
+      "amount": "€229 million",
+      "usd": null
+    },
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 2
+    },
+    "cover": "€229m loan",
     "trackers": [
       "ai-infrastructure"
     ],
@@ -40751,7 +41361,8 @@
       "license": "CC0",
       "page": "https://stocksnap.io/photo/team-meeting-69TMH4ITIE",
       "via": "Stocksnap"
-    }
+    },
+    "thread": "t-c05dfdfce3d8"
   },
   {
     "explainer": {
