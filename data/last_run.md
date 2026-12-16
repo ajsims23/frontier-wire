@@ -1,129 +1,114 @@
-## Frontier Wire newsroom run — 2026-12-16T12:51:14+00:00
+## Frontier Wire newsroom run — 2026-12-16T15:51:11+00:00
 
-Fetched 3109 items · fresh 70 · judged 68 · kept 20 · **written 6**
-AI: 41 requests, 141,034 tokens this run · 196 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: State AGs sue major AI labs over ultrahazardous activity as agentic workloads surge across enterprise systems.
-  Priorities: US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, Dee (US state AGs sue OpenAI, Anthropic, Google, Meta, and others over advanced AI models as ultrahazardous activity.); Enterprise AI output is rapidly shifting toward agentic AI tools, whic (OpenAI data shows agentic AI tools hit 76% of enterprise output tokens in November.); Howard Lutnick faces intense scrutiny over failures to stop Nvidia chi (Howard Lutnick faces intense scrutiny and leaks over chip smuggling failures and Samsung demands.); Cloud security startup Cyera raised $1B at a $20B valuation, taking it (Cyera raises $1B at $20B valuation, highlighting massive enterprise cybersecurity funding.); Sources: Jeff Dean's Discovery Loop is seeking to raise billions at a  (Jeff Dean's Discovery Loop reportedly seeking billions at ~$22B valuation.)
-  Thin areas: safety, india
-  Dig deeper: US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, Dee; Howard Lutnick faces intense scrutiny over failures to stop Nvidia chi; Enterprise AI output is rapidly shifting toward agentic AI tools, whic
-Research agent: investigated 4 stories with 14 tool calls, confirmed 3
-Threads updated: Nvidia chip smuggling scrutiny of Howard Lutnick: U.S. commerce secretary faces scrutiny over Nvidia chip smug; Discovery Loop seeks billions valuation after seed: Jeff Dean's Discovery Loop seeks billions at ~$22B valuation; Anthropic expands Claude agents count: Anthropic runs 43,000 AI agents, outnumbering its 5,300 staf
-Videos: 14 kept from 14 new · OpenAI ok (14 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 5 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 0 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 2 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (0 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
-Photos: 5 saved, 0 unavailable
-Alerts: 26 events sent: {"subscribers":6,"sent":0,"queued":36}
+Fetched 3111 items · fresh 47 · judged 47 · kept 16 · **written 3**
+AI: 42 requests, 163,721 tokens this run · 238 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Enterprise AI adoption drives silent hiring freezes as Cloudflare reveals bots now form 60% of web traffic.
+  Priorities: Cloudflare's 2026 review: bots were 60% of HTML requests, Claude took  (Cloudflare review shows bots at 60% of HTML traffic and Claude leading agent volume.); Enterprise AI adoption is driving silent hiring freezes, unfilled role (Wall Street Journal reports enterprise AI is driving silent hiring freezes and attrition.); Replit acquires open-source coding startup Cline, a source says for "n (Replit acquires open-source coding startup Cline for nearly its $110M valuation.); At the G20, President Xi courted US allies to join China's AI body; so (President Xi courts US allies at G20 for China's AI body while EU and UK seek cooperation.); Sources: Howard Lutnick raised concerns in November about OpenAI's cyb (Howard Lutnick raised concerns about OpenAI's GPT-6.2 cybersecurity safeguards, delaying release.)
+  Thin areas: safety, research
+  Dig deeper: Cloudflare's 2026 review: bots were 60% of HTML requests, Claude took ; Replit acquires open-source coding startup Cline, a source says for "n; At the G20, President Xi courted US allies to join China's AI body; so
+Research agent: investigated 4 stories with 15 tool calls, confirmed 1
+Daily briefing: 4 themes from 20 stories
+Threads updated: OpenAI model security concerns deepen: Howard Lutnick delayed OpenAI model release over cybersecuri
+Videos: 11 kept from 11 new · OpenAI ok (14 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 3 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 0 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (0 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
+Builders desk: picked 8 from 54 candidates; 5 with pictures, 0 with videos
+Top Voices: 4 debates from 50 posts by 5 people; 3 portraits, 2 pictures
+Photos: 3 saved, 0 unavailable
+Alerts: 23 events sent: {"subscribers":6,"sent":0,"queued":27}
+Claims: 412 tracked, 403 open, 0 updated this run
+Trackers: filed 3 stories; updated ai-regulation, india-ai, agent-safety
 Model tracker: 81 models, 13 changes today
-Tagged 6 stories by sector, region and deal
-Time: gather 120s, plan 2s, judge 778s, verify and write 300s, videos 84s, tagging 5s, model tracker 41s, alerts 4s
+Tagged 3 stories by sector, region and deal
+India briefing: 4 themes from 4 stories
+Time: gather 123s, plan 10s, judge 272s, verify and write 214s, videos 7s, tagging 27s, trackers 277s, claims 26s, builders 110s, top voices 40s, briefing 53s, alerts 10s
 
 ### New stories
-- **policy** — [Four state attorneys general sue major AI firms over alleged unsafe model development](https://techmeme.com/261216/p24)  
-  Attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire filed a federal lawsuit against OpenAI, Anthropic, Google, Meta, SpaceX and Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai, alleging they are building advanced AI models without adequate safety measures.  
-  _3 source(s), 0 verified quote(s)_
-- **policy** — [U.S. commerce secretary faces scrutiny over Nvidia chip smuggling and Samsung stake demand](https://techmeme.com/261216/p21)  
-  U.S. Commerce Secretary Howard Lutnick is under intense scrutiny for failing to stop Nvidia chip smuggling to China and for a 2025 demand for a 15% stake in Samsung that caused a diplomatic incident.  
-  _3 source(s), 2 verified quote(s)_
-- **industry** — [Jeff Dean's Discovery Loop seeks billions at ~$22B valuation](https://techmeme.com/261216/p14)  
-  AI research startup Discovery Loop is in talks to raise billions in funding at a pre-money valuation of approximately $22 billion. The startup previously raised a $1.2 billion seed round in December.  
-  _3 source(s), 0 verified quote(s)_
-- **industry** — [France backs half of €229m loan for Mistral AI computing facility](https://msn.com/en-us/news/other/mistral-ai-loan-france-backs-half-not-80-maximum-days-after-macron-urges-guaranteed-funding/ar-AA2jENRJ)  
-  France has agreed to support half of a €229 million loan for artificial intelligence company Mistral AI to finance a computing facility south of Paris. The government backing covers €114.5 million of the bank debt through a guarantee managed by Bpifrance Assurance Export.  
+- **policy** — [Howard Lutnick delayed OpenAI model release over cybersecurity concerns](https://techmeme.com/261216/p34)  
+  Commerce Secretary Howard Lutnick raised concerns in November about cybersecurity safeguards in OpenAI's GPT-6.2 models, delaying their release by about a week. Following the intervention, OpenAI released the GPT-6.3 Astra model by December 11 under strict cybersecurity safeguards.  
   _2 source(s), 0 verified quote(s)_
-- **industry** — [Anthropic runs 43,000 AI agents, outnumbering its 5,300 staff eight to one](https://thehindubusinessline.com/info-tech/anthropic-says-ai-agents-now-outnumber-employees-by-81/article71821258.ece)  
-  Anthropic reported that about 43,000 AI agents were active in October 2026, roughly eight times its 5,300 employees, with 72% of agents working in teams of ten or more.  
-  _2 source(s), 0 verified quote(s)_
-- **industry** — [Anthropic says its 43,000 AI agents now outnumber its 5,300 employees](https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee)  
-  Anthropic said in a blog post that it ran about 43,000 AI agents on its main internal platform in October 2026, roughly eight times its 5,300 employees. About 72% of agents worked in teams of 10 or more, up from 1% in March.  
-  _2 source(s), 0 verified quote(s)_
+- **research** — [Cloudflare 2026 review shows bots at 60% of HTML requests and Claude leading AI agents](https://techmeme.com/261216/p35)  
+  Cloudflare's 2026 yearly review found that bots accounted for 60% of HTML requests. Additionally, Anthropic's Claude took the lead in request volume among AI agents, averaging 50% of those requests in the final quarter.  
+  _2 source(s), 2 verified quote(s)_
+- **industry** — [India leads global AI talent pool with 729,100 professionals, ahead of US and China](https://yourstory.com/2026/12/india-tops-globally-in-ai-talent-pool-cbre)  
+  CBRE reports that India has about 729,100 AI development professionals, the largest pool worldwide, surpassing the United States (657,700) and Mainland China (620,000). Over 85% are concentrated in six Indian cities, especially Bengaluru.  
+  _2 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Uzbekistan , Amazon Web eye expanding cooperation in cloud computing and AI — score 4: Routine high-level talks between AWS and Uzbekistan regarding cloud and AI cooperation.
-- GrowthCap Ventures targets ₹1 , 000 crore for second fund , focuses on deeptech and AI — duplicate of 8bac175645a7
-- Orion Innovation and Amrita Vishwa Vidyapeetham Renew Partnership to Advance AI Education — score 3: Routine educational partnership renewal between Orion Innovation and Amrita Vishwa Vidyapeetham.
-- India : GrowthCap floats $109m second fund to back deeptech , AI startups — duplicate of 8bac175645a7
-- Trump welcomes Xi ahead of bilateral dinner ; AI safeguards , oil deal in focus — score 4: General diplomatic bilateral meeting report with secondary AI mention.
-- Trump totally reject global AI rules , favours US - China approach – Ghanamma . com — duplicate of fcf3f2105b3d
-- How Skerman Farming near Dalby uses AI for crop planning | Farm Weekly — score 3: Local farming case study on AI use in crop planning.
-- AI is changing life on college campuses , adding to concerns about student mental health — score 3: General commentary on AI and college student mental health.
-- OpenAI says it has solved another million - dollar math problem — duplicate of 0363eb58890a
-- Andy Burnham warns Brits may be unable to withdraw cash from banks as AI fears grow — not AI: General banking security commentary with no specific AI relevance.
-- AI the future for legal start - up Parachute as seed funding raises $4 . 65m — score 5: Legal tech seed funding round for Parachute.
-- Nuix Achieves ISO / IEC 42001 Certification for Independently Verified AI Governance — score 3: Routine ISO certification for a software company; not notable frontier AI news.
-- Our Use of AI - 3BA — not AI: Broadcasting station's standard statement on its use of AI; no news value.
-- AI adoption could cut bank profits by 10 %, says McKinsey - The HinduBusinessLine — score 5: General McKinsey report on AI and banking profits; routine industry commentary.
-- Australian uranium stocks are staging a recovery after being caught in the AI trade rout — score 4: Uranium market movements related to broader AI energy trends; too peripheral for core readers.
-- OpenAI Introduces Skydive : Control Your Mac Hands - Free With ChatGPT Voice — duplicate of 250fe17bbcbb
-- ADB invests $27 million in Laguna plant for AI data center cooling components — score 6: Asian Development Bank invests $27M in a Philippine plant for AI data center cooling; minor funding/infrastructure deal.
-- 10 years after "stop training radiologists", AI fails 81-93% of full CT reports — score 6: Study shows AI failing 81-93% of full CT reports, providing a useful counter-narrative to medical AI hype.
-- Elliptic Curve Discrete Logarithms in L[1/2] Time — not AI: Pure cryptography paper on Elliptic Curve Discrete Logarithms with no AI angle.
-- Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust) — score 6: Show HN project allowing CUDA binaries to run on AMD GPUs without ROCm in pure Rust; interesting open-source hardware tooling.
-- AI shopping is glitchy, messy, and maybe great for business — score 5: Feature article on the state of AI shopping agents; too generalized/opinionated compared to core product releases.
-- ChatGPT helped a man fight Airbnb. But his use of AI could cost him. — score 3: Legal case about a Kansas man using ChatGPT to fight Airbnb; interesting but not a frontier AI development, policy change, or significant industry news for builders.
-- OpenAI’s First Custom Chip Just Beat NVIDIA’s Vera Rubin by 17x Per Watt — duplicate of 71ab91144e2c
-- Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army — score 4: A Bengaluru startup demoing a humanoid robot at a defence event with no announced deployment is a minor, pre-commercial robotics item; the AI angle is thin and it is not a notable Indian AI development.
-- Indian IT Wants to Turn AI’s Cybersecurity Problem Into a Business — score 5: A general industry piece on Indian IT firms building AI cybersecurity capabilities; no specific company, deal or product, so it reads as routine sector commentary rather than concrete news.
-- Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models — score 5: Bajaj Finance’s $1 M seed investment in Vaani AI is a modest funding round; interesting but not a major frontier‑AI development.
-- 86% of Manufacturers Using AI Report Margin Gains: TCS Study — score 5: TCS study showing AI‑driven margin gains for manufacturers is a useful industry insight but not a breaking news item.
-- CoinDCX Elevates COO Mridul Gupta As CEO, Cofounder Sumit Gupta Steps Down — not AI: A crypto exchange CEO change is general business news with no AI angle.
-- GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform — not AI: A small medtech distributor's ₹65 Cr round is general business news with no AI angle.
-- Bima Sugam Goes Live, Commences Motor Insurance Transactions In Beta — not AI: Launch of a motor‑insurance marketplace; no AI angle.
-- Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform — score 5: Indian AI recruitment startup Kello raises a modest $3.7 M seed; noteworthy for India but below the significance threshold for Frontier Wire.
-- Delhi HC refuses to restrain Netflix’s documentary, directs MIB to take the final call — not AI: Court decision on a Netflix documentary is unrelated to AI.
-- Chemists’ body backs FRAI’s warning of monopolisation and job losses due to quick commerce — not AI: A chemists' body backing a warning about quick commerce and Kirana shops is retail/e-commerce news with no AI angle.
-- UIDAI directs Aadhaar authentication agencies to adopt post-quantum encryption by January 2027 — not AI: The story is about post‑quantum encryption for Aadhaar, not about AI; AI relevance is none, so it does not meet Frontier Wire’s focus.
-- Interview: Why Articul8’s AI decision model Bivia abstains when it lacks sufficient information — score 5: Interview about Articul8’s Bivia decision model is a product feature story; interesting but not a major release.
-- Indian govt should accelerate DPDP Act implementation as data threats to biz grow globally: Acronis chief — not AI: A cybersecurity vendor's chief urging faster DPDP Act implementation is routine commentary on data-protection policy, not an AI development; no AI angle in the source.
-- India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report — score 4: Report on India’s AI talent pool size is a data point rather than a news event; useful context but not a significant development.
-- What it takes for Indian AI startups to build foundation models and compete globally — score 5: Panel discussion on building foundation models in India is commentary rather than breaking news.
-- From Diwali tradition to year-round sales: How Shripad Steel Home took its brass miniatures online — not AI: A small-business feature on a brass cookware maker going online; off-topic and no AI angle.
-- Startup news and updates: daily roundup (December 16, 2026) — not AI: A daily startup roundup is a listicle, not a single news item.
-- Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter — not AI: A satellite navigation startup's $11.5M round is space/tech funding with no AI angle; off-topic for an AI-focused audience.
-- Cow Group to submit EoI for SpiceJet stake by December 18, appoints JSA Law — not AI: The item concerns an airline investment proposal and has no AI component.
-- Rapido's Ownly enters seven new cities, onboards one lakh restaurants — not AI: Rapido’s food‑delivery expansion has no AI angle.
-- Mumbai Indians breaks the bank for Matheesha Pathirana, IPL's most expensive buy at Rs 28 Cr — not AI: IPL player auction news is unrelated to AI.
-- Sources: Trump officials leak damaging dossiers and information about Howard Lutnick to Senate offices ahead of his Senate Banking Committee hearing on Thursday (Wall Street Journal) — not AI: Political leak about Howard Lutnick and Nvidia chip smuggling; no direct AI angle and not news about AI technology or policy.
-- President Trump says Jensen Huang is "10 years ahead" of any competitor in chip development and warns that mistreating him could drive him to work for China (Rebecca Jones/Bloomberg) — score 4: Trump’s political comment about Jensen Huang is not a concrete AI development, policy change, or market move.
-- New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard — could not verify yet; will retry next run
-- Enterprise AI output is rapidly shifting toward agentic AI tools, which accounted for 76% of enterprise output tokens in November, up from 38% in May 2026 (OpenAI) — could not verify yet; will retry next run
-- AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV — could not verify yet; will retry next run
-- Telecom users must be able to challenge AI decisions, civil society groups tell TRAI — could not verify yet; will retry next run
+- Hugging Face Memo Series — not AI: Hugging Face Memo Series announcement lacks specific AI model or product details.
+- tokenizers v1.0.0: Faster. Correct. Everywhere. — score 4: Tokenizers v1.0.0 is a routine software library update rather than frontier model or agent news.
+- Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound — not AI: Show HN item on offline messaging using sound is off-topic for AI.
+- Meta adds teen safety features, including 15-minute break reminders, after $18B settlement — score 5: Meta adding teen safety features is a minor policy/trust and safety update, not core AI model or business news.
+- Photoshop and Lightroom will let you disable generative AI — score 7: Duplicate coverage of Adobe allowing users to disable generative AI in Creative Cloud.
+- States sue AI giants to halt ‘ultrahazardous’ AI development — duplicate of 453cde924903
+- ChatGPT’s Skydive is a wild vision of the AI computer future — duplicate of 250fe17bbcbb
+- Modernizing enterprise infrastructure for AI — score 3: Generic sponsored or advisory content about modernizing enterprise IT for AI without specific news.
+- Making data security an advantage in the AI era — score 3: Generic thought leadership piece on data security and AI, lacking hard news.
+- After the SaaSpocalypse: How Indian IT Learned to Sell What Was Meant to Kill It — score 5: Commentary on Indian IT firms’ reaction to AI‑driven market shifts; adjacent AI angle but not a breaking news item.
+- AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV — score 4: Small $3.71M seed for an AI recruiting startup; modest round, below the threshold for a story.
+- Rapido Expands Its Food Delivery App Ownly To 8 New Cities — not AI: Food‑delivery expansion story lacks AI relevance.
+- 2026: When Rapido Declared War On Swiggy & Zomato — not AI: Competitive story about ride‑hailing firms; no AI component.
+- Fibe IPO: TPG Pockets ₹210 Cr, Chiratae Fetches 10.1X Returns — not AI: Fibe IPO financial details; no AI focus disclosed, so ai_relevance=none.
+- VyomIC Bags $11.5 Mn To Manufacture Satellites — not AI: Spacetech satellite-manufacturing funding; not an AI story, so dropped for this desk.
+- Quick Commerce’s 2027 Mantra: Not Just Quick Delivery, Quick Profit Too — not AI: Quick commerce profitability outlook; general business news with no AI angle.
+- Delhi HC dismisses plea to de-index a Gauhati HC order from Indian Kanoon and Google — not AI: Legal case about search de‑indexing; no AI content, ai_relevance=none.
+- Telecom users must be able to challenge AI decisions, civil society groups tell TRAI — score 5: Civil society urging TRAI to add consumer safeguards in draft telecom AI guidelines; a routine stakeholder comment, not a policy decision.
+- AI anxiety moves from layoff worries to existential fears — score 4: A feature on AI anxiety and existential fears; general commentary without a specific development, not genuinely news.
+- MeitY-backed centre in Dehradun to help startups build indigenous Industry 4.0 technologies — score 5: MeitY/STPI incubation centre in Dehradun for Industry 4.0 and AI; incremental government programme, not a notable development.
+- 7 Trends that could change how India reads books in 2027 — not AI: Book‑reading trends article does not discuss AI; ai_relevance=none.
+- Bihar plans Rs 500 Cr aerospace park in Bhagalpur with Paras Defence — not AI: Aerospace and defence manufacturing hub in Bihar; no AI angle, off-topic for an AI-focused desk.
+- Who are Sonny Baker and Siddharth Joon? Meet IPL's new crorepatis — not AI: Cricket auction story has no AI angle; ai_relevance=none.
+- New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard — score 6: Crunchbase report on November unicorn additions noting that Anthropic's IPO removed its nearly $1T valuation from the private leaderboard.
+- Nvidia promotes Rory Kelleher to VP of healthcare, taking over from Kimberly Powell; source: Powell is on voluntary leave after her Huang affair revelations (Bloomberg) — score 4: Executive personnel change driven by personal conduct rather than core AI strategy or technical leadership.
+- AppLovin makes a binding offer to acquire Paris-based adtech company Criteo for $27.50/share, valuing Criteo at ~$1.5B, as AppLovin seeks to expand to the EU (Anhata Rooprai/Reuters) — not AI: Acquisition of an adtech company by AppLovin has no meaningful AI relevance.
+- Launchpoint, which offers a programmatic buying platform for user-generated content and influencer marketing, raised a $45M Series A led by Goodwater and GV (Chris Metinko/Axios) — not AI: Creator and influencer marketing platform funding round lacks a substantive AI angle.
+- Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers (Ivan Mehta/TechCrunch) — score 5: Duplicate of already published story covering Adobe adding a toggle to turn off generative AI in Photoshop and Lightroom.
+- Apple and Micron sign new deals worth ~$8.5B in financial commitments to develop and supply memory for Apple's in-house 5G modems, manufactured in Virginia (Apple) — score 4: Partnership focused on cellular 5G modems rather than AI chips or infrastructure buildout.
+- MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform — variety: already 2 stories from yourstory.com this run
+- OpenAI says it cut bot-blocking rates "more than in half" across the top 1,000 websites over a two-week span in November and is building verification solutions (Natalie Lung/Bloomberg) — variety: already 2 stories from bloomberg this run
+- At the G20, President Xi courted US allies to join China's AI body; sources say the EU and the UK are actively seeking Beijing's cooperation on AI safeguards (Rebecca Choong Wilkins/Bloomberg) — could not verify yet; will retry next run
+- Replit acquires open-source coding startup Cline, a source says for "not too far" from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers (Stephanie Palazzolo/The Information) — could not verify yet; will retry next run
+- Enterprise AI adoption is driving silent hiring freezes, unfilled roles, and attrition, not mass layoffs; nearly 2M Americans have been unemployed for 6+ months (Lindsay Ellis/Wall Street Journal) — could not verify yet; will retry next run
+- Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online (Katie Tarasov/CNBC) — could not verify yet; will retry next run
+- Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO (Reuters) — could not verify yet; will retry next run
+- AI compute is emerging as new frontier for infrastructure investors : Brookfield — could not verify yet; will retry next run
+- Ahead of IPO, PhonePe's costs fall as in-house servers and AI kick in — could not verify yet; will retry next run
 
 </details>
 
+### Sources with problems
+- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
+For more i
+- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
+F
+
 <details><summary>Research agent's work</summary>
 
-- US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, Dee: confirmed (searched “state attorneys general sue OpenAI Anthropic Google Meta SpaceX Alibaba DeepSeek Moonshot ultrahazardous activity”; read cnbc.com; read msn.com)
-- Howard Lutnick faces intense scrutiny over failures to stop Nvidia chi: confirmed (searched “Howard Lutnick Nvidia chip smuggling China scrutiny”; searched “Lutnick 15% Samsung stake demand diplomatic incident”; read yahoo.com; read techmeme.com)
-- Sources: Jeff Dean's Discovery Loop is seeking to raise billions at a : confirmed (searched “Jeff Dean Discovery Loop $22B valuation raise”; read businessinsider.com; read cryptobriefing.com; read cryptobriefing.com)
-- New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly: unconfirmed (searched “Crunchbase Unicorn Board November Anthropic IPO”; searched “New Unicorns Hit A 2026 Low In November Crunchbase Anthropic”; read crunchbase.com)
+- At the G20, President Xi courted US allies to join China's AI body; so: unconfirmed (searched “G20 Xi courted US allies to join China's AI body EU UK seeking cooperation on AI safeguards”; read bloomberg.com; searched “Xi courted allies to join China's AI body G20 AI safeguards EU UK cooperation”; searched “Bloomberg Xi AI body G20”)
+- Replit acquires open-source coding startup Cline, a source says for "n: unconfirmed (searched “Replit acquires Cline startup”; read theinformation.com; searched “Replit acquisition Cline startup”; searched “Replit acquires Cline startup valuation $110 million”)
+- Enterprise AI adoption is driving silent hiring freezes, unfilled role: unconfirmed (searched “Enterprise AI adoption silent hiring freezes attrition Wall Street Journal Lindsay Ellis”; read msn.com; read msn.com; read msn.com)
+- Sources: Howard Lutnick raised concerns in November about OpenAI's cyb: confirmed (searched “Howard Lutnick OpenAI GPT 6 2 cybersecurity”; read cryptobriefing.com; searched “"Howard Lutnick" "OpenAI" GPT-6.2 The Information”)
 
 </details>
 
 ### Notes
+- ignored made-up duplicate id c871c7e258dc for 'Photoshop and Lightroom will let you disable gener'
+- not India desk: 'AWS Taps STMicroelectronics for Laser Chips to Pow'
+- ignored made-up duplicate id c871c7e258dc for 'Adobe adds a toggle to turn off all generative AI '
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- dropped unverifiable benchmark: AI model training step training step speedup 1.9× faster with 20 agents vs 1.5× with 5 agents
-- dropped non-quote (Anthropic): Agents now substantially outnumber employees at Anthropic…
-- 14 kept item(s) carried over to the next run
-- trackers skipped: time budget of 22 minutes for AI reached this run
-- claims skipped: time budget of 22 minutes for AI reached this run
-- briefing skipped: time budget of 22 minutes for AI reached this run
-- groq/openai/gpt-oss-120b: garbled tool call
+- 11 kept item(s) carried over to the next run
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
 - gemini/gemini-3.6-flash: 503 (server busy); trying next model
 - gemini/gemini-3.5-flash: answer cut off; retrying with more room
 - gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
+- gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: answer cut off; retrying with more room
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq: 429 after retry (rate_limit_exceeded tokens Rate limit reached for model `openai/gpt-oss-120b` in); moving to next provider for this run
+- nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room
+- nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room
+- nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room
