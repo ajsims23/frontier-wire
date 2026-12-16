@@ -1,11 +1,11 @@
-## Frontier Wire breaking-news check — 2026-12-16T22:10:43+00:00
+## Frontier Wire breaking-news check — 2026-12-16T22:20:42+00:00
 
 Fetched 2585 items · fresh 2 · judged 0 · kept 0 · **written 0**
 AI: 0 requests, 0 tokens this run · 255 requests today · providers: gemini, groq, nvidia, cerebras
 Photos: 0 saved, 0 unavailable
 Alerts: 24 events sent: {"subscribers":6,"sent":0,"queued":0}
 Trackers: filed 0 stories; no tracker changed
-Time: gather 12s, alerts 1s
+Time: gather 11s, alerts 2s
 
 ### New stories
 - none
