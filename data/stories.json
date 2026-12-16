@@ -1,6 +1,149 @@
 [
   {
     "explainer": {
+      "what_it_means": "Google has built a specialized AI model for finding and fixing security flaws in software. It is not open to the public; only vetted organizations like critical infrastructure operators and government agencies can use it. In tests, the model found many more bugs than other AI models and produced better fixes most of the time.",
+      "terms": [
+        {
+          "term": "Fairwind Beacon",
+          "meaning": "A new, tightly governed access tier within Google's Fairwind Program for trusted cybersecurity partners."
+        },
+        {
+          "term": "Zero-day",
+          "meaning": "A previously unknown software vulnerability that attackers can exploit before developers have a fix."
+        },
+        {
+          "term": "Red teaming",
+          "meaning": "Authorized simulated attacks on systems to find weaknesses before malicious actors do."
+        }
+      ],
+      "watch_next": [
+        "Chrome team integration of Titanium to accelerate vulnerability discovery and patching",
+        "Responsible disclosure of 100+ zero-days found by early testers on critical internet systems"
+      ]
+    },
+    "benchmarks": [
+      {
+        "model": "Gemini Titanium",
+        "benchmark": "SEC-bench Pro",
+        "score": "92.2%"
+      },
+      {
+        "model": "Gemini Titanium",
+        "benchmark": "ExploitBench PLUS",
+        "score": "63.5%"
+      },
+      {
+        "model": "Gemini Titanium",
+        "benchmark": "CWE-Bench v2",
+        "score": "76.9%"
+      },
+      {
+        "model": "Gemini Titanium",
+        "benchmark": "SRE-Bench (Vals Index)",
+        "score": "99.2%"
+      }
+    ],
+    "audiences": {
+      "builders": "Developers can access Titanium via CodeMender and API if they qualify for Fairwind Beacon, gaining a model that outperforms general-purpose models on vulnerability discovery, validation, and patching benchmarks.",
+      "business": "Critical infrastructure operators and allied governments gain a governed channel to a high-assurance defensive AI, while the restricted tier limits misuse risk.",
+      "investors": "Google's decision to monetize a specialized cybersecurity model at $6/$30 per million tokens signals a commercial path for high-value, restricted AI capabilities beyond general chat."
+    },
+    "id": "23695ecd0b83",
+    "headline": "Google DeepMind launches Gemini Titanium cybersecurity model for vetted partners",
+    "summary": "Google DeepMind announced Gemini Titanium, a frontier cybersecurity model available only to approved partners through the new Fairwind Beacon tier. In internal testing, Titanium discovered 5x more verified vulnerabilities than competing models and found 140 previously unknown vulnerabilities in Chrome's codebase.",
+    "why_it_matters": "The model's restricted access through a governed tier reflects growing concerns about AI-assisted cyberattacks and the need to balance powerful defensive capabilities with misuse prevention.",
+    "category": "models",
+    "lab": "Google DeepMind",
+    "model_name": "Gemini Titanium",
+    "model_type": "Language",
+    "tags": [
+      "cybersecurity",
+      "vulnerability-discovery",
+      "restricted-access",
+      "fairwind-beacon"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "source_id": "deepmind",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "sources": [
+      {
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+        "publisher": "Google DeepMind",
+        "title": "Advancing frontier cyber defense with Gemini Titanium"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "publisher": "Google AI blog",
+        "title": "Advancing frontier cyber defense with Gemini Titanium"
+      },
+      {
+        "url": "https://zdnet.com/innovation/google-gemini-titanium-model-cybersecurity",
+        "publisher": "ZDNET",
+        "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access"
+      },
+      {
+        "url": "https://9to5google.com/2026/12/16/gemini-titanium",
+        "publisher": "9to5Google",
+        "title": "Gemini Titanium is Google’s new frontier cybersecurity model"
+      },
+      {
+        "url": "https://cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+        "publisher": "CNBC",
+        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "top",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Gemini Titanium frontier cyber defense",
+          "found": "9"
+        },
+        {
+          "do": "read",
+          "site": "ZDNET",
+          "url": "https://zdnet.com/innovation/google-gemini-titanium-model-cybersecurity"
+        }
+      ],
+      "note": "Multiple independent, reputable outlets (ZDNET, 9to5Google, CNBC) report the same event: Google DeepMind's announcement of Gemini Titanium, a new frontier cybersecurity AI model with restricted access",
+      "added": [
+        "ZDNET",
+        "9to5Google",
+        "CNBC"
+      ]
+    },
+    "editor": null,
+    "published_at": "2026-12-16T16:00:35+00:00",
+    "created_at": "2026-12-16T16:20:43+00:00",
+    "breaking": true,
+    "sectors": [
+      "cybersecurity"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 1,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "5x more verified",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Cloudflare's yearly review of internet traffic shows that bots now account for 60% of HTML requests. Among automated AI agents, Anthropic's Claude surpassed ChatGPT in request volume starting in September.",
       "terms": [
         {

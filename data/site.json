@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:51:11+00:00",
+  "updated_at": "2026-12-16T16:20:43+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "The lawsuit asks a court to require independent safety reviews of AI models and to protect employees who raise safety concerns. If granted, companies would need to pause training or releasing cutting‑edge models until they meet the oversight requirements.",
@@ -114,6 +114,149 @@
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Google has built a specialized AI model for finding and fixing security flaws in software. It is not open to the public; only vetted organizations like critical infrastructure operators and government agencies can use it. In tests, the model found many more bugs than other AI models and produced better fixes most of the time.",
+        "terms": [
+          {
+            "term": "Fairwind Beacon",
+            "meaning": "A new, tightly governed access tier within Google's Fairwind Program for trusted cybersecurity partners."
+          },
+          {
+            "term": "Zero-day",
+            "meaning": "A previously unknown software vulnerability that attackers can exploit before developers have a fix."
+          },
+          {
+            "term": "Red teaming",
+            "meaning": "Authorized simulated attacks on systems to find weaknesses before malicious actors do."
+          }
+        ],
+        "watch_next": [
+          "Chrome team integration of Titanium to accelerate vulnerability discovery and patching",
+          "Responsible disclosure of 100+ zero-days found by early testers on critical internet systems"
+        ]
+      },
+      "benchmarks": [
+        {
+          "model": "Gemini Titanium",
+          "benchmark": "SEC-bench Pro",
+          "score": "92.2%"
+        },
+        {
+          "model": "Gemini Titanium",
+          "benchmark": "ExploitBench PLUS",
+          "score": "63.5%"
+        },
+        {
+          "model": "Gemini Titanium",
+          "benchmark": "CWE-Bench v2",
+          "score": "76.9%"
+        },
+        {
+          "model": "Gemini Titanium",
+          "benchmark": "SRE-Bench (Vals Index)",
+          "score": "99.2%"
+        }
+      ],
+      "audiences": {
+        "builders": "Developers can access Titanium via CodeMender and API if they qualify for Fairwind Beacon, gaining a model that outperforms general-purpose models on vulnerability discovery, validation, and patching benchmarks.",
+        "business": "Critical infrastructure operators and allied governments gain a governed channel to a high-assurance defensive AI, while the restricted tier limits misuse risk.",
+        "investors": "Google's decision to monetize a specialized cybersecurity model at $6/$30 per million tokens signals a commercial path for high-value, restricted AI capabilities beyond general chat."
+      },
+      "id": "23695ecd0b83",
+      "headline": "Google DeepMind launches Gemini Titanium cybersecurity model for vetted partners",
+      "summary": "Google DeepMind announced Gemini Titanium, a frontier cybersecurity model available only to approved partners through the new Fairwind Beacon tier. In internal testing, Titanium discovered 5x more verified vulnerabilities than competing models and found 140 previously unknown vulnerabilities in Chrome's codebase.",
+      "why_it_matters": "The model's restricted access through a governed tier reflects growing concerns about AI-assisted cyberattacks and the need to balance powerful defensive capabilities with misuse prevention.",
+      "category": "models",
+      "lab": "Google DeepMind",
+      "model_name": "Gemini Titanium",
+      "model_type": "Language",
+      "tags": [
+        "cybersecurity",
+        "vulnerability-discovery",
+        "restricted-access",
+        "fairwind-beacon"
+      ],
+      "quotes": [],
+      "score": 8,
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "source_id": "deepmind",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "publisher": "Google DeepMind",
+          "title": "Advancing frontier cyber defense with Gemini Titanium"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "publisher": "Google AI blog",
+          "title": "Advancing frontier cyber defense with Gemini Titanium"
+        },
+        {
+          "url": "https://zdnet.com/innovation/google-gemini-titanium-model-cybersecurity",
+          "publisher": "ZDNET",
+          "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access"
+        },
+        {
+          "url": "https://9to5google.com/2026/12/16/gemini-titanium",
+          "publisher": "9to5Google",
+          "title": "Gemini Titanium is Google’s new frontier cybersecurity model"
+        },
+        {
+          "url": "https://cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+          "publisher": "CNBC",
+          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "top",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Gemini Titanium frontier cyber defense",
+            "found": "9"
+          },
+          {
+            "do": "read",
+            "site": "ZDNET",
+            "url": "https://zdnet.com/innovation/google-gemini-titanium-model-cybersecurity"
+          }
+        ],
+        "note": "Multiple independent, reputable outlets (ZDNET, 9to5Google, CNBC) report the same event: Google DeepMind's announcement of Gemini Titanium, a new frontier cybersecurity AI model with restricted access",
+        "added": [
+          "ZDNET",
+          "9to5Google",
+          "CNBC"
+        ]
+      },
+      "editor": null,
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "created_at": "2026-12-16T16:20:43+00:00",
+      "breaking": true,
+      "sectors": [
+        "cybersecurity"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 1,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "5x more verified",
+      "trackers": [
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Cloudflare's yearly review of internet traffic shows that bots now account for 60% of HTML requests. Among automated AI agents, Anthropic's Claude surpassed ChatGPT in request volume starting in September.",
@@ -6256,122 +6399,6 @@
       "cover": "John Ternus",
       "trackers": [],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "NVIDIA is taking a minority ownership stake in LTN Compute, an artificial intelligence infrastructure subsidiary of Larsen and Toubro (L&T). The funding is intended to help LTN Compute build and deploy specialized data center infrastructure in India to serve businesses and research labs.",
-        "terms": [
-          {
-            "term": "AI factory",
-            "meaning": "Specialized data centers designed to process massive amounts of data to train and run artificial intelligence models."
-          },
-          {
-            "term": "Compute infrastructure",
-            "meaning": "Processing power required to run heavy AI workloads and computations."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers and engineers can expect broader availability of high-performance compute infrastructure as LTN Compute rolls out AI factory infrastructure in India.",
-        "business": "Enterprises, hyperscalers, neoclouds, and frontier labs in India gain a new domestic provider for high-performance compute infrastructure through NVIDIA's stake in LTN Compute.",
-        "investors": "NVIDIA is expanding its financial footprint in India's sovereign AI market, which is projected to become a $126 billion opportunity by 2030."
-      },
-      "id": "a56c2778c533",
-      "headline": "Nvidia to acquire 14% stake in L&T AI subsidiary LTN Compute",
-      "summary": "NVIDIA has agreed to acquire up to a 14.04% stake in LTN Compute, an artificial intelligence infrastructure subsidiary of Larsen and Toubro (L&T), for ₹218.6 Cr. The investment will enable LTN Compute to roll out AI factory infrastructure in India and offer compute resources to enterprises.",
-      "why_it_matters": "The deal strengthens local capacity for sovereign AI infrastructure in India as domestic conglomerates and international chipmakers compete for market share.",
-      "category": "industry",
-      "lab": "NVIDIA",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "NVIDIA",
-        "L&T",
-        "India",
-        "AI infrastructure",
-        "LTN Compute"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr",
-      "source_id": "inc42",
-      "desk": "india",
-      "ai_relevance": "core",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/nvidia-gpu-social.jpg",
-      "sources": [
-        {
-          "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr",
-          "publisher": "Inc42",
-          "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr"
-        },
-        {
-          "url": "https://msn.com/en-in/news/other/nvidia-picks-up-14-stake-in-l-t-s-ai-infra-arm-for-rs-219-cr/ar-AA2jxV2u",
-          "publisher": "The Times of India on MSN",
-          "title": "Nvidia picks up 14% stake in L&T’s AI infra arm for Rs 219 cr"
-        },
-        {
-          "url": "https://marketscreener.com/news/ltn-compute-private-limited-announced-that-it-expects-to-receive-inr-14-571-billion-in-funding-from-ce7850deda8df02c",
-          "publisher": "MarketScreener",
-          "title": "Ltn Compute Private Limited announced that it expects to receive INR 14.571 billion in funding from NVIDIA Corporation, Vyoma.AI Limited"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "NVIDIA LTN Compute stake L&T 219 Cr",
-            "found": "4"
-          },
-          {
-            "do": "search",
-            "q": "Nvidia LTN Compute stake L&T Rs 219 cr",
-            "found": "2"
-          },
-          {
-            "do": "read",
-            "site": "The Times of India on MSN",
-            "url": "https://msn.com/en-in/news/other/nvidia-picks-up-14-stake-in-l-t-s-ai-infra-arm-for-rs-219-cr/ar-AA2jxV2u"
-          }
-        ],
-        "note": "Multiple reputable news outlets, including The Times of India and Inc42, report that Nvidia is acquiring up to a 14.04% stake in L&T's AI infrastructure subsidiary LTN Compute for approximately ₹219 c",
-        "added": [
-          "The Times of India on MSN",
-          "MarketScreener"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Nvidia takes a 14% stake in L&T's AI infrastructure arm, marking a significant hardware and cloud play in India.",
-        "dig": true
-      },
-      "published_at": "2026-12-14T17:35:25+00:00",
-      "created_at": "2026-12-14T21:51:09+00:00",
-      "sectors": [],
-      "regions": [
-        "india"
-      ],
-      "deal": {
-        "type": "investment",
-        "company": "NVIDIA",
-        "amount": "₹218.6 Cr",
-        "usd": null
-      },
-      "relevance": {
-        "builders": 2,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "14%",
-      "photo_local": true,
-      "trackers": [
-        "india-ai",
-        "ai-infrastructure"
-      ]
     }
   ],
   "voices": [
@@ -7860,6 +7887,14 @@
   ],
   "labs": [
     {
+      "lab": "Google DeepMind",
+      "model": "Gemini Titanium",
+      "type": "Language",
+      "date": "2026-12-16T16:00:35+00:00",
+      "story_id": "23695ecd0b83",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+    },
+    {
       "lab": "Meta",
       "model": "Muse",
       "type": "Agent",
@@ -7882,14 +7917,6 @@
       "date": "2026-12-15T22:10:00+00:00",
       "story_id": "640084b96c94",
       "url": "https://techmeme.com/261215/p43"
-    },
-    {
-      "lab": "Google DeepMind",
-      "model": "Lyria 4",
-      "type": "Language",
-      "date": "2026-12-15T18:01:30+00:00",
-      "story_id": "ae32fbd774cb",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
     },
     {
       "lab": "NVIDIA",
@@ -8339,8 +8366,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 522,
-    "model_releases_this_month": 73,
+    "stories_this_month": 523,
+    "model_releases_this_month": 74,
     "labs_tracked": 60
   }
 }
