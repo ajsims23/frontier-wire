@@ -3145,14 +3145,15 @@
     }
    ],
    "evidence": [
+    "6efa88f56a07",
     "146a1428f803"
    ],
    "ring": "hold",
    "proposed": "",
    "quadrant": "policy",
    "capability": "governance",
-   "rationale": "Malicious repository campaign targets AI agents with credential stealers. DPA must secure repositories and inspect configuration files before letting assistants or agents ingest external project folders.",
-   "updated": "2026-12-14",
+   "rationale": "Malicious campaign targeting AI coding agents via config files requires keeping repositories secure and inspecting files before letting AI tools ingest them.",
+   "updated": "2026-12-16",
    "model": "gemini/gemini-3.5-flash-lite"
   },
   "skydive": {
@@ -3246,6 +3247,52 @@
    "rationale": "May help structure and predict alternative data tables via text prompts in pipelines. Needs evaluation on DPA-style tabular tasks before hands-on trials.",
    "updated": "2026-12-15",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "gemini-decision-2": {
+   "key": "gemini-decision-2",
+   "name": "Gemini Decision 2",
+   "first_seen": "2026-12-16",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "from": "",
+     "to": "trial",
+     "why": "Probability-scoring model with low input-only pricing could improve cost-efficiency for document classification and data quality checks. Worth a trial."
+    }
+   ],
+   "evidence": [
+    "640084b96c94"
+   ],
+   "ring": "trial",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "data_qa",
+   "rationale": "Probability-scoring model with low input-only pricing could improve cost-efficiency for document classification and data quality checks. Worth a trial.",
+   "updated": "2026-12-16",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "datasette-agent-sandbox-sprites": {
+   "key": "datasette-agent-sandbox-sprites",
+   "name": "datasette-agent-sandbox-sprites",
+   "first_seen": "2026-12-16",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "from": "",
+     "to": "assess",
+     "why": "Provides Fly.io Sprites sandboxing for agent code execution, which could help DPA run agent workflows securely. Needs evaluation."
+    }
+   ],
+   "evidence": [
+    "dfd8cf4a849a"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "agents",
+   "rationale": "Provides Fly.io Sprites sandboxing for agent code execution, which could help DPA run agent workflows securely. Needs evaluation.",
+   "updated": "2026-12-16",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3324,6 +3371,7 @@
   "60f45a639eb2",
   "622a06fa28d8",
   "6373036a727f",
+  "640084b96c94",
   "646e58946cb7",
   "68ff5ed661ee",
   "6a7d365698bd",
@@ -3332,6 +3380,7 @@
   "6b596a56fd72",
   "6c1f442dff00",
   "6da8ea47d40e",
+  "6efa88f56a07",
   "6f6a6b07f17a",
   "71615ee1ebfd",
   "722fe69ea0ce",
@@ -3414,6 +3463,7 @@
   "d8f37751f6bb",
   "dbb2285f26a4",
   "dc78a3e837b5",
+  "dfd8cf4a849a",
   "e1842b672534",
   "e1872195c96c",
   "e9e709dd7903",
@@ -3433,39 +3483,39 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-15T20:21:02+00:00",
+ "updated_at": "2026-12-16T05:20:53+00:00",
  "takeaways": {
-  "written_at": "2026-12-15T23:20:52+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|nemotron-3-5-decision:assess|programmatic-inference:assess|skydive:trial",
-  "headline": "New models and agent tools open testing grounds while security demands tighter controls",
+  "written_at": "2026-12-16T05:20:53+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|programmatic-inference:assess|skydive:trial",
+  "headline": "Evaluating new models and desktop agents while tightening repository security and regulatory compliance",
   "items": [
    {
-    "title": "Evaluating new models for extraction and pipelines",
-    "meaning": "New open-weight and proprietary models, along with programmatic inference techniques, could improve extraction accuracy, speed, and cost efficiency across document and PDF extraction, financial reporting, and data engineering pipelines.",
-    "use": "Run GPT-6.2 Astra and Muse Ember on 30 public fund reports and dense financial PDFs to compare extraction accuracy, latency, and cost against current production models.",
+    "title": "Testing new models for extraction and research",
+    "meaning": "New models offer cost-effective options for document extraction, financial reporting, and credit research. DPA can test these models to improve performance and lower operating costs across research and data pipelines.",
+    "use": "Run GPT-6.2 Astra on 30 private equity fund reports and compare extraction accuracy against current production models using synthetic or public filings.",
     "items": [
      "gpt-6-2-astra",
+     "gemini-decision-2",
      "muse-ember",
-     "ergo",
-     "nemotron-3-5-decision"
+     "ergo"
     ]
    },
    {
-    "title": "Testing automation tools with strict access controls",
-    "meaning": "Desktop control tools, coding assistants, and autonomous agents could automate workflows and prototype data pipeline visualisers, but also create risks around credential leaks, configuration oversights, and data boundaries.",
-    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, while verifying that developer tooling has strict access boundaries and monitoring.",
+    "title": "Automating workflows with desktop and agent tools",
+    "meaning": "Desktop control interfaces and personal agents can automate legacy UI workflows and multi-step data retrieval. DPA must ensure proper user control and error handling in agentic process automation.",
+    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
     "items": [
      "skydive",
-     "claude-code",
      "muse-personal-ai-agent"
     ]
    },
    {
-    "title": "Securing repositories against supply chain threats",
-    "meaning": "Repository campaigns targeting AI agents and emerging financial sector AI guidance require tighter security on internal codebases and alignment with new regulatory accountability standards.",
-    "use": "Inspect internal repository configuration files and secure project folders before letting coding assistants or AI agents ingest external code, ensuring compliance with upcoming financial sector AI standards.",
+    "title": "Securing repositories and aligning with regulations",
+    "meaning": "Risks from poisoned repositories, IP exfiltration, and emerging financial sector regulations require strict access controls, secure configuration checks, and compliance monitoring for data pipelines.",
+    "use": "Secure internal repositories and inspect configuration files before letting coding assistants ingest any external project folders or public test repositories.",
     "items": [
      "ai-hulud",
+     "claude-code",
      "guidance-on-responsible-adoption-of-artificial"
     ]
    }

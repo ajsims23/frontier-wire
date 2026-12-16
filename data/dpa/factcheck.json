@@ -7146,9 +7146,29 @@
   },
   "98dac67e270d": {
    "date": "2026-12-16",
-   "outcome": "retry",
-   "attempts": 1,
-   "why": "ruling failed the checks"
+   "outcome": "confirmed",
+   "note": "All flagged claims are confirmed; evidence from techmeme source.",
+   "edits": {},
+   "rulings": [
+    {
+     "claim": "The agreement lets Google train its AI models on New York Times content.",
+     "ruling": "confirmed",
+     "evidence": "multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts"
+    },
+    {
+     "claim": "The agreement allows Google to display real‑time summaries and excerpts of New York Times articles.",
+     "ruling": "confirmed",
+     "evidence": "show real-time summaries and excerpts"
+    },
+    {
+     "claim": "The New York Times–Google AI licensing deal is multiyear.",
+     "ruling": "confirmed",
+     "evidence": "multiyear deal"
+    }
+   ],
+   "sources_read": 2,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 2
   },
   "1135b00329c4": {
    "date": "2026-12-16",
@@ -7186,6 +7206,12 @@
    "sources_read": 2,
    "model": "groq/openai/gpt-oss-120b",
    "attempts": 1
+  },
+  "35a12b640e10": {
+   "date": "2026-12-16",
+   "outcome": "retry",
+   "attempts": 1,
+   "why": "ruling failed the checks"
   }
  }
 }
