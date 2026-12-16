@@ -1,120 +1,102 @@
-## Frontier Wire newsroom run — 2026-12-16T06:51:09+00:00
+## Frontier Wire newsroom run — 2026-12-16T09:51:06+00:00
 
-Fetched 3103 items · fresh 104 · judged 80 · kept 10 · **written 7**
-AI: 35 requests, 117,906 tokens this run · 115 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Examining recent AI developments in software tooling, cloud expansion, and Indian enterprise technology.
-  Priorities: datasette 1.0a49 (Simon Willison releases datasette 1.0a49, tracking key developer tooling and agent sandbox integrations.); Hexaware Expands Gulf Footprint With du Tech Sovereign Cloud Deal (Hexaware expands its Gulf footprint with a major Sovereign Cloud deal via du Tech.); Cognizant Launches Mortgage Servicing Business With Acquired Ohpen Pla (Cognizant launches a new mortgage servicing business built on the acquired Ohpen platform.)
-  Thin areas: india, voices
-  Dig deeper: datasette 1.0a49; Hexaware Expands Gulf Footprint With du Tech Sovereign Cloud Deal; Cognizant Launches Mortgage Servicing Business With Acquired Ohpen Pla
-Research agent: investigated 2 stories with 5 tool calls, confirmed 1
+Fetched 3081 items · fresh 50 · judged 50 · kept 20 · **written 4**
+AI: 39 requests, 146,116 tokens this run · 154 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Global AI chip trade, geopolitical shifts, and major startup funding rounds drive industry dynamics.
+  Priorities: Manifest, which develops a framework called Harbor to measure and impr (Manifest raises $60M led by a16z for its Harbor framework measuring AI agent performance.); Sources: NY AG Letitia James is investigating what Nvidia's board and  (NY AG investigates Nvidia's board over executive disclosures, adding pressure on NVDA.); Chinese media: at a private post-G20 dinner, President Trump told Pres (Trump signals potential chip export softening to China post-G20.); Meta launches its AI agent Muse on iOS in India, with an Android rollo (Meta rolls out its Muse AI agent on WhatsApp in India amid competitive scrutiny.); Filings: Oracle will refund customers ~$13.3B in "certain pre-payments (Oracle refunds $13.3B in prepayments following US chip restrictions on overseas Chinese companies.)
+  Thin areas: safety, research
+  Dig deeper: Manifest, which develops a framework called Harbor to measure and impr; Sources: NY AG Letitia James is investigating what Nvidia's board and ; Chinese media: at a private post-G20 dinner, President Trump told Pres
+Research agent: investigated 3 stories with 9 tool calls, confirmed 3
 Daily briefing: 4 themes from 20 stories
-Threads updated: UK CMA antitrust probe into Meta WhatsApp AI: Meta launches AI agent Muse in India following WhatsApp rest; Ethan Mollick research and AI model analysis: Ethan Mollick reports scientists save 8 hours a week using A
-Videos: 4 kept from 4 new · OpenAI ok (14 in feed, 0 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 3 new), Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA ok (13 in feed, 0 new), Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
-Photos: 5 saved, 0 unavailable
-Alerts: 22 events sent: {"subscribers":6,"sent":0,"queued":47}
-Claims: 410 tracked, 401 open, 0 updated this run
-Trackers: filed 6 stories; updated us-china, frontier-race, india-ai, agent-safety
+Threads updated: Nvidia stock drops and chip export rules fallout: Oracle to refund $13.3B to customers after U.S. chip restric; US-China AI chips and trade diplomacy: Trump reportedly offered to export more chips to China at G2; Oracle Q2 revenue and cloud growth: Nvidia provided Oracle's $15.7 billion equipment financing, 
+Videos: 11 kept from 16 new · OpenAI ok (14 in feed, 5 new), Anthropic ok (12 in feed, 0 new), Google DeepMind ok (13 in feed, 3 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 0 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (0 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 3 saved, 0 unavailable
+Alerts: 20 events sent: {"subscribers":6,"sent":0,"queued":27}
+Claims: 411 tracked, 402 open, 0 updated this run
+Trackers: filed 4 stories; updated us-china, ai-infrastructure, ai-money
 Model tracker: 81 models, 9 changes today
-Tagged 7 stories by sector, region and deal
-India briefing: 3 themes from 7 stories
-Time: gather 152s, plan 1s, judge 36s, verify and write 64s, videos 7s, tagging 4s, trackers 15s, claims 11s, briefing 4s, stock photos 3s, alerts 12s
+Tagged 4 stories by sector, region and deal
+India briefing: 2 themes from 3 stories
+Time: gather 105s, plan 12s, judge 339s, verify and write 147s, videos 52s, tagging 9s, trackers 87s, claims 9s, briefing 188s, photos 3s, stock photos 4s, alerts 6s
 
 ### New stories
-- **policy** — [Trump says US attitude to AI guardrails depends on China at G20](https://theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china)  
-  Donald Trump stated that the US approach to artificial intelligence guardrails depends on China's actions during a meeting with Xi Jinping at the G20 summit in Miami. The G20 post-summit declaration embraced rapid AI development and deployment without concrete global regulatory plans.  
-  _4 source(s), 0 verified quote(s)_
-- **voices** — [Datasette 1.0a49 released with column extraction and permission debugging](https://simonwillison.net/2026/Dec/16/datasette)  
-  Simon Willison released Datasette 1.0a49, an open-source multi-tool for exploring and publishing data. The release features column extraction, a new API explorer, and an improved system for tracking and debugging permission checks.  
-  _1 source(s), 0 verified quote(s)_
-- **research** — [Theta: a foundation model that learns from neural networks directly](https://arxiv.org/abs/2612.25075)  
-  Researchers introduced Theta, a family of transformer autoencoders ranging from 200 million to 3 billion parameters that learn by encoding and decoding neural network weights directly. The models were pretrained on 170 billion weight tokens from 50,000 open-weight models curated from Hugging Face.  
-  _1 source(s), 0 verified quote(s)_
-- **research** — [Study measures AI abilities to conceal and detect off-task actions](https://arxiv.org/abs/2612.25063)  
-  Researchers evaluated 13 AI models as agents and 27 as monitors across 491 pairs of main and side tasks to measure concealment and detection abilities. A statistical model fitted to 1.64 million observations found that both agent and monitor abilities correlate positively with the Epoch Capabilities Index.  
-  _1 source(s), 0 verified quote(s)_
-- **models** — [Meta launches AI agent Muse in India following WhatsApp restrictions on rivals](https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp)  
-  Meta has launched its AI agent Muse in India on iOS, following its US debut and restrictions on rival AI agents on WhatsApp. The agent integrates with numerous Indian food, travel, shopping, and healthcare services for a market where WhatsApp has over 500 million users.  
-  _2 source(s), 0 verified quote(s)_
-- **voices** — [Ethan Mollick reports scientists save 8 hours a week using AI](https://bsky.app/profile/emollick.bsky.social/post/3n4qzf6pktc2d)  
-  Scientists using artificial intelligence report saving an average of eight hours a week, according to Ethan Mollick. Two-thirds of respondents state that AI allows them to tackle previously impractical or impossible research questions.  
-  _1 source(s), 1 verified quote(s)_
-- **industry** — [GrowthCap Ventures launches ₹1,000 Cr Fund II for deeptech, AI, and fintech](https://inc42.com/buzz/growthcap-ventures-launches-%e2%82%b91000-cr-fund-ii-to-back-deeptech-ai-fintech-startups)  
-  Mumbai-based VC firm GrowthCap Ventures launched Fund II with a ₹1,000 Cr target corpus, including a ₹200 Cr greenshoe option, to back early-stage Indian startups. The fund plans to invest in 30 startups across deeptech, AI, and fintech, with initial cheques ranging from ₹10 Cr to ₹15 Cr.  
-  _2 source(s), 0 verified quote(s)_
+- **industry** — [Oracle to refund $13.3B to customers after U.S. chip restrictions cancel deals](https://techmeme.com/261216/p7)  
+  Oracle will return approximately $13.3 billion in customer pre-payments following the abandonment of contracts, according to filings. The cancellations follow U.S. Commerce Department restrictions on Chinese companies' access to chips overseas.  
+  _3 source(s), 0 verified quote(s)_
+- **policy** — [Trump reportedly offered to export more chips to China at G20 dinner](https://techmeme.com/261216/p6)  
+  Chinese state media reported that President Trump told President Xi during a private post-G20 dinner that the US is willing to export more chips to China. The two leaders reportedly agreed to cooperate on semiconductor trade.  
+  _3 source(s), 0 verified quote(s)_
+- **industry** — [Nvidia provided Oracle's $15.7 billion equipment financing, reports say](https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-provided-oracles-15-7-billion-equipment-financing-semafor-reports/articleshow/136775838.cms)  
+  Nvidia is the supplier behind Oracle's $15.7 billion secured equipment financing facility, according to reports. Oracle disclosed the five-year loan with a 5.5% fixed rate during its second-quarter earnings call.  
+  _3 source(s), 0 verified quote(s)_
+- **industry** — [Aktoria Robotics raises $6m seed round to scale robot data collection](https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection)  
+  San Francisco-based Aktoria Robotics raised $6 million in a seed funding round led by Accel to expand data collection for robots. The startup plans to use the funds to scale its facility in Noida and increase its workforce from around 50 to 300 employees over the next year.  
+  _3 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- ReSight: Agentic Tracking for Referring Video Object Segmentation — not AI: Routine academic paper on video object segmentation without significant architectural breakthroughs.
-- PokeBot: Physics-Ready Digital Twins from a Phone and a Poke — not AI: Incremental robotics paper on real2sim physics properties.
-- SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards — not AI: Standard safety alignment paper for multimodal models.
-- BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget — not AI: Incremental pruning method paper for diffusion transformers.
-- The Case for Machine Cognition — not AI: Philosophical discussion paper on machine cognition without empirical novelty.
-- Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions — not AI: Domain-specific paper on track-finders in particle physics.
-- Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry — not AI: Theoretical discussion paper on audio models and pitch geometry.
-- RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents — not AI: Benchmark paper for embodied agents without landmark architectural results.
-- NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks — not AI: Incremental graph foundation model paper.
-- Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking — not AI: Routine academic paper on continual model merging.
-- CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context — score 3: Incremental clinical guideline drafting paper.
-- Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models — not AI: Academic tokenizer study on small language models.
-- Computing, or Even Approximating, Planning Width Is Hard, Really — not AI: Theoretical planning complexity paper.
-- Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales — not AI: Spiking neural network memory storage paper.
-- Recency Decayed Prioritization for Context Estimation in Contextual MDPs — not AI: Reinforcement learning contextual MDP paper.
-- Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design — not AI: Scientific machine learning evaluation paper.
-- Estimating LLM Serving Latency Near and Beyond the Training Data — score 4: LLM serving latency estimation paper.
-- AnchorOpt: Structured Runtime Optimization in Agent Harnesses — score 4: Academic paper on agent harness optimization.
-- From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics — score 4: Incremental academic paper on LLM-as-a-judge metrics without a landmark empirical result.
-- Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs — score 3: Academic study on gender bias in synthetic personas, below frontier research significance.
-- Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory — score 3: Narrow technical paper on agent memory storage protocols.
-- Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation — score 3: Standard security architecture paper applied to multi-agent zero trust.
-- Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study — score 3: Psychological study on AI interaction effects, outside core engineering and lab focus.
-- Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning — score 4: Technical paper on concept removal in vision-language models without fine-tuning.
-- Sentience Engineering: How to Stop Worrying About AI Consciousness — score 3: Philosophical and policy discussion paper on AI sentience.
-- IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing — score 3: Incremental video editing post-training paper.
-- Relay or Counterweight? Downstream Responses to Hidden-Unit and Attention-Head Ablation — score 4: Niche mechanistic interpretability paper on ablation compensation.
-- BADAS-3-Edge: A Driving World Model That Runs on the Dashcam — score 4: Routine edge vision-language model research paper without standout landmark results.
-- Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links — score 4: Niche architectural CAD benchmark paper, incremental evaluation work.
-- Weight-Space In-Context Reinforcement Learning — score 4: Theoretical RL/transformer paper, lacks landmark findings.
-- ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models — score 5: Interesting behavioural study on LLM debates, but standard academic paper scope.
-- Uniform Convergence for VC Classes under Dobrushin Dependence — not AI: Pure statistical learning theory paper without direct AI application.
-- MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation — score 3: Incremental spatial-temporal pose estimation paper.
-- BoRSI: Brain-Oriented Recursive Self-Improvement for Agents — score 4: Agent recursive self-improvement paper, routine arXiv submission.
-- Generic Identification of Finite Luce Mixtures from Menu Variation — not AI: Choice theory/economics paper without primary AI focus.
-- Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective — score 4: Spatiotemporal positional encoding paper, standard theoretical contribution.
-- Decoding Face Verification Decisions: A Locally Interpretable Boosted Features Approach in Video Archive Documentation — score 3: Applied face verification paper for video archives, minor scope.
-- Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory — score 3: Incremental arXiv paper on N-gram memory and sparse writes.
-- Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation — score 3: Standard pre-training and self-evolving framework paper with low community engagement.
-- AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue — score 3: Audio-visual dialogue benchmark paper; minor research interest.
-- Trump totally reject global AI rules , favours US - China approach – Ghanamma . com — score 4: Brief aggregation about political stance on global AI rules without substantive details.
-- Apple suffers another AI setback as it delays Apple Watch listening features indefinitely — duplicate of 6ee152967892
-- Sans AI font : Swiper no swiping — not AI: Off-topic lifestyle and typeface humor piece.
-- Nvidia boss acknowledged more affairs with foreigners — not AI: Tabloid style rumor regarding a tech executive's personal life.
-- 15 . 6 % ( 258 of 1 , 657 ) of Sampled Marketing Job Ads Require or Expect AI Skills — score 4: Study on marketing job ads requiring AI skills is too tangential and routine for our core audience.
-- Nuix Achieves ISO / IEC 42001 Certification for Independently Verified AI Governance — score 5: Standard ISO certification announcement for an enterprise software vendor; lacks major frontier news value.
-- Australian AI copyright law : Band loses temper with Albanese over use of song in post — score 3: Political spat over copyright and song use in a social post; minor policy angle.
-- Australia probes criminal links to cyberattacks , PM Albanese urges AI safeguards — score 5: General Australian political coverage of cyberattacks and safeguards; not distinctively frontier AI news.
-- Hexaware Expands Gulf Footprint With du Tech Sovereign Cloud Deal — score 5: Sovereign cloud deal managing traditional cloud operations; AI is not the central focus of the integration.
-- Cognizant Launches Mortgage Servicing Business With Acquired Ohpen Platform — score 4: Mortgage servicing business launch following an acquisition; IT services expansion without a core AI focus.
-- Anthropic's AI is Dangerous: Hugging Face CEO Takes a Dig at Dario Amodei — score 5: Hugging Face CEO commentary reacting to Dario Amodei's risk statements; routine industry commentary.
-- LTM Expands Raymond James Ties to Bring AI to Wealth Management — score 4: Standard enterprise IT services deal with a minor AI adoption mention.
-- Almost Every Enterprise Plans to Hike AI Budgets in 2027: Wipro Survey — score 5: Routine enterprise survey on AI budgets and returns.
-- LTTS Lands $50 Mn Deal to Protect Critical Industrial Assets From Cyberattacks — score 4: Industrial cybersecurity deal without a specific AI focus.
-- Google Launches Gemini Decision 2 With Just 120ms Latency — duplicate of 640084b96c94
-- AI Startups Bet Beyond The Core — score 4: Vague overview article on AI startup expansion without specific news or insights.
-- InCred Holdings Shares List At 0.77% Discount On BSE — not AI: Financial services stock market debut news, not AI-focused.
-- Nykaa To Acquire Majority Stake In Deepika Padukone’s 82°E For ₹40 Cr — not AI: Retail ecommerce acquisition news, not AI news.
-- Flipkart considers shutting down Shopsy as daily orders fall over 83%: Report — not AI: E-commerce business review and potential shutdown of Shopsy; entirely general business news.
-- UKs Burnham highlights risks to financial system to underline cyber threat — not AI: General financial and cyber risk commentary without an AI focus.
+- AI attack tools are making margin calls on tech debt — score 5: Routine commentary analyzing how AI cybersecurity tools impact software technical debt.
+- Lyria 4: Evolving music generation into co-production — duplicate of ae32fbd774cb
+- Way faster lossless compression with LLMs — score 5: Incremental company blog post on lossless compression technique using language models.
+- The rich world's sexual recession is getting worse — not AI: General social commentary not related to AI.
+- Meta brings Muse to India after forcing Instinct off WhatsApp — duplicate of 675bda9af313
+- Mettle Capital Launches $335 Million Fund to Back Indian Startups — score 5: Multi-sector venture fund launch covering consumer, fintech, and deeptech alongside AI.
+- The $200 Bn Data Centre Opportunity Behind the India-US Trade Deal — score 5: Analytical feature piece speculating on data center opportunities from the US-India trade deal.
+- Hitachi Vantara Doubles Down on Hammerspace to Fuel Enterprise AI — score 5: Routine enterprise storage partnership expansion between Hitachi Vantara and Hammerspace.
+- AI Can Handle 44% of Work Tasks, But Hasn’t Cut Jobs Yet, Says Anthropic — score 4: Reports on an Anthropic study about AI impact on employment, but it is an Indian outlet rehashing US labour market research already covered broadly.
+- Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing — not AI: EV charger manufacturing funding round with no core AI focus.
+- Probus Raises ₹65 Cr To Expand Beyond Insurance — score 3: Insurtech funding round with a minor tech stack mention; not AI-focused.
+- How Leverage Edu Is Using AI To Overhaul The Talent Mobility Business — score 4: Promotional company feature on how Leverage Edu uses AI in talent mobility; lacks significant news value.
+- Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund — not AI: General venture capital fund launch by former Peak XV MDs without a specific AI mandate.
+- Octro challenges OGAI’s classification of Teen Patti app over use of virtual chips — not AI: Legal dispute over virtual casino chips in a card app has no connection to AI or semiconductors.
+- Meta’s Muse AI agent launched in India: Why does it raise competition concerns on WhatsApp? — duplicate of 675bda9af313
+- NPCI integrates MyUPI with 12 payment apps; Google Pay, Amazon Pay and CRED absent — not AI: NPCI MyUPI payment app integration update without any AI relevance.
+- Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show — duplicate of f2406b05b3e3
+- Cyberattack-hit Woolworths won't resume online shopping until New Year — not AI: Cyberattack on Australian supermarket chain with no AI angle.
+- Compute, customers, and policy: What India’s AI startups need to grow — score 5: Discussion summary on India's AI startups, compute, and policy from a Google-YourStory event; high-level discussion rather than hard news.
+- GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund — duplicate of 8bac175645a7
+- Aktoria Robotics raises $6M in seed round led by Accel — score 5: Duplicate of Aktoria Robotics seed funding round.
+- Nykaa acquires 55% stake in Deepika Padukone’s startup for Rs 40.4 Cr — not AI: D2C skincare acquisition with no AI angle.
+- Tinder launches Events in India, partners with District to help singles meet offline — not AI: Dating app feature launch with no AI relevance.
+- Analysis: Nvidia has shed ~$2.9T of market value since peaking at $243/share in early October; NVDA ended Tuesday's regular trading session down 3.6% at $119.22 (Financial Times) — duplicate of 4e28f7ad3d7f
+- Woolworths delays the return of online shopping until 2027 after December cyberattacks exposed the personal records of ~50% of Australia's population (Shivangi Lahiri/Reuters) — not AI: Cyberattacks on a retail grocery firm with no AI angle specified.
+- OpenAI's Skydive could make computers far easier to use for people with disabilities and help a much larger group struggling with everyday computing tasks (Casey Newton/Platformer) — duplicate of 250fe17bbcbb
+- At a House China committee hearing with TikTok US's chief security officer, several lawmakers questioned whether the app is truly free of ByteDance's influence (Elena Eisenstadt/Bloomberg) — not AI: Congressional hearing on TikTok US and ByteDance influence contains no AI angle.
+- Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has 500M+ users in India (TechCrunch) — duplicate of 675bda9af313
+- Shipping records: companies linked to Inspur, a China-owned firm, shipped at least $4B of servers to ByteDance since Washington's 2023 blacklisting of Inspur (Francesco Guarascio/Reuters) — duplicate of f2406b05b3e3
+- US trade data: Malaysia led US exports of "digital processing units", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg) — variety: already 2 stories from bloomberg this run
+- STMicro strikes a multibillion-dollar deal to supply specialized laser chips to AWS and grants Amazon warrants to acquire an additional 1.5% stake for ~$555M (Reuters) — could not verify yet; will retry next run
+- President Trump says Jensen Huang is "10 years ahead" of any competitor in chip development and warns that mistreating him could drive him to work for China (Rebecca Jones/Bloomberg) — could not verify yet; will retry next run
+- Manifest, which develops a framework called Harbor to measure and improve AI agent performance, raised a $60M seed co-led by a16z and Laude Ventures (@manifesthq) — could not verify yet; will retry next run
+- Allstate finally admits massive tech outage was caused by AI-driven cyberattacks — could not verify yet after a second try; dropped
+- 86% of Manufacturers Using AI Report Margin Gains: TCS Study — could not verify yet; will retry next run
+- The Year the Forward Deployed Engineer Went Mainstream — could not verify yet after a second try; dropped
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Trump says US attitude to AI guardrails depends on China as he meets X: confirmed (searched “Trump Xi G20 Miami AI safety guardrails China”; read gizmodo.com)
-- datasette 1.0a49: unconfirmed (searched “datasette 1.0a49”; searched “datasette release 1.0a49 simon willison”; searched “site:simonwillison.net 1.0a49”)
+- Filings: Oracle will refund customers ~$13.3B in "certain pre-payments: confirmed (searched “Oracle refund customers 13.3B pre-payments US Commerce Department chips”; searched “Oracle Financial Times Rafe Rosner-Uddin refund 13.3B pre-payments”; searched “Oracle 13.3B refund Commerce Department Chinese companies chips Financial Times”)
+- Chinese media: at a private post-G20 dinner, President Trump told Pres: confirmed (searched “Trump Xi post G20 dinner chips win win Bloomberg”; read bloomberg.com; read msn.com)
+- Nvidia provided Oracle's $15.7 billion equipment financing, Semafor re: confirmed (searched “Nvidia Oracle equipment financing 15.7 billion Semafor”; read msn.com; read cryptobriefing.com)
 
 </details>
 
 ### Notes
-- dropped unverifiable quote (Donald Trump): If they’re going to do guardrails, we’re going to do guardra…
+- not India desk: 'Nvidia provided Oracle's $15.7 billion equipment f'
+- ignored made-up duplicate id 07e0a1fe7ffa for 'Aktoria Robotics raises $6M in seed round led by A'
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 3 kept item(s) carried over to the next run
+- 14 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
+- groq/openai/gpt-oss-120b: garbled tool call
+- groq/openai/gpt-oss-120b: garbled tool call
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
