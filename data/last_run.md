@@ -1,14 +1,20 @@
-## Frontier Wire breaking-news check — 2026-12-16T21:40:53+00:00
+## Frontier Wire newsroom run — 2026-12-16T21:51:16+00:00
 
-Fetched 2585 items · fresh 2 · judged 0 · kept 0 · **written 0**
+Fetched 3093 items · fresh 30 · judged 0 · kept 0 · **written 0**
 AI: 0 requests, 0 tokens this run · 255 requests today · providers: gemini, groq, nvidia, cerebras
+Videos: no new videos · OpenAI ok (14 in feed, 1 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 4 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 0 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 1 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
 Photos: 0 saved, 0 unavailable
-Alerts: 20 events sent: {"subscribers":6,"sent":0,"queued":0}
+Alerts: 24 events sent: {"subscribers":6,"sent":0,"queued":8}
+Claims: 412 tracked, 403 open
 Trackers: filed 0 stories; no tracker changed
-Time: gather 11s, alerts 5s
+Model tracker: 81 models, 17 changes today
+Time: gather 101s, tagging 3s, alerts 4s
 
 ### New stories
 - none
 
 ### Notes
+- editor-in-chief skipped: daily cap of 900,000 tokens reached
 - judging skipped: daily cap of 900,000 tokens reached
+- videos skipped: daily cap of 900,000 tokens reached
+- briefing skipped: daily cap of 900,000 tokens reached
