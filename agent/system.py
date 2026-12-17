@@ -110,7 +110,8 @@ def stats(cfg: Any, stories: list[dict], now: datetime, days: int = 7) -> dict[s
     n = len(recent) or 1
 
     usage = {}
-    for f, label in ((data / "usage.json", "newsroom"), (data / "dpa" / "usage.json", "dpa"), (data / "bench" / "usage.json", "bench")):
+    for f, label in ((data / "usage.json", "newsroom"), (data / "dpa" / "usage.json", "dpa"), (data / "bench" / "usage.json", "bench"),
+                     (data / "lab" / "usage.json", "bench")):  # the Lab runs the bench's tasks: shown together
         try:
             for day, u in json.loads(f.read_text()).items():
                 usage.setdefault(day, {"newsroom": 0, "dpa": 0, "bench": 0, "tokens": 0})
@@ -119,6 +120,13 @@ def stats(cfg: Any, stories: list[dict], now: datetime, days: int = 7) -> dict[s
         except (OSError, json.JSONDecodeError):
             continue
     days_u = sorted(usage.items())[-14:]
+    stage_tokens: dict[str, int] = {}  # where the newsroom's AI tokens went (runs since per-stage counts began)
+    for r in runs:
+        for k, v in (r.get("ai_tokens_by_stage") or {}).items():
+            stage_tokens[k] = stage_tokens.get(k, 0) + int(v or 0)
+    st_total = sum(stage_tokens.values())
+    token_stages = [{"stage": k, "pct": round(100 * v / st_total)} for k, v in sorted(stage_tokens.items(), key=lambda kv: -kv[1])
+                    if st_total and round(100 * v / st_total) >= 1][:6]
     cap = int(cfg.limits.get("max_requests_per_day", 450))
 
     audit_hist = [h for h in (json.loads((data / "audit.json").read_text()).get("history", []) if (data / "audit.json").exists() else [])
@@ -138,6 +146,7 @@ def stats(cfg: Any, stories: list[dict], now: datetime, days: int = 7) -> dict[s
         "dropped": sum(drops.values()), "drops": sorted(drops.items(), key=lambda kv: -kv[1]),
         "research": research, "plans": len(plans), "searches": sum(len(p.get("searches", [])) for p in plans),
         "loop_plans": sum(1 for p in plans if p.get("mode") == "loop"),
+        "token_stages": token_stages,
         "editor": _latest_plan(data),
         "quotes_removed": sum(1 for x in notes if x.startswith(("dropped unverifiable quote", "dropped non-quote"))),
         "benchmarks_removed": sum(1 for x in notes if x.startswith("dropped unverifiable benchmark")),

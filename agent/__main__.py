@@ -43,6 +43,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("preview-desks")
     sub.add_parser("dpa")
     sub.add_parser("bench")
+    sub.add_parser("lab")
     rc = sub.add_parser("recap")
     rc.add_argument("action", choices=["draft", "render", "check", "upload", "stamp", "images", "footage", "voice", "voice-gemini", "voice-backup", "frames", "shortlist", "shortlist-request", "shortlist-get", "pick"])
     rc.add_argument("--story", type=int, default=0, help="pick: the story number")
@@ -66,7 +67,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"\n{len(items)} items total")
         return 0
 
-    if args.cmd in ("dpa", "bench"):
+    if args.cmd in ("dpa", "bench", "lab"):
         return _lens(args.cmd, cfg, fetcher, now)
 
     lim = dict(cfg.limits)
@@ -147,7 +148,7 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _lens(cmd: str, cfg, fetcher, now) -> int:
-    """The DPA lens and the task bench: their own request caps and files, so they never eat the newsroom's budget."""
+    """The DPA lens, the task bench and the Lab: their own request caps and files, so they never eat the newsroom's budget."""
     import json
     env = dict(os.environ)
     if not any(env.get(p["key_env"]) for p in cfg.providers):
@@ -157,6 +158,13 @@ def _lens(cmd: str, cfg, fetcher, now) -> int:
         from . import dpa
         report = dpa.run(cfg, fetcher, now, env=env)
         lines = ["## DPA lens run", "", "```json", json.dumps({k: v for k, v in report.items() if k != "provider_log"}, indent=1), "```"]
+    elif cmd == "lab":
+        from . import lab
+        rep = lab.run(cfg, now, env)
+        lines = ["## Lab: new models tested", "", f"Models listed: {rep['listed']} · new today: {len(rep['new'])} · waiting: {rep.get('queued', 0)}", ""]
+        lines += [f"- {t['provider']}/{t['model']} ({t['trigger']}): " + (f"{t['score']}%" if t["available"] else f"not completed ({t['stopped']})")
+                  for t in rep["tested"]] or ["- Nothing new to test today."]
+        lines += [f"- note: {n}" for n in rep["notes"]]
     else:
         from . import bench
         rec = bench.run(cfg, now, env)

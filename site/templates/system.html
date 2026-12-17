@@ -103,7 +103,8 @@
         <span class="d">{{ short(u.day) }}</span></div>{% endfor %}
       <span class="cap" style="bottom: calc({{ (100 * st.cap / usage_max)|round(1) }}% * .86 + 26px)">cap {{ st.cap }}</span>
     </figure>
-    <p class="muted sys-key"><span class="k nr"></span>Newsroom <span class="k dp"></span>DPA lens <span class="k bn"></span>Task bench. When a provider is busy or out of quota, the agent moves to the next one; when a model is retired, it finds the provider's current models.</p>
+    <p class="muted sys-key"><span class="k nr"></span>Newsroom <span class="k dp"></span>DPA lens <span class="k bn"></span>Task bench and Lab. When a provider is busy or out of quota, the agent moves to the next one; when a model is retired, it finds the provider's current models.</p>
+    {% if st.token_stages %}<p class="muted sys-key">Where the newsroom's AI tokens went: {% for t in st.token_stages %}{{ t.stage }} {{ t.pct }}%{% if not loop.last %}, {% endif %}{% endfor %}. Once three-quarters of a day's token budget is used, extras (explainers for older stories, the daily desks, the self-review) wait so later runs can still cover the news.</p>{% endif %}
   </section>
 
   <section class="block" aria-labelledby="arch-h">

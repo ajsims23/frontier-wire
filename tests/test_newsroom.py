@@ -144,6 +144,23 @@ def test_run_cap(tmp_path):
     assert any("cap" in n for n in report["notes"])
 
 
+def test_tokens_by_stage_and_extras_wait_when_the_budget_is_low(tmp_path):
+    room, _ = make(tmp_path)
+    report = room.run()
+    stages = report["ai_tokens_by_stage"]
+    assert stages and sum(stages.values()) == report["ai_tokens_run"]  # every token is put down to a stage
+    assert not any("saving the rest of today's AI budget" in n for n in report["notes"])
+
+    # most of the day's tokens already spent: the news still runs, the optional extras step aside
+    (tmp_path / "low").mkdir()
+    (tmp_path / "low" / "usage.json").write_text(json.dumps({NOW.date().isoformat(): {"requests": 0, "tokens": 800_000}}))
+    room, calls = make(tmp_path / "low", max_tokens_per_day=1_000_000)
+    report = room.run()
+    skipped = [n for n in report["notes"] if "saving the rest of today's AI budget" in n]
+    assert {n.split(" skipped")[0] for n in skipped} >= {"explainers", "self-review"}
+    assert calls  # the news itself still used the AI
+
+
 def test_daily_cap(tmp_path):
     (tmp_path / "usage.json").write_text(json.dumps({NOW.date().isoformat(): {"requests": 999, "tokens": 0}}))
     room, calls = make(tmp_path)

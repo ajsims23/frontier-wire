@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from . import bench as bench_mod
+from . import lab as lab_mod
 from . import factcheck as fc_mod
 from . import system as sys_mod
 
@@ -79,6 +80,10 @@ def build_intel(out: Path, env: Any, common: dict, base: str, cfg: Any, stories:
     st = sys_mod.stats(cfg, stories, now, days=7)
     st30 = sys_mod.stats(cfg, stories, now, days=30)
     bv = bench_mod.site_view(data)
+    lv = lab_mod.site_view(data)
+    tested = lab_mod.for_radar(data, lens["radar"] + lens["watchlist"])
+    for e in lens["radar"] + lens["watchlist"]:  # the Lab's own result next to the radar's call, when it has one
+        e["lab"] = tested.get(e.get("key", ""))
     mcp_url = (site.get("api_url") or "").rstrip("/") + "/mcp" if site.get("api_url") else ""
 
     # ------------------------------------------------------------------ For DPA (the hub)
@@ -108,7 +113,7 @@ def build_intel(out: Path, env: Any, common: dict, base: str, cfg: Any, stories:
     page("bench", "bench.html", title="DPA Task Bench: free AI models tested on financial-document work | Frontier Wire",
          description="Every free model our agent can use, tested weekly on DPA-style tasks: extraction from fund reports and statements, "
                      "reconciliation, checklist QA, ownership and credit arithmetic, document routing. Scored automatically.",
-         canonical=f"{base}bench/", og_image=og, b=bv, org=org, short=short,
+         canonical=f"{base}bench/", og_image=og, b=bv, lab=lv, org=org, short=short,
          example=next((t for t in bv["spec"]["tasks"] if t["id"] == "capital-call"), bv["spec"]["tasks"][0]))
 
     # ------------------------------------------------------------------ the System page
@@ -124,7 +129,7 @@ def build_intel(out: Path, env: Any, common: dict, base: str, cfg: Any, stories:
          description="Connect Claude, ChatGPT or Gemini to Frontier Wire's verified AI news, the DPA AI Radar, the task bench and the "
                      "accuracy audit through an MCP server, or read the open JSON API.",
          canonical=f"{base}api/", og_image=og, mcp_url=mcp_url, base=base, org=org)
-    write_api(out, base, stories, lens, fc, st, bv, now)
+    write_api(out, base, stories, lens, fc, st, {**bv, "lab": lv}, now)
 
     # ------------------------------------------------------------------ the home page's AI Radar block
     return env.get_template("_radar_home.html").render(
@@ -159,7 +164,8 @@ def write_api(out: Path, base: str, stories: list[dict], lens: dict, fc: dict, s
     radar = [{k: e.get(k) for k in ("rank", "name", "key", "ring", "proposed", "human", "quadrant", "capability", "cap_name", "rationale",
                                     "first_seen", "updated", "moved", "history")}
              | {"dpa_note": (e.get("note") or {}).get("so_what", ""), "first_step": (e.get("note") or {}).get("test", ""),
-                "evidence": [{"id": i, "page": f"{base}story/{i}/", "headline": headlines.get(i, "")} for i in e.get("evidence", [])]}
+                "evidence": [{"id": i, "page": f"{base}story/{i}/", "headline": headlines.get(i, "")} for i in e.get("evidence", [])],
+                "fw_lab": (e.get("lab") or {}).get("result", "")}
              for e in lens["radar"]]
     tk = lens["takeaways"]
     files = {
@@ -184,7 +190,9 @@ def write_api(out: Path, base: str, stories: list[dict], lens: dict, fc: dict, s
                                                                               "move": x.get("move")} for x in r["picks"]]} for r in lens["roles"]],
                      "stats": lens["stats"]},
         "bench.json": {"generated_at": now.isoformat(), "tasks": [{k: t[k] for k in ("id", "type", "title", "capability")} for t in bv["spec"]["tasks"]],
-                       "latest": bv["latest"]},
+                       "latest": bv["latest"],
+                       "lab": [{k: e.get(k) for k in ("date", "provider", "model", "trigger", "available", "score", "by_type",
+                                                       "median_latency_s", "stopped", "result")} for e in (bv.get("lab") or {}).get("rows", [])]},
         "system.json": {"generated_at": now.isoformat(), "window_days": st["days"],
                         "pipeline": {k: st[k] for k in ("runs", "full_runs", "breaking_runs", "sources", "scanned", "fresh", "judged", "kept", "written", "dropped")},
                         "drop_reasons": dict(st["drops"]), "verification": {k: st[k] for k in ("official_pct", "two_pct", "researched", "quotes_removed",

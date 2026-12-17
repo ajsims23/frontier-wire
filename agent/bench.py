@@ -154,57 +154,7 @@ def run(cfg: Config, now: datetime, env: dict[str, str], llm_for: Any = None, sl
         if time.monotonic() - started > budget_s:  # stay inside the workflow's time limit; the rest run next week
             models.append({"provider": p["name"], "model": m, "tasks": {}, "errors": 0, "available": False, "stopped": "time budget"})
             continue
-        model_started = time.monotonic()
-        llm = llm_for(p, m)
-        rec: dict[str, Any] = {"provider": p["name"], "model": m, "tasks": {}, "errors": 0, "latency": []}
-        tokens0 = limits.run_tokens
-        for t in spec["tasks"]:
-            if time.monotonic() - model_started > model_budget_s:
-                rec["stopped"] = "too slow on the free tier this run"
-                break
-            prompt = f"{t['instruction']}\n\n<document>\n{t['document']}\n</document>"
-            t0 = time.monotonic()
-            try:
-                try:
-                    answer = llm.ask(system=spec["system"], prompt=prompt, schema_name="submit_answer", schema=t["schema"], max_tokens=1500)
-                except AllProvidersFailed as e:
-                    if not re.search(r"per-minute|server busy|after retry|network", str(e)):
-                        raise
-                    sleep(45)  # a busy minute on a free tier is not the model's fault: wait and ask once more
-                    t0 = time.monotonic()
-                    answer = llm.ask(system=spec["system"], prompt=prompt, schema_name="submit_answer", schema=t["schema"], max_tokens=1500)
-            except LimitReached:
-                rec["stopped"] = "bench request cap reached"
-                break
-            except AllProvidersFailed as e:
-                rec["errors"] += 1
-                rec["tasks"][t["id"]] = {"score": 0.0, "error": str(e)[-160:]}
-                if re.search(r"unavailable|key rejected|payment required|skipping provider", str(e)):
-                    rec["stopped"] = "model unavailable on the free tier"
-                    break
-                continue
-            finally:
-                sleep(6.5 if p["name"] == "gemini" else 2.5)  # stay inside per-minute free limits
-            rec["latency"].append(round(time.monotonic() - t0, 2))
-            s, fields = score_task(t, answer)
-            rec["tasks"][t["id"]] = {"score": round(s, 3), "fields": fields, "answer": json.dumps(answer, ensure_ascii=False)[:900]}
-        rec["tokens"] = limits.run_tokens - tokens0
-        done = [t for t in spec["tasks"] if t["id"] in rec["tasks"]]
-        if rec["errors"] and not rec.get("stopped"):
-            rec["stopped"] = f"free-tier errors on {rec['errors']} task(s)"
-        if not done or len(done) < len(spec["tasks"]) or rec["errors"]:
-            rec["available"] = False  # only complete, error-free runs are ranked: an outage is not a wrong answer
-        else:
-            rec["available"] = True
-            rec["score"] = round(100 * sum(rec["tasks"][t["id"]]["score"] for t in spec["tasks"] if t["id"] in rec["tasks"]) / len(spec["tasks"]), 1)
-            rec["by_type"] = {}
-            for typ in spec["types"]:
-                ts = [t for t in spec["tasks"] if t["type"] == typ]
-                rec["by_type"][typ] = round(100 * sum(rec["tasks"].get(t["id"], {}).get("score", 0) for t in ts) / len(ts), 1) if ts else None
-            lat = sorted(rec["latency"])
-            rec["median_latency_s"] = lat[len(lat) // 2] if lat else None
-        rec.pop("latency")
-        models.append(rec)
+        models.append(test_model(spec, p, m, llm_for(p, m), limits, sleep, model_budget_s))
     results = json.loads((out_dir / "results.json").read_text()) if (out_dir / "results.json").exists() else {"runs": []}
     run_rec = {"date": now.date().isoformat(), "at": now.isoformat(), "tasks_version": spec["version"], "tasks": len(spec["tasks"]),
                "models": sorted(models, key=lambda r: -(r.get("score") or -1))}
@@ -213,6 +163,64 @@ def run(cfg: Config, now: datetime, env: dict[str, str], llm_for: Any = None, sl
     (out_dir / "results.json").write_text(json.dumps(results, indent=1) + "\n")
     limits.save()
     return run_rec
+
+
+def test_model(spec: dict, p: dict, m: str, llm: Any, limits: Limits, sleep: Any = time.sleep,
+               model_budget_s: float = 7 * 60) -> dict[str, Any]:
+    """One model through every bench task, scored. Used by the weekly bench and by the Lab (agent/lab.py)."""
+    model_started = time.monotonic()
+    rec: dict[str, Any] = {"provider": p["name"], "model": m, "tasks": {}, "errors": 0, "latency": []}
+    tokens0 = limits.run_tokens
+    for t in spec["tasks"]:
+        if time.monotonic() - model_started > model_budget_s:
+            rec["stopped"] = "too slow on the free tier this run"
+            break
+        prompt = f"{t['instruction']}\n\n<document>\n{t['document']}\n</document>"
+        t0 = time.monotonic()
+        try:
+            try:
+                answer = llm.ask(system=spec["system"], prompt=prompt, schema_name="submit_answer", schema=t["schema"], max_tokens=1500)
+            except AllProvidersFailed as e:
+                if not re.search(r"per-minute|server busy|after retry|network", str(e)):
+                    raise
+                sleep(45)  # a busy minute on a free tier is not the model's fault: wait and ask once more
+                t0 = time.monotonic()
+                answer = llm.ask(system=spec["system"], prompt=prompt, schema_name="submit_answer", schema=t["schema"], max_tokens=1500)
+        except LimitReached:
+            rec["stopped"] = "bench request cap reached"
+            break
+        except AllProvidersFailed as e:
+            rec["errors"] += 1
+            rec["tasks"][t["id"]] = {"score": 0.0, "error": str(e)[-160:]}
+            if re.search(r"unavailable|key rejected|payment required|skipping provider", str(e)):
+                rec["stopped"] = "model unavailable on the free tier"
+                break
+            continue
+        finally:
+            sleep(6.5 if p["name"] == "gemini" else 2.5)  # stay inside per-minute free limits
+        rec["latency"].append(round(time.monotonic() - t0, 2))
+        s, fields = score_task(t, answer)
+        rec["tasks"][t["id"]] = {"score": round(s, 3), "fields": fields, "answer": json.dumps(answer, ensure_ascii=False)[:900]}
+    rec["tokens"] = limits.run_tokens - tokens0
+    done = [t for t in spec["tasks"] if t["id"] in rec["tasks"]]
+    if rec["errors"] and not rec.get("stopped"):
+        rec["stopped"] = f"free-tier errors on {rec['errors']} task(s)"
+    if not done or len(done) < len(spec["tasks"]) or rec["errors"]:
+        rec["available"] = False  # only complete, error-free runs are ranked: an outage is not a wrong answer
+    else:
+        rec["available"] = True
+        rec["score"] = round(100 * sum(rec["tasks"][t["id"]]["score"] for t in spec["tasks"] if t["id"] in rec["tasks"]) / len(spec["tasks"]), 1)
+        rec["by_type"] = {}
+        for typ in spec["types"]:
+            ts = [t for t in spec["tasks"] if t["type"] == typ]
+            rec["by_type"][typ] = round(100 * sum(rec["tasks"].get(t["id"], {}).get("score", 0) for t in ts) / len(ts), 1) if ts else None
+        lat = sorted(rec["latency"])
+        rec["median_latency_s"] = lat[len(lat) // 2] if lat else None
+    rec.pop("latency")
+    return rec
+
+
+test_model.__test__ = False  # a library function, not a pytest test
 
 
 # ---------------------------------------------------------------------------------------------- for the website

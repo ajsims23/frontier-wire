@@ -231,6 +231,8 @@ the analyst's DPA notes. For each subject return:
 - capability: the one capability id it matters to most.
 - rationale: max 35 words: why it sits on this ring for DPA, grounded in the evidence. If the ring changed, say what
   changed. No hype; use "could" and "may" for DPA outcomes. Don't mention same_as or other entries here.
+  Never say that DPA or Frontier Wire is testing, has tested or is evaluating something unless the subject has a
+  <fw_lab_test>: then you may cite that result (FW's own test on synthetic DPA-style tasks), and only that.
 Existing radar entries (for same_as): {existing}
 {untrusted}"""
 
@@ -307,12 +309,16 @@ def update_radar(llm: LLM, stories: list[dict], state: LensState, profile: dict,
         return (f'<story id="{sid}" date="{s["published_at"][:10]}">{s["headline"]}. {s["summary"]} DPA note: {imp["so_what"]} '
                 f'(analyst move: {imp["move"]}{"; test: " + imp["test"] if imp.get("test") else ""})</story>')
 
+    from . import lab  # the Lab's own test results, so the radar can cite them (and never invent one)
+    tested = lab.for_radar(state.dir.parent, list(entries.values()))
     blocks = []
     for g in subjects:
         cur = entries.get(g["key"])
         older = [i for i in (cur or {}).get("evidence", [])[:2] if i in by_id and i not in g["ids"]]
+        test = tested.get(g["key"])
         blocks.append(f'<subject name="{g["name"]}" current_ring="{cur["ring"] if cur else "new"}">\n'
-                      + "\n".join(evidence(i) for i in (g["ids"][:4] + older) if i in state.impact) + "\n</subject>")
+                      + "\n".join(evidence(i) for i in (g["ids"][:4] + older) if i in state.impact)
+                      + (f'\n<fw_lab_test date="{test["date"]}">{test["result"]}</fw_lab_test>' if test else "") + "\n</subject>")
     existing = ", ".join(sorted(e["name"] for e in entries.values())[:80]) or "none yet"
     system = RADAR_SYSTEM.format(org=_org(profile), caps=_caps_text(profile), existing=existing, untrusted=UNTRUSTED)
     answer = llm.ask(system=system, prompt="Subjects:\n" + "\n\n".join(blocks), schema_name="submit_radar",

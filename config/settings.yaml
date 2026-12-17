@@ -98,6 +98,7 @@ limits:
   max_ai_minutes_per_run: 22   # the newsroom job times out at 35 minutes: stop calling AI in time to save the run
   max_requests_per_day: 450
   max_tokens_per_day: 900000
+  reserve_for_news_pct: 25     # once 75% of the day's tokens are used, extras (old-story explainers, desks, self-review) wait
 
 # Free, no-key data APIs
 gdelt:

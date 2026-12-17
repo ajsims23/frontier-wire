@@ -61,6 +61,7 @@
         <p class="dl-why">{{ e.main }}</p>
         {% if e.why %}<p class="rd-line"><b>Why {{ e.ring_name }}</b>{{ e.why }}</p>{% endif %}
         {% if e.note.test and e.ring != 'hold' %}<p class="rd-line"><b>First step</b>{{ e.note.test }}</p>{% endif %}
+        {% if e.lab %}<p class="rd-line"><b>FW Lab</b><a href="{{ root }}bench/#lab">{{ e.lab.result }}</a></p>{% endif %}
         <div class="dl-ev"><span class="muted">From</span>{% for x in e.evidence_rows[:2] %}<a href="{{ root }}story/{{ x.id }}/">{{ x.headline|truncate(64, True, '…') }}</a>{% endfor %}{% if e.evidence_rows|length > 2 %}<span class="muted">+{{ e.evidence_rows|length - 2 }} more</span>{% endif %}</div>
         <details class="dl-hist"><summary>On the radar since {{ short(e.first_seen) }}{% if e.history|length > 1 %} · {{ e.history|length }} moves logged{% endif %}</summary><ul>{% for h in e.history|reverse %}<li><span class="when">{{ short(h.date) }}</span>{% if h.from %}{{ h.from|capitalize }} → {% else %}New on {% endif %}{{ h.to|capitalize }}. {{ h.why }}</li>{% endfor %}</ul></details>
       </li>

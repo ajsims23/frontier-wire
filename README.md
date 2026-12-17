@@ -20,6 +20,7 @@ Created by Ajay Manuel.
 | **Breaking news watch** | Every 15 minutes | Checks the labs' own channels; if something is new, runs a quick breaking edition. Most checks use no AI | `.github/workflows/watch.yml` |
 | **DPA lens** | Every 3 hours, 90 min after the newsroom | What each story means for DPA, the AI Radar, weekly calls, a daily fact-check audit of published stories, and the fact-check agent that settles its flags | `agent/dpa.py`, `agent/factcheck.py` |
 | **DPA task bench** | Sundays | Tests every reachable free model on synthetic DPA-style document tasks, scored against known answers | `agent/bench.py` |
+| **Lab** | Daily | Checks which models each free provider now offers. New chat models, and any model the AI Radar tracks, are tested on the bench's tasks; each attempt is saved as an experiment record. The radar shows the result and may only cite FW's own tests | `agent/lab.py` |
 | **Daily recap** | Evenings | A scheduled Claude session writes a one-minute news bulletin of the top 5 stories; **Recap release** renders and publishes it | `agent/recap.py` |
 | **API worker** | Always on (Cloudflare) | Ask the Wire, subscriptions and emails, feedback board, MCP server; daily digests at 08:50 IST; re-starts any run GitHub's cron misses | `worker/src/` |
 | **Deploy website** | After every change | Builds the static site to GitHub Pages | `agent/build.py` |
@@ -87,7 +88,10 @@ The agent proposes and people decide. There are three places where people decide
 | Site not updating | Re-run **Deploy website**. It retries once if GitHub can't find the Pages artifact. |
 
 **Free-tier safety:** caps of 70 AI requests per run, 450 per day and 900k tokens per day (`config/settings.yaml` →
-`limits`). A run that hits a cap stops calling AI, and unjudged items carry over to the next run.
+`limits`). A run that hits a cap stops calling AI, and unjudged items carry over to the next run. Once 75% of the day's
+tokens are used (`reserve_for_news_pct`), extras (explainers for older stories, the daily desks, the self-review) wait
+so later runs can still cover the news. Each run report lists its AI tokens by stage, and `/system/` shows the split.
+The DPA lens, the bench and the Lab have their own caps and usage files, so they never use the newsroom's budget.
 
 **AI providers, in order** (`config/settings.yaml` → `providers`): **Gemini** (main) → **Groq** → **NVIDIA NIM** →
 Mistral and OpenRouter (only if keys exist) → Cerebras (its free tier has ended; kept as a last resort).
@@ -99,7 +103,7 @@ Busy or retired models are skipped automatically. Only free tiers that need no c
 |---|---|
 | `/dpa/` | The DPA lens: this week's calls, what to act on (each with a move — trial / assess / watch / caution — and a first test), and briefings by role |
 | `/radar/` | The AI Radar: the 10 developments that matter most right now, on Adopt / Trial / Assess / Hold, with what they mean for DPA. Only a person can approve Adopt |
-| `/bench/` | DPA Task Bench: which free model does DPA-style work best, re-tested weekly |
+| `/bench/` | DPA Task Bench: which free model does DPA-style work best, re-tested weekly; plus the Lab's daily tests of new models (`#lab`) |
 | `/system/` | Pipeline numbers, drop reasons, verification, the daily accuracy audit and the corrections log |
 | `/api/` | The MCP server and JSON API, so any AI agent (Claude, ChatGPT and others) can use Frontier Wire |
 

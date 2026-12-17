@@ -72,6 +72,11 @@ def desk_fits(members: list[Item], decision: dict) -> bool:
     return decision.get("about_india") is not False
 
 
+# Steps that only add extras (older stories' explainers, the daily desks, the self-review): skipped when the day's
+# AI budget runs low, and picked up by a later run or the next day.
+OPTIONAL_STEPS = ("explainers", "builders", "top voices", "self-review")
+
+
 class Newsroom:
     def __init__(self, cfg: Config, llm: LLM, fetcher: Fetcher, store: Store, now: datetime, gdelt: Gdelt | None = None,
                  mode: str = "full"):
@@ -600,7 +605,14 @@ class Newsroom:
         t0 = _time.monotonic()
         timings: dict[str, float] = {}
         self.report["timings"] = timings
-        mark = lambda name: timings.__setitem__(name, round(_time.monotonic() - t0 - sum(timings.values()), 1))  # noqa: E731
+        tokens: dict[str, int] = {}  # AI tokens by stage, so the daily cap's biggest users can be seen and trimmed
+        self.report["ai_tokens_by_stage"] = tokens
+
+        def mark(name: str) -> None:
+            timings[name] = round(_time.monotonic() - t0 - sum(timings.values()), 1)
+            spent = self.llm.limits.run_tokens - sum(tokens.values())
+            if spent:
+                tokens[name] = tokens.get(name, 0) + spent
         for st in self.store.stories:  # keep lab names consistent, including older stories
             st["lab"] = self.cfg.canon_lab(st.get("lab"))
         self.store.labs = {self.cfg.canon_lab(k): v for k, v in sorted(self.store.labs.items(), key=lambda kv: kv[1].get("date") or "")}
@@ -749,14 +761,22 @@ class Newsroom:
         )
         if self.mode == "breaking":  # keep breaking runs quick: only what readers need right away
             steps = tuple(s for s in steps if s[0] in ("tagging", "trackers", "photos", "stock photos", "alerts"))
+        # Extras that can wait a run: once most of the day's AI budget is gone, they step aside so the later runs
+        # still have tokens to judge and write the news (the cap was hit on 14 of the 30 days to 16 Dec 2026).
+        reserve = float(self.cfg.limits.get("reserve_for_news_pct", 25)) / 100
+        limits = self.llm.limits
+        low = limits.max_tokens_day and limits.day["tokens"] >= (1 - reserve) * limits.max_tokens_day
         for step, fn in steps:
+            if low and step in OPTIONAL_STEPS:
+                self.report["notes"].append(f"{step} skipped: saving the rest of today's AI budget for news")
+                continue
             try:
                 fn(self)
-                mark(step)
             except (LimitReached, AllProvidersFailed) as e:
                 self.report["notes"].append(f"{step} skipped: {e}")
             except Exception as e:  # noqa: BLE001
                 self.report["notes"].append(f"{step} failed: {type(e).__name__}: {e}")
+            mark(step)
         self.report["ai_requests_run"] = self.llm.limits.run_requests
         self.report["ai_tokens_run"] = self.llm.limits.run_tokens
         self.report["ai_requests_today"] = self.llm.limits.day["requests"]
@@ -781,6 +801,8 @@ def summary_markdown(report: dict[str, Any]) -> str:
                  f"kept {report.get('kept', 0)} · **written {len(report['written'])}**")
     lines.append(f"AI: {report.get('ai_requests_run', 0)} requests, {report.get('ai_tokens_run', 0):,} tokens this run · "
                  f"{report.get('ai_requests_today', 0)} requests today · providers: {', '.join(report['providers']) or 'none'}")
+    if report.get("ai_tokens_by_stage"):
+        lines.append("AI tokens by stage: " + ", ".join(f"{k} {v:,}" for k, v in sorted(report["ai_tokens_by_stage"].items(), key=lambda kv: -kv[1])))
     if report.get("plan"):
         p = report["plan"]
         lines.append(f"Editor-in-chief: {p['focus']}")
