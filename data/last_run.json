@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-17T14:40:53+00:00",
+  "started_at": "2026-12-17T15:51:09+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -11,42 +11,340 @@
     "openai": "ok (1473)",
     "deepmind": "ok (100)",
     "google-ai": "ok (20)",
-    "huggingface": "ok (941)",
+    "huggingface": "ok (942)",
     "nvidia": "ok (18)",
     "anthropic": "ok (6)",
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (1)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (11)",
+    "gdelt": "ok (27)",
+    "hn": "ok (22)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (10)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (26)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "What artists taught us about creative tools in 2026",
-      "reason": "not AI: Year-end artistic retrospective blog post without substantive AI model or research news."
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "reason": "score 4: Hugging Face blog post on a multi-agent self-distillation experiment; incremental research material rather than a major release."
+    },
+    {
+      "title": "Tenable Brings AI Model Independence to Exposure Management",
+      "reason": "score 3: Routine enterprise security product feature update with only secondary AI relevance."
+    },
+    {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "reason": "score 3: General software engineering update about rewriting a code editor desktop client from Electron to Rust."
+    },
+    {
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "reason": "score 3: Educational open-source code project featuring small transformer models for training from scratch."
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "reason": "not AI: General Canadian tech policy and online media regulation with no AI angle."
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "reason": "score 5: Routine commentary from safety researchers urging frontier labs to grant more access for mental health evaluation."
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "reason": "score 5: Signal president Meredith Whittaker discussing privacy concerns related to AI is commentary and does not report a distinct new development."
+    },
+    {
+      "title": "Accenture Rides AI and Cybersecurity Boom to 32 $100 Mn+ Deals",
+      "reason": "score 5: Routine quarterly earnings report from a large IT services firm discussing general productivity and cybersecurity metrics."
+    },
+    {
+      "title": "Cognizant Teams Up With Vodafone Business to Deliver AI Services in UK",
+      "reason": "score 4: Routine IT services partnership between Cognizant and Vodafone Business to deliver cloud and AI services in the UK."
+    },
+    {
+      "title": "Peak XV Partners Offloads Honasa Consumers Shares Worth ₹1,636 Cr",
+      "reason": "not AI: Private equity share sale in a consumer goods company, no AI relevance."
+    },
+    {
+      "title": "Exclusive: Kapiva Cofounder Shantanu To Exit, Set To Launch New Venture",
+      "reason": "not AI: Non-AI business news about an Indian Ayurveda startup cofounder exiting."
+    },
+    {
+      "title": "Beyond Solar: Where India’s Cleantech Money Will Flow In 2027",
+      "reason": "not AI: Cleantech industry trend report focused on solar energy without AI relevance."
+    },
+    {
+      "title": "Nothing Joins Smartphone Price Hike Wave, Raises Rates By ₹2,000",
+      "reason": "not AI: Consumer smartphone price hike news with no AI angle."
+    },
+    {
+      "title": "Now, Bank Of Baroda Users Face Net Banking, App Glitches",
+      "reason": "not AI: Technical IT disruption at an Indian bank with no AI connection."
+    },
+    {
+      "title": "Will 2027 Bring Indian Gaming Back Into Play?",
+      "reason": "not AI: Industry overview of Indian online gaming regulation with no AI angle."
+    },
+    {
+      "title": "Microsoft 365 Sees Another Global Outage, Third Within A Week",
+      "reason": "not AI: Routine cloud service outage story for Microsoft 365 with no AI focus."
+    },
+    {
+      "title": "Exclusive: Aakrit Vaish, Miten Sampat’s Peercheque Hits Pause On New Investments After 34 Startup Bets",
+      "reason": "not AI: Routine startup investment syndicate news with no stated AI relevance."
+    },
+    {
+      "title": "Google to let schools and parents turn off AI in Search for children under proposed FTC settlement",
+      "reason": "duplicate of 65cf6c03c379"
+    },
+    {
+      "title": "82% of Indian Organisations Report Higher Storage Costs Amid NAND Flash Price Hikes, Finds Dell-IDC Study",
+      "reason": "score 4: Survey on Indian enterprise storage budgets and NAND price hikes lacks a specific AI focus."
+    },
+    {
+      "title": "Poland's Orlen hit by cyberattack, halts gas trading",
+      "reason": "not AI: Standard cyberattack on a European energy company with no AI involvement."
+    },
+    {
+      "title": "5 Best Christmas gift ideas to make this season special",
+      "reason": "not AI: Consumer gift guide listicle with no AI relevance."
+    },
+    {
+      "title": "Cityflo had a ‘Closing plan’ in 2016. Here's how it survived",
+      "reason": "not AI: Startup survival history for a commuter bus company, no AI relevance."
+    },
+    {
+      "title": "Circana: US video game spending rose 31% YoY to a record $7.13B in November due to GTA VI, the largest entertainment debut ever, and the Ocarina of Time remake (Vlad Savov/Bloomberg)",
+      "reason": "not AI: Video game spending and GTA VI sales figures are unrelated to AI."
+    },
+    {
+      "title": "OnlyFans star Sophie Rain, who grossed $121M since 2023, says monthly earnings fell 35% from May to October 2026, blaming competition from AI bots and deepfakes (Reggie Ugwu/New York Times)",
+      "reason": "not AI: Creator economy news with a brief mention of AI competition, not core AI news."
+    },
+    {
+      "title": "Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (Wen-Yee Lee/Reuters)",
+      "reason": "variety: already 2 stories from reuters this run"
+    },
+    {
+      "title": "Crux, an energy financing platform that says its AI agents are 3x more accurate than frontier models at financial modeling, raised a $100M Series C (Tim De Chant/TechCrunch)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Anthropic’s India Lab is Coming—And AI Startups Should Be Very Nervous",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Microsoft systems at US agencies targeted by AI hacks; DOJ alert system breached, data stolen: Report",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Sources: Alibaba, ByteDance, and Tencent are trying to cut their agreed-upon amounts and prices in multiyear DRAM and NAND contracts with Samsung and SK Hynix (Qianer Liu/The Information)",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "written": [],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "1d651d5fad4b",
+      "headline": "Micron to invest $25 billion in first US advanced chip packaging plant in New York",
+      "category": "industry",
+      "summary": "Micron Technology announced plans to invest $25 billion to build its first U.S. advanced packaging facility for high-bandwidth memory chips in Marcy, New York. The project is expected to begin production in 2031 and create approximately 18,000 total jobs, including 3,000 direct roles.",
+      "url": "https://techmeme.com/261217/p38",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "37aec233da59",
+      "headline": "Commerce secretary Lutnick testifies on Megaspeed chip export delay before Senate committee",
+      "category": "policy",
+      "summary": "U.S. Commerce Secretary Howard Lutnick testified before the Senate Banking, Housing and Urban Affairs Committee about delayed export restrictions on Singapore‑based Megaspeed and alleged chip diversion to China, saying BIS opened an investigation in late 2024 and Nvidia cut off supply in June 2025.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+      "sources": 6,
+      "quotes": 2
+    },
+    {
+      "id": "074f1e87c6b0",
+      "headline": "Senate banking committee to call Nvidia board chair and directors to testify publicly",
+      "category": "policy",
+      "summary": "A Senate Banking Committee aide said the panel will ask Nvidia board chair Harvey Jones, three directors, general counsel Tim Teter, and Commerce Department official Jeffrey Kessler to testify at a public hearing. The request comes amid growing congressional scrutiny of Nvidia’s export controls.",
+      "url": "https://techmeme.com/261217/p29",
+      "sources": 3,
+      "quotes": 1
+    },
+    {
+      "id": "821c8b28a17c",
+      "headline": "US will not sell China AI chips beyond Nvidia H200, says Treasury secretary",
+      "category": "policy",
+      "summary": "Treasury Secretary Scott Bessent said the United States will not allow sales of artificial‑intelligence chips more advanced than Nvidia's H200 to China, though the limit may rise as newer processors are introduced. The H200 was approved for export in January, but Nvidia has stopped shipping the chip to China.",
+      "url": "https://economictimes.indiatimes.com/tech/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says/articleshow/136819186.cms",
+      "sources": 2,
+      "quotes": 1
+    }
+  ],
+  "notes": [
+    "not India desk: 'Microsoft systems at US agencies targeted by AI ha'",
+    "not India desk: 'Nvidia's H200 is most advanced chip US will sell t'",
+    "not India desk: 'Taiwanese media: ~100 Nvidia chips were stolen fro'",
+    "dropped non-quote (Tim Scott): \"clarity, candor and accountability.\"…",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "dropped non-quote (Scott Bessent): \"Trump has drawn \\\"a very hard line\\\" at the H200, while les…",
+    "9 kept item(s) carried over to the next run",
+    "videos skipped: time budget of 22 minutes for AI reached this run",
+    "tagging skipped: time budget of 22 minutes for AI reached this run",
+    "explainers skipped: saving the rest of today's AI budget for news",
+    "trackers skipped: time budget of 22 minutes for AI reached this run",
+    "claims skipped: time budget of 22 minutes for AI reached this run",
+    "builders skipped: saving the rest of today's AI budget for news",
+    "top voices skipped: saving the rest of today's AI budget for news",
+    "briefing skipped: time budget of 22 minutes for AI reached this run",
+    "self-review skipped: saving the rest of today's AI budget for news"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 12.6,
-    "judge": 0.8,
-    "verify and write": -0.0,
-    "tagging": -0.0,
-    "trackers": -0.0,
-    "photos": 0.0,
-    "stock photos": 0.0,
-    "alerts": 5.4
+    "gather": 149.4,
+    "audit": -0.0,
+    "plan": 9.2,
+    "judge": 482.5,
+    "verify and write": 574.5,
+    "videos": 198.4,
+    "tagging": 0.0,
+    "trackers": 0.0,
+    "claims": 0.0,
+    "model tracker": 0.1,
+    "weekly": 0.0,
+    "briefing": 0.1,
+    "photos": 1.0,
+    "stock photos": 0.7,
+    "daily email": -0.0,
+    "alerts": 7.3
   },
-  "fetched": 2586,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "21 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 4399,
-  "ai_requests_today": 196,
-  "provider_log": []
+  "ai_tokens_by_stage": {
+    "plan": 4651,
+    "judge": 56447,
+    "verify and write": 54630,
+    "videos": 6603
+  },
+  "fetched": 3125,
+  "fresh": 44,
+  "plan": {
+    "focus": "Howard Lutnick defends export controls as Senate probes Nvidia chip smuggling and enforcement gaps.",
+    "priorities": [
+      "Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary (Foxconn subsidiary chip theft and smuggling to China ties directly into ongoing Lutnick Senate hearings.)",
+      "US Senate aide: the Banking Committee will ask Nvidia board chair Harv (Senate Banking Committee expanding public testimony to Nvidia board and key officials.)",
+      "Who’s responsible for what an AI agent does with your money? No one’s  (Critical examination of liability and safety for consumer financial AI agents.)",
+      "Micron plans to invest $25B to build its first US advanced packaging f (Micron's $25B US advanced packaging investment marks a massive infrastructure development.)",
+      "Anthropic’s India Lab is Coming—And AI Startups Should Be Very Nervous (Anthropic expanding its India lab presence heightens competition for local AI startups.)"
+    ],
+    "thin_areas": [
+      "india",
+      "models"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary",
+      "US Senate aide: the Banking Committee will ask Nvidia board chair Harv",
+      "Who’s responsible for what an AI agent does with your money? No one’s "
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "Focusing on the high-stakes Senate hearings regarding semiconductor export controls, chip smuggling at Foxconn/Ingrasys, and the regulatory/liability challenges of financial AI agents."
+  },
+  "judged": 44,
+  "kept": 14,
+  "research": {
+    "investigated": 4,
+    "confirmed": 3,
+    "tool_calls": 12
+  },
+  "research_log": [
+    "Micron plans to invest $25B to build its first US advanced packaging f: confirmed (searched “Micron $25 billion advanced packaging facility Marcy New York HBM”; read yahoo.com)",
+    "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what a: confirmed (searched “Lutnick testifies Megaspeed Senate Banking Committee”; read cbsnews.com; read cnn.com)",
+    "Crux, an energy financing platform that says its AI agents are 3x more: unconfirmed (searched “Crux energy financing Series C $100M”; read yahoo.com; read cryptobriefing.com; searched “TechCrunch Crux Series C $100M”)",
+    "US Senate aide: the Banking Committee will ask Nvidia board chair Harv: confirmed (searched “US Senate Banking Committee Nvidia board chair Harvey Jones testify public”; read msn.com; read yahoo.com)"
+  ],
+  "threads": [
+    "Nvidia chip smuggling: Lutnick testifies: Commerce secretary Lutnick testifies on Megaspeed chip expor",
+    "Nvidia board testimony scheduled: Senate banking committee to call Nvidia board chair and dire",
+    "Nvidia chip export limit rises: US will not sell China AI chips beyond Nvidia H200, says Tre"
+  ],
+  "videos": {
+    "OpenAI": "ok (13 in feed, 0 new)",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 3 new)",
+    "Google for Developers": "ok (13 in feed, 2 new)",
+    "AI at Meta": "ok (8 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "NVIDIA": "ok (13 in feed, 0 new)",
+    "Hugging Face": "ok (13 in feed, 0 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
+    "No Priors": "ok (5 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 5 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 1 new)",
+    "Hard Fork": "ok (1 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
+    "20VC": "ok (3 in feed, 0 new)"
+  },
+  "model_tracker": "81 models, 17 changes today",
+  "photos": "3 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "29 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":25}",
+  "ai_requests_run": 34,
+  "ai_tokens_run": 122331,
+  "ai_requests_today": 230,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini: 503 (server busy) on several tries; resting it for 2 minutes",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: garbled tool call",
+    "groq/openai/gpt-oss-120b: answer cut off; retrying with more room",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash: answer cut off; retrying with more room",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/qwen/qwen3.8-27b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes"
+  ]
 }
