@@ -1,99 +1,127 @@
-## Frontier Wire newsroom run — 2026-12-17T00:51:04+00:00
+## Frontier Wire newsroom run — 2026-12-17T03:51:23+00:00
 
-Fetched 3133 items · fresh 68 · judged 63 · kept 24 · **written 5**
-AI: 39 requests, 123,147 tokens this run · 40 requests today · providers: gemini, groq, nvidia, cerebras
-Editor-in-chief: Meta sets internal AI token budgets for employees, SpaceX develops a custom AI chip with Broadcom, and safety scrutiny mounts.
-  Priorities: Internal memo: Meta plans to roll out monthly AI token budgets for ful (Meta introduces monthly AI token budgets for staff to control soaring internal costs.); Sources: SpaceX is developing an AI chip with Broadcom, to be made by  (SpaceX partners with Broadcom and TSMC to build a custom AI chip by 2028-2029.); Former AI researchers allege OpenAI and Anthropic bent safety standard (Former researchers allege OpenAI and Anthropic compromised safety standards for competitiveness.); Google launches Titanium, its first dedicated frontier cyber model (Google launches Titanium, its first dedicated cybersecurity frontier model.); OpenAI latest round remains unfilled as investors see Anthropic as a s (OpenAI's latest funding round faces headwinds as investors favor Anthropic.)
-  Thin areas: safety, models
-  Dig deeper: Internal memo: Meta plans to roll out monthly AI token budgets for ful; Sources: SpaceX is developing an AI chip with Broadcom, to be made by ; Former AI researchers allege OpenAI and Anthropic bent safety standard
-Research agent: investigated 4 stories with 10 tool calls, confirmed 4
+Fetched 3093 items · fresh 67 · judged 67 · kept 16 · **written 9**
+AI: 38 requests, 141,008 tokens this run · 78 requests today · providers: gemini, groq, nvidia, cerebras
+Editor-in-chief: Anthropic halts Mercor work after a cyberattack as U.S. states sue AI labs over model safety standards.
+  Priorities: Anthropic halts work with AI data startup Mercor after cyberattack (Anthropic's suspension of AI data startup Mercor following a cyberattack highlights growing supply-chain and security vulnerabilities.); US states sue AI companies to require safety measures before release o (Four state attorneys general suing major AI firms over safety measures marks a major escalation in model release regulation.); TSMC confirms new $22.6 billion factory in Texas (TSMC confirming its massive new $22.6 billion Texas factory anchors critical semiconductor infrastructure developments.); Character.AI gets court approval to sell its business for $25 million (Character.AI receiving court approval for its $25 million business sale signals ongoing consolidation among pioneer chatbot firms.)
+  Thin areas: safety, india
+  Dig deeper: Anthropic halts work with AI data startup Mercor after cyberattack; US states sue AI companies to require safety measures before release o; TSMC confirms new $22.6 billion factory in Texas
+Research agent: investigated 2 stories with 6 tool calls, confirmed 2
 Daily briefing: 4 themes from 20 stories
-Threads updated: Anthropic safety pacing and regulatory push by insiders: Former AI researchers allege OpenAI and Anthropic bent safet; TSMC expands Arizona chip manufacturing campus investment: SpaceX is developing an AI chip with Broadcom to be manufact
-Videos: 14 kept from 16 new · OpenAI ok (13 in feed, 1 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 4 new), Google for Developers ok (13 in feed, 3 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 0 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 1 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
-Daily self-check: coverage 0% of 12 significant stories; 12 missed, 0 added to this run
-Photos: 5 saved, 0 unavailable
-Alerts: 12 events sent: {"subscribers":6,"sent":0,"queued":41}
+Threads updated: Google and Anthropic suspend work with Mercor: Anthropic suspends work with AI data supplier Mercor after c; White House AI task force and safety standards institute: Trump says Amazon and Microsoft will sign White House AI acc; Google Gemini and healthcare AI model rollouts: Google launches Gemini Live 1 and full-duplex Gemini Live Du; OpenAI model security concerns deepen: Meta adds image and video generation to its Muse AI agent
+Videos: 13 kept from 13 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 3 new), Google for Developers ok (13 in feed, 2 new), AI at Meta ok (8 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (13 in feed, 0 new), Hugging Face ok (14 in feed, 0 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (4 in feed, 1 new), Latent Space ok (15 in feed, 4 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
+Photos: 7 saved, 0 unavailable
+Alerts: 21 events sent: {"subscribers":6,"sent":0,"queued":64}
 Claims: 413 tracked, 404 open, 0 updated this run
-Trackers: filed 4 stories; updated ai-regulation, ai-infrastructure, ai-money
-Model tracker: 81 models, 4 changes today
-Tagged 5 stories by sector, region and deal
-Self-review written (see the newsroom issue)
-Time: gather 122s, audit 5s, plan 1s, judge 14s, verify and write 156s, videos 3s, tagging 4s, trackers 7s, briefing 2s, self-review 4s, alerts 4s
+Trackers: filed 5 stories; updated frontier-race, ai-regulation, ai-money
+Model tracker: 81 models, 8 changes today
+Tagged 9 stories by sector, region and deal
+India briefing: 4 themes from 4 stories
+Time: gather 102s, plan 1s, judge 16s, verify and write 114s, videos 6s, tagging 98s, trackers 96s, claims 28s, briefing 42s, photos 1s, stock photos 2s, alerts 15s
 
 ### New stories
-- **industry** — [OpenAI funding round remains unfilled as investors favor Anthropic](https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo)  
-  OpenAI is struggling to fill its latest $20 billion funding round, having closed only $11 billion of it amid investor skepticism over its valuation and high cash burn. Some investors are choosing instead to buy stock in the newly public rival Anthropic.  
-  _4 source(s), 1 verified quote(s)_
-- **safety** — [Former AI researchers allege OpenAI and Anthropic bent safety standards](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive)  
-  Newly public sworn statements from former OpenAI and Anthropic researchers allege that both companies compromised safety standards and requirements to maintain competitiveness. The statements were filed in a lawsuit by four state attorneys general seeking independent verification of model safety before further development.  
-  _2 source(s), 1 verified quote(s)_
-- **industry** — [Cybersecurity startup Cyera raises $1 billion, reaching $20 billion valuation](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b)  
-  Cybersecurity startup Cyera raised $1 billion in a Series H funding round, lifting its valuation to $20 billion. The company plans to use the funds for product development, international expansion, and acquisitions, while allocating $100 million to $150 million for a secondary share sale.  
-  _6 source(s), 0 verified quote(s)_
-- **industry** — [SpaceX is developing an AI chip with Broadcom to be manufactured by TSMC](https://techmeme.com/261216/p66)  
-  SpaceX is partnering with Broadcom to develop a custom artificial intelligence chip manufactured by TSMC rather than its own Terafab plant. Production could begin as early as mid-2028, though design finalization may extend to 2029.  
+- **research** — [Physical Intelligence raises $1.5B at $20.6B valuation and unveils π1 robot brain](https://techmeme.com/261216/p61)  
+  AI robotics startup Physical Intelligence raised $1.5 billion in a funding round led by Avenir and Lux Capital at a valuation of $20.6 billion. Alongside the funding, the company introduced π1, an 8-billion-parameter action-native multimodal model designed to perform complex physical tasks.  
+  _5 source(s), 0 verified quote(s)_
+- **safety** — [Anthropic suspends work with AI data supplier Mercor after cyberattack](https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms)  
+  Anthropic has suspended its work with AI data startup Mercor following a cyberattack that hit the company. Anthropic stated it has no evidence that its models or customer data were affected.  
   _4 source(s), 0 verified quote(s)_
-- **policy** — [Google agrees to $1 billion FTC settlement over Gemini and children's privacy](https://calcuttanews.net/news/279508086/google-agrees-to-usd1-billion-ftc-settlement-over-gemini-children)  
-  Google agreed to a $1 billion settlement with the U.S. Federal Trade Commission over allegations it deceptively rolled out its Gemini chatbot to users under 13 without parental consent. The penalty is the largest to date under the Children's Online Privacy Protection Act.  
-  _6 source(s), 2 verified quote(s)_
+- **policy** — [Trump says Amazon and Microsoft will sign White House AI accord](https://techmeme.com/261216/p70)  
+  US President Donald Trump stated that Amazon and Microsoft will sign the White House Accord on Super Intelligence. The voluntary agreement includes measures for internal controls and independent audits regarding safety.  
+  _2 source(s), 1 verified quote(s)_
+- **models** — [Google launches Gemini Live 1 and full-duplex Gemini Live Duplex 1](https://techmeme.com/261216/p62)  
+  Google released Gemini Live 1 and Gemini Live Duplex 1, two models built on a low-latency audio-visual dialogue foundation upgrading from Gemini 4 Live. Gemini Live Duplex 1 ranks first on the Artificial Analysis Speech to Speech Index with a score of 90.9.  
+  _4 source(s), 0 verified quote(s)_
+- **research** — [Multi-Head Signed-Palette Attention proposed for linear sequence mixing](https://arxiv.org/abs/2612.26243)  
+  Researcher Shubham Barmase introduced Multi-Head Signed-Palette Attention (MultiHeadPalette v2), a linear-time sequence mixing method that replaces standard quadratic self-attention. In tests on FineWeb, a 92.3M TritonPaletteV2 model achieved lower perplexity than a 95.2M Llama baseline across both standard lengths and an 8x length extrapolation.  
+  _1 source(s), 0 verified quote(s)_
+- **research** — [Researchers introduce Digital World Models to predict cloud infrastructure events](https://arxiv.org/abs/2612.26213)  
+  Researchers introduced Digital World Models (DWMs), a family of world models designed to learn the physics of cloud infrastructure and predict events ahead of time. The study evaluates two models—cloud-1 (1.3M parameters) and cloud-g (8.0M parameters)—which outperformed 29 forecasting models and time-series foundation models up to 2.5B parameters.  
+  _1 source(s), 0 verified quote(s)_
+- **models** — [Meta adds image and video generation to its Muse AI agent](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop)  
+  Meta has added image and video generation features to its consumer agent Muse using two new models developed by Superintelligence Labs: Muse Video 2 and Muse Image 2. The update allows users to create and edit up to 30-second videos and images via text prompts within the Muse app and via the Meta Model API.  
+  _2 source(s), 0 verified quote(s)_
+- **voices** — [Ethan Mollick: Conventional views of privacy are dead](https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t)  
+  Ethan Mollick stated on Bluesky that conventional views of privacy are dead because large language models can sort through ubiquitous recordings, voice, video, and online traces. He noted that GPT-6.3 performs lip reading.  
+  _1 source(s), 1 verified quote(s)_
+- **industry** — [US judge approves Character.AI $24.7M sale to Smirks and Pangs](https://techmeme.com/261216/p69)  
+  A US bankruptcy judge allowed Character.AI to sell its app and chatbot business to Smirks and Pangs for $24.7 million. The judge overruled an objection from a $40 million bidder backed by Justin Sun due to regulatory risks involving Americans' personal data.  
+  _2 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Mistral AI loan: France backs half, not 80% maximum, days after Macron urges guaranteed funding — score 4: Rehash/minor correction of the already-covered Mistral AI financing loan story.
-- Ai2 publishes SamudrACE2-CM4 on Hugging Face — not AI: Minor or routine Hugging Face model upload from Ai2.
-- Arizona congresswoman introduces AI oversight legislation — not AI: Vague local congresswoman AI oversight legislation without details.
-- Google must allow Chicago schools and other districts to use search without AI under new settlement — score 4: Local school settlement regarding Google search without AI is minor.
-- They dont have appropriate precaution : NH among states suing AI companies over safety — score 4: New Hampshire joining state lawsuits against AI companies is a duplicate of the earlier 453cde924903 story.
-- India - EU FTA to boost technology partnerships , skilled workforce mobility and AI collaboration : Nasscom — score 4: General trade agreement commentary mentioning AI collaboration aspirations rather than a concrete AI development.
-- QQQ Holders Start Owning Anthropic on Dec . 21 , After the Stock Already Ran 62 . 2 % Above Its $83 IPO Price — not AI: Financial index chatter about QQQ holding Anthropic stock, but Anthropic is private (or it's confusing companies/speculative text). Drop.
-- Parents are turning to AI for infant sleep advice . Can they trust it ? — score 3: General parenting consumer piece on AI infant sleep advice.
-- AI anxiety moves from layoff worries to existential fears — score 3: General overview article on AI anxiety, routine rehash.
-- Trump rejects global AI guardrails what can Australia actually do to protect itself ? — score 4: General commentary on national policy and international relations regarding AI safety standards rather than new tangible policy or model actions.
-- AI companies sued by 4 states seeking more safety measures before high - risk technology is released – One America News Network — score 4: Duplicate of earlier story covering state AG lawsuits against major AI firms over model safety.
-- Guest editorial : Nvidia board must stiffen spine and ignore Trump then dump Huang – Marin Independent Journal — score 4: Opinion piece/guest editorial offering commentary on Nvidia's board and leadership rather than reporting core corporate or technical news.
-- States sue AI companies to block out - of - control models | Business — score 4: Duplicate of earlier story covering state lawsuits against AI companies.
-- The White House is tracking how AI is changing US jobs — score 4: Vague headline about White House tracking AI and jobs without specific findings or policy action.
-- AI - Powered Cybercrime : How AI Is Reshaping the Global Cybersecurity Landscape — score 3: Generic high-level overview of AI cybercrime rather than specific news.
-- Lyria 4 : Google new AI to create music from scratch without being musicians — duplicate of ae32fbd774cb
-- Allstate Explains Its Outage : Suspected AI Attacks , Rolling Shutdowns and a Cyber Insurance Test » Live Insurance News — score 4: Allstate outage details involving suspected AI attacks and cyber insurance.
-- Muse Ember 1.1 — score 4: Minor model version release (Muse Ember 1.1) with minimal detail.
-- Gemini Live 1 and Gemini Live Duplex 1 — score 5: Routine product feature update/announcement.
-- New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark — score 4: Blog post benchmarking a new DeepSeek Flash model against competitors.
-- Google to pay $1B, let schools opt out of AI mode in FTC settlement — score 5: Covered by the existing story on Google's $1 billion FTC settlement over Gemini.
-- Further theorems beyond the 41 dropped by Alpöge–Anon–Claude — duplicate of 1135b00329c4
-- Google launches Titanium, its first dedicated frontier cyber model — duplicate of 23695ecd0b83
-- State AGs say they don’t need new laws to rein in frontier AI — duplicate of 453cde924903
-- Google will let schools switch off AI in Search after $1B FTC settlement — score 5: Follow-up on Google FTC settlement allowing schools to switch off AI in Search.
-- You can talk to Muse on Meta’s AI smart glasses now — score 5: Meta rolling out Muse on AI smart glasses is product news, covered similarly elsewhere.
-- Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation — not AI: Ice cream maker acquisition has no AI angle.
-- Starlink Seeks Spectrum To Test India-Made Equipment: Report — not AI: Starlink satellite spectrum request is telecom policy news, not AI news.
-- Fibe Takes Its Unsecured Lending Bet To Dalal Street — not AI: Fibe filing for an IPO is fintech and lending news with no AI angle.
-- Datasette Enrichments (Datasette Advent Day 16) — score 3: Software tool release and tutorial content.
-- xkcd 3338: Internet Friends — not AI: Webcomic reference, not substantive AI commentary.
-- California Brown Pelican — not AI: Wildlife photography post, completely off-topic.
-- Melanie Mitchell: So embarrassing. Will this NSF sycophantic terminology persist after the Trump administration? — not AI: Vague social post about NSF terminology without substantive AI commentary.
-- Pirate library Anna's Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action (Alex Lekander/CyberInsider) — score 3: Pirate library closure is general copyright and enforcement news, with only incidental relevance to AI training data.
-- The unfolding Jensen Huang scandal: a timeline — variety: already 2 stories from techcrunch.com this run
-- Cognition acquires Zellic, its second cyber acquisition in as many months — variety: already 2 stories from techcrunch.com this run
-- Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes) — could not verify yet; will retry next run
-- Incoming House Speaker Jeffries backs mandatory AI safety tests — could not verify yet; will retry next run
-- Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information) — could not verify yet; will retry next run
-- Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom) — could not verify yet; will retry next run
-- Ahead of IPO, PhonePe's costs fall as in-house servers and AI kick in — could not verify yet after a second try; dropped
+- Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies — score 4: Standard academic benchmark paper on LLM mechanical assembly design; incremental research.
+- Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression — score 3: Routine academic paper combining LLMs with genetic programming.
+- LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models — score 3: Narrow natural language processing paper on direct decision models.
+- LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models — score 4: ArXiv paper on architectural optimizations for looped transformers; too niche.
+- Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts — score 4: Academic paper on distributional value profiling for model alignment.
+- STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning — score 4: Research paper on trajectory repair for agentic reinforcement learning; incremental.
+- Structural Limits of Parallel Search in Continuous Chain-of-Thought — score 4: Theoretical paper on continuous chain-of-thought search limits; abstract theory.
+- Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights — score 4: Security paper on TEE weight extraction attacks; niche academic work.
+- Online Maximization of Non-Decomposable Test and Population Utilities — score 3: Theoretical machine learning paper on online classification metrics.
+- Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples — score 4: Empirical study on synthetic data hardness distributions.
+- PI-EMG: Enhancing Surface Electromyographic Decoding using Privileged Information — score 3: Incremental academic paper on surface electromyography hand pose decoding.
+- NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome — score 3: Routine computer vision scene graph generation paper.
+- Mapping the Limits of Sensor-Based Human Activity Recognition — score 3: Academic paper mapping sensor-based human activity recognition limits.
+- FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities — score 4: Clinical fetal heart rate foundation model paper, too specialized for core frontier coverage.
+- Spatial Risk Patterns of PTW Collisions under Cognitive Stress: Implications for Safety Management — score 2: Paper on powered two-wheeler collisions and cognitive stress, tangential to AI.
+- Optimizing RAG Performance through Regime-Dependent Causal Modeling — score 4: Incremental RAG performance optimization paper.
+- Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems — score 5: Interesting paper on adversarial evaluation and hardening of agentic AI systems, but standard arXiv preprint.
+- SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning — score 3: Incremental LoRA-based continual learning paper.
+- Bloc-Conditional Event States: Measuring Cross-Coverage Divergence for Threat-Intelligence Analysis — score 3: Content-level measurement of news framing divergence, not core AI research.
+- The Geometric Origin of Grokking: Accelerating Generalization via Active Structural Reorganization — score 4: Mechanistic analysis paper on the geometric origin of grokking, typical arXiv preprint.
+- Tree Score Model — not AI: Music notation tree representations paper is too niche and minor for Frontier Wire's audience.
+- Variational Wrapper for Predictive Resampling — not AI: Theoretical paper on predictive resampling and martingale properties without a standout frontier application.
+- Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data — score 4: Weight-space programming study on tabular data is too incremental.
+- Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity — score 4: Analysis of latent reasoning token continuity is an incremental research paper.
+- Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters — not AI: Theoretical paper on functional martingale coherence.
+- Modality-Depth Routing for Visual Reasoning in VLM Post-Training — score 4: Modality-depth routing paper for visual reasoning is an incremental post-training study.
+- Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More — not AI: Text2SPARQL challenge entry is too specialized.
+- Safe but Not Certified: The Calibration Cost of a Risk-Controlled Stopping Policy — score 4: Routine arXiv paper on calibration of risk-controlled stopping policies; lacks broad breakthrough significance for frontier readers.
+- PhiMixer: Forecast-Origin Phase Conditioning for Long-Term Time-Series Forecasting — score 3: Incremental time-series forecasting paper; not a landmark frontier AI research result.
+- VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation — score 4: VideoFoundry introduces an agentic data engine for video collection and annotation, but routine paper without major immediate industry impact.
+- V-PVA: Task-Aligned Vascular Conditioning for Vessel-Specific Intracranial Aneurysm Segmentation — score 2: Domain-specific medical imaging segmentation paper; not frontier AI model research.
+- DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk — score 4: DeepRisk paper linking climate models to infrastructure risk; domain application rather than core AI model breakthrough.
+- Prompt length and computability in Solomonoff prediction over a finite horizon — score 3: Theoretical paper on prompt length and Solomonoff prediction; too niche for frontier wire readers.
+- DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission — score 3: Technical communication and coding paper; routine academic contribution.
+- TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans — score 4: TickSSM 3 order-flow forecasting model paper; niche quantitative finance application.
+- Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding — score 5: Ocyroe paper on tree-based speculative decoding offers a solid technical improvement for inference acceleration, but remains a standard academic paper.
+- Show HN: I'm 80 and built a wisdom playground with AI — not AI: Hacker News show HN post by an individual user, not relevant to frontier AI builders or investors.
+- Ladybird 2026.51.0 (alpha) released with browser extension support — not AI: Browser release update (Ladybird), no direct AI connection.
+- Rapido’s Foodtech War, EV Market’s Next Frontier & More — not AI: General food delivery and mobility roundup with no AI focus.
+- US states sue AI companies to require safety measures before release of 'high-risk' models — duplicate of 453cde924903
+- Sustainable growth for consumer startups will come from building customer loyalty before scaling up — not AI: General commentary on consumer startup growth with no AI angle.
+- More than a diagnosis: The many dimensions of Vinayana Khurana — not AI: Profile of an educator and activist, no AI relevance.
+- Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026 — not AI: Venture capital fund launch and startup roundup with no AI focus.
+- Ethan Mollick: The "data is the new oil" phase of pre-LLM machine learning (back when we called that AI) really created a mental block in organizations I… — score 4: General commentary on organizational data strategies in the LLM era; too informal and lacking concrete news for our readers.
+- Chicago-based Coinflow, which lets merchants accept traditional payments and settle them via stablecoins, raised $42M led by HSG in July at a $500M+ valuation (Camila Grigera Naón/Fortune) — score 4: Fintech stablecoin funding round with a minor passing mention of AI agents; not a core AI news story.
+- Resy, a restaurant reservation platform, has experienced service disruptions since early Wednesday after detecting "suspicious activity", affecting 20K+ clients (New York Times) — not AI: Restaurant reservation platform outage with unconfirmed cause; no verified AI connection.
+- Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China (Wall Street Journal) — score 5: Covers the same ongoing chip diversion controversy as already published story bf54f1609508.
+- A State Department memo in June warned of "industrial-scale" AI chip diversion to China worth $1.2B+; source: Commerce "took no action" on 12 flagged companies (Josh Boswell/CBS News) — score 5: Additional reporting on the Commerce Department's inaction regarding AI chip diversion to China; overlaps with published stories on export controls and cabinet scrutiny.
+- LIVoice-Simul Technical Report — variety: already 2 stories from arxiv.org this run
+- Predicting a National Survey Without Its Data — variety: already 2 stories from arxiv.org this run
+- TSMC confirms new $22.6 billion factory in Texas — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- OpenAI latest round remains unfilled as investors see Anthropic as a s: confirmed (searched “OpenAI latest round remains unfilled investors Anthropic”; read msn.com; read businessinsider.com)
-- Former AI researchers allege OpenAI and Anthropic bent safety standard: confirmed (searched “former AI researchers allege OpenAI and Anthropic bent safety standards”; searched “"bent safety standards" openai anthropic”; searched “Ex-OpenAI and Anthropic safety insiders turn to lawmakers”)
-- Cyera, a cybersecurity startup focused on agent safety, raises $1B: confirmed (searched “Cyera raises 1B valuation 20 billion 2026”; read securityweek.com)
-- Sources: SpaceX is developing an AI chip with Broadcom, to be made by : confirmed (searched “SpaceX Broadcom AI chip TSMC Reuters”; read yahoo.com)
+- Source: AI robotics startup Physical Intelligence raised $1.5B led by : confirmed (searched “Physical Intelligence raised 1.5B Avenir Lux Capital 20.6B valuation Forbes Anna Tong”; read forbes.com; read siliconangle.com)
+- Anthropic halts work with AI data startup Mercor after cyberattack: confirmed (searched “Anthropic Mercor cyberattack Forbes”; read forbes.com; read streetinsider.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 65cf6c03c379 for 'Google to pay $1B, let schools opt out of AI mode '
-- ignored made-up duplicate id 65cf6c03c379 for 'Google will let schools switch off AI in Search af'
+- not India desk: 'TSMC confirms new $22.6 billion factory in Texas'
+- not India desk: 'Trump says Amazon and Microsoft will be allowed to'
+- not India desk: 'A US judge approves Character.AI's $24.7M sale of '
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 16 kept item(s) carried over to the next run
+- 5 kept item(s) carried over to the next run
+- tracker ai-money: status failed the checks; kept the previous one
+- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/qwen/qwen3.8-27b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing
