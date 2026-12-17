@@ -3294,6 +3294,29 @@
    "rationale": "Provides Fly.io Sprites sandboxing for agent code execution, which could help DPA run agent workflows securely. Needs evaluation.",
    "updated": "2026-12-16",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "model-context-protocol-mcp": {
+   "key": "model-context-protocol-mcp",
+   "name": "Model Context Protocol (MCP)",
+   "first_seen": "2026-12-17",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "from": "",
+     "to": "assess",
+     "why": "Google's new mandate for third-party AI agents to use Model Context Protocol servers requires evaluation of our internal agent workflows interacting with Workspace APIs."
+    }
+   ],
+   "evidence": [
+    "17dc0fc39ccf"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "techniques",
+   "capability": "agents",
+   "rationale": "Google's new mandate for third-party AI agents to use Model Context Protocol servers requires evaluation of our internal agent workflows interacting with Workspace APIs.",
+   "updated": "2026-12-17",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3307,6 +3330,7 @@
   "1184d3a025fd",
   "146a1428f803",
   "162a97a1c877",
+  "17dc0fc39ccf",
   "18c6a384615a",
   "1d0b49e9508f",
   "1e0e00092e48",
@@ -3486,7 +3510,7 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-17T05:21:05+00:00",
+ "updated_at": "2026-12-17T08:20:50+00:00",
  "takeaways": {
   "written_at": "2026-12-16T05:20:53+00:00",
   "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|programmatic-inference:assess|skydive:trial",
