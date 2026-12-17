@@ -3317,6 +3317,29 @@
    "rationale": "Google's new mandate for third-party AI agents to use Model Context Protocol servers requires evaluation of our internal agent workflows interacting with Workspace APIs.",
    "updated": "2026-12-17",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "mistral-5-nano-and-flash": {
+   "key": "mistral-5-nano-and-flash",
+   "name": "Mistral 5 Nano and Flash",
+   "first_seen": "2026-12-17",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "from": "",
+     "to": "assess",
+     "why": "Could provide cost-effective local serving for document extraction and research tasks without external API reliance. Assess and benchmark Mistral 5 Flash against our extraction pipeline."
+    }
+   ],
+   "evidence": [
+    "329aa057841b"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "doc_extraction",
+   "rationale": "Could provide cost-effective local serving for document extraction and research tasks without external API reliance. Assess and benchmark Mistral 5 Flash against our extraction pipeline.",
+   "updated": "2026-12-17",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3353,6 +3376,7 @@
   "2db41133973d",
   "2ec9060bd953",
   "31089e719fc9",
+  "329aa057841b",
   "33459b9ff99a",
   "342b02683d2c",
   "34df69ab9cbb",
@@ -3510,7 +3534,7 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-17T08:20:50+00:00",
+ "updated_at": "2026-12-17T20:21:11+00:00",
  "takeaways": {
   "written_at": "2026-12-16T05:20:53+00:00",
   "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|programmatic-inference:assess|skydive:trial",
