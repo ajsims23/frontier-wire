@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-17T18:10:53+00:00",
+  "started_at": "2026-12-17T18:40:43+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -19,37 +19,57 @@
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)"
   },
-  "dropped": [
+  "dropped": [],
+  "written": [
     {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "reason": "score 5: Minor model update from IBM (Granite Switch 4.1.2) without major standalone significance."
+      "id": "329aa057841b",
+      "headline": "Mistral releases Mistral 5 Nano and Flash open-weight models",
+      "category": "models",
+      "summary": "Mistral AI released two open-weight models, Mistral 5 Nano (95B parameters, 7B active) and Mistral 5 Flash (422B parameters, 24B active), developed in partnership with NVIDIA. The models achieve high scores on the Artificial Analysis Intelligence Index while maintaining smaller sizes than competing models.",
+      "url": "https://mistral.ai/news/mistral-5",
+      "sources": 2,
+      "quotes": 2
     }
   ],
-  "written": [],
   "notes": [],
   "mode": "breaking",
   "timings": {
-    "gather": 9.8,
-    "judge": 11.7,
-    "verify and write": -0.0,
-    "tagging": -0.0,
-    "trackers": -0.0,
-    "photos": -0.0,
-    "stock photos": -0.0,
-    "alerts": 3.5
+    "gather": 11.6,
+    "judge": 0.9,
+    "verify and write": 99.6,
+    "tagging": 3.4,
+    "trackers": 15.5,
+    "photos": 0.2,
+    "stock photos": 0.0,
+    "alerts": 7.5
   },
   "ai_tokens_by_stage": {
-    "judge": 4196
+    "judge": 4141,
+    "verify and write": 8160,
+    "tagging": 1243,
+    "trackers": 5064
   },
   "fetched": 2590,
   "fresh": 1,
   "judged": 1,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "25 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 4196,
-  "ai_requests_today": 238,
+  "kept": 1,
+  "research": {
+    "investigated": 1,
+    "confirmed": 1,
+    "tool_calls": 2
+  },
+  "research_log": [
+    "Mistral 5. Nano and Flash: confirmed (searched “Mistral 5 Nano Flash”; read techcrunch.com)"
+  ],
+  "threads": [
+    "Mistral AI specialized models and research rollout: Mistral releases Mistral 5 Nano and Flash open-weight models"
+  ],
+  "tagged": 1,
+  "trackers": "filed 1 stories; updated frontier-race",
+  "photos": "1 saved, 0 unavailable",
+  "alerts": "26 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":9}",
+  "ai_requests_run": 9,
+  "ai_tokens_run": 18608,
+  "ai_requests_today": 247,
   "provider_log": []
 }

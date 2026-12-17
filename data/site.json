@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:10:53+00:00",
+  "updated_at": "2026-12-17T18:40:43+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Major music companies are legally challenging an Indian court decision that allowed OpenAI to use copyrighted material for training AI under a research exception. The music labels argue that commercial AI companies should not benefit from exceptions intended for students and researchers.",
@@ -125,6 +125,129 @@
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Mistral released two smaller open-weight models that aim to match the performance of larger models while using fewer hardware resources. Nano is designed to run locally on a single NVIDIA GPU, while Flash handles more demanding tasks like finance and engineering.",
+        "terms": [
+          {
+            "term": "Agentic AI",
+            "meaning": "A type of artificial intelligence designed to perceive its environment, make decisions, and take actions autonomously."
+          },
+          {
+            "term": "Open-weight model",
+            "meaning": "AI models whose model weights are publicly available for anyone to download, modify, and run."
+          },
+          {
+            "term": "Attention mechanism",
+            "meaning": "The inner workings of an AI model that determine how much influence different parts of an input have on each other."
+          }
+        ],
+        "watch_next": []
+      },
+      "benchmarks": [
+        {
+          "model": "Mistral 5 Flash",
+          "benchmark": "AA Intelligence Index",
+          "score": "40.4"
+        }
+      ],
+      "audiences": {
+        "builders": "Mistral Nano runs on a single NVIDIA Hopper GPU, and Flash requires eight H100s, four H200s, or two B200s or B300s.",
+        "business": "Mistral Nano and Flash offer alternatives to models from DeepSeek, Moonshot, and US competitors for workloads like document analysis, finance, and cyber defense.",
+        "investors": "Mistral released two open-weight models, Nano and Flash 5, developed with NVIDIA and the Nemotron Coalition."
+      },
+      "id": "329aa057841b",
+      "headline": "Mistral releases Mistral 5 Nano and Flash open-weight models",
+      "summary": "Mistral AI released two open-weight models, Mistral 5 Nano (95B parameters, 7B active) and Mistral 5 Flash (422B parameters, 24B active), developed in partnership with NVIDIA. The models achieve high scores on the Artificial Analysis Intelligence Index while maintaining smaller sizes than competing models.",
+      "why_it_matters": "The release provides organizations with smaller open-weight options that can run locally on fewer GPUs compared to models exceeding one trillion parameters.",
+      "category": "models",
+      "lab": "Mistral AI",
+      "model_name": "Mistral 5 Nano and Flash",
+      "model_type": "Language",
+      "tags": [
+        "Mistral AI",
+        "Open-weight models",
+        "NVIDIA",
+        "Artificial Analysis",
+        "DeepSeek"
+      ],
+      "quotes": [
+        {
+          "text": "These two models significantly advance the frontier of open-weight models.",
+          "speaker": "Pierre Stock",
+          "speaker_role": "VP of Science",
+          "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+        },
+        {
+          "text": "The level of intelligence you get is unprecedented for the size of the models.",
+          "speaker": "Pierre Stock",
+          "speaker_role": "VP of Science",
+          "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+        }
+      ],
+      "score": 8,
+      "url": "https://mistral.ai/news/mistral-5",
+      "source_id": "mistral",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5",
+          "publisher": "Mistral AI",
+          "title": "Mistral 5. Nano and Flash"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+          "publisher": "TechCrunch",
+          "title": "Mistral takes aim at China’s open AI dominance with two new models"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "top",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Mistral 5 Nano Flash",
+            "found": "10"
+          },
+          {
+            "do": "read",
+            "site": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+          }
+        ],
+        "note": "Independent reputable outlets such as TechCrunch have reported on Mistral AI's release of Mistral 5 Nano and Flash models.",
+        "added": [
+          "TechCrunch"
+        ]
+      },
+      "editor": null,
+      "published_at": "2026-12-17T18:40:43+00:00",
+      "created_at": "2026-12-17T18:40:43+00:00",
+      "breaking": true,
+      "thread": "t-0cfba5858476",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "Mistral 5 Nano",
+      "trackers": [
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Micron will construct research and manufacturing facilities in Marcy, New York, to package memory chips designed for AI applications. Prior to opening the primary plant in 2031, Micron will lease cleanroom space from Wolfspeed to run a pilot line by 2028. The two companies will also collaborate on developing new packaging and material technologies for future memory products.",
@@ -6207,80 +6330,6 @@
         "frontier-race"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Nvidia and Kumo-Labs released a multimodal language model that processes both tabular data and text descriptions to make predictions on structured data. The model uses a tabular foundation model encoder combined with an LLM, and was pre-trained solely on synthetic data. It is available under an open-source license for commercial use.",
-        "terms": [
-          {
-            "term": "Tabular Foundation Model",
-            "meaning": "A type of machine learning model designed to process and analyze tables of data."
-          },
-          {
-            "term": "In-Context Learning",
-            "meaning": "The ability of a model to learn and make predictions from examples provided directly within the prompt without retraining."
-          },
-          {
-            "term": "Textification",
-            "meaning": "Converting tabular rows into a text format so they can be processed by a language model."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers can access the open-source model code on GitHub and model weights on Hugging Face under the OpenMDW-1.1 license for commercial use.",
-        "business": "Enterprises handling operational data like payments and claims can use text inputs to express domain knowledge directly in prompts.",
-        "investors": "Nvidia is expanding its portfolio in structured data models by combining tabular foundation models with large language models."
-      },
-      "id": "0eed3d618a97",
-      "headline": "Nvidia and Kumo-Labs release Tabular Language Prediction model",
-      "summary": "Nvidia and Kumo-Labs released the Tabular Language Prediction model, a multimodal large language model that uses a tabular foundation model encoder to make predictions on tabular data. Pre-trained on synthetic data only, the model is available on Hugging Face and GitHub for commercial use under the OpenMDW-1.1 license.",
-      "why_it_matters": "By combining tabular foundation models with large language models, the approach allows domain experts to use text prompts to guide tabular predictions without translating knowledge into manual features.",
-      "category": "models",
-      "lab": "NVIDIA",
-      "model_name": "Nvidia Kumo-Labs Tabular Language Predictor",
-      "model_type": "Multimodal",
-      "tags": [
-        "Nvidia",
-        "Kumo-Labs",
-        "Tabular Data",
-        "Multimodal Models",
-        "Open Source"
-      ],
-      "quotes": [],
-      "score": 7,
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source_id": "huggingface",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
-      "sources": [
-        {
-          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-          "publisher": "Hugging Face blog",
-          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
-        }
-      ],
-      "research": null,
-      "editor": null,
-      "published_at": "2026-12-15T18:00:53+00:00",
-      "created_at": "2026-12-15T18:10:50+00:00",
-      "breaking": true,
-      "sectors": [
-        "software"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 2,
-        "investors": 1
-      },
-      "cover": "OpenMDW-1.1",
-      "trackers": [],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -6750,6 +6799,69 @@
     "range": "6 Dec – 13 Dec 2026"
   },
   "threads": [
+    {
+      "id": "t-0cfba5858476",
+      "title": "Mistral AI specialized models and research rollout",
+      "updated_at": "2026-12-17T18:40:43+00:00",
+      "stories": [
+        {
+          "id": "329aa057841b",
+          "headline": "Mistral releases Mistral 5 Nano and Flash open-weight models",
+          "url": "https://mistral.ai/news/mistral-5",
+          "published_at": "2026-12-17T18:40:43+00:00",
+          "category": "models"
+        },
+        {
+          "id": "57962e6ad44c",
+          "headline": "TCS becomes first systems integrator to partner with Mistral on crash AI",
+          "url": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+          "published_at": "2026-12-08T08:59:56+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "1f4bef4326a9",
+          "headline": "Mistral releases Clipstral open-weight visual search model",
+          "url": "https://cryptobriefing.com/mistral-releases-clipstral-visual-search-model",
+          "published_at": "2026-12-07T07:40:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "5e0b8e738453",
+          "headline": "Mistral launches Vibe desktop app for macOS and Windows",
+          "url": "https://mistral.ai/products/vibe",
+          "published_at": "2026-12-05T15:38:36+00:00",
+          "category": "models"
+        },
+        {
+          "id": "e6feb77fd1b3",
+          "headline": "Mistral announces Crash Dynamics physics foundation model",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics",
+          "published_at": "2026-12-03T14:10:44+00:00",
+          "category": "models"
+        },
+        {
+          "id": "8ccea7e89b70",
+          "headline": "Mistral releases weights for 1-trillion-parameter model Le Chonk",
+          "url": "https://mistral.ai/news/mistral-large-4-oss",
+          "published_at": "2026-11-28T16:10:43+00:00",
+          "category": "models"
+        },
+        {
+          "id": "6f0e99586315",
+          "headline": "Mistral AI not French president's personal project, says CEO",
+          "url": "https://msn.com/en-us/news/other/mistral-ai-not-french-president-s-personal-project-ceo/ar-AA2hHfEe",
+          "published_at": "2026-11-18T03:12:23+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "1184d3a025fd",
+          "headline": "Mistral launches Studio Le Chonk platform for enterprise AI deployment",
+          "url": "https://mistral.ai/news/build-with-studio",
+          "published_at": "2026-11-05T15:56:59+00:00",
+          "category": "industry"
+        }
+      ]
+    },
     {
       "id": "t-1b80f30c0254",
       "title": "Nvidia chip smuggling: Lutnick testifies",
@@ -8170,44 +8282,17 @@
           "category": "models"
         }
       ]
-    },
-    {
-      "id": "t-fa14876dd3ed",
-      "title": "Google Cloud and Gemini agent model rollouts",
-      "updated_at": "2026-12-17T06:35:01+00:00",
-      "stories": [
-        {
-          "id": "17dc0fc39ccf",
-          "headline": "Google requires third-party AI agents to use MCP servers for Workspace",
-          "url": "https://techmeme.com/261217/p6",
-          "published_at": "2026-12-17T06:35:01+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "640084b96c94",
-          "headline": "Google releases Gemini Decision 2 with improved multimodal and long-context accuracy",
-          "url": "https://techmeme.com/261215/p43",
-          "published_at": "2026-12-15T22:10:00+00:00",
-          "category": "models"
-        },
-        {
-          "id": "eb9bca867294",
-          "headline": "Google announces free Gemini agent with continuous conversation and proactive help",
-          "url": "https://techmeme.com/261214/p31",
-          "published_at": "2026-12-14T17:10:00+00:00",
-          "category": "models"
-        },
-        {
-          "id": "34df69ab9cbb",
-          "headline": "Google Cloud launches global Gemini agent rollout and customizable AI minis for Workspace",
-          "url": "https://techmeme.com/261209/p31",
-          "published_at": "2026-12-09T14:40:00+00:00",
-          "category": "models"
-        }
-      ]
     }
   ],
   "labs": [
+    {
+      "lab": "Mistral AI",
+      "model": "Mistral 5 Nano and Flash",
+      "type": "Language",
+      "date": "2026-12-17T18:40:43+00:00",
+      "story_id": "329aa057841b",
+      "url": "https://mistral.ai/news/mistral-5"
+    },
     {
       "lab": "CE Info Systems",
       "model": "Mappls World Model",
@@ -8359,14 +8444,6 @@
       "date": "2026-12-07T21:46:56+00:00",
       "story_id": "ebacc5aff535",
       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2"
-    },
-    {
-      "lab": "Mistral AI",
-      "model": "Clipstral",
-      "type": "Language",
-      "date": "2026-12-07T07:40:00+00:00",
-      "story_id": "1f4bef4326a9",
-      "url": "https://cryptobriefing.com/mistral-releases-clipstral-visual-search-model"
     },
     {
       "lab": "Microsoft",
@@ -8696,8 +8773,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 554,
-    "model_releases_this_month": 77,
+    "stories_this_month": 555,
+    "model_releases_this_month": 78,
     "labs_tracked": 61
   }
 }
