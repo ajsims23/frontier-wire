@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-17T00:10:48+00:00",
+  "started_at": "2026-12-17T00:51:04+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,40 +17,353 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (2)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (9)",
+    "gdelt": "ok (31)",
+    "hn": "ok (30)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (9)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (26)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "reason": "score 5: Routine marketing post about existing conversation features, duplicating recent Google Gemini live agent announcements."
+      "title": "Mistral AI loan: France backs half, not 80% maximum, days after Macron urges guaranteed funding",
+      "reason": "score 4: Rehash/minor correction of the already-covered Mistral AI financing loan story."
     },
     {
-      "title": "How to customize an XBOX controller, from colors to engraving‌",
-      "reason": "not AI: Consumer hardware customization guide with no AI relevance."
+      "title": "Ai2 publishes SamudrACE2-CM4 on Hugging Face",
+      "reason": "not AI: Minor or routine Hugging Face model upload from Ai2."
+    },
+    {
+      "title": "Arizona congresswoman introduces AI oversight legislation",
+      "reason": "not AI: Vague local congresswoman AI oversight legislation without details."
+    },
+    {
+      "title": "Google must allow Chicago schools and other districts to use search without AI under new settlement",
+      "reason": "score 4: Local school settlement regarding Google search without AI is minor."
+    },
+    {
+      "title": "They dont have appropriate precaution : NH among states suing AI companies over safety",
+      "reason": "score 4: New Hampshire joining state lawsuits against AI companies is a duplicate of the earlier 453cde924903 story."
+    },
+    {
+      "title": "India - EU FTA to boost technology partnerships , skilled workforce mobility and AI collaboration : Nasscom",
+      "reason": "score 4: General trade agreement commentary mentioning AI collaboration aspirations rather than a concrete AI development."
+    },
+    {
+      "title": "QQQ Holders Start Owning Anthropic on Dec . 21 , After the Stock Already Ran 62 . 2 % Above Its $83 IPO Price",
+      "reason": "not AI: Financial index chatter about QQQ holding Anthropic stock, but Anthropic is private (or it's confusing companies/speculative text). Drop."
+    },
+    {
+      "title": "Parents are turning to AI for infant sleep advice . Can they trust it ?",
+      "reason": "score 3: General parenting consumer piece on AI infant sleep advice."
+    },
+    {
+      "title": "AI anxiety moves from layoff worries to existential fears",
+      "reason": "score 3: General overview article on AI anxiety, routine rehash."
+    },
+    {
+      "title": "Trump rejects global AI guardrails what can Australia actually do to protect itself ?",
+      "reason": "score 4: General commentary on national policy and international relations regarding AI safety standards rather than new tangible policy or model actions."
+    },
+    {
+      "title": "AI companies sued by 4 states seeking more safety measures before high - risk technology is released – One America News Network",
+      "reason": "score 4: Duplicate of earlier story covering state AG lawsuits against major AI firms over model safety."
+    },
+    {
+      "title": "Guest editorial : Nvidia board must stiffen spine and ignore Trump then dump Huang – Marin Independent Journal",
+      "reason": "score 4: Opinion piece/guest editorial offering commentary on Nvidia's board and leadership rather than reporting core corporate or technical news."
+    },
+    {
+      "title": "States sue AI companies to block out - of - control models | Business",
+      "reason": "score 4: Duplicate of earlier story covering state lawsuits against AI companies."
+    },
+    {
+      "title": "The White House is tracking how AI is changing US jobs",
+      "reason": "score 4: Vague headline about White House tracking AI and jobs without specific findings or policy action."
+    },
+    {
+      "title": "AI - Powered Cybercrime : How AI Is Reshaping the Global Cybersecurity Landscape",
+      "reason": "score 3: Generic high-level overview of AI cybercrime rather than specific news."
+    },
+    {
+      "title": "Lyria 4 : Google new AI to create music from scratch without being musicians",
+      "reason": "duplicate of ae32fbd774cb"
+    },
+    {
+      "title": "Allstate Explains Its Outage : Suspected AI Attacks , Rolling Shutdowns and a Cyber Insurance Test » Live Insurance News",
+      "reason": "score 4: Allstate outage details involving suspected AI attacks and cyber insurance."
+    },
+    {
+      "title": "Muse Ember 1.1",
+      "reason": "score 4: Minor model version release (Muse Ember 1.1) with minimal detail."
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "reason": "score 5: Routine product feature update/announcement."
+    },
+    {
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "reason": "score 4: Blog post benchmarking a new DeepSeek Flash model against competitors."
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "reason": "score 5: Covered by the existing story on Google's $1 billion FTC settlement over Gemini."
+    },
+    {
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "reason": "duplicate of 1135b00329c4"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "reason": "duplicate of 23695ecd0b83"
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "reason": "duplicate of 453cde924903"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "reason": "score 5: Follow-up on Google FTC settlement allowing schools to switch off AI in Search."
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "reason": "score 5: Meta rolling out Muse on AI smart glasses is product news, covered similarly elsewhere."
+    },
+    {
+      "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
+      "reason": "not AI: Ice cream maker acquisition has no AI angle."
+    },
+    {
+      "title": "Starlink Seeks Spectrum To Test India-Made Equipment: Report",
+      "reason": "not AI: Starlink satellite spectrum request is telecom policy news, not AI news."
+    },
+    {
+      "title": "Fibe Takes Its Unsecured Lending Bet To Dalal Street",
+      "reason": "not AI: Fibe filing for an IPO is fintech and lending news with no AI angle."
+    },
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "reason": "score 3: Software tool release and tutorial content."
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "reason": "not AI: Webcomic reference, not substantive AI commentary."
+    },
+    {
+      "title": "California Brown Pelican",
+      "reason": "not AI: Wildlife photography post, completely off-topic."
+    },
+    {
+      "title": "Melanie Mitchell: So embarrassing. Will this NSF sycophantic terminology persist after the Trump administration?",
+      "reason": "not AI: Vague social post about NSF terminology without substantive AI commentary."
+    },
+    {
+      "title": "Pirate library Anna's Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action (Alex Lekander/CyberInsider)",
+      "reason": "score 3: Pirate library closure is general copyright and enforcement news, with only incidental relevance to AI training data."
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "reason": "variety: already 2 stories from techcrunch.com this run"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "reason": "variety: already 2 stories from techcrunch.com this run"
+    },
+    {
+      "title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Ahead of IPO, PhonePe's costs fall as in-house servers and AI kick in",
+      "reason": "could not verify yet after a second try; dropped"
     }
   ],
-  "written": [],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "2c90d26558e8",
+      "headline": "OpenAI funding round remains unfilled as investors favor Anthropic",
+      "category": "industry",
+      "summary": "OpenAI is struggling to fill its latest $20 billion funding round, having closed only $11 billion of it amid investor skepticism over its valuation and high cash burn. Some investors are choosing instead to buy stock in the newly public rival Anthropic.",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo",
+      "sources": 4,
+      "quotes": 1
+    },
+    {
+      "id": "578819d0083c",
+      "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards",
+      "category": "safety",
+      "summary": "Newly public sworn statements from former OpenAI and Anthropic researchers allege that both companies compromised safety standards and requirements to maintain competitiveness. The statements were filed in a lawsuit by four state attorneys general seeking independent verification of model safety before further development.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "sources": 2,
+      "quotes": 1
+    },
+    {
+      "id": "21428610be62",
+      "headline": "Cybersecurity startup Cyera raises $1 billion, reaching $20 billion valuation",
+      "category": "industry",
+      "summary": "Cybersecurity startup Cyera raised $1 billion in a Series H funding round, lifting its valuation to $20 billion. The company plans to use the funds for product development, international expansion, and acquisitions, while allocating $100 million to $150 million for a secondary share sale.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "sources": 6,
+      "quotes": 0
+    },
+    {
+      "id": "fabac3301109",
+      "headline": "SpaceX is developing an AI chip with Broadcom to be manufactured by TSMC",
+      "category": "industry",
+      "summary": "SpaceX is partnering with Broadcom to develop a custom artificial intelligence chip manufactured by TSMC rather than its own Terafab plant. Production could begin as early as mid-2028, though design finalization may extend to 2029.",
+      "url": "https://techmeme.com/261216/p66",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "65cf6c03c379",
+      "headline": "Google agrees to $1 billion FTC settlement over Gemini and children's privacy",
+      "category": "policy",
+      "summary": "Google agreed to a $1 billion settlement with the U.S. Federal Trade Commission over allegations it deceptively rolled out its Gemini chatbot to users under 13 without parental consent. The penalty is the largest to date under the Children's Online Privacy Protection Act.",
+      "url": "https://calcuttanews.net/news/279508086/google-agrees-to-usd1-billion-ftc-settlement-over-gemini-children",
+      "sources": 6,
+      "quotes": 2
+    }
+  ],
+  "notes": [
+    "ignored made-up duplicate id 65cf6c03c379 for 'Google to pay $1B, let schools opt out of AI mode '",
+    "ignored made-up duplicate id 65cf6c03c379 for 'Google will let schools switch off AI in Search af'",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "16 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 13.6,
-    "judge": 1.3,
-    "verify and write": 0.0,
-    "tagging": 0.0,
-    "trackers": 0.0,
-    "photos": 0.0,
+    "gather": 122.1,
+    "audit": 4.8,
+    "plan": 1.4,
+    "judge": 14.1,
+    "verify and write": 155.9,
+    "videos": 3.4,
+    "tagging": 4.5,
+    "explainers": 0.0,
+    "trackers": 6.6,
+    "claims": 0.8,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 1.7,
+    "self-review": 4.0,
+    "photos": 0.8,
     "stock photos": 0.0,
-    "alerts": 0.0
+    "daily email": 0.0,
+    "alerts": 3.8
   },
-  "fetched": 2585,
-  "fresh": 2,
-  "judged": 2,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "no events",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 4593,
-  "ai_requests_today": 1,
+  "fetched": 3133,
+  "fresh": 68,
+  "audit": "coverage 0% of 12 significant stories; 12 missed, 0 added to this run",
+  "plan": {
+    "focus": "Meta sets internal AI token budgets for employees, SpaceX develops a custom AI chip with Broadcom, and safety scrutiny mounts.",
+    "priorities": [
+      "Internal memo: Meta plans to roll out monthly AI token budgets for ful (Meta introduces monthly AI token budgets for staff to control soaring internal costs.)",
+      "Sources: SpaceX is developing an AI chip with Broadcom, to be made by  (SpaceX partners with Broadcom and TSMC to build a custom AI chip by 2028-2029.)",
+      "Former AI researchers allege OpenAI and Anthropic bent safety standard (Former researchers allege OpenAI and Anthropic compromised safety standards for competitiveness.)",
+      "Google launches Titanium, its first dedicated frontier cyber model (Google launches Titanium, its first dedicated cybersecurity frontier model.)",
+      "OpenAI latest round remains unfilled as investors see Anthropic as a s (OpenAI's latest funding round faces headwinds as investors favor Anthropic.)"
+    ],
+    "thin_areas": [
+      "safety",
+      "models"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Internal memo: Meta plans to roll out monthly AI token budgets for ful",
+      "Sources: SpaceX is developing an AI chip with Broadcom, to be made by ",
+      "Former AI researchers allege OpenAI and Anthropic bent safety standard"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "Today's news highlights internal cost controls at Meta, hardware diversification by SpaceX, and intensifying safety and governance pressures on frontier labs."
+  },
+  "judged": 63,
+  "kept": 24,
+  "research": {
+    "investigated": 4,
+    "confirmed": 4,
+    "tool_calls": 10
+  },
+  "research_log": [
+    "OpenAI latest round remains unfilled as investors see Anthropic as a s: confirmed (searched “OpenAI latest round remains unfilled investors Anthropic”; read msn.com; read businessinsider.com)",
+    "Former AI researchers allege OpenAI and Anthropic bent safety standard: confirmed (searched “former AI researchers allege OpenAI and Anthropic bent safety standards”; searched “\"bent safety standards\" openai anthropic”; searched “Ex-OpenAI and Anthropic safety insiders turn to lawmakers”)",
+    "Cyera, a cybersecurity startup focused on agent safety, raises $1B: confirmed (searched “Cyera raises 1B valuation 20 billion 2026”; read securityweek.com)",
+    "Sources: SpaceX is developing an AI chip with Broadcom, to be made by : confirmed (searched “SpaceX Broadcom AI chip TSMC Reuters”; read yahoo.com)"
+  ],
+  "threads": [
+    "Anthropic safety pacing and regulatory push by insiders: Former AI researchers allege OpenAI and Anthropic bent safet",
+    "TSMC expands Arizona chip manufacturing campus investment: SpaceX is developing an AI chip with Broadcom to be manufact"
+  ],
+  "videos": {
+    "OpenAI": "ok (13 in feed, 1 new)",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 4 new)",
+    "Google for Developers": "ok (13 in feed, 3 new)",
+    "AI at Meta": "ok (8 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "NVIDIA": "ok (13 in feed, 0 new)",
+    "Hugging Face": "ok (14 in feed, 0 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (4 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (1 in feed, 1 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "14 kept from 16 new",
+  "tagged": 5,
+  "trackers": "filed 4 stories; updated ai-regulation, ai-infrastructure, ai-money",
+  "claims": "413 tracked, 404 open, 0 updated this run",
+  "model_tracker": "81 models, 4 changes today",
+  "briefing": "4 themes from 20 stories",
+  "self_review": "17 lines written to data/self_review.md",
+  "photos": "5 saved, 0 unavailable",
+  "alerts": "12 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":41}",
+  "ai_requests_run": 39,
+  "ai_tokens_run": 123147,
+  "ai_requests_today": 40,
   "provider_log": []
 }

@@ -1,54 +1,47 @@
-## Newsroom self-review, 2026-12-16
+## Newsroom self-review, 2026-12-17
 
-Looked at 38 runs over the last 3 days (93 stories written).
+Looked at 57 runs over the last 3 days (102 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **remove source** · `mistral-news`: Remove the 'mistral-news' source from the source list, or fix its fetcher if it's a temporary outage.  
-  _Why:_ mistral-news returned nothing in 24 of 38 runs (~63% failure rate). It's a dead/broken source wasting run time.
-- [ ] **remove source** · `gdelt-india`: Remove the 'gdelt-india' source, or fix its query/endpoint if the GDELT India filter is broken.  
-  _Why:_ gdelt-india returned nothing in 24 of 38 runs (~63% failure rate). Consistently dead.
-- [ ] **coverage gap** · `Mistral AI`: Verify the 'mistral' source is actually returning Mistral AI announcements; if it only covers models, add a dedicated Mistral AI news/blog feed so the lab is covered.  
-  _Why:_ Mistral AI is a tracked lab with zero stories this week, and its dedicated news source (mistral-news) is broken. The generic 'mistral' source may not be catching their releases.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Clarify the score threshold: either lower min_score_to_publish to 4 (to capture the 53 score-4 stories too) or confirm 5 is inclusive and fix the off-by-one in the drop logic so score-5 stories publish.  
-  _Why:_ 52 stories were dropped at score 5, which equals the current min_score_to_publish threshold of 5. This is ambiguous — if the intent is 'publish 5 and above', these 52 should have published; if the intent is 'strictly above 5', the threshold should be 6. Either way, 52 stories are being lost at the boundary.
-- [ ] **tune** · `groq provider config`: Add a small delay between groq requests to stay under the per-minute limit, and/or reduce the prompt size sent to groq models (e.g., truncate source text) to avoid the 7k-8k token limit. Consider prioritizing gemini/cerebras for large-context tasks.  
-  _Why:_ Multiple provider notes show groq models hitting per-minute rate limits and token limits (8000/7000 tokens), causing retries and fallbacks. This wastes time and may cause stories to be dropped or delayed.
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
+  _Why:_ A high volume of stories (166 scored 4, 103 scored 3) are being dropped just below the publishing threshold of 5, indicating a quality or scoring calibration bottleneck. Lowering min_score_to_publish_1_to_10 from 5 to 4 will allow more borderline-good stories through without overwhelming the site.
+- [ ] **coverage gap** · `sources`: Add specific RSS or news sources for Alibaba (Qwen) and Microsoft to address tracked labs without stories.  
+  _Why:_ xAI, Alibaba (Qwen), and Microsoft produced zero stories this week, indicating a lack of coverage or working sources for these key labs.
+- [ ] **tune** · `ai_providers_configured`: Reorder ai_providers_configured to prioritize more stable free providers like cerebras or groq ahead of gemini.  
+  _Why:_ Gemini is frequently returning 503 server busy errors and 429 quota/rate limit errors, which may cause run bottlenecks or unnecessary fallbacks.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 38,
- "stories_written": 93,
+ "runs": 57,
+ "stories_written": 102,
  "source_failures": {},
- "sources_returning_nothing": {
-  "mistral-news": "24/38 runs",
-  "gdelt-india": "24/38 runs"
- },
+ "sources_returning_nothing": {},
  "drop_reasons": {
-  "not AI": 173,
-  "score 4": 117,
-  "could not verify yet": 58,
-  "score 3": 53,
-  "score 5": 52,
-  "could not verify yet after a second try": 17,
-  "duplicate of 250fe17bbcbb": 6,
-  "duplicate of 8176e92ea46f": 5
+  "not AI": 239,
+  "score 4": 166,
+  "score 3": 103,
+  "score 5": 86,
+  "could not verify yet": 77,
+  "could not verify yet after a second try": 20,
+  "variety": 10,
+  "duplicate of 250fe17bbcbb": 9
  },
  "tracked_labs_without_stories_this_week": [
   "xAI",
-  "Mistral AI",
-  "Alibaba (Qwen)"
+  "Alibaba (Qwen)",
+  "Microsoft"
  ],
  "provider_notes": [
-  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-  "groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing",
-  "groq/openai/gpt-oss-120b: request over its 8,000-token limit; retrying with a 1,538-token answer",
-  "groq/openai/gpt-oss-120b: request too large for this model; trying next model",
-  "groq/qwen/qwen3.8-27b: request over its 7,000-token limit; retrying with a 1,288-token answer",
-  "groq/qwen/qwen3.8-27b: request too large for this model; trying next model",
-  "groq/openai/gpt-oss-20b: request too large for this model; trying next model"
+  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room",
+  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run",
+  "groq: 429 after retry (rate_limit_exceeded tokens Rate limit reached for model `openai/gpt-oss-120b` in); moving to next provider for this run",
+  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,

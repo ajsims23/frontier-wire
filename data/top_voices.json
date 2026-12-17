@@ -1,32 +1,5 @@
 {
   "posts": {
-    "88bb3f2e1967": {
-      "id": "88bb3f2e1967",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
-      "person": "Simon Willison",
-      "text": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9). Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been",
-      "published": "2026-12-09T23:56:27+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "eb05ed311a74": {
-      "id": "eb05ed311a74",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
-      "person": "Simon Willison",
-      "text": "datasette-llama-server-mac 1.1.1a0. Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running l",
-      "published": "2026-12-09T22:58:54+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "24dfa296ca63": {
-      "id": "24dfa296ca63",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
-      "person": "Simon Willison",
-      "text": "datasette-llama-server 0.1a0. Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: Th",
-      "published": "2026-12-09T22:49:53+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
     "2acb719ee1dd": {
       "id": "2acb719ee1dd",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
@@ -632,6 +605,33 @@
       "person": "Melanie Mitchell",
       "text": "So embarrassing. Will this NSF sycophantic terminology persist after the Trump administration?",
       "published": "2026-12-16T21:30:32.172Z",
+      "via": "Bluesky",
+      "kind": "post"
+    },
+    "4355db63ce5c": {
+      "id": "4355db63ce5c",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "person": "Simon Willison",
+      "text": "Datasette Enrichments (Datasette Advent Day 16). Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+      "published": "2026-12-16T23:54:15+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "a4d92262a4cb": {
+      "id": "a4d92262a4cb",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "person": "Simon Willison",
+      "text": "xkcd 3338: Internet Friends. xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "published": "2026-12-16T22:17:40+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "d1e767f30334": {
+      "id": "d1e767f30334",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t",
+      "person": "Ethan Mollick",
+      "text": "It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, but LLMs can sort through it to find meaning. That includes voice, but also video (GPT-6.3 does lip reading) & finding online traces Not what anyone wanted, what is a path forward?",
+      "published": "2026-12-17T00:19:19.975Z",
       "via": "Bluesky",
       "kind": "post"
     }
