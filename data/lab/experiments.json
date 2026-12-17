@@ -98,6 +98,119 @@
     "date": "2026-12-13",
     "tasks_version": "2026-11-22b"
    }
+  },
+  {
+   "id": "2026-12-17-gemini-gemini-decision-2",
+   "date": "2026-12-17",
+   "at": "2026-12-17T16:16:44+00:00",
+   "provider": "gemini",
+   "model": "gemini-decision-2",
+   "trigger": {
+    "kind": "radar",
+    "key": "gemini-decision-2",
+    "name": "Gemini Decision 2"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-11-22b",
+   "tasks": 15,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 0,
+   "stopped": "too slow on the free tier this run",
+   "task_scores": {
+    "fund-report-metrics": 0.0,
+    "income-statement": 0.0
+   },
+   "detail": "every provider is resting; waiting 0s for the first to come back",
+   "best_in_bench": {
+    "model": "gemini-3.6-flash",
+    "score": 100.0,
+    "date": "2026-12-13",
+    "tasks_version": "2026-11-22b"
+   }
+  },
+  {
+   "id": "2026-12-17-nvidia-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning",
+   "date": "2026-12-17",
+   "at": "2026-12-17T16:16:44+00:00",
+   "provider": "nvidia",
+   "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "trigger": {
+    "kind": "radar",
+    "key": "nvidia-nemotron",
+    "name": "Nvidia Nemotron"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-11-22b",
+   "tasks": 15,
+   "available": true,
+   "score": 98.7,
+   "by_type": {
+    "extraction": 96.0,
+    "quality": 100.0,
+    "research": 100.0,
+    "routing": 100.0
+   },
+   "median_latency_s": 13.61,
+   "tokens": 24058,
+   "stopped": "",
+   "task_scores": {
+    "fund-report-metrics": 1.0,
+    "income-statement": 1.0,
+    "capital-call": 1.0,
+    "rent-roll": 0.8,
+    "holdings-total": 1.0,
+    "narrative-vs-table": 1.0,
+    "clean-distribution": 1.0,
+    "report-checklist": 1.0,
+    "trade-file-rules": 1.0,
+    "ownership-chain": 1.0,
+    "credit-metrics": 1.0,
+    "document-routing": 1.0,
+    "ocr-balance-sheet": 1.0,
+    "distribution-waterfall": 1.0,
+    "subtle-checklist": 1.0
+   },
+   "detail": "",
+   "best_in_bench": {
+    "model": "gemini-3.6-flash",
+    "score": 100.0,
+    "date": "2026-12-13",
+    "tasks_version": "2026-11-22b"
+   }
+  },
+  {
+   "id": "2026-12-17-nvidia-nvidia-nemotron-3-5-decision-8b",
+   "date": "2026-12-17",
+   "at": "2026-12-17T16:16:44+00:00",
+   "provider": "nvidia",
+   "model": "nvidia/nemotron-3.5-decision-8b",
+   "trigger": {
+    "kind": "radar",
+    "key": "nemotron-3-5-decision",
+    "name": "Nemotron 3.5 Decision"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-11-22b",
+   "tasks": 15,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 0,
+   "stopped": "model unavailable on the free tier",
+   "task_scores": {
+    "fund-report-metrics": 0.0
+   },
+   "detail": "every provider is resting; waiting 120s for the first to come back",
+   "best_in_bench": {
+    "model": "gemini-3.6-flash",
+    "score": 100.0,
+    "date": "2026-12-13",
+    "tasks_version": "2026-11-22b"
+   }
   }
  ]
 }
