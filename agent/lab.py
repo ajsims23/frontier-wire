@@ -82,7 +82,7 @@ def _read(path: Path, default: Any) -> Any:
 
 def run(cfg: Config, now: datetime, env: dict[str, str], http: httpx.Client | None = None,
         llm_for: Callable[[dict, str], Any] | None = None, sleep: Callable[[float], None] = time.sleep,
-        max_models: int = 3, budget_s: float = 40 * 60, model_budget_s: float = 9 * 60) -> dict[str, Any]:
+        max_models: int = 3, budget_s: float = 25 * 60, model_budget_s: float = 5 * 60) -> dict[str, Any]:
     out = cfg.data_dir / "lab"
     out.mkdir(parents=True, exist_ok=True)
     today = now.date().isoformat()
@@ -151,6 +151,8 @@ def run(cfg: Config, now: datetime, env: dict[str, str], http: httpx.Client | No
                "tasks": len(spec["tasks"]), "available": rec["available"], "score": rec.get("score"), "by_type": rec.get("by_type"),
                "median_latency_s": rec.get("median_latency_s"), "tokens": rec.get("tokens", 0), "stopped": rec.get("stopped", ""),
                "task_scores": {k: v.get("score") for k, v in rec["tasks"].items()},
+               # what the provider actually said, when the test didn't complete (e.g. a quota of 0 for a preview model)
+               "detail": _detail(getattr(llm, "log", None)) if not rec["available"] else "",
                "best_in_bench": best}
         experiments.append(exp)
         info["attempts"] = info.get("attempts", 0) + 1
@@ -164,6 +166,12 @@ def run(cfg: Config, now: datetime, env: dict[str, str], http: httpx.Client | No
     exp_path.write_text(json.dumps({"experiments": experiments[-300:]}, indent=1) + "\n")
     limits.save()
     return report
+
+
+def _detail(log: list[str] | None) -> str:
+    line = next((x for x in reversed(log or []) if x.strip()), "")
+    line = re.sub(r"(key|token)=\S+", r"\1=…", line)  # never keep anything that looks like a credential
+    return re.sub(r"^[^:]+/[^:]+:\s*", "", line)[:160]
 
 
 def _best_in_bench(data_dir: Path) -> dict | None:

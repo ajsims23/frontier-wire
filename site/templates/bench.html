@@ -48,7 +48,7 @@
         <tr><td class="nowrap">{{ short(e.date) }}</td>
           <td><span class="strong">{{ e.name }}</span><br><span class="muted">{{ e.provider_name }} · <code>{{ e.model }}</code></span></td>
           <td>{% if e.trigger.kind == 'radar' %}On the radar: <a href="{{ root }}radar/#r-{{ e.trigger.key }}">{{ e.trigger.name }}</a>{% else %}New on the provider's list{% endif %}</td>
-          <td class="num">{% if e.available %}<span class="bn-score" style="--p: {{ e.score }}%">{{ e.score }}</span>{% else %}<span class="muted">Not completed: {{ e.stopped or "the free tier didn't serve it" }}</span>{% endif %}</td>
+          <td class="num">{% if e.available %}<span class="bn-score" style="--p: {{ e.score }}%">{{ e.score }}</span>{% else %}<span class="muted">Not completed: {{ e.stopped or "the free tier didn't serve it" }}{% if e.detail %} ({{ e.detail }}){% endif %}</span>{% endif %}</td>
           <td class="num nowrap">{{ (e.median_latency_s ~ " s") if e.median_latency_s is not none else "—" }}</td></tr>
       {% endfor %}</tbody>
     </table></div>
