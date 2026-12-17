@@ -1,18 +1,18 @@
-## Frontier Wire breaking-news check — 2026-12-17T19:41:11+00:00
+## Frontier Wire breaking-news check — 2026-12-17T20:10:43+00:00
 
 Fetched 2590 items · fresh 1 · judged 1 · kept 0 · **written 0**
-AI: 4 requests, 13,981 tokens this run · 285 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: trackers 9,659, judge 4,322
+AI: 1 requests, 4,324 tokens this run · 286 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: judge 4,324
 Photos: 0 saved, 0 unavailable
-Alerts: 29 events sent: {"subscribers":6,"sent":0,"queued":6}
-Trackers: filed 2 stories; updated frontier-race, india-ai
-Time: gather 11s, judge 1s, trackers 11s, alerts 8s
+Alerts: 29 events sent: {"subscribers":6,"sent":0,"queued":0}
+Trackers: filed 0 stories; no tracker changed
+Time: gather 13s, judge 5s, alerts 4s
 
 ### New stories
 - none
 
 <details><summary>Dropped</summary>
 
-- Adding segmentation and text-free pointing to vLLM for Molmo 3 — score 5: Incremental software feature addition (vLLM support for Molmo 3) rather than a major frontier model release or landmark research breakthrough.
+- When propaganda becomes entertainment: How AI is changing foreign influence operations — score 4: Routine threat intelligence report on AI-driven influence operations without a major new release or breakthrough finding.
 
 </details>
