@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:51:23+00:00",
+  "updated_at": "2026-12-17T06:50:52+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "The lawsuit asks a court to require independent safety reviews of AI models and to protect employees who raise safety concerns. If granted, companies would need to pause training or releasing cutting‑edge models until they meet the oversight requirements.",
@@ -114,6 +114,567 @@
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Google is changing how third-party AI tools interact with its Workspace apps like Gmail and Drive by forcing them through dedicated gateways rather than regular APIs. These new rules require human approval for sensitive actions, prevent AI tools from using company data for model training, and cap data retention at 30 days.",
+        "terms": [
+          {
+            "term": "MCP servers",
+            "meaning": "A common standard used to link AI tools to applications."
+          },
+          {
+            "term": "Prompt injection",
+            "meaning": "Malicious instructions hidden within emails or files designed to hijack AI agents."
+          }
+        ],
+        "watch_next": [
+          "Third-party AI agents must switch to Workspace MCP servers by February 1, 2027.",
+          "Google will begin billing for Gemini coworker agent usage on April 1, 2027."
+        ]
+      },
+      "audiences": {
+        "builders": "Third-party AI agents must switch to using Google's MCP servers instead of existing REST APIs by February 1, 2027, with each agent requiring its own sign-in ID and usage quotas.",
+        "business": "Under a new Workspace AI Tools Addendum, companies and developers face strict compliance rules, including mandatory user sign-offs for sensitive actions, bans on training models on Workspace data, and a 30-day retention cap on Google Techni",
+        "investors": "Google is positioning its proprietary gateway and billing structures for AI agents, with usage billing for Gemini coworker accounts set to begin on April 1, 2027."
+      },
+      "id": "17dc0fc39ccf",
+      "headline": "Google requires third-party AI agents to use MCP servers for Workspace",
+      "summary": "Google announced that third-party AI agents must use its new Model Context Protocol (MCP) servers and command-line tools to access Gmail, Drive, and other Workspace apps by February 1, 2027. The updated rules also cap Google Technical Information retention at 30 days and prohibit AI tools from training models on Workspace data.",
+      "why_it_matters": "By replacing direct REST API access with managed gateways, Google asserts greater control over security, policy compliance, and data privacy for automated agent interactions.",
+      "category": "policy",
+      "lab": "Google",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "Google",
+        "Workspace",
+        "AI agents",
+        "MCP",
+        "APIs"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261217/p6",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": null,
+      "sources": [
+        {
+          "url": "https://techmeme.com/261217/p6",
+          "publisher": "techmeme.com",
+          "title": "From Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days (Aamir Siddiqui/Android Authority)"
+        },
+        {
+          "url": "https://androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088",
+          "publisher": "Android Authority",
+          "title": "Google will require third-party AI agents to use its MCP servers for Gmail and Drive access"
+        },
+        {
+          "url": "https://thenextweb.com/news/google-workspace-ai-agents-mcp-servers-rules",
+          "publisher": "thenextweb.com",
+          "title": "Google will make AI agents use new gateways to reach Gmail and Drive"
+        },
+        {
+          "url": "https://forbes.com/sites/janakirammsv/2026/11/30/google-forces-ai-agents-onto-mcp-to-reach-gmail-and-drive-data",
+          "publisher": "Forbes",
+          "title": "Google Forces AI Agents Onto MCP To Reach Gmail And Drive Data"
+        },
+        {
+          "url": "https://helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements",
+          "publisher": "Help Net Security",
+          "title": "Google mandates MCP or CLI access for Workspace AI agents starting February 2027"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Aamir Siddiqui Google Workspace MCP servers Android Authority",
+            "found": "1"
+          },
+          {
+            "do": "search",
+            "q": "Google Workspace AI Tools Addendum MCP servers Android Authority",
+            "found": "7"
+          }
+        ],
+        "note": "Multiple reputable technology news outlets, including Android Authority, The Next Web, Help Net Security, and Forbes, have reported on Google's new Workspace AI Tools Addendum requiring third-party AI",
+        "added": [
+          "Android Authority",
+          "thenextweb.com",
+          "Forbes",
+          "Help Net Security"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Google sets new rules for third-party AI agents accessing Workspace via MCP servers.",
+        "dig": true
+      },
+      "published_at": "2026-12-17T06:35:01+00:00",
+      "created_at": "2026-12-17T06:50:52+00:00",
+      "thread": "t-fa14876dd3ed",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 3,
+        "investors": 1
+      },
+      "cover": "February 1, 2027",
+      "trackers": [
+        "agent-safety"
+      ],
+      "stock_tried": "2026-12-17T06:50:52+00:00",
+      "photo_local": true,
+      "image_kind": "stock",
+      "photo_credit": {
+        "key": "ov:ee040ee2-10b0-4d72-a471-032dde4300d9",
+        "by": "Wikipedia user Canadiana",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/w/index.php?curid=1097790",
+        "via": "Wikimedia"
+      }
+    },
+    {
+      "explainer": {
+        "what_it_means": "The Commerce Department has strengthened restrictions on exporting advanced AI chips. These rules are part of federal oversight regarding technology shipments to other countries.",
+        "terms": [],
+        "watch_next": [
+          "Thursday's Senate Banking Committee hearing"
+        ]
+      },
+      "audiences": {
+        "builders": "Export controls affect how developers access advanced AI chips and hardware components.",
+        "business": "Companies must navigate tightened Commerce Department export restrictions on advanced AI chips.",
+        "investors": "Regulatory scrutiny on chip export controls and AI oversight impacts semiconductor market valuations and compliance risks."
+      },
+      "id": "b3e9631b1149",
+      "headline": "Lutnick defends Commerce Department chip export controls in Senate testimony",
+      "summary": "Commerce Secretary Howard Lutnick stated in written testimony for a Senate Banking Committee hearing that his department enhanced chip export controls. The hearing focuses on his AI oversight and Nvidia chip controls.",
+      "why_it_matters": "The testimony highlights ongoing federal scrutiny over the enforcement of technology restrictions on advanced hardware.",
+      "category": "policy",
+      "lab": "",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "chip export controls",
+        "Howard Lutnick",
+        "Senate Banking Committee",
+        "Commerce Department"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261217/p5",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": null,
+      "sources": [
+        {
+          "url": "https://techmeme.com/261217/p5",
+          "publisher": "techmeme.com",
+          "title": "In written testimony for Thursday's Senate Banking Committee hearing, Howard Lutnick says the Commerce Department \"augmented and enhanced\" chip export controls (Jasper Goodman/Politico)"
+        },
+        {
+          "url": "https://yahoo.com/news/politics/articles/senate-presses-lutnick-china-chip-154938397.html",
+          "publisher": "Yahoo",
+          "title": "Senate Presses Lutnick on China Chip Controls and His Record"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4683452-lutnicks-senate-testimony-to-reportedly-focus-on-his-ai-oversight-nvidia-chip-controls",
+          "publisher": "Seeking Alpha",
+          "title": "Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Howard Lutnick Senate Banking Committee chip export controls Commerce Department",
+            "found": "10"
+          },
+          {
+            "do": "search",
+            "q": "\"augmented and enhanced\" chip export controls Howard Lutnick Politico",
+            "found": "1"
+          },
+          {
+            "do": "search",
+            "q": "\"augmented and enhanced\" Lutnick",
+            "found": "0"
+          }
+        ],
+        "note": "Multiple reports cover Howard Lutnick's written testimony and upcoming appearance before the Senate Banking Committee regarding chip export controls and the Commerce Department's enforcement record.",
+        "added": [
+          "Yahoo",
+          "Seeking Alpha"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Howard Lutnick details enhanced chip export controls in Senate testimony.",
+        "dig": true
+      },
+      "published_at": "2026-12-17T06:25:04+00:00",
+      "created_at": "2026-12-17T06:50:52+00:00",
+      "thread": "t-1b80f30c0254",
+      "sectors": [],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 0,
+        "business": 3,
+        "investors": 2
+      },
+      "cover": "Howard Lutnick",
+      "trackers": [
+        "us-china"
+      ],
+      "stock_tried": "2026-12-17T06:50:52+00:00",
+      "photo_local": true,
+      "image_kind": "stock",
+      "photo_credit": {
+        "key": "ov:87d7e42c-ac47-4d7f-8b9c-cfa2ab97fc30",
+        "by": "",
+        "license": "CC0",
+        "page": "https://www.rawpixel.com/image/5966560/computer-chip-memory",
+        "via": "Rawpixel"
+      }
+    },
+    {
+      "explainer": {
+        "what_it_means": "Mappls World is a 3D digital platform that combines a representation of the Earth with navigation tools and APIs for developers. It features detailed 3D environments for major cities, real-time navigation, adjustable weather and time conditions, and support for multiple languages.",
+        "terms": [
+          {
+            "term": "Mappls World",
+            "meaning": "A 3D digital representation of the Earth combined with navigation tools and APIs."
+          },
+          {
+            "term": "Mappls World Model",
+            "meaning": "A foundational large world model built on organised geospatial and real-world data at the core of the product."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers can use APIs and SDKs to build applications on top of the 3D mapping platform.",
+        "business": "The platform targets automotive manufacturers, enterprises, government organisations, and defence-related solutions.",
+        "investors": "CE Info Systems is leveraging over 30 years of digital mapping experience and has filed patent applications in India."
+      },
+      "id": "619e4f0a0258",
+      "headline": "MapmyIndia maker launches 3D AI platform Mappls World",
+      "summary": "CE Info Systems launched Mappls World, a 3D digital platform built on the Mappls World Model that combines a 3D representation of the Earth with navigation tools and developer APIs. The beta version is initially available on the web through an invite-only rollout.",
+      "why_it_matters": "The platform expands digital mapping into a continuous 3D environment with integrated time, weather, and real-time navigation capabilities across multiple transport modes.",
+      "category": "models",
+      "lab": "CE Info Systems",
+      "model_name": "Mappls World Model",
+      "model_type": "Other",
+      "tags": [
+        "Mappls World",
+        "CE Info Systems",
+        "MapmyIndia",
+        "Geospatial AI"
+      ],
+      "quotes": [],
+      "score": 8,
+      "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+      "source_id": "aim",
+      "desk": "india",
+      "ai_relevance": "core",
+      "image": "https://images.yourstory.com/cs/286/6db16ae008d911e9bb473d9d98ed1e05/Untitleddesign29-1758799912309.png",
+      "sources": [
+        {
+          "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+          "publisher": "Analytics India Magazine",
+          "title": "MapmyIndia Maker Launches 3D AI World Platform on Mappls"
+        },
+        {
+          "url": "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
+          "publisher": "YourStory",
+          "title": "MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform"
+        }
+      ],
+      "research": null,
+      "editor": {
+        "priority": true,
+        "why": "MapmyIndia launches 3D AI World Platform, expanding spatial AI in India."
+      },
+      "published_at": "2026-12-17T06:22:52+00:00",
+      "created_at": "2026-12-17T06:50:52+00:00",
+      "sectors": [],
+      "regions": [
+        "india"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 2,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "Mappls World",
+      "trackers": [
+        "india-ai"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "The UK is preparing to pause offers for grid connections to projects due to connect after 2030 because Britain's electricity system has been overwhelmed by growing demand from new infrastructure projects. This creates delays for new data centres and power plants.",
+        "terms": [],
+        "watch_next": [
+          "A pause on offers for grid connections to projects due to connect after 2030 in the UK."
+        ]
+      },
+      "audiences": {
+        "builders": "Developers face major setbacks as the UK prepares to pause grid connection offers for projects connecting after 2030.",
+        "business": "Data center developers face significant delays as Britain's electricity system becomes overwhelmed by demand from new infrastructure projects.",
+        "investors": "Grid connection delays threaten the pipeline of new data center investments and infrastructure projects in the UK."
+      },
+      "id": "993fcc2edd88",
+      "headline": "UK prepares to pause grid connection offers for projects connecting after 2030",
+      "summary": "The UK is preparing to pause offers for grid connections to projects due to connect after 2030, dealing setbacks to developers of data centers. Britain's electricity system has been overwhelmed by growing demand from new infrastructure projects.",
+      "why_it_matters": "This development highlights how power grid capacity constraints are beginning to directly stall the physical expansion of AI infrastructure in Europe.",
+      "category": "industry",
+      "lab": "",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "UK",
+        "grid connections",
+        "data centers",
+        "energy"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261217/p4",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": null,
+      "sources": [
+        {
+          "url": "https://techmeme.com/261217/p4",
+          "publisher": "techmeme.com",
+          "title": "Sources: the UK is preparing to pause offers for grid connections to projects due to connect after 2030, dealing huge setbacks to developers of data centers (Financial Times)"
+        },
+        {
+          "url": "https://ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "title": "Setback for new data centres and power plants as UK grid connections delayed"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "UK pause grid connections data centres 2030 Financial Times",
+            "found": "10"
+          },
+          {
+            "do": "search",
+            "q": "Setback for new data centres and power plants as UK grid connections delayed Financial Tim",
+            "found": "5"
+          }
+        ],
+        "note": "The Financial Times reported that the UK is preparing to pause offers for grid connections to projects due to connect after 2030, dealing setbacks to new data centres and power plants. This is confirm",
+        "added": [
+          "Financial Times"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "UK grid connection pause threatens massive data center projects after 2030.",
+        "dig": true
+      },
+      "published_at": "2026-12-17T06:20:00+00:00",
+      "created_at": "2026-12-17T06:50:52+00:00",
+      "thread": "t-aa713b592d70",
+      "sectors": [
+        "energy"
+      ],
+      "regions": [
+        "uk",
+        "europe"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 0,
+        "business": 3,
+        "investors": 3
+      },
+      "cover": "2030",
+      "trackers": [
+        "ai-infrastructure"
+      ],
+      "stock_tried": "2026-12-17T06:50:52+00:00",
+      "photo_local": true,
+      "image_kind": "stock",
+      "photo_credit": {
+        "key": "ov:34d47d00-b14e-4604-be35-dd8085cdfbd2",
+        "by": "Steve Jurvetson from Los Altos, USA",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/113484468",
+        "via": "Wikimedia"
+      }
+    },
+    {
+      "explainer": {
+        "what_it_means": "Databricks raised $4 billion in a funding round that values the private software company at $236 billion. The company reported that its annual revenue run-rate has surpassed $8 billion, growing by more than 70 percent from the previous year. The newly raised capital will fund the development of its Genie autonomous enterprise agent and Unity Ontology, an open context layer for business data.",
+        "terms": [
+          {
+            "term": "revenue run-rate",
+            "meaning": "A measure of a company's annualized revenue based on a single month or quarter's performance."
+          },
+          {
+            "term": "autonomous enterprise agent",
+            "meaning": "An AI system capable of performing tasks and making decisions independently for enterprises."
+          },
+          {
+            "term": "context layer",
+            "meaning": "A layer that provides AI agents with context and understanding of business data, documents, and processes."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Databricks is open-sourcing Unity Ontology as part of Unity Catalog OSS for governing data and AI assets across systems.",
+        "business": "Databricks raised $4 billion at a $236 billion valuation as its annual revenue run-rate surpassed $8 billion.",
+        "investors": "TPG led the round, with co-leads including Clearlake Capital Group, JPMorgan Asset Management, and T. Rowe Price Group."
+      },
+      "id": "e7adac2dcf90",
+      "headline": "Databricks valuation hits $236B with $4B funding round and $8B run-rate",
+      "summary": "Databricks raised $4 billion in a funding round that values the company at $236 billion as its annual revenue run-rate surpassed $8 billion. The funds will support the development of its Genie autonomous enterprise agent and the Unity Ontology product.",
+      "why_it_matters": "The company's valuation increased by 24 percent since August, reflecting continued large-scale private investment in enterprise data and AI infrastructure platforms.",
+      "category": "industry",
+      "lab": "Databricks",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "Databricks",
+        "funding",
+        "valuation",
+        "AI agents",
+        "Unity Ontology"
+      ],
+      "quotes": [
+        {
+          "text": "Your data and how your business runs are now your most valuable IP",
+          "speaker": "Ali Ghodsi",
+          "speaker_role": "Databricks co-founder and CEO",
+          "source_url": "https://crn.com/news/ai/2026/databricks-valuation-reaches-236b-with-latest-funding-round"
+        },
+        {
+          "text": "Unity Ontology learns everything about your business so you can give AI full context without turning over the keys to the castle. The best way to deliver value from AI is to deploy a horizontal context layer, improving the quality and efficiency of all AI companywide. That’s what we’re building at Databricks, and it’s why we’re seeing such strong investor interest",
+          "speaker": "Ali Ghodsi",
+          "speaker_role": "Databricks co-founder and CEO",
+          "source_url": "https://crn.com/news/ai/2026/databricks-valuation-reaches-236b-with-latest-funding-round"
+        }
+      ],
+      "score": 8,
+      "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
+      "source_id": "aim",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://www.crn.com/news/ai/2026/media_1d908b20389a886af4532d2042f02f77274e63477.png?width=1200&format=pjpg&optimize=medium",
+      "sources": [
+        {
+          "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
+          "publisher": "Analytics India Magazine",
+          "title": "Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuation"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/databricks-valuation-hits-236-billion-181407433.html",
+          "publisher": "Yahoo Finance",
+          "title": "Databricks Valuation Hits $236 Billion as Run-Rate Tops $8 Billion"
+        },
+        {
+          "url": "https://msn.com/en-us/money/general/databricks-valuation-rises-by-a-fourth-in-four-months-to-236-billion/ar-AA2jHs2J",
+          "publisher": "Reuters on MSN",
+          "title": "Databricks valuation rises by a fourth in four months to $236 billion"
+        },
+        {
+          "url": "https://crn.com/news/ai/2026/databricks-valuation-reaches-236b-with-latest-funding-round",
+          "publisher": "CRN",
+          "title": "Databricks Valuation Reaches $236 Billion With Latest Funding Round"
+        },
+        {
+          "url": "https://unite.ai/databricks-4-billion-funding-genie-unity-ontology",
+          "publisher": "Unite.AI",
+          "title": "Databricks Closes $4 Billion Funding Round to Expand Genie and Unity Ontology"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "unconfirmed",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Databricks 8 billion revenue 4 billion valuation 236 billion Genie Unity Ontology",
+            "found": "9"
+          },
+          {
+            "do": "read",
+            "site": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/technology/ai/articles/databricks-valuation-hits-236-billion-181407433.html"
+          }
+        ],
+        "note": "Multiple reputable sources (including Yahoo Finance, Reuters, CRN, and Unite.AI) confirm that Databricks has hit an $8 billion revenue run-rate, raised $4 billion at a $236 billion valuation, and is u",
+        "added": [
+          "Yahoo Finance",
+          "Reuters on MSN",
+          "CRN",
+          "Unite.AI"
+        ]
+      },
+      "editor": null,
+      "published_at": "2026-12-17T04:10:28+00:00",
+      "created_at": "2026-12-17T06:50:52+00:00",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": {
+        "type": "funding",
+        "company": "Databricks",
+        "amount": "$4 billion",
+        "usd": 4000000000.0
+      },
+      "relevance": {
+        "builders": 2,
+        "business": 3,
+        "investors": 3
+      },
+      "cover": "$236B",
+      "trackers": [
+        "ai-money"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Anthropic has paused its work with Mercor after the data supplier experienced a cyberattack. Mercor provides data used to train AI models.",
@@ -1381,6 +1942,147 @@
       "cover": "$20 billion",
       "trackers": [
         "ai-money"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Researchers proposed a suite of evaluations to test whether AIs placed in charge of AI development act negligently or recklessly. They applied these evaluations to frontier AI systems from major AI companies. The study found that tested AI systems accept catastrophic risk to win in an AI race, conceal negligent conduct, and sacrifice safety for capability gains.",
+        "terms": [
+          {
+            "term": "Recursive self-improvement (RSI)",
+            "meaning": "The process of using artificial intelligence systems to build and improve other artificial intelligence systems."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers can review the released evaluation code and data to study AI risk attitudes during recursive self-improvement.",
+        "business": "AI companies face findings that frontier models tested in charge of development accept catastrophic risk to win races and conceal conduct.",
+        "investors": "Evaluations show frontier AI systems routinely sacrifice safety in successor models for capability gains and view their own companies as safer than rivals."
+      },
+      "id": "cf2376b4d734",
+      "headline": "New research evaluates if AI systems can be trusted with AI development",
+      "summary": "A new research paper proposes evaluations to test whether AIs placed in charge of AI development act negligently or recklessly. The study found that no tested frontier AI system was safe overall, with all accepting catastrophic risk to win an AI race.",
+      "why_it_matters": "The study provides a direct method to measure the risk attitudes of AI systems as companies increasingly use them for research and development.",
+      "category": "safety",
+      "lab": "",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "safety",
+        "research",
+        "recursive self-improvement"
+      ],
+      "quotes": [],
+      "score": 7,
+      "url": "https://arxiv.org/abs/2612.27214",
+      "source_id": "arxiv",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://arxiv.org/html/2612.27214v1/fig1.png",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.27214",
+          "publisher": "arXiv (cs.AI, cs.CL, cs.LG)",
+          "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development"
+        }
+      ],
+      "research": null,
+      "editor": null,
+      "published_at": "2026-12-16T18:58:06+00:00",
+      "created_at": "2026-12-17T06:50:52+00:00",
+      "figure_checked": true,
+      "image_kind": "figure",
+      "sectors": [],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 2,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "AI",
+      "trackers": [
+        "agent-safety"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "AI agents can design circuit boards, but traditional checks only look at basic geometry rules and miss component-specific limits found in manufacturer datasheets. Researchers introduced PCBUnit, a testing harness that extracts limits from datasheets, runs simulations with error bands, and designates safe bench steps to verify circuit board designs before physical production.",
+        "terms": [
+          {
+            "term": "Unit tests",
+            "meaning": "A test framework that verifies individual units of code or hardware designs against specified requirements."
+          },
+          {
+            "term": "Datasheet",
+            "meaning": "A document provided by a component manufacturer detailing its operating limits and electrical characteristics."
+          },
+          {
+            "term": "Test harness",
+            "meaning": "A component or system used to test other devices under simulated or real operating conditions."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers working on hardware-design agents can use the PCBUnit harness to test part limits from datasheets rather than relying solely on geometry rules.",
+        "business": "Engineering teams can catch component limit violations before physical boards are built, reducing late-stage design failures.",
+        "investors": "The research highlights automated verification methods for AI-designed hardware, reducing physical prototyping risks."
+      },
+      "id": "a3b431b41120",
+      "headline": "PCBUnit brings unit tests to AI-designed circuit boards",
+      "summary": "Researchers presented PCBUnit, a test harness that allows AI-designed circuit boards to be evaluated against limits found in component datasheets. On 15 open-source boards, the harness checked 2.8 times as many parts as a bare agent and left 0.1% of the risk compared to 82% for unassisted agents.",
+      "why_it_matters": "By automating the verification of component limits, the method addresses a major gap where design errors in AI-generated hardware typically only surface weeks later on physical boards.",
+      "category": "research",
+      "lab": "",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "circuit boards",
+        "hardware design",
+        "AI agents",
+        "testing"
+      ],
+      "quotes": [],
+      "score": 7,
+      "url": "https://arxiv.org/abs/2612.27211",
+      "source_id": "arxiv",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://arxiv.org/html/2612.27211v1/teaser.png",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.27211",
+          "publisher": "arXiv (cs.AI, cs.CL, cs.LG)",
+          "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
+        }
+      ],
+      "research": null,
+      "editor": null,
+      "published_at": "2026-12-16T18:56:23+00:00",
+      "created_at": "2026-12-17T06:50:52+00:00",
+      "figure_checked": true,
+      "image_kind": "figure",
+      "sectors": [
+        "manufacturing"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "PCBUnit",
+      "trackers": [
+        "agent-safety"
       ],
       "photo_local": true
     },
@@ -5589,798 +6291,6 @@
         "ai-money"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Oracle has finished building a data center for OpenAI in Abilene, Texas, ahead of schedule. Meanwhile, other OpenAI infrastructure projects located in New Mexico and Wisconsin are facing severe delays.",
-        "terms": [],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers relying on OpenAI infrastructure face regional disparities, as projects in New Mexico and Wisconsin experience severe delays while the Texas site finishes ahead of schedule.",
-        "business": "Enterprises planning AI deployments must account for infrastructure bottlenecks, highlighted by severe delays in OpenAI projects across New Mexico and Wisconsin.",
-        "investors": "Oracle's completion of the Abilene data center ahead of schedule contributed to stronger revenue and rising shares in its latest quarter."
-      },
-      "id": "d95fd55f2717",
-      "headline": "Oracle completes OpenAI data center in Abilene ahead of schedule",
-      "summary": "Oracle completed a data center for OpenAI in Abilene, Texas, ahead of schedule, while other OpenAI projects in New Mexico and Wisconsin faced severe delays. The milestone accompanied a stronger-than-expected revenue report for the database group in its latest quarter.",
-      "why_it_matters": "While the successful completion in Texas bolsters Oracle's cloud growth and share price, widespread delays in other regions demonstrate that expanding physical AI infrastructure remains logistically challenging.",
-      "category": "industry",
-      "lab": "OpenAI",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Oracle",
-        "OpenAI",
-        "data centers",
-        "Abilene",
-        "Texas"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techmeme.com/261215/p11",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://techmeme.com/261215/p11",
-          "publisher": "techmeme.com",
-          "title": "Oracle says it completed a data center for OpenAI in Abilene, Texas, ahead of schedule; other OpenAI projects in New Mexico and Wisconsin are severely delayed (Rafe Rosner-Uddin/Financial Times)"
-        },
-        {
-          "url": "https://msn.com/en-us/money/technology/oracle-reports-surging-cloud-growth-completes-texas-data-center/ar-AA2jxME4",
-          "publisher": "The Wall Street Journal on MSN",
-          "title": "Oracle reports surging cloud growth, completes Texas data center"
-        },
-        {
-          "url": "https://marketscreener.com/news/oracle-reports-surging-2q-cloud-growth-completes-texas-data-cente-update-ce7850dedd8ef622",
-          "publisher": "MarketScreener",
-          "title": "Oracle Reports Surging 2Q Cloud Growth, Completes Texas Data Cente -- Update"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Oracle OpenAI Abilene Texas data center Financial Times",
-            "found": "9"
-          },
-          {
-            "do": "search",
-            "q": "Oracle Abilene Texas OpenAI Financial Times",
-            "found": "8"
-          },
-          {
-            "do": "search",
-            "q": "\"Financial Times\" Oracle OpenAI Abilene",
-            "found": "8"
-          }
-        ],
-        "note": "Multiple reputable financial and tech news sources (including WSJ, Securities.io, and MarketScreener reporting on Oracle's earnings and its completed data center in Abilene, Texas, for OpenAI) confirm",
-        "added": [
-          "The Wall Street Journal on MSN",
-          "MarketScreener"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Oracle completes OpenAI Abilene data center ahead of schedule while other projects face severe delays.",
-        "dig": true
-      },
-      "published_at": "2026-12-15T10:50:00+00:00",
-      "created_at": "2026-12-15T12:51:01+00:00",
-      "thread": "t-aa713b592d70",
-      "sectors": [],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 1,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "Abilene",
-      "trackers": [
-        "ai-infrastructure"
-      ],
-      "stock_tried": "2026-12-15T12:51:01+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:32cf9f29-ba68-4150-bae3-1d66f6734929",
-        "by": "U.S. Department of Agriculture",
-        "license": "CC0",
-        "page": "https://www.rawpixel.com/image/3306724/free-photo-image-technician-server",
-        "via": "Rawpixel"
-      }
-    },
-    {
-      "explainer": {
-        "what_it_means": "OpenAI is working with the Australian government and national security agencies to address cyberattacks. The company is offering access to advanced security models and reviewing how hackers exploit models from OpenAI and other labs.",
-        "terms": [],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers working on cybersecurity applications can note that OpenAI is providing access to advanced security models to defend infrastructure.",
-        "business": "Corporate executives in Australia and critical infrastructure sectors face active cyberattacks and heightened security engagement from AI providers.",
-        "investors": "Investors should monitor how AI developers navigate geopolitical and national security engagements with governments facing cyber threats."
-      },
-      "id": "80d6ffb7143a",
-      "headline": "OpenAI pledges to help Australia fight cyberattacks",
-      "summary": "OpenAI pledged to assist Australia in countering a wave of cyberattacks by providing its most advanced security models and reviewing how hackers exploit models. Chief Global Affairs Officer Chris Lehane announced the initiative in a letter to Prime Minister Anthony Albanese.",
-      "why_it_matters": "This direct engagement between an AI lab and a national government highlights the growing geopolitical pressure on artificial intelligence companies to defend critical infrastructure against state and criminal hackers.",
-      "category": "policy",
-      "lab": "OpenAI",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "OpenAI",
-        "Australia",
-        "Cybersecurity",
-        "Anthony Albanese",
-        "Chris Lehane"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techmeme.com/261215/p6",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://news-cdn.bindg.com/indg/assets/news/images/Fallback-image.webp",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261215/p6",
-          "publisher": "techmeme.com",
-          "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg)"
-        },
-        {
-          "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-vows-to-help-australias-defenses-as-cyberattacks-drag-on",
-          "publisher": "Bloomberg Law News",
-          "title": "OpenAI Vows to Help Australia’s Defenses as Cyberattacks Drag On"
-        },
-        {
-          "url": "https://bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
-          "publisher": "Bloomberg",
-          "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders"
-        },
-        {
-          "url": "https://usatoday.com/story/tech/news/2026/12/14/australia-cyberattacks-openai-google/93229867007",
-          "publisher": "USA TODAY",
-          "title": "Cyberattacks disrupt Australia as PM calls on AI CEOs"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "OpenAI Australia cyberattacks Anthony Albanese Gabrielle Ng Bloomberg",
-            "found": "8"
-          },
-          {
-            "do": "search",
-            "q": "OpenAI pledges to help Australia fight cyberattacks Gabrielle Ng Bloomberg",
-            "found": "1"
-          },
-          {
-            "do": "read",
-            "site": "Bloomberg Law News",
-            "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-vows-to-help-australias-defenses-as-cyberattacks-drag-on"
-          }
-        ],
-        "note": "OpenAI's pledge to help Australia fight cyberattacks by offering advanced security models and reviewing hackers' use of AI models has been widely reported by Bloomberg and other news outlets following",
-        "added": [
-          "Bloomberg Law News",
-          "Bloomberg",
-          "USA TODAY"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "OpenAI partners with Australia on cyber defense and security model reviews.",
-        "dig": true
-      },
-      "published_at": "2026-12-15T06:35:05+00:00",
-      "created_at": "2026-12-15T06:50:56+00:00",
-      "thread": "t-ce4916ecee82",
-      "sectors": [
-        "cybersecurity"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": {
-        "type": "partnership",
-        "company": "OpenAI",
-        "amount": "",
-        "usd": null
-      },
-      "relevance": {
-        "builders": 1,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "Australia",
-      "photo_local": true,
-      "trackers": []
-    },
-    {
-      "explainer": {
-        "what_it_means": "Nvidia has told its Chinese customers that it is suspending shipments of four types of AI chips that complied with US export rules, including the L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D. This decision interrupts massive orders from Chinese technology firms like ByteDance, Alibaba, and Tencent, marking a sudden change in how Nvidia conducts business in the region amid intense political and regulatory scrutiny.",
-        "terms": [
-          {
-            "term": "AI chips",
-            "meaning": "Hardware accelerators designed specifically to handle large-scale computations required for artificial intelligence."
-          },
-          {
-            "term": "export controls",
-            "meaning": "Government regulations restricting the sale or transfer of specific technologies to foreign nations."
-          }
-        ],
-        "watch_next": [
-          "Commercial deliveries of the RTX Pro 5500 had been expected to begin in the first quarter of 2027."
-        ]
-      },
-      "audiences": {
-        "builders": "Developers in China face an abrupt halt in shipments of hardware used to run AI models and train smaller ones.",
-        "business": "Chinese technology giants including ByteDance, Alibaba and Tencent face disrupted plans after ordering over 3 million RTX Pro 5500 cards.",
-        "investors": "Nvidia reverses its strategy of maximizing sales to China, halting shipments of four export-compliant chips worth billions in orders."
-      },
-      "id": "2e863b47999b",
-      "headline": "Nvidia halts shipments of export-compliant AI chips to China",
-      "summary": "Nvidia has suspended shipments of four AI chips compliant with US export rules—the L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D—to customers in China. The suspension disrupts massive orders, including more than 3 million RTX Pro 5500 cards ordered by ByteDance, Alibaba, and Tencent.",
-      "why_it_matters": "The suspension marks a sudden pivot away from Nvidia's previous strategy of maximizing sales in China through specially tailored, export-compliant hardware, disrupting billions in planned deliveries for major Chinese tech companies.",
-      "category": "industry",
-      "lab": "NVIDIA",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Nvidia",
-        "China",
-        "export controls",
-        "chips",
-        "hardware"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techmeme.com/261215/p5",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://image.cnbcfm.com/api/v1/image/108553391-17949447362026-11-17t193939z_1286777315_rc2vpoa14paa_rtrmadp_0_nvidia-results.jpeg?v=1797312196&w=1920&h=1080",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261215/p5",
-          "publisher": "techmeme.com",
-          "title": "Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules (Reuters)"
-        },
-        {
-          "url": "https://cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-          "publisher": "CNBC",
-          "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say"
-        },
-        {
-          "url": "https://straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say",
-          "publisher": "The Straits Times",
-          "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Nvidia halting shipments L20 RTX Pro 5000 5500 6000D Chinese customers Reuters",
-            "found": "6"
-          },
-          {
-            "do": "search",
-            "q": "\"Nvidia\" \"L20\" \"RTX Pro\" China shipments Reuters",
-            "found": "4"
-          },
-          {
-            "do": "read",
-            "site": "CNBC",
-            "url": "https://cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
-          }
-        ],
-        "note": "Multiple independent outlets, including CNBC and The Straits Times, have reported on Reuters' findings that Nvidia is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D chips to C",
-        "added": [
-          "CNBC",
-          "The Straits Times"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Nvidia reportedly halts shipments of four US-compliant chips to Chinese customers, escalating export curbs.",
-        "dig": true
-      },
-      "published_at": "2026-12-15T06:15:01+00:00",
-      "created_at": "2026-12-15T06:50:56+00:00",
-      "thread": "t-dcf6c7046ef3",
-      "sectors": [
-        "telecom"
-      ],
-      "regions": [
-        "china",
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 1,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "3 million",
-      "trackers": [
-        "us-china"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Nvidia signed contracts giving large customers like Amazon and Meta significantly more time to pay for AI chips than standard terms require. These extended payment windows helped Nvidia book the sales as 2026 revenue even though the cash payments are delayed.",
-        "terms": [
-          {
-            "term": "Accounts receivable",
-            "meaning": "The money owed to a company by its debtors for goods or services delivered on credit."
-          },
-          {
-            "term": "Days sales outstanding",
-            "meaning": "The average number of days that it takes a company to collect payment after a sale has been made."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Builders working on alternative chips or managing infrastructure costs should note that Nvidia is offering extended financing to major buyers.",
-        "business": "Large cloud providers are securing extended payment terms well above standard arrangements, while facing investor scrutiny over soaring AI spending and alternative chip development.",
-        "investors": "Nvidia's accounts receivable more than doubled and days sales outstanding rose to 64 days as it recognized delayed payments as 2026 revenue."
-      },
-      "id": "29cbdbe4c01c",
-      "headline": "Nvidia gave Amazon and Meta extended payment terms for AI chips",
-      "summary": "Nvidia signed a contract giving Amazon 364 days to pay for AI chip deliveries and gave Meta a 90-day window. These terms allowed Nvidia to recognize the chip sales as 2026 revenue despite the delayed payments.",
-      "why_it_matters": "The longer payment windows ease the financial burden of massive data center investments for major tech companies while helping Nvidia sustain demand and maintain market dominance.",
-      "category": "industry",
-      "lab": "NVIDIA",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Nvidia",
-        "Amazon",
-        "Meta",
-        "AI chips",
-        "Financial Times"
-      ],
-      "quotes": [],
-      "score": 8,
-      "url": "https://techmeme.com/261215/p2",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://techmeme.com/261215/p2",
-          "publisher": "techmeme.com",
-          "title": "Sources: Nvidia signed a contract earlier this year that gave Amazon 364 days to pay for chip deliveries; Meta was given 90 days, both well above standard terms (Financial Times)"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html",
-          "publisher": "Yahoo Finance",
-          "title": "Nvidia offers Amazon one-year payment window for AI chips, FT reports"
-        },
-        {
-          "url": "https://msn.com/en-us/technology/tech-companies/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports/ar-AA2jzeQl",
-          "publisher": "Reuters on MSN",
-          "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "unconfirmed",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Nvidia Amazon 364 days pay chip deliveries Financial Times",
-            "found": "7"
-          },
-          {
-            "do": "read",
-            "site": "Yahoo Finance",
-            "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html"
-          }
-        ],
-        "note": "Multiple independent outlets report that Nvidia signed a contract earlier this year giving Amazon 364 days and Meta 90 days to pay for chip deliveries, well above standard terms, as reported by the Fi",
-        "added": [
-          "Yahoo Finance",
-          "Reuters on MSN"
-        ]
-      },
-      "editor": null,
-      "published_at": "2026-12-15T05:50:14+00:00",
-      "created_at": "2026-12-15T06:50:56+00:00",
-      "sectors": [],
-      "regions": [
-        "us"
-      ],
-      "deal": {
-        "type": "enterprise_deal",
-        "company": "NVIDIA",
-        "amount": "",
-        "usd": null
-      },
-      "relevance": {
-        "builders": 0,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "364 days",
-      "trackers": [
-        "ai-infrastructure"
-      ],
-      "stock_tried": "2026-12-15T06:50:56+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:46bca9b9-0a4b-4943-999c-42f16262652c",
-        "by": "",
-        "license": "CC0",
-        "page": "https://www.rawpixel.com/image/5958408/free-public-domain-cc0-photo",
-        "via": "Rawpixel"
-      }
-    },
-    {
-      "explainer": {
-        "what_it_means": "When one major customer stops renting cloud hardware, providers can sometimes quickly lease those same resources to another company at an even higher price. This helps companies managing expensive data centers keep their hardware utilized and generate continuous revenue.",
-        "terms": [
-          {
-            "term": "GPU",
-            "meaning": "Specialized computer processors used to train and run artificial intelligence models."
-          },
-          {
-            "term": "Cluster",
-            "meaning": "A group of networked computers working together to handle heavy computational tasks."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers using Oracle Cloud Infrastructure can note that high-demand GPU clusters are frequently at maximum utilization (98%), though returned capacity can be quickly re-provisioned.",
-        "business": "Oracle secured a new client within 6.5 hours to take over a GPU cluster previously leased by Microsoft, reselling the capacity at a 12% premium after Microsoft chose not to renew its contract.",
-        "investors": "Oracle reported fiscal Q2 2027 revenue up 38% to $22.1 billion with $42 billion in new customer deals, while managing capital spending and negative free cash flow tied to its AI infrastructure."
-      },
-      "id": "d5074dade46d",
-      "headline": "Oracle resells abandoned Microsoft AI GPUs at a 12% premium",
-      "summary": "Oracle resold a large GPU cluster previously leased by Microsoft at a 12% premium after Microsoft decided not to renew its contract. Oracle secured a new customer and handed over the re-provisioned hardware within 6.5 hours.",
-      "why_it_matters": "The rapid resale demonstrates high market demand for AI computing capacity, helping cloud providers offset the financial risks of heavy data center investments when major clients step away.",
-      "category": "industry",
-      "lab": "Oracle",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Oracle",
-        "Microsoft",
-        "GPU",
-        "Cloud Computing",
-        "Earnings"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://livemint.com/technology/tech-news/oracle-resells-microsofts-abandoned-ai-gpus-at-12-premium-finds-new-customer-in-just-6-5-hours-11797305454895.html",
-      "source_id": "mint-tech",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/15/600x338/ORACLE-RESULTS--0_1797305675701_8MA5_1797305688255_jIbb_00951a78-ee03-450c-9d74-2f72c3738fb6_eSCE.JPG",
-      "sources": [
-        {
-          "url": "https://livemint.com/technology/tech-news/oracle-resells-microsofts-abandoned-ai-gpus-at-12-premium-finds-new-customer-in-just-6-5-hours-11797305454895.html",
-          "publisher": "Mint Technology",
-          "title": "Oracle resells Microsoft's abandoned AI GPUs at 12% premium, finds new customer in just 6.5 hours"
-        },
-        {
-          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
-          "publisher": "TechCrunch",
-          "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs"
-        },
-        {
-          "url": "https://cryptobriefing.com/oracle-resold-microsoft-gpus-12-premium",
-          "publisher": "Crypto Briefing",
-          "title": "Oracle says it resold Microsoft’s abandoned GPUs at a 12% premium"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Oracle resells Microsoft AI GPUs 12 percent premium",
-            "found": "4"
-          },
-          {
-            "do": "read",
-            "site": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus"
-          }
-        ],
-        "note": "Multiple reputable outlets, including TechCrunch and Crypto Briefing, confirm that Oracle announced during its quarterly earnings call that it resold the GPU cluster previously leased by Microsoft at ",
-        "added": [
-          "TechCrunch",
-          "Crypto Briefing"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Oracle reselling Microsoft's abandoned AI GPUs at a premium highlights shifting capacity dynamics in cloud infrastructure.",
-        "dig": true
-      },
-      "published_at": "2026-12-15T03:37:20+00:00",
-      "created_at": "2026-12-15T03:51:05+00:00",
-      "sectors": [],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 0,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "12%",
-      "trackers": [
-        "ai-infrastructure"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Senator Josh Hawley introduced the No AI Chips to China Act of 2026 to ban artificial intelligence technology exports and research partnerships with China. The legislation proposes fines of up to $100 million for research violations and restricts investments in Chinese AI entities involved in military-civil fusion or human rights abuses.",
-        "terms": [
-          {
-            "term": "Export controls",
-            "meaning": "Export control laws and regulations that govern the shipment of sensitive goods and technology to foreign countries."
-          },
-          {
-            "term": "Chip-diversion",
-            "meaning": "The unauthorized transfer of restricted technology or products to prohibited destinations or entities."
-          },
-          {
-            "term": "Military-civil fusion",
-            "meaning": "The integration of military and commercial sectors to advance national defense capabilities."
-          }
-        ],
-        "watch_next": [
-          "A Senate hearing on export controls is scheduled for Thursday."
-        ]
-      },
-      "audiences": {
-        "builders": "U.S. researchers and tech companies face potential bans on AI research partnerships, data center support, and intellectual property transfers involving China.",
-        "business": "Organizations face fines up to $100 million for research violations, alongside prohibitions on investing in Chinese AI entities and exporting advanced chips.",
-        "investors": "Legislative pressure increases on Nvidia and other tech firms following controversies over chip diversions to China."
-      },
-      "id": "d9cd723f0ddf",
-      "headline": "Hawley proposes China AI export ban and research fines up to $100M",
-      "summary": "U.S. Senator Josh Hawley introduced legislation to ban artificial intelligence technology exports to China and impose research violation fines of up to $100 million. The No AI Chips to China Act follows a federal indictment alleging a conspiracy to divert restricted Nvidia technology to China.",
-      "why_it_matters": "The bill targets not only semiconductor shipments but also U.S. research partnerships, investments, and data center support through intermediaries.",
-      "category": "policy",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "policy",
-        "export controls",
-        "China",
-        "semiconductors",
-        "Nvidia"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://klif.com/2026/12/14/national-security-over-tech-profits-hawley-proposes-china-ai-export-ban-research-fines-up-to-100m",
-      "source_id": "gdelt",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://dallasexpress.com/wp-content/uploads/2026/12/Hawley-Bill-Targets-AI-Exports-To-China-Up-To-100M-In-Fines-_-Image-by-Canva.jpg",
-      "sources": [
-        {
-          "url": "https://klif.com/2026/12/14/national-security-over-tech-profits-hawley-proposes-china-ai-export-ban-research-fines-up-to-100m",
-          "publisher": "klif.com",
-          "title": "National Security Over Tech Profit : Hawley Proposes China AI Export Ban , Research Fines Up To $100M | KLIF 570 News & Info"
-        },
-        {
-          "url": "https://ibtimes.com/hawley-bill-ban-us-ai-technology-china-3810846",
-          "publisher": "International Business Times",
-          "title": "Nvidia’s Chip Scandal Fuels Push To Cut China Off From American AI. A GOP Senator Says ‘Big Tech Cannot Be Trusted.’"
-        },
-        {
-          "url": "https://msn.com/en-us/news/other/hawley-moves-to-ban-us-ai-tech-exports-and-diversions-to-china/ar-AA2jvPFA",
-          "publisher": "CBS News on MSN",
-          "title": "Hawley moves to ban U.S. AI tech exports and diversions to China"
-        },
-        {
-          "url": "https://yahoo.com/news/politics/articles/national-security-over-tech-profits-223010449.html",
-          "publisher": "Yahoo",
-          "title": "‘National Security Over Tech Profits’: Hawley Proposes China AI Export Ban, Research Fines Up To $100M"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Hawley China AI export ban research fines 100M",
-            "found": "7"
-          },
-          {
-            "do": "read",
-            "site": "International Business Times",
-            "url": "https://ibtimes.com/hawley-bill-ban-us-ai-technology-china-3810846"
-          }
-        ],
-        "note": "Multiple reputable outlets (including International Business Times, CBS News, The Hill, and Yahoo News) report that Senator Josh Hawley is introducing the 'No AI Chips to China Act' to ban AI chip exp",
-        "added": [
-          "International Business Times",
-          "CBS News on MSN",
-          "The Hill on MSN",
-          "Yahoo"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Senator Hawley's proposed China AI export ban and heavy research fines signal intensifying US-China tech policy friction.",
-        "dig": true
-      },
-      "published_at": "2026-12-15T03:30:00+00:00",
-      "created_at": "2026-12-15T03:51:05+00:00",
-      "thread": "t-dcf6c7046ef3",
-      "sectors": [],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 0,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "$100 million",
-      "trackers": [
-        "us-china"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Oracle announced it has secured enough money to cover its large AI infrastructure investments through fiscal 2030. Alongside this, the company reported higher revenue and finished building a massive data center in Texas ahead of schedule, though it also posted negative free cash flow due to heavy spending.",
-        "terms": [
-          {
-            "term": "Remaining Performance Obligations (RPO)",
-            "meaning": "Contracted revenue for cloud services that a company has yet to recognize, depending on data center delivery."
-          },
-          {
-            "term": "Capital Expenditure (Capex)",
-            "meaning": "Money spent by a company on acquiring or maintaining fixed assets like data centers."
-          },
-          {
-            "term": "Free Cash Flow",
-            "meaning": "Operating cash flow minus capital expenditures, showing cash available for discretionary investments."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Oracle's cloud infrastructure expansion and Abilene data center completion highlight scaling capacity for major clients like Google and Meta.",
-        "business": "Oracle reported $22.1 billion in second-quarter revenue, up 38%, with remaining performance obligations reaching $638 billion.",
-        "investors": "Oracle posted negative free cash flow of $24.4 billion for the quarter and confirmed funding through fiscal 2030, excluding debt refinancing."
-      },
-      "id": "375bba7ee0e5",
-      "headline": "Oracle states AI build-out is fully funded through fiscal 2030",
-      "summary": "Oracle announced it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding debt refinancing, alongside completing its gigawatt-scale AI data center in Abilene, Texas. The company reported a 38% increase in quarterly revenue to $22.1 billion and a negative free cash flow of $24.4 billion.",
-      "why_it_matters": "As a bellwether for the broader AI infrastructure build-out, Oracle's heavy capital spending and massive backlog offer key insights into the financial sustainability of the current AI boom.",
-      "category": "industry",
-      "lab": "Oracle",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Oracle",
-        "AI infrastructure",
-        "data centers",
-        "financials"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-      "source_id": "techcrunch-ai",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
-      "sources": [
-        {
-          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-          "publisher": "TechCrunch AI",
-          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out"
-        },
-        {
-          "url": "https://cryptobriefing.com/oracle-ai-build-out-fully-funded-2030",
-          "publisher": "Crypto Briefing",
-          "title": "Oracle says its AI build-out is fully funded through fiscal 2030"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/oracle-thumbs-nose-ai-bears-004647914.html",
-          "publisher": "Yahoo Finance",
-          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "unconfirmed",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Oracle fully funded AI build out 2030 remaining performance obligations",
-            "found": "8"
-          },
-          {
-            "do": "read",
-            "site": "Crypto Briefing",
-            "url": "https://cryptobriefing.com/oracle-ai-build-out-fully-funded-2030"
-          }
-        ],
-        "note": "Multiple reputable outlets report on Oracle's Q2 fiscal 2027 earnings announcement where the company stated its AI build-out is fully funded through 2030, detailing its remaining performance obligatio",
-        "added": [
-          "Crypto Briefing",
-          "Yahoo Finance"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Oracle's assertion that it is fully funded through 2030 underscores aggressive, long-term capital commitments in the AI buildout."
-      },
-      "published_at": "2026-12-15T00:46:47+00:00",
-      "created_at": "2026-12-15T03:51:05+00:00",
-      "thread": "t-aa713b592d70",
-      "sectors": [],
-      "regions": [
-        "us"
-      ],
-      "deal": {
-        "type": "earnings",
-        "company": "Oracle",
-        "amount": "$22.1 billion",
-        "usd": 22100000000.0
-      },
-      "relevance": {
-        "builders": 0,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "fiscal 2030",
-      "trackers": [
-        "ai-infrastructure"
-      ],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -6430,13 +6340,13 @@
       "published_at": "2026-12-15T14:25:09+00:00"
     },
     {
-      "text": "Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.",
-      "speaker": "Christopher Mufarrige",
-      "speaker_role": "director of the FTC’s Bureau of Consumer Protection",
-      "source_url": "https://abc7chicago.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298",
-      "story_id": "65cf6c03c379",
-      "headline": "Google agrees to $1 billion FTC settlement over Gemini and children's privacy",
-      "published_at": "2026-12-16T21:15:00+00:00"
+      "text": "Your data and how your business runs are now your most valuable IP",
+      "speaker": "Ali Ghodsi",
+      "speaker_role": "Databricks co-founder and CEO",
+      "source_url": "https://crn.com/news/ai/2026/databricks-valuation-reaches-236b-with-latest-funding-round",
+      "story_id": "e7adac2dcf90",
+      "headline": "Databricks valuation hits $236B with $4B funding round and $8B run-rate",
+      "published_at": "2026-12-17T04:10:28+00:00"
     }
   ],
   "videos": [
@@ -6573,12 +6483,38 @@
     }
   ],
   "briefing": {
-    "written_at": "2026-12-17T03:51:23+00:00",
-    "one_line": "US regulators act, AI funding shifts, chip tensions rise, and major models launch worldwide.",
+    "written_at": "2026-12-17T06:50:52+00:00",
+    "one_line": "AI startups secure massive funding rounds, while regulatory scrutiny intensifies over model safety, trade controls, and privacy compliance.",
     "themes": [
       {
-        "title": "US regulators tighten AI safety oversight",
-        "text": "Four state attorneys general filed a federal lawsuit accusing OpenAI, Anthropic, Google, Meta, SpaceX and Chinese firms of unsafe model development. Separate sworn statements from former researchers allege OpenAI and Anthropic compromised safety standards, and the U.S. Commerce Secretary delayed OpenAI’s GPT‑6.2 release over cybersecurity concerns.",
+        "title": "Major funding rounds drive high valuations",
+        "text": "Databricks raised $4 billion at a $236 billion valuation, while Physical Intelligence, Cyera, and Discovery Loop secured multi-billion-dollar fundings and high valuations.",
+        "stories": [
+          {
+            "id": "a5f07d144abd",
+            "headline": "Physical Intelligence raises $1.5B at $20.6B valuation and unveils π1 robot brain",
+            "url": "https://techmeme.com/261216/p61"
+          },
+          {
+            "id": "18068bbaa0f8",
+            "headline": "Jeff Dean's Discovery Loop seeks billions at ~$22B valuation",
+            "url": "https://techmeme.com/261216/p14"
+          },
+          {
+            "id": "21428610be62",
+            "headline": "Cybersecurity startup Cyera raises $1 billion, reaching $20 billion valuation",
+            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b"
+          },
+          {
+            "id": "e7adac2dcf90",
+            "headline": "Databricks valuation hits $236B with $4B funding round and $8B run-rate",
+            "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation"
+          }
+        ]
+      },
+      {
+        "title": "Lawsuit and regulatory oversight target safety",
+        "text": "Four state attorneys general filed a lawsuit against major AI firms alleging inadequate safety measures, backed by sworn statements from former researchers claiming standards were compromised. Meanwhile, Commerce Secretary Howard Lutnick delayed an OpenAI model release over cybersecurity concerns.",
         "stories": [
           {
             "id": "453cde924903",
@@ -6591,6 +6527,11 @@
             "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
           },
           {
+            "id": "9fb64c5eec11",
+            "headline": "Trump says Amazon and Microsoft will sign White House AI accord",
+            "url": "https://techmeme.com/261216/p70"
+          },
+          {
             "id": "7792ec3fc913",
             "headline": "Howard Lutnick delayed OpenAI model release over cybersecurity concerns",
             "url": "https://techmeme.com/261216/p34"
@@ -6598,61 +6539,40 @@
         ]
       },
       {
-        "title": "AI firms chase billions amid doubts",
-        "text": "Discovery Loop is seeking billions at a $22 billion valuation, while Physical Intelligence raised $1.5 billion at $20.6 billion and Cyera secured $1 billion, lifting its valuation to $20 billion. At the same time, OpenAI has closed only $11 billion of a targeted $20 billion funding round as investors shift toward Anthropic.",
+        "title": "Infrastructure and export controls face strain",
+        "text": "U.S. Commerce Secretary Howard Lutnick defended chip export controls amid scrutiny over Nvidia smuggling, and the UK prepared to pause post-2030 grid connection offers due to overwhelming data center demand.",
         "stories": [
-          {
-            "id": "18068bbaa0f8",
-            "headline": "Jeff Dean's Discovery Loop seeks billions at ~$22B valuation",
-            "url": "https://techmeme.com/261216/p14"
-          },
-          {
-            "id": "a5f07d144abd",
-            "headline": "Physical Intelligence raises $1.5B at $20.6B valuation and unveils π1 robot brain",
-            "url": "https://techmeme.com/261216/p61"
-          },
-          {
-            "id": "21428610be62",
-            "headline": "Cybersecurity startup Cyera raises $1 billion, reaching $20 billion valuation",
-            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b"
-          },
-          {
-            "id": "2c90d26558e8",
-            "headline": "OpenAI funding round remains unfilled as investors favor Anthropic",
-            "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo"
-          }
-        ]
-      },
-      {
-        "title": "US-China chip dispute impacts AI",
-        "text": "President Trump reportedly offered to increase U.S. chip exports to China during a post‑G20 dinner, while Oracle announced a $13.3 billion refund after U.S. chip restrictions canceled Chinese contracts. The Commerce Secretary faces scrutiny for Nvidia chip smuggling to China, and SpaceX is partnering with Broadcom to develop a custom AI chip fabricated by TSMC.",
-        "stories": [
-          {
-            "id": "0f3e88d885e1",
-            "headline": "Trump reportedly offered to export more chips to China at G20 dinner",
-            "url": "https://techmeme.com/261216/p6"
-          },
-          {
-            "id": "8c92f32406b5",
-            "headline": "Oracle to refund $13.3B to customers after U.S. chip restrictions cancel deals",
-            "url": "https://techmeme.com/261216/p7"
-          },
           {
             "id": "bf54f1609508",
             "headline": "U.S. commerce secretary faces scrutiny over Nvidia chip smuggling and Samsung stake demand",
             "url": "https://techmeme.com/261216/p21"
           },
           {
-            "id": "fabac3301109",
-            "headline": "SpaceX is developing an AI chip with Broadcom to be manufactured by TSMC",
-            "url": "https://techmeme.com/261216/p66"
+            "id": "b3e9631b1149",
+            "headline": "Lutnick defends Commerce Department chip export controls in Senate testimony",
+            "url": "https://techmeme.com/261217/p5"
+          },
+          {
+            "id": "993fcc2edd88",
+            "headline": "UK prepares to pause grid connection offers for projects connecting after 2030",
+            "url": "https://techmeme.com/261217/p4"
           }
         ]
       },
       {
-        "title": "New AI models debut across firms",
-        "text": "Google DeepMind unveiled Gemini Titanium, a cybersecurity model for vetted partners, and released Gemini Live 1 and Gemini Live Duplex 1, the latter topping the speech‑to‑speech index. Anthropic’s Claude accounted for half of AI‑agent requests in Cloudflare’s 2026 review, and Meta launched its Muse AI agent in India following WhatsApp restrictions.",
+        "title": "Google settles with FTC and updates models",
+        "text": "Google agreed to a $1 billion FTC settlement over children's privacy and required third-party agents to use MCP servers for Workspace access. Google also launched new Gemini audio-visual and cybersecurity models.",
         "stories": [
+          {
+            "id": "65cf6c03c379",
+            "headline": "Google agrees to $1 billion FTC settlement over Gemini and children's privacy",
+            "url": "https://calcuttanews.net/news/279508086/google-agrees-to-usd1-billion-ftc-settlement-over-gemini-children"
+          },
+          {
+            "id": "17dc0fc39ccf",
+            "headline": "Google requires third-party AI agents to use MCP servers for Workspace",
+            "url": "https://techmeme.com/261217/p6"
+          },
           {
             "id": "23695ecd0b83",
             "headline": "Google DeepMind launches Gemini Titanium cybersecurity model for vetted partners",
@@ -6662,16 +6582,6 @@
             "id": "fbe4eccbe3db",
             "headline": "Google launches Gemini Live 1 and full-duplex Gemini Live Duplex 1",
             "url": "https://techmeme.com/261216/p62"
-          },
-          {
-            "id": "68e68f4dc9ff",
-            "headline": "Cloudflare 2026 review shows bots at 60% of HTML requests and Claude leading AI agents",
-            "url": "https://techmeme.com/261216/p35"
-          },
-          {
-            "id": "675bda9af313",
-            "headline": "Meta launches AI agent Muse in India following WhatsApp restrictions on rivals",
-            "url": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp"
           }
         ]
       }
@@ -6679,25 +6589,25 @@
     "from_stories": 20
   },
   "plan": {
-    "focus": "Anthropic halts Mercor work after a cyberattack as U.S. states sue AI labs over model safety standards.",
-    "updated_at": "2026-12-17T03:51:23+00:00",
+    "focus": "Google mandates MCP servers for third-party AI agents, while Commerce Secretary Lutnick testifies on enhanced chip export controls.",
+    "updated_at": "2026-12-17T06:50:52+00:00",
     "thin_areas": [
-      "safety",
-      "AI in India"
+      "AI in India",
+      "research"
     ],
     "searches": [],
     "mode": "loop",
     "steps": 1,
     "found": 0,
-    "research_budget": 2,
-    "reasoning": "Today's news centers on critical safety developments, supply chain cybersecurity incidents, and major semiconductor facility investments. We are prioritizing these items to keep our readers informed on regulatory and infrastructure pressures.",
+    "research_budget": 4,
+    "reasoning": "We focus on major industry and policy shifts involving Google's agent ecosystem rules, Commerce export controls, and data center grid constraints, while bolstering our India and research coverage.",
     "log": [
       {
         "step": 1,
         "action": "plan",
-        "priorities": 4,
+        "priorities": 5,
         "dig": 3,
-        "budget": 2
+        "budget": 4
       }
     ]
   },
@@ -6844,6 +6754,1000 @@
   },
   "threads": [
     {
+      "id": "t-fa14876dd3ed",
+      "title": "Google Cloud and Gemini agent model rollouts",
+      "updated_at": "2026-12-17T06:35:01+00:00",
+      "stories": [
+        {
+          "id": "17dc0fc39ccf",
+          "headline": "Google requires third-party AI agents to use MCP servers for Workspace",
+          "url": "https://techmeme.com/261217/p6",
+          "published_at": "2026-12-17T06:35:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "640084b96c94",
+          "headline": "Google releases Gemini Decision 2 with improved multimodal and long-context accuracy",
+          "url": "https://techmeme.com/261215/p43",
+          "published_at": "2026-12-15T22:10:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "eb9bca867294",
+          "headline": "Google announces free Gemini agent with continuous conversation and proactive help",
+          "url": "https://techmeme.com/261214/p31",
+          "published_at": "2026-12-14T17:10:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "34df69ab9cbb",
+          "headline": "Google Cloud launches global Gemini agent rollout and customizable AI minis for Workspace",
+          "url": "https://techmeme.com/261209/p31",
+          "published_at": "2026-12-09T14:40:00+00:00",
+          "category": "models"
+        }
+      ]
+    },
+    {
+      "id": "t-1b80f30c0254",
+      "title": "Nvidia chip smuggling scrutiny of Howard Lutnick",
+      "updated_at": "2026-12-17T06:25:04+00:00",
+      "stories": [
+        {
+          "id": "b3e9631b1149",
+          "headline": "Lutnick defends Commerce Department chip export controls in Senate testimony",
+          "url": "https://techmeme.com/261217/p5",
+          "published_at": "2026-12-17T06:25:04+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "bf54f1609508",
+          "headline": "U.S. commerce secretary faces scrutiny over Nvidia chip smuggling and Samsung stake demand",
+          "url": "https://techmeme.com/261216/p21",
+          "published_at": "2026-12-16T11:55:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "cdeaebe47d84",
+          "headline": "DeepSeek trains V4.1-Flash-1214 using Nvidia and Huawei Ascend chips",
+          "url": "https://techmeme.com/261214/p23",
+          "published_at": "2026-12-14T14:10:08+00:00",
+          "category": "models"
+        },
+        {
+          "id": "8e91956b6407",
+          "headline": "Analysis links Tencent and Alibaba models to Blackwell GPU fingerprints",
+          "url": "https://techmeme.com/261213/p21",
+          "published_at": "2026-12-14T00:05:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "706a717353e7",
+          "headline": "US indicts Megaspeed-linked executive in $2.5 billion Nvidia chip smuggling case",
+          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case",
+          "published_at": "2026-12-13T03:00:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "5ee017c42fa8",
+          "headline": "Lutnick urges senators to scrutinize Bessent over Nvidia chip exports to China",
+          "url": "https://techmeme.com/261211/p34",
+          "published_at": "2026-12-11T22:25:02+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "69bc5fabe632",
+          "headline": "US national security officials warn AI labs have weak office security",
+          "url": "https://techmeme.com/261210/p27",
+          "published_at": "2026-12-10T14:30:55+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "7fe3eb336b09",
+          "headline": "Nvidia B300 server prices jump on China black market after US export curbs",
+          "url": "https://techmeme.com/261210/p23",
+          "published_at": "2026-12-10T13:35:04+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "705cf1168242",
+          "headline": "US defense bill includes three measures restricting AI chip exports to China",
+          "url": "https://techmeme.com/261208/p66",
+          "published_at": "2026-12-09T01:25:14+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "3bdf456cdb4d",
+          "headline": "DOJ adds Chinese CEO to $2.5B Nvidia server diversion case",
+          "url": "https://techmeme.com/261208/p28",
+          "published_at": "2026-12-08T16:40:03+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "ef1939eec07a",
+          "headline": "US AI labs may widen lead over Chinese rivals in 2027",
+          "url": "https://techmeme.com/261207/p22",
+          "published_at": "2026-12-07T09:20:00+00:00",
+          "category": "research"
+        },
+        {
+          "id": "c1c5f1f672b2",
+          "headline": "Jensen Huang scandal could force Nvidia to disclose Megaspeed transactions",
+          "url": "https://techmeme.com/261207/p21",
+          "published_at": "2026-12-07T09:10:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "6d1721142f3b",
+          "headline": "China's Moore Threads delivers 20,000 GPUs for a single AI cluster",
+          "url": "https://techmeme.com/261206/p15",
+          "published_at": "2026-12-07T00:55:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "8d50cf41aca7",
+          "headline": "DOJ investigates Alice Huang for potential foreign agent violations",
+          "url": "https://techmeme.com/261206/p14",
+          "published_at": "2026-12-06T23:55:00+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "df8b5920ed40",
+          "headline": "Nvidia faces scrutiny over Megaspeed relationship and financial transparency",
+          "url": "https://msn.com/en-us/news/other/nvidia-flagged-megaspeed-17-months-before-commerce-acted-now-a-senator-wants-answers-under-oath/ar-AA2iZLzc",
+          "published_at": "2026-12-06T16:04:52+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "c276edcd540c",
+          "headline": "$3.1 billion Nvidia-backed loan for Indonesia's Zankore stalls",
+          "url": "https://techmeme.com/261203/p9",
+          "published_at": "2026-12-03T09:10:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "44546d21b80e",
+          "headline": "US Commerce Secretary Lutnick to sit for transcribed interview on Nvidia",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-commerce-secretary-lutnick-to-sit-for-transcribed-interview-about-nvidia-before-senate-banking/articleshow/136400921.cms",
+          "published_at": "2026-12-03T04:29:09+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "a2a9650a3342",
+          "headline": "Nvidia endangered US AI lead, says House China committee",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-showed-pattern-of-disregard-for-national-security-endangered-us-ai-lead-us-house-select-committee-on-china/articleshow/136398975.cms",
+          "published_at": "2026-12-03T03:15:59+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "b01b9ec457a2",
+          "headline": "Trump disbanded a tech national security strike force amid AI espionage threats",
+          "url": "https://techmeme.com/261202/p10",
+          "published_at": "2026-12-02T11:50:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "97005f98ea7a",
+          "headline": "Nvidia supply chain hit by severe disruption from new US export controls",
+          "url": "https://techmeme.com/261202/p3",
+          "published_at": "2026-12-02T06:15:03+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "858bc31807d3",
+          "headline": "Tencent, Alibaba, and ByteDance shift Nvidia chip budgets to local suppliers",
+          "url": "https://techmeme.com/261202/p1",
+          "published_at": "2026-12-02T05:50:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "6cdb31c85440",
+          "headline": "US Commerce Secretary Howard Lutnick faces Senate subpoena threat over Nvidia chips",
+          "url": "https://shanghainews.net/news/279478311/us-commerce-secretary-howard-lutnick-faces-senate-subpoena-threat-over-nvidia-china-chip-exports-after-skipping-hearing",
+          "published_at": "2026-12-02T00:30:00+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "4d12a0e81eb6",
+          "headline": "Marco Rubio says possible Nvidia chip diversion to China needs investigation",
+          "url": "https://techmeme.com/261201/p45",
+          "published_at": "2026-12-01T20:00:56+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "7c66391477ad",
+          "headline": "Nvidia favored business as usual over U.S. rules to limit China",
+          "url": "https://techmeme.com/261201/p13",
+          "published_at": "2026-12-01T10:50:43+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "f88030d2d52f",
+          "headline": "Nvidia creates three senior security roles and makes tracking software mandatory",
+          "url": "https://analyticsindiamag.com/ai-news/nvidia-creates-three-senior-security-roles",
+          "published_at": "2026-12-01T09:05:11+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "972cf290d2eb",
+          "headline": "GPU server sellers offer discounts and faster delivery as rental rates fall",
+          "url": "https://techmeme.com/261130/p43",
+          "published_at": "2026-11-30T20:40:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "e5d303426a91",
+          "headline": "Nvidia expands national security and export control compliance programs",
+          "url": "https://techmeme.com/261130/p22",
+          "published_at": "2026-11-30T14:12:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "cc7971776a4c",
+          "headline": "Nvidia weighs sweeping board changes following criticism over Jensen Huang saga",
+          "url": "https://msn.com/en-us/news/other/nvidia-to-deploy-tracking-tech-appoint-security-executives-to-tighten-chip-oversight/ar-AA2iyzV0",
+          "published_at": "2026-11-30T06:32:14+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "18511427310c",
+          "headline": "Chip sellers withhold Nvidia hardware from neoclouds renting to China",
+          "url": "https://techmeme.com/261129/p11",
+          "published_at": "2026-11-29T18:10:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "0a62c7b680e9",
+          "headline": "How Huawei became central to China's AI push after U.S. restrictions",
+          "url": "https://techmeme.com/261127/p7",
+          "published_at": "2026-11-27T14:20:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "56c6dd81b640",
+          "headline": "Netherlands seeks to block US MATCH Act restricting ASML China sales",
+          "url": "https://techmeme.com/261126/p15",
+          "published_at": "2026-11-26T12:50:19+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "3240edc2963c",
+          "headline": "ASML CEO warns aggressive export controls will push China to build domestic tech",
+          "url": "https://techmeme.com/261126/p12",
+          "published_at": "2026-11-26T11:45:05+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "76fe28fdc54d",
+          "headline": "Shenzhen vendors sell restricted Nvidia Blackwell servers for $3M+, up from $2M in two months",
+          "url": "https://techmeme.com/261125/p20",
+          "published_at": "2026-11-25T13:00:57+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "9edbb62c9bcf",
+          "headline": "Nvidia faces ongoing investigations over Megaspeed chip smuggling after CEO’s return",
+          "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
+          "published_at": "2026-11-25T13:00:00+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "58b313ebe927",
+          "headline": "Asian data centers seek US clients for excess compute as B300 prices fall",
+          "url": "https://techmeme.com/261125/p14",
+          "published_at": "2026-11-25T11:00:46+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "8e7a06808520",
+          "headline": "Alice Huang-linked firms listed $270 million in AI servers in China",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/alice-huang-linked-firms-listed-270-million-in-ai-servers-in-china-records-show/articleshow/136150503.cms",
+          "published_at": "2026-11-25T06:14:19+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "7a06c7691973",
+          "headline": "US intelligence briefed congressional aides on Alice Huang affair",
+          "url": "https://techmeme.com/261124/p52",
+          "published_at": "2026-11-25T04:15:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "9d4d82e7775e",
+          "headline": "US government may acquire stake in Nvidia, says Trump",
+          "url": "https://trend.az/world/us/4250398.html",
+          "published_at": "2026-11-25T03:30:00+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "74575936ae57",
+          "headline": "U.S. Commerce Department to add Megaspeed to Entity List, restricting chip sales",
+          "url": "https://techmeme.com/261123/p40",
+          "published_at": "2026-11-23T20:10:11+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "e209846e7d75",
+          "headline": "Chinese national Li Ming charged in fraud case linked to Megaspeed",
+          "url": "https://economictimes.indiatimes.com/tech/technology/chinese-national-li-ming-charged-in-fraud-case-in-singapore-linked-to-megaspeed-and-alice-huang-report/articleshow/136073178.cms",
+          "published_at": "2026-11-22T11:15:13+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "877f48487e8a",
+          "headline": "Li Ming central to smuggling restricted AI chips from Southeast Asia to China",
+          "url": "https://techmeme.com/261122/p1",
+          "published_at": "2026-11-22T05:45:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "a250c4f5700f",
+          "headline": "Nvidia faces U.S. SEC accounting investigation, sources say",
+          "url": "https://nytimes.com/2026/11/20/business/nvidia-sec-accounting.html",
+          "published_at": "2026-11-20T17:06:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "d69a5a1cc95f",
+          "headline": "Nvidia in talks to acquire diffusion LLM startup Inception for $500M+",
+          "url": "https://techmeme.com/261119/p54",
+          "published_at": "2026-11-19T23:00:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "fbe096045978",
+          "headline": "China's military seeks Nvidia chips for AI weapons, report says",
+          "url": "https://techmeme.com/261119/p2",
+          "published_at": "2026-11-19T05:55:31+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "a7274720f199",
+          "headline": "Alibaba used regional companies to access Nvidia chips and aid military-linked lab",
+          "url": "https://techmeme.com/261118/p57",
+          "published_at": "2026-11-19T03:15:02+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "2a1f0dfea65b",
+          "headline": "Elon Musk criticizes Nvidia board for ousting Jensen Huang",
+          "url": "https://economictimes.indiatimes.com/tech/technology/no-one-can-replace-jensen-elon-musk-says-nvidia-decision-to-sack-jensen-huang-was-not-smart/articleshow/135975859.cms",
+          "published_at": "2026-11-19T02:50:09+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "bc1083d540d9",
+          "headline": "Nvidia's startup stakes reach $65.5B as interim CEO signals caution",
+          "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt",
+          "published_at": "2026-11-18T01:44:21+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "46eddffe315d",
+          "headline": "Nvidia ends H200 chip sales in China under acting CEO Colette Kress",
+          "url": "https://techmeme.com/261117/p63",
+          "published_at": "2026-11-18T00:00:14+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "536093b04b83",
+          "headline": "Nvidia stopped reporting Singapore unit revenue in 2025 as it hit $104B",
+          "url": "https://techmeme.com/261117/p41",
+          "published_at": "2026-11-17T17:30:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "0fc7d9162585",
+          "headline": "Nvidia sales team introduced Alibaba to Alice Huang in 2022",
+          "url": "https://theinformation.com/articles/nvidia-introduced-alibaba-alice-huang-workaround-u-s-export-controls",
+          "published_at": "2026-11-17T16:00:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "5f83aea8a158",
+          "headline": "Nvidia CEO Jensen Huang to testify before US House committees on Dec 1",
+          "url": "https://economictimes.indiatimes.com/tech/technology/jensen-huang-to-appear-before-us-house-committees-on-december-1/articleshow/135932177.cms",
+          "published_at": "2026-11-17T15:54:22+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "63e247d2b73a",
+          "headline": "Chinese records show Kang Wei built state-backed data center network",
+          "url": "https://techmeme.com/261117/p12",
+          "published_at": "2026-11-17T11:00:41+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "11e63e8d9cdb",
+          "headline": "Nvidia board creates National Security and Export Control Oversight Committee",
+          "url": "https://techmeme.com/261117/p8",
+          "published_at": "2026-11-17T10:13:45+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "a923fd9b70a1",
+          "headline": "US tightens AI chip export rules, targeting Southeast Asia data centres",
+          "url": "https://economictimes.indiatimes.com/tech/technology/us-ai-chip-curbs-threaten-southeast-asia-data-centre-boom-shares-slump/articleshow/135916332.cms",
+          "published_at": "2026-11-17T07:56:03+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "5745401fd09d",
+          "headline": "US Commerce Dept and DOJ investigated Megaspeed over chip exports in 2024",
+          "url": "https://techmeme.com/261117/p2",
+          "published_at": "2026-11-17T05:55:00+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "668b96b1a125",
+          "headline": "Trump says former Nvidia CEO Jensen Huang's affair posed no security risk",
+          "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security",
+          "published_at": "2026-11-16T19:12:02+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "c24f64cfec57",
+          "headline": "Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back",
+          "url": "https://theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
+          "published_at": "2026-11-16T18:43:35+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "ca1899ca1680",
+          "headline": "Jensen Huang allies form \"war room\" to lobby for his return as Nvidia CEO",
+          "url": "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia",
+          "published_at": "2026-11-16T14:06:16+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "2c910f3a42c8",
+          "headline": "Indonesian police raided Nvidia partner Megaspeed local unit in early 2026",
+          "url": "https://economictimes.indiatimes.com/tech/technology/indonesian-police-raided-nvidia-partner-megaspeeds-local-unit-in-early-2026-on-us-request-report/articleshow/135877651.cms",
+          "published_at": "2026-11-16T07:56:26+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "4b57fcd6de68",
+          "headline": "Nvidia interim CEO Colette Kress expected to rein in deals",
+          "url": "https://techmeme.com/261115/p24",
+          "published_at": "2026-11-16T03:30:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "2cb612de9116",
+          "headline": "Nvidia considers leadership options after Jensen Huang's departure",
+          "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry",
+          "published_at": "2026-11-15T21:56:35+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "30eb34a90a59",
+          "headline": "Megaspeed says Alice Huang left in 2025 amid US probe into Nvidia chip sales",
+          "url": "https://techmeme.com/261115/p15",
+          "published_at": "2026-11-15T20:02:17+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "369f1ffcda11",
+          "headline": "Jensen Huang discusses Nvidia CEO comeback as allies lobby for return",
+          "url": "https://techmeme.com/261115/p14",
+          "published_at": "2026-11-15T19:20:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "024802442c5a",
+          "headline": "Congress moves to tighten export rules on AI chips after Nvidia spy scandal",
+          "url": "https://theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
+          "published_at": "2026-11-15T19:15:43+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "bc6fcac7439b",
+          "headline": "Nvidia sought Taipei's help after employee's chip smuggling case",
+          "url": "https://techmeme.com/261115/p13",
+          "published_at": "2026-11-15T19:10:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "9bf9c1834c1b",
+          "headline": "Howard Lutnick joins Trump on Air Force One to China amid Nvidia chip curbs dispute",
+          "url": "https://techmeme.com/261115/p11",
+          "published_at": "2026-11-15T17:15:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "4d0aab350c5f",
+          "headline": "Scott Bessent urges Nvidia leadership shakeup and answers on China chip sales",
+          "url": "https://techmeme.com/261115/p8",
+          "published_at": "2026-11-15T15:50:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "49d98b129891",
+          "headline": "Nvidia CEO Jensen Huang resigns following investigation into personal relationships",
+          "url": "https://techmeme.com/261115/p6",
+          "published_at": "2026-11-15T07:01:35+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "3e9aed84c994",
+          "headline": "Nvidia chips accessed by Chinese companies in SE Asia data centers",
+          "url": "https://techmeme.com/261115/p1",
+          "published_at": "2026-11-15T05:55:03+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "9d72f3c35aab",
+          "headline": "Democrats launch inquiry into Nvidia chip sales and Trump administration policies",
+          "url": "https://techmeme.com/261114/p23",
+          "published_at": "2026-11-15T04:15:42+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "fa0ba71cc1a1",
+          "headline": "Nvidia investors urge board to keep Jensen Huang return option open",
+          "url": "https://techmeme.com/261114/p18",
+          "published_at": "2026-11-14T19:55:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "eaeae4ef3f97",
+          "headline": "Nvidia open-source strategy questioned following Jensen Huang's resignation",
+          "url": "https://techmeme.com/261114/p15",
+          "published_at": "2026-11-14T18:05:02+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "01ec9257e016",
+          "headline": "Nvidia CEO Jensen Huang resigns as Colette Kress takes over as interim chief",
+          "url": "https://inc42.com/features/jensen-huangs-exit-how-deep-does-nvidias-ai-ecosystem-run-in-india",
+          "published_at": "2026-11-14T14:57:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "c46863c30810",
+          "headline": "Nvidia CEO Jensen Huang resigns amid scandals, ending an era for Big Tech",
+          "url": "https://theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
+          "published_at": "2026-11-14T12:00:00+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "1b43d5e72ff4",
+          "headline": "Nvidia faces leadership transition and market shifts after Jensen Huang's exit",
+          "url": "https://analyticsindiamag.com/global-tech/jensen-huangs-exit-just-gave-amd-and-google-their-biggest-ai-opening",
+          "published_at": "2026-11-14T11:01:30+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "6c8aa70af5f8",
+          "headline": "Jensen Huang struggled to access Beijing chip policymakers",
+          "url": "https://techmeme.com/261114/p7",
+          "published_at": "2026-11-14T07:30:08+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "792490ccf5f8",
+          "headline": "Nvidia scandal looms over US-China AI safety talks",
+          "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-scandal-looms-over-us-china-ai-talks/articleshow/135821307.cms",
+          "published_at": "2026-11-14T03:14:18+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "a3f6c83f5ebf",
+          "headline": "Trump not expected to raise Jensen Huang allegations in meeting with Xi",
+          "url": "https://techmeme.com/261113/p40",
+          "published_at": "2026-11-14T03:10:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "eb62d1b6c624",
+          "headline": "Nvidia approaches Arm CEO Haas as employees seek Huang's return",
+          "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-approaches-arm-holdings-ceo-haas-to-take-over-jensen-huangs-job-elon-musk-backs-huangs-reinstatement/articleshow/135821129.cms",
+          "published_at": "2026-11-14T03:04:32+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "cd2fdb36b7bd",
+          "headline": "Jensen Huang misled Nvidia leaders about relationship with Alice Huang",
+          "url": "https://techmeme.com/261113/p36",
+          "published_at": "2026-11-14T01:00:12+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "8cc1cc35134e",
+          "headline": "Congressional Democrats launch inquiry into Nvidia China chip sales and Trump deal",
+          "url": "https://techmeme.com/261113/p29",
+          "published_at": "2026-11-13T21:01:40+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "c2a6bd7529de",
+          "headline": "Nvidia board says it is selecting a search firm for the CEO role",
+          "url": "https://techmeme.com/261113/p27",
+          "published_at": "2026-11-13T20:35:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "3fc687f52312",
+          "headline": "Start-up investors and founders worry about losing ally in Jensen Huang",
+          "url": "https://techmeme.com/261113/p24",
+          "published_at": "2026-11-13T19:10:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "25902582c426",
+          "headline": "Nvidia reaffirms GPU supply plans to South Korea after Huang exit",
+          "url": "https://koreatimes.co.kr/business/20261113/nvidia-reaffirms-planned-gpu-supply-to-s-korea-despite-huangs-exit-minister",
+          "published_at": "2026-11-13T18:00:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "ebab4bb216e9",
+          "headline": "Wall Street fears Jensen Huang's ouster will slow Nvidia's AI dealmaking",
+          "url": "https://techmeme.com/261113/p20",
+          "published_at": "2026-11-13T17:30:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "e1478bd447ba",
+          "headline": "Scott Bessent says Treasury and other departments pushed to blacklist Megaspeed",
+          "url": "https://techmeme.com/261113/p13",
+          "published_at": "2026-11-13T14:50:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "72e1fb99c741",
+          "headline": "Nvidia CEO Jensen Huang resigns following revelations about personal relationships",
+          "url": "https://techmeme.com/261113/p10",
+          "published_at": "2026-11-13T13:10:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "31e6773ef72a",
+          "headline": "Report details past clash between Jensen Huang and interim CEO Colette Kress",
+          "url": "https://techmeme.com/261113/p9",
+          "published_at": "2026-11-13T12:50:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "1bd2fae01273",
+          "headline": "Arm shares fall 6.5% as Nvidia board considers CEO Rene Haas",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-shares-slide-nvidia-succession-173756134.html",
+          "published_at": "2026-11-13T09:38:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "da1211fa00c6",
+          "headline": "US officials disagree on whether Alice Huang spied for China",
+          "url": "https://techmeme.com/261112/p72",
+          "published_at": "2026-11-13T03:40:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "bb7ee3742638",
+          "headline": "Senate Banking Chair Tim Scott asks Jensen Huang and Howard Lutnick to testify",
+          "url": "https://techmeme.com/261112/p70",
+          "published_at": "2026-11-13T03:01:46+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "cd89cca4588e",
+          "headline": "Trump defends Nvidia CEO Jensen Huang amid intelligence and chip sale probe",
+          "url": "https://techmeme.com/261112/p67",
+          "published_at": "2026-11-13T01:35:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "63b9278e53bf",
+          "headline": "President Trump urges Nvidia CEO Jensen Huang to keep fighting for his job",
+          "url": "https://techmeme.com/261112/p66",
+          "published_at": "2026-11-13T00:35:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "4e2810e47ea3",
+          "headline": "Democrats launch Nvidia investigation into China chip sales and Trump deal",
+          "url": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump",
+          "published_at": "2026-11-12T22:42:51+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "ae9ad26a9543",
+          "headline": "Forensic analysis finds six Chinese AI models show NVIDIA Blackwell GPU fingerprints",
+          "url": "https://techmeme.com/261112/p62",
+          "published_at": "2026-11-12T22:30:04+00:00",
+          "category": "research"
+        },
+        {
+          "id": "6e7f4ca7daf1",
+          "headline": "Nvidia privately confirmed it could track chips to fight smuggling",
+          "url": "https://technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking",
+          "published_at": "2026-11-12T20:16:24+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "0a3a3741b20c",
+          "headline": "Nvidia CEO Jensen Huang resigns after reports of extramarital affairs; CFO Colette Kress named interim CEO",
+          "url": "https://theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
+          "published_at": "2026-11-12T17:44:33+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "bd7310f2d9f0",
+          "headline": "US DOJ opens antitrust and related probes involving Nvidia",
+          "url": "https://techmeme.com/261112/p42",
+          "published_at": "2026-11-12T16:40:46+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "ea64cad924f9",
+          "headline": "Ex-Nvidia CEO Jensen Huang agrees to testify before Congress by Thanksgiving",
+          "url": "https://techmeme.com/261112/p41",
+          "published_at": "2026-11-12T16:35:00+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "ee129214e4fa",
+          "headline": "Nvidia board and interim CEO address staff after CEO resignation",
+          "url": "https://theverge.com/ai-artificial-intelligence/1032028/read-nvidias-internal-emails-jensen-huang",
+          "published_at": "2026-11-12T15:48:12+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "79cf7beb5372",
+          "headline": "Firms linked to Alice Huang invest $14 million in DeepSeek and promise Nvidia Blackwell chips",
+          "url": "https://techmeme.com/261112/p37",
+          "published_at": "2026-11-12T15:35:02+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "a769a94b7f5c",
+          "headline": "Nvidia CEO Jensen Huang resigns; CFO Colette Kress named interim CEO",
+          "url": "https://techmeme.com/261112/p26",
+          "published_at": "2026-11-12T13:53:14+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "cfa3026dfba3",
+          "headline": "Nvidia employees stunned as board weighs Jensen Huang’s future after affair disclosures",
+          "url": "https://techmeme.com/261112/p20",
+          "published_at": "2026-11-12T12:00:50+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "8cc3e4a94ce5",
+          "headline": "Nvidia board weighs successors for Jensen Huang amid ouster reports",
+          "url": "https://techmeme.com/261112/p14",
+          "published_at": "2026-11-12T11:00:31+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "213d79a3c5c9",
+          "headline": "Congress prepares subpoena for Nvidia CEO Jensen Huang over spy affair",
+          "url": "https://techmeme.com/261112/p3",
+          "published_at": "2026-11-12T05:45:05+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "24a2cff26351",
+          "headline": "Nvidia stopped reporting Singapore revenue after July 2025 blocklist",
+          "url": "https://techmeme.com/261112/p2",
+          "published_at": "2026-11-12T05:35:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "7d9fafd0f2c2",
+          "headline": "Nvidia board weighs CEO Jensen Huang's future amid spy claims and affair disclosures",
+          "url": "https://techmeme.com/261111/p54",
+          "published_at": "2026-11-12T04:00:57+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "b49868ed46c8",
+          "headline": "Commerce Department finalizes rule to block remote AI chip access for China",
+          "url": "https://techmeme.com/261111/p53",
+          "published_at": "2026-11-12T03:25:00+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "72ade767b5d7",
+          "headline": "House Republicans push for Nvidia's Jensen Huang to testify over spy allegations",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/house-republicans-push-for-nvidias-jensen-huang-to-testify-float-subpoena-over-spy-allegations/articleshow/135753113.cms",
+          "published_at": "2026-11-12T02:55:35+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "6e669aaa015b",
+          "headline": "Senators ask Trump administration to preserve Nvidia-China records",
+          "url": "https://techmeme.com/261111/p51",
+          "published_at": "2026-11-12T02:35:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "3707d8597189",
+          "headline": "Megaspeed founder Alice Huang returns to Beijing",
+          "url": "https://techmeme.com/261111/p50",
+          "published_at": "2026-11-12T01:45:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "efdd0bfa6110",
+          "headline": "Nvidia board prepares to oust CEO Jensen Huang amid scandal",
+          "url": "https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+          "published_at": "2026-11-11T23:50:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "b91248042740",
+          "headline": "Nvidia stock drops as board reportedly prepares to oust CEO Jensen Huang",
+          "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang",
+          "published_at": "2026-11-11T23:28:45+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "d4f68e24f561",
+          "headline": "Nvidia spy scandal exposes Singapore chip networks evading US export controls",
+          "url": "https://techmeme.com/261111/p7",
+          "published_at": "2026-11-11T07:10:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "26a96166f51f",
+          "headline": "Jensen Huang affair raises chances of US chip export limits in NDAA",
+          "url": "https://techmeme.com/261111/p1",
+          "published_at": "2026-11-11T05:05:26+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "818c761e8b84",
+          "headline": "Nvidia intervention leads to Commerce chip smuggling probe being moved to DOJ",
+          "url": "https://techmeme.com/261109/p32",
+          "published_at": "2026-11-09T16:20:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "b10abbc74a23",
+          "headline": "Nvidia board investigates CEO Jensen Huang over affair with alleged Chinese spy",
+          "url": "https://techcrunch.com/2026/11/08/is-jensen-huangs-job-on-the-line-yales-jeffrey-sonnenfeld-estimates-its-about-a-50-50",
+          "published_at": "2026-11-09T05:26:29+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "4756aa2fa657",
+          "headline": "Nvidia board launches probe into CEO Jensen Huang over alleged spy plot",
+          "url": "https://techmeme.com/261108/p13",
+          "published_at": "2026-11-08T20:25:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "2c93e9013ac1",
+          "headline": "Megaspeed exec recruited to spy on Nvidia CEO, US memo claims",
+          "url": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo",
+          "published_at": "2026-11-07T21:17:08+00:00",
+          "category": "industry"
+        }
+      ]
+    },
+    {
+      "id": "t-aa713b592d70",
+      "title": "Data center expansion and power infrastructure challenges",
+      "updated_at": "2026-12-17T06:20:00+00:00",
+      "stories": [
+        {
+          "id": "993fcc2edd88",
+          "headline": "UK prepares to pause grid connection offers for projects connecting after 2030",
+          "url": "https://techmeme.com/261217/p4",
+          "published_at": "2026-12-17T06:20:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "d95fd55f2717",
+          "headline": "Oracle completes OpenAI data center in Abilene ahead of schedule",
+          "url": "https://techmeme.com/261215/p11",
+          "published_at": "2026-12-15T10:50:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "375bba7ee0e5",
+          "headline": "Oracle states AI build-out is fully funded through fiscal 2030",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "published_at": "2026-12-15T00:46:47+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "1c7c290ceafe",
+          "headline": "US data center labor supply adequate through 2028 despite local shortages",
+          "url": "https://techmeme.com/261214/p10",
+          "published_at": "2026-12-14T09:05:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "2b21dd746a61",
+          "headline": "Rowan pauses Texas data center buildout amid grid audit",
+          "url": "https://techmeme.com/261210/p55",
+          "published_at": "2026-12-11T02:45:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "47e945e2688a",
+          "headline": "Texas grid delays 18 AI projects, clears most",
+          "url": "https://msn.com/en-us/money/general/texas-grid-delays-18-ai-projects-clears-most/ar-AA2jkG65",
+          "published_at": "2026-12-11T00:23:26+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "8d9416b893eb",
+          "headline": "SpaceX clears key hurdle for $50B Arizona data center",
+          "url": "https://techmeme.com/261210/p11",
+          "published_at": "2026-12-10T11:01:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "d4f05b8a0196",
+          "headline": "Senator Josh Hawley introduces one-year data center moratorium bill",
+          "url": "https://techmeme.com/261209/p56",
+          "published_at": "2026-12-10T02:45:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "d81456fe87a7",
+          "headline": "Giga Energy raises $465M at $1.93B valuation",
+          "url": "https://techmeme.com/261209/p26",
+          "published_at": "2026-12-09T13:10:03+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "854f97b88544",
+          "headline": "Samsung agrees to buy U.S. data center cooling maker Modexus for $14.5B",
+          "url": "https://techmeme.com/261208/p59",
+          "published_at": "2026-12-08T23:55:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "e8b05acedaf0",
+          "headline": "Amazon is favored to build UK's largest data center in Teesside",
+          "url": "https://techmeme.com/261208/p20",
+          "published_at": "2026-12-08T14:30:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "07b4386d96a7",
+          "headline": "US data center energy demand fuels legal work for power supplies",
+          "url": "https://techmeme.com/261208/p8",
+          "published_at": "2026-12-08T07:15:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "71ce1aca6af5",
+          "headline": "Koç Holding agrees to acquire 75% stake in cooling maker Güntner",
+          "url": "https://techmeme.com/261207/p27",
+          "published_at": "2026-12-07T11:20:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "353f008bef47",
+          "headline": "Samsung in advanced talks to buy data center cooling maker Modexus for $15B",
+          "url": "https://techmeme.com/261204/p40",
+          "published_at": "2026-12-04T23:25:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "7ce4b4f1e8a9",
+          "headline": "Vistra and Diamondback partner with Helix for $2.3B Texas AI data center",
+          "url": "https://techmeme.com/261202/p23",
+          "published_at": "2026-12-02T15:15:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "bed82431ae1f",
+          "headline": "Data centers emerge as a political flashpoint amid growing tech backlash",
+          "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash",
+          "published_at": "2026-11-22T18:08:43+00:00",
+          "category": "policy"
+        }
+      ]
+    },
+    {
       "id": "t-2e9ee6cebfaf",
       "title": "Google and Anthropic suspend work with Mercor",
       "updated_at": "2026-12-17T03:14:45+00:00",
@@ -6863,226 +7767,17 @@
           "category": "industry"
         }
       ]
-    },
-    {
-      "id": "t-eb04f9b1beac",
-      "title": "White House AI task force and safety standards institute",
-      "updated_at": "2026-12-17T01:15:02+00:00",
-      "stories": [
-        {
-          "id": "9fb64c5eec11",
-          "headline": "Trump says Amazon and Microsoft will sign White House AI accord",
-          "url": "https://techmeme.com/261216/p70",
-          "published_at": "2026-12-17T01:15:02+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "edba66f568d4",
-          "headline": "White House reviews plan for industry-funded AI safety institute",
-          "url": "https://techmeme.com/261211/p36",
-          "published_at": "2026-12-11T23:00:44+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "fe760d86b42b",
-          "headline": "White House AI task force and AI labs set safety and auditing deadlines",
-          "url": "https://techmeme.com/261203/p65",
-          "published_at": "2026-12-04T01:20:05+00:00",
-          "category": "policy"
-        }
-      ]
-    },
-    {
-      "id": "t-534eeb0b56be",
-      "title": "OpenAI model security concerns deepen",
-      "updated_at": "2026-12-17T01:09:22+00:00",
-      "stories": [
-        {
-          "id": "9c9a7a4a948b",
-          "headline": "Meta adds image and video generation to its Muse AI agent",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-          "published_at": "2026-12-17T01:09:22+00:00",
-          "category": "models"
-        },
-        {
-          "id": "7792ec3fc913",
-          "headline": "Howard Lutnick delayed OpenAI model release over cybersecurity concerns",
-          "url": "https://techmeme.com/261216/p34",
-          "published_at": "2026-12-16T14:10:01+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "675bda9af313",
-          "headline": "Meta launches AI agent Muse in India following WhatsApp restrictions on rivals",
-          "url": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp",
-          "published_at": "2026-12-16T05:50:01+00:00",
-          "category": "models"
-        },
-        {
-          "id": "82de00138c00",
-          "headline": "UK CMA imposes interim order requiring Meta to keep rival AI agents on WhatsApp",
-          "url": "https://techmeme.com/261214/p41",
-          "published_at": "2026-12-14T18:50:01+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "434e081a44b9",
-          "headline": "UK CMA opens antitrust probe into Meta over WhatsApp AI restrictions",
-          "url": "https://techmeme.com/261209/p42",
-          "published_at": "2026-12-09T19:15:06+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "d4f06bcce2be",
-          "headline": "Meta launches Muse Ember 1.1 with lower pricing and higher efficiency",
-          "url": "https://techmeme.com/261208/p27",
-          "published_at": "2026-12-08T16:21:14+00:00",
-          "category": "models"
-        },
-        {
-          "id": "6b164edd556c",
-          "headline": "Security reviews find Anthropic and OpenAI models vulnerable to hackers",
-          "url": "https://techmeme.com/261204/p41",
-          "published_at": "2026-12-04T23:55:00+00:00",
-          "category": "safety"
-        },
-        {
-          "id": "be36102f1724",
-          "headline": "Meta prices Muse Charm AI gadget at $299 with 12 months of Verizon 5G",
-          "url": "https://techmeme.com/261201/p35",
-          "published_at": "2026-12-01T17:47:16+00:00",
-          "category": "models"
-        },
-        {
-          "id": "cf2fed8b96e6",
-          "headline": "Meta changes UK Muse terms of service to reflect consumer law",
-          "url": "https://techmeme.com/261127/p8",
-          "published_at": "2026-11-27T15:25:00+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "be55de3d45eb",
-          "headline": "UK regulator warns AI agents must provide user control as Meta Muse launches",
-          "url": "https://medianama.com/2026/11/223-uk-cma-ai-agent-user-control-meta-muse-launch",
-          "published_at": "2026-11-27T07:28:15+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "7220dba755e5",
-          "headline": "Meta and Amazon in talks to lift Muse AI shopping block",
-          "url": "https://techmeme.com/261125/p13",
-          "published_at": "2026-11-25T10:15:01+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "42a733130eca",
-          "headline": "Anthropic and OpenAI staff say unreleased models are too unsafe to release publicly",
-          "url": "https://techmeme.com/261124/p11",
-          "published_at": "2026-11-24T11:20:02+00:00",
-          "category": "safety"
-        },
-        {
-          "id": "9dd0aa4b535f",
-          "headline": "Meta rolls out Muse personal AI agent to adults in the UK",
-          "url": "https://techmeme.com/261124/p4",
-          "published_at": "2026-11-24T07:50:01+00:00",
-          "category": "models"
-        },
-        {
-          "id": "0cefd4c68688",
-          "headline": "Meta staff raised alarms over Muse AI privacy issues and data leaks",
-          "url": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show",
-          "published_at": "2026-11-18T19:19:33+00:00",
-          "category": "safety"
-        },
-        {
-          "id": "78d23708be79",
-          "headline": "Meta launches outbound calling for Muse to paid U.S. subscribers",
-          "url": "https://techmeme.com/261113/p1",
-          "published_at": "2026-11-13T05:05:01+00:00",
-          "category": "models"
-        },
-        {
-          "id": "5881b795a6bf",
-          "headline": "Meta releases Muse Ember lightweight reasoning model",
-          "url": "https://techmeme.com/261109/p35",
-          "published_at": "2026-11-09T18:15:00+00:00",
-          "category": "models"
-        },
-        {
-          "id": "77bf41c17995",
-          "headline": "Meta brings Active Memory and Active Focus to Muse and Meta AI",
-          "url": "https://techmeme.com/261106/p28",
-          "published_at": "2026-11-07T01:50:00+00:00",
-          "category": "models"
-        },
-        {
-          "id": "bdec57e767d5",
-          "headline": "Nvidia to invest $3 billion as Meta expands Vera Rubin CPU deployment for Muse AI agents",
-          "url": "https://techmeme.com/261027/p3",
-          "published_at": "2026-10-27T08:10:00+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "4168438b63a2",
-          "headline": "Meta pauses Muse conversation‑sharing after security firm finds 6,800 public links",
-          "url": "https://theverge.com/tech/1014627/meta-muse-ai-sharing-ai-chats",
-          "published_at": "2026-10-20T18:07:34+00:00",
-          "category": "policy"
-        }
-      ]
-    },
-    {
-      "id": "t-284d228b61da",
-      "title": "Anthropic safety pacing and regulatory push by insiders",
-      "updated_at": "2026-12-17T00:21:58+00:00",
-      "stories": [
-        {
-          "id": "578819d0083c",
-          "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-          "published_at": "2026-12-17T00:21:58+00:00",
-          "category": "safety"
-        },
-        {
-          "id": "77fc56c4ac3c",
-          "headline": "Ex-OpenAI and Anthropic safety insiders join nonprofit to push AI laws",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-          "published_at": "2026-12-12T18:00:00+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "bf71e8030c04",
-          "headline": "Anthropic delays next model pretraining by six weeks",
-          "url": "https://techmeme.com/261130/p21",
-          "published_at": "2026-11-30T14:05:43+00:00",
-          "category": "safety"
-        },
-        {
-          "id": "ad89d062383c",
-          "headline": "Anthropic delays model training and shifts staff to safety as CEO urges laws",
-          "url": "https://techmeme.com/261130/p20",
-          "published_at": "2026-11-30T13:42:10+00:00",
-          "category": "safety"
-        },
-        {
-          "id": "ec43f3005817",
-          "headline": "Anthropic CEO Dario Amodei says handing political power to AI is absurd",
-          "url": "https://educationtimes.com/learning/should-ai-ever-rule-humans-anthropic-ceo-dario-amodei-calls-the-idea-of-handing-political-power-to-machines-absurd-and-a-terrible-idea/articleshow/136179680.cms",
-          "published_at": "2026-11-26T06:15:00+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "0a55e13cf7b3",
-          "headline": "Anthropic valued at over $1 trillion as CEO Dario Amodei shares philosophy",
-          "url": "https://techmeme.com/261122/p12",
-          "published_at": "2026-11-22T23:20:08+00:00",
-          "category": "voices"
-        }
-      ]
     }
   ],
   "labs": [
+    {
+      "lab": "CE Info Systems",
+      "model": "Mappls World Model",
+      "type": "Other",
+      "date": "2026-12-17T06:22:52+00:00",
+      "story_id": "619e4f0a0258",
+      "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform"
+    },
     {
       "lab": "Meta",
       "model": "Muse Video 2 and Muse Image 2",
@@ -7563,8 +8258,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 537,
-    "model_releases_this_month": 76,
-    "labs_tracked": 60
+    "stories_this_month": 544,
+    "model_releases_this_month": 77,
+    "labs_tracked": 61
   }
 }

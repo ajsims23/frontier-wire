@@ -1,0 +1,482 @@
+{
+  "started_at": "2026-12-17T06:50:52+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1472)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (941)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (2)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (7)",
+    "gdelt": "ok (31)",
+    "hn": "ok (26)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (26)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "reason": "score 4: Incremental research paper on VAE reconstruction-diffusability frontier."
+    },
+    {
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "reason": "score 4: Academic paper on language model weight perturbation sampling."
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "reason": "score 4: Robotic manipulation benchmarking paper."
+    },
+    {
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "reason": "score 3: Music source separation research paper."
+    },
+    {
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "reason": "score 4: Video generation distillation research paper."
+    },
+    {
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "reason": "not AI: Routine physics simulation paper without a direct or significant AI frontier advance."
+    },
+    {
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "reason": "score 4: Narrow incremental paper on conformal prediction calibration data leakage in language models."
+    },
+    {
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "reason": "score 5: Interesting study on social representations and multi-agent safety in LLMs, but does not meet the high threshold for daily paper selection."
+    },
+    {
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "reason": "score 4: Application of LLMs to medical corpus mining, standard domain research."
+    },
+    {
+      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+      "reason": "not AI: Theoretical Bayesian nonparametric inference paper, not primarily AI research."
+    },
+    {
+      "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+      "reason": "score 4: Incremental paper proposing structured encoding for multi-bit LLM watermarking."
+    },
+    {
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "reason": "score 5: Interesting paper unifying visual imagination and tool use for visual reasoning, but incremental relative to major breakthroughs."
+    },
+    {
+      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+      "reason": "score 4: Presents a new benchmark for abstract visual reasoning, incremental academic contribution."
+    },
+    {
+      "title": "Feature Selection for Trajectory Inference",
+      "reason": "not AI: General statistics/trajectory inference paper without specific AI focus."
+    },
+    {
+      "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+      "reason": "score 4: Incremental paper on private tabular data synthesis using language models."
+    },
+    {
+      "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+      "reason": "not AI: Routine medical imaging paper; not a major AI breakthrough."
+    },
+    {
+      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "reason": "score 5: Interesting research paper on multimodality and speech, but academic pre-prints require exceptional impact."
+    },
+    {
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "reason": "score 5: CyberMaze benchmark paper for penetration testing agents; incremental academic contribution."
+    },
+    {
+      "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
+      "reason": "score 5: Theoretical paper on containment of self-replicating AI; interesting angle but academic pre-print."
+    },
+    {
+      "title": "Exploring Natural Language Interfaces for Storage Systems",
+      "reason": "score 4: Storage systems and natural language interfaces; adjacent topic without landmark results."
+    },
+    {
+      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+      "reason": "score 4: Brain MRI benchmark for VLM and tool-using agents; routine medical AI paper."
+    },
+    {
+      "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+      "reason": "score 3: Vietnamese citation-grounded QA benchmark; narrow linguistic scope."
+    },
+    {
+      "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+      "reason": "score 4: Multilingual alignment benchmark paper; incremental safety evaluation study."
+    },
+    {
+      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "reason": "score 4: Vision-language manipulation paper; robotic articulation research, incremental."
+    },
+    {
+      "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
+      "reason": "score 3: Theoretical paper on canonical percept-action loops; academic conceptual study."
+    },
+    {
+      "title": "Are we aligned yet?",
+      "reason": "score 4: Routine alignment paper exploring neural response mapping without a landmark breakthrough."
+    },
+    {
+      "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+      "reason": "score 4: Incremental paper on interactive reinforcement learning for counseling dialogues."
+    },
+    {
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "reason": "score 5: Interesting open visual web agent paper, but standard arXiv paper drop."
+    },
+    {
+      "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+      "reason": "score 4: Agentic AI system for clinical trial emulation, niche research."
+    },
+    {
+      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "reason": "score 4: Exploratory paper on AI research systems using cosmological wavefunction, highly academic."
+    },
+    {
+      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+      "reason": "score 4: Safety assurances paper for hierarchical embodied systems, niche research."
+    },
+    {
+      "title": "Search-and-Learn Faster by Rerooting Levin Tree Search",
+      "reason": "score 4: Tree search algorithmic optimization paper, standard arXiv contribution."
+    },
+    {
+      "title": "Scheduler-Aware Evaluation of Job Duration Prediction in HPC Scheduling",
+      "reason": "score 3: Scheduler-aware evaluation for HPC job duration prediction, application paper."
+    },
+    {
+      "title": "Sampling Rate Scaling in Automatic Modulation Classification",
+      "reason": "score 3: Automatic modulation classification paper comparing Transformer and Mamba."
+    },
+    {
+      "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+      "reason": "score 5: Predictive prefetching engine for MoE expert weights, interesting systems paper but standard arXiv drop."
+    },
+    {
+      "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+      "reason": "score 3: Generative astrodynamics paper on cislunar orbit determination is too niche for Frontier Wire readers."
+    },
+    {
+      "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+      "reason": "score 4: Clinical triage paraphrase inconsistency paper is too incremental and domain-specific for general frontier research coverage."
+    },
+    {
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "reason": "score 4: Niche critique and controversy regarding Levent Alpöge and Anthropic's math proofs, derivative commentary on an existing math verification story."
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "reason": "score 5: Startup interview profile on Higgsfield's growth in AI video is a routine feature rather than a major release."
+    },
+    {
+      "title": "From Meta’s Manus Unwind to Tesla–SpaceX Deadlock: 9 AI Deals That Fell Apart in 2026",
+      "reason": "score 5: Year-end review listicle of failed tech and AI deals globally and regionally; general roundup rather than a breaking news item."
+    },
+    {
+      "title": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation",
+      "reason": "score 4: Already covered widely or derivative partnership piece on robotics standard."
+    },
+    {
+      "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
+      "reason": "score 5: Duplicate of Google DeepMind launches Gemini Titanium cybersecurity model (id: 23695ecd0b83)."
+    },
+    {
+      "title": "Character.AI's $25 Million Bankruptcy Sale Gets Court Nod Despite Data Concerns",
+      "reason": "score 4: Duplicate of US judge approves Character.AI sale (id: 81e89f067e3e)."
+    },
+    {
+      "title": "Pharma, Logistics and Banks Led GCC Hiring Momentum in 2026",
+      "reason": "score 4: General GCC hiring trends in India across various sectors; tech is only one part and the AI angle is too thin for our readers."
+    },
+    {
+      "title": "Mamaearth Parent Honasa Consumer Hits All-Time High After ₹1,636 Cr Block Deal",
+      "reason": "not AI: Consumer goods company block deal, no AI relevance."
+    },
+    {
+      "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+      "reason": "not AI: D2C lab-grown diamond jewellery funding, no AI angle."
+    },
+    {
+      "title": "Fibe Parent Social Worth Technologies Lists At 2.18% Discount On BSE",
+      "reason": "not AI: Fibe parent company IPO; general fintech stock listing with no AI angle."
+    },
+    {
+      "title": "Nykaa buys 55% stake in Deepika Padukone’s 82°E, rebrands it as ’82 East’",
+      "reason": "not AI: Acquisition of a skincare brand, no AI relevance."
+    },
+    {
+      "title": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+      "reason": "score 5: Duplicate of Google DeepMind launches Gemini Titanium cybersecurity model (id: 23695ecd0b83)."
+    },
+    {
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
+      "reason": "score 5: Duplicate of Physical Intelligence funding and model release already published (a5f07d144abd)."
+    },
+    {
+      "title": "Why stock market orders get delayed during volatile trading sessions",
+      "reason": "not AI: General stock market operations and trading mechanics guide, not AI news."
+    },
+    {
+      "title": "FincFriends raises Rs 393 Cr in debt",
+      "reason": "not AI: General digital lending debt raise without any AI focus."
+    },
+    {
+      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+      "reason": "not AI: Acquisition of ice cream brand Go Zero; no AI relevance."
+    },
+    {
+      "title": "Filing: CXMT agrees to acquire a ~3% stake in ZTE for ~$340M, a sign that companies across China's chip supply chain are forging closer ties (Lorretta Chen/Nikkei Asia)",
+      "reason": "score 4: Primarily memory chip and telecom investment in China without a direct AI focus."
+    },
+    {
+      "title": "Nasdaq-listed Yatra Online agrees to sell up to 62.66% stake in Yatra India to Indian travel platform ixigo for ~$117.27M; ixigo will acquire 55.59% initially (Rodrigo Ramirez/Reuters)",
+      "reason": "not AI: Travel platform acquisition in India with no AI connection."
+    },
+    {
+      "title": "X announces that X Money is now available to all US users, after launching it in July to US Premium and Premium+ subscribers (Zac Hall/9to5Mac)",
+      "reason": "not AI: General consumer financial feature launch on X with no AI relevance."
+    },
+    {
+      "title": "Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership (Richard Nieva/Forbes)",
+      "reason": "duplicate of 9cb1316bcdae"
+    },
+    {
+      "title": "The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite their accuracy (Gilad Edelman/The Atlantic)",
+      "reason": "score 5: Opinion piece on the literary industry and AI detectors, more commentary than breaking news or technical breakthrough."
+    },
+    {
+      "title": "Fast Weight External Memory",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "TSMC confirms new $22.6 billion factory in Texas",
+      "reason": "variety: already 2 stories from indiatimes.com this run"
+    },
+    {
+      "title": "New York attorney general is investigating Nvidia",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "PJM proposes canceling its May 2027 capacity auction and holding more frequent auctions as the largest US power grid struggles to meet data center demand (Naureen S Malik/Bloomberg)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Sources: Sergey Brin's growing role in Google's AI strategy marks a shift toward commercial goals, prompting execs including Jeff Dean and Noam Shazeer to leave (Financial Times)",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "17dc0fc39ccf",
+      "headline": "Google requires third-party AI agents to use MCP servers for Workspace",
+      "category": "policy",
+      "summary": "Google announced that third-party AI agents must use its new Model Context Protocol (MCP) servers and command-line tools to access Gmail, Drive, and other Workspace apps by February 1, 2027. The updated rules also cap Google Technical Information retention at 30 days and prohibit AI tools from training models on Workspace data.",
+      "url": "https://techmeme.com/261217/p6",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "b3e9631b1149",
+      "headline": "Lutnick defends Commerce Department chip export controls in Senate testimony",
+      "category": "policy",
+      "summary": "Commerce Secretary Howard Lutnick stated in written testimony for a Senate Banking Committee hearing that his department enhanced chip export controls. The hearing focuses on his AI oversight and Nvidia chip controls.",
+      "url": "https://techmeme.com/261217/p5",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "993fcc2edd88",
+      "headline": "UK prepares to pause grid connection offers for projects connecting after 2030",
+      "category": "industry",
+      "summary": "The UK is preparing to pause offers for grid connections to projects due to connect after 2030, dealing setbacks to developers of data centers. Britain's electricity system has been overwhelmed by growing demand from new infrastructure projects.",
+      "url": "https://techmeme.com/261217/p4",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "e7adac2dcf90",
+      "headline": "Databricks valuation hits $236B with $4B funding round and $8B run-rate",
+      "category": "industry",
+      "summary": "Databricks raised $4 billion in a funding round that values the company at $236 billion as its annual revenue run-rate surpassed $8 billion. The funds will support the development of its Genie autonomous enterprise agent and the Unity Ontology product.",
+      "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
+      "sources": 5,
+      "quotes": 2
+    },
+    {
+      "id": "619e4f0a0258",
+      "headline": "MapmyIndia maker launches 3D AI platform Mappls World",
+      "category": "models",
+      "summary": "CE Info Systems launched Mappls World, a 3D digital platform built on the Mappls World Model that combines a 3D representation of the Earth with navigation tools and developer APIs. The beta version is initially available on the web through an invite-only rollout.",
+      "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "cf2376b4d734",
+      "headline": "New research evaluates if AI systems can be trusted with AI development",
+      "category": "safety",
+      "summary": "A new research paper proposes evaluations to test whether AIs placed in charge of AI development act negligently or recklessly. The study found that no tested frontier AI system was safe overall, with all accepting catastrophic risk to win an AI race.",
+      "url": "https://arxiv.org/abs/2612.27214",
+      "sources": 1,
+      "quotes": 0
+    },
+    {
+      "id": "a3b431b41120",
+      "headline": "PCBUnit brings unit tests to AI-designed circuit boards",
+      "category": "research",
+      "summary": "Researchers presented PCBUnit, a test harness that allows AI-designed circuit boards to be evaluated against limits found in component datasheets. On 15 open-source boards, the harness checked 2.8 times as many parts as a bare agent and left 0.1% of the risk compared to 82% for unassisted agents.",
+      "url": "https://arxiv.org/abs/2612.27211",
+      "sources": 1,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "not India desk: 'Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 '",
+    "not India desk: 'New York attorney general is investigating Nvidia'",
+    "not India desk: 'Meta bringing AI token budgets in January to rein '",
+    "not India desk: 'TSMC confirms new $22.6 billion factory in Texas'",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "10 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 117.7,
+    "audit": 0.0,
+    "plan": 5.2,
+    "judge": 47.8,
+    "verify and write": 105.5,
+    "videos": 4.3,
+    "tagging": 2.7,
+    "explainers": 0.0,
+    "trackers": 25.2,
+    "claims": 2.4,
+    "model tracker": 0.1,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 2.9,
+    "self-review": 0.0,
+    "photos": 0.5,
+    "stock photos": 2.8,
+    "daily email": 0.0,
+    "alerts": 7.8
+  },
+  "fetched": 3118,
+  "fresh": 79,
+  "plan": {
+    "focus": "Google mandates MCP servers for third-party AI agents, while Commerce Secretary Lutnick testifies on enhanced chip export controls.",
+    "priorities": [
+      "From Feb. 1, Google will require third-party AI agents to use its MCP  (Google sets new rules for third-party AI agents accessing Workspace via MCP servers.)",
+      "In written testimony for Thursday's Senate Banking Committee hearing,  (Howard Lutnick details enhanced chip export controls in Senate testimony.)",
+      "Sources: the UK is preparing to pause offers for grid connections to p (UK grid connection pause threatens massive data center projects after 2030.)",
+      "From Meta’s Manus Unwind to Tesla–SpaceX Deadlock: 9 AI Deals That Fel (Review of major AI deals that fell apart in 2026, highlighting industry headwinds.)",
+      "MapmyIndia Maker Launches 3D AI World Platform on Mappls (MapmyIndia launches 3D AI World Platform, expanding spatial AI in India.)"
+    ],
+    "thin_areas": [
+      "india",
+      "research"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "From Feb. 1, Google will require third-party AI agents to use its MCP ",
+      "In written testimony for Thursday's Senate Banking Committee hearing, ",
+      "Sources: the UK is preparing to pause offers for grid connections to p"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "We focus on major industry and policy shifts involving Google's agent ecosystem rules, Commerce export controls, and data center grid constraints, while bolstering our India and research coverage."
+  },
+  "judged": 79,
+  "kept": 20,
+  "research": {
+    "investigated": 4,
+    "confirmed": 4,
+    "tool_calls": 11
+  },
+  "research_log": [
+    "From Feb. 1, Google will require third-party AI agents to use its MCP : confirmed (searched “Aamir Siddiqui Google Workspace MCP servers Android Authority”; read androidauthority.com; searched “Google Workspace AI Tools Addendum MCP servers Android Authority”)",
+    "In written testimony for Thursday's Senate Banking Committee hearing, : confirmed (searched “Howard Lutnick Senate Banking Committee chip export controls Commerce Department”; searched “\"augmented and enhanced\" chip export controls Howard Lutnick Politico”; searched “\"augmented and enhanced\" Lutnick”)",
+    "Sources: the UK is preparing to pause offers for grid connections to p: confirmed (searched “UK pause grid connections data centres 2030 Financial Times”; read ft.com; searched “Setback for new data centres and power plants as UK grid connections delayed Financial Times”)",
+    "Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuat: confirmed (searched “Databricks 8 billion revenue 4 billion valuation 236 billion Genie Unity Ontology”; read yahoo.com)"
+  ],
+  "threads": [
+    "Google Cloud and Gemini agent model rollouts: Google requires third-party AI agents to use MCP servers for",
+    "Nvidia chip smuggling scrutiny of Howard Lutnick: Lutnick defends Commerce Department chip export controls in ",
+    "Data center expansion and power infrastructure challenges: UK prepares to pause grid connection offers for projects con"
+  ],
+  "videos": {
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Mistral AI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Two Minute Papers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
+  },
+  "videos_kept": "1 kept from 1 new",
+  "tagged": 7,
+  "trackers": "filed 7 stories; updated us-china, india-ai, agent-safety, ai-infrastructure",
+  "claims": "413 tracked, 404 open, 0 updated this run",
+  "model_tracker": "81 models, 10 changes today",
+  "briefing": "4 themes from 20 stories",
+  "india_briefing": "3 themes from 3 stories",
+  "photos": "4 saved, 0 unavailable",
+  "stock photos": "3 added",
+  "alerts": "24 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":50}",
+  "ai_requests_run": 43,
+  "ai_tokens_run": 132034,
+  "ai_requests_today": 121,
+  "provider_log": []
+}
