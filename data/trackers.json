@@ -1,7 +1,7 @@
 {
   "us-china": {
-    "status": "U.S.–China AI chip tensions and export controls remain intense as the Commerce Department drafts rules to mandate remote-shutdown technology on exported chips and Treasury Secretary Scott Bessent sets an export cap at Nvidia's H200 level. Meanwhile, U.S. lawmakers have intensified bipartisan scrutiny of past chip-smuggling investigations through Senate hearings with Commerce Secretary Howard Lutnick, and Singaporean financial markets have faced contagion risks following tighter U.S. hardware restrictions.",
-    "changed": "U.S.–China AI chip tensions intensified with new export policy clarifications—capping sales at Nvidia's H200 level while Nvidia abruptly halted shipments of compliant chips to China—and congressional scrutiny over past smuggling investigations and enforcement.",
+    "status": "U.S. export controls on advanced AI chips have tightened, capping sales to Nvidia's H200, drafting remote‑shutdown and location‑verification rules, and demanding compliance reporting from cloud operators. Nvidia has halted shipments of several export‑compliant chips to China, disrupting orders from major Chinese tech firms. China is adapting by jointly training models on Nvidia and Huawei hardware, expanding its own AI chip output, and President Trump reportedly offered to increase chip exports at the G20 summit.",
+    "changed": "The latest story reports Nvidia now requires neocloud operators to report suspected export‑control violations, extending compliance oversight.",
     "timeline": [
       {
         "story_id": "87a780fc1b1d",
@@ -206,19 +206,19 @@
     ],
     "next": [
       {
-        "text": "Donald Trump and Xi Jinping scheduled to meet over dinner at the G20 summit in Miami",
-        "when": "December 15-16",
-        "story_id": "c29bff9a9c05"
-      },
-      {
-        "text": "Senate hearing on export controls",
+        "text": "Senate hearing on export controls scheduled for Thursday.",
         "when": "Thursday",
         "story_id": "d9cd723f0ddf"
       },
       {
-        "text": "Public hearing with Nvidia's board members expected to be held shortly after the request is made",
-        "when": "shortly after the request is made",
+        "text": "Public hearing with Nvidia board members expected shortly after request.",
+        "when": "",
         "story_id": "074f1e87c6b0"
+      },
+      {
+        "text": "Drafted rule to require location‑verification and remote‑shutdown expected within weeks; appearance letters due by Jan 29.",
+        "when": "within weeks",
+        "story_id": "34d06f1307af"
       }
     ],
     "story_ids": [
@@ -414,20 +414,26 @@
       "34d06f1307af",
       "87a780fc1b1d",
       "9e4a93adac66",
-      "346d88d8760c"
+      "346d88d8760c",
+      "d93ee23b1ba7"
     ],
-    "updated_at": "2026-12-18T12:51:16+00:00",
-    "tried_at": "2026-12-18T12:51:16+00:00",
+    "updated_at": "2026-12-18T15:51:31+00:00",
+    "tried_at": "2026-12-18T15:51:31+00:00",
     "title": "US–China AI restrictions"
   },
   "frontier-race": {
-    "status": "Leading labs continue to release major frontier models, automated reasoning achievements, and multimodal updates, including Mistral's open-weight Mistral 5 models and a new Inference Scaling algorithm that boosts test-time accuracy without weight updates. Automated reasoning, cybersecurity capabilities, and agent team sizes have advanced rapidly, with models verifying complex proofs, discovering numerous software vulnerabilities, and accelerating research. Meanwhile, labs face ongoing scrutiny over dual-use cybersecurity, AI-assisted cryptographic research, and governance of superintelligence.",
-    "changed": "Researchers proposed Inference Scaling, a training-free algorithm that improves model accuracy during generation using frozen weights.",
+    "status": "Frontier labs are shipping major new models across the board: OpenAI's GPT-6.3 Astra (direct motion/audio perception), GPT-6 Cyber (critical-rated cybersecurity), and Skydive (macOS computer control); Google's Gemini Titanium (cybersecurity), Gemini Live 1/Duplex 1 (full-duplex audio-visual), Gemini Agent, and Lyria 4 (music); Meta's Muse Video 2 and Image 2; Mistral 5 Nano/Flash open-weight models; and DeepSeek V4.1-Flash-1214 trained on mixed Nvidia/Huawei hardware. AI labs are also racing on automated math proofs (OpenAI, Anthropic, and anonymous submissions solving problems like the Riemann hypothesis and invariant subspace problem) and agent scaling (Anthropic's 100-agent teams reaching",
+    "changed": "Anthropic launched Claude Conjectures, an open catalog of AI-generated biology hypotheses with up to $100 million in grants for scientists to test them in labs, marking a shift from AI analyzing literature to proposing novel scientific discoveries.",
     "timeline": [
       {
         "story_id": "34127d6aefbd",
         "date": "2026-12-18",
         "text": "Thinking Machines Lab launched limited public preview of Inkling Interaction real-time multimodal AI model."
+      },
+      {
+        "story_id": "7e95224e1d95",
+        "date": "2026-12-18",
+        "text": "Anthropic launches Claude Conjectures with $100M in grants for testing AI-generated biology hypotheses."
       },
       {
         "story_id": "9c9a7a4a948b",
@@ -618,32 +624,26 @@
         "story_id": "d4f06bcce2be",
         "date": "2026-12-08",
         "text": "Meta launched Muse Ember 1.1 globally with lower pricing and higher agentic efficiency."
-      },
-      {
-        "story_id": "e4a4073fcec8",
-        "date": "2026-12-08",
-        "text": "Google launched Nano Banana 3 with object-level editing and multi-image generation."
       }
     ],
     "next": [
       {
-        "text": "Gemini Agent availability in more countries next year",
+        "text": "Gemini Agent availability in more countries",
         "when": "next year",
         "story_id": "8f7e2a38abd0"
       },
       {
-        "text": "Broader access and feature availability coming for Lyria 4",
+        "text": "Broader access and feature availability for Lyria 4",
         "when": "",
         "story_id": "ae32fbd774cb"
       },
       {
-        "text": "General availability of the API in the coming months",
+        "text": "General availability of the Inkling Interaction API",
         "when": "in the coming months",
         "story_id": "34127d6aefbd"
       }
     ],
     "story_ids": [
-      "6c51129e93f6",
       "67972bfe4904",
       "862f739b06c9",
       "f5a8973e6dfd",
@@ -842,10 +842,11 @@
       "a20cf8416d84",
       "b7179f5afc54",
       "329aa057841b",
-      "34127d6aefbd"
+      "34127d6aefbd",
+      "7e95224e1d95"
     ],
-    "updated_at": "2026-12-18T05:10:45+00:00",
-    "tried_at": "2026-12-18T05:10:45+00:00",
+    "updated_at": "2026-12-18T15:51:31+00:00",
+    "tried_at": "2026-12-18T15:51:31+00:00",
     "title": "The frontier model race"
   },
   "ai-regulation": {
