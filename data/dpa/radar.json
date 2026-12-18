@@ -1175,18 +1175,26 @@
      "from": "",
      "to": "hold",
      "why": "High-profile litigation over chatbot safety guardrails underscores legal risks, reinforcing DPA's need for strict guardrails on client-facing outputs."
+    },
+    {
+     "date": "2026-12-18",
+     "from": "hold",
+     "to": "assess",
+     "why": "Combined usage limits across reasoning and coding workflows could restrict DPA staff, requiring careful monitoring during internal AI adoption."
     }
    ],
    "evidence": [
+    "60f9d80fd511",
     "f19cee3d1350"
    ],
-   "ring": "hold",
+   "ring": "assess",
    "proposed": "",
-   "quadrant": "policy",
-   "capability": "governance",
-   "rationale": "High-profile litigation over chatbot safety guardrails underscores legal risks, reinforcing DPA's need for strict guardrails on client-facing outputs.",
-   "updated": "2026-11-22",
-   "model": "gemini/gemini-flash-lite-latest"
+   "quadrant": "tools",
+   "capability": "productivity",
+   "rationale": "Combined usage limits across reasoning and coding workflows could restrict DPA staff, requiring careful monitoring during internal AI adoption.",
+   "updated": "2026-12-18",
+   "model": "gemini/gemini-3.5-flash-lite",
+   "moved": "2026-12-18"
   },
   "muse-wonder": {
    "key": "muse-wonder",
@@ -3410,6 +3418,52 @@
    "rationale": "Deterministic tool-boundary gates could secure DPA's multi-step agent workflows against unauthorized actions. Needs evaluation on agent tools before adoption.",
    "updated": "2026-12-18",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "sglang-and-vllm": {
+   "key": "sglang-and-vllm",
+   "name": "SGLang and vLLM",
+   "first_seen": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "from": "",
+     "to": "assess",
+     "why": "Prefix-cache thrashing risks severe latency spikes in multi-step AI agent workflows, so DPA could evaluate admission control before deployment."
+    }
+   ],
+   "evidence": [
+    "6f16eb4eb1a5"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "techniques",
+   "capability": "data_pipelines",
+   "rationale": "Prefix-cache thrashing risks severe latency spikes in multi-step AI agent workflows, so DPA could evaluate admission control before deployment.",
+   "updated": "2026-12-18",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "hermes": {
+   "key": "hermes",
+   "name": "Hermes",
+   "first_seen": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "from": "",
+     "to": "assess",
+     "why": "Message compaction loops may cause endless execution in automated coding assistants, reminding DPA to implement safeguards in agent harnesses."
+    }
+   ],
+   "evidence": [
+    "309c95dcf427"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "agents",
+   "rationale": "Message compaction loops may cause endless execution in automated coding assistants, reminding DPA to implement safeguards in agent harnesses.",
+   "updated": "2026-12-18",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3446,6 +3500,7 @@
   "2d3b8471f026",
   "2db41133973d",
   "2ec9060bd953",
+  "309c95dcf427",
   "31089e719fc9",
   "329aa057841b",
   "33459b9ff99a",
@@ -3489,6 +3544,7 @@
   "5e771121ab57",
   "5ea6f104b1e8",
   "60f45a639eb2",
+  "60f9d80fd511",
   "622a06fa28d8",
   "6373036a727f",
   "640084b96c94",
@@ -3501,6 +3557,7 @@
   "6c1f442dff00",
   "6da8ea47d40e",
   "6efa88f56a07",
+  "6f16eb4eb1a5",
   "6f6a6b07f17a",
   "71615ee1ebfd",
   "722fe69ea0ce",
@@ -3608,7 +3665,7 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-18T05:21:19+00:00",
+ "updated_at": "2026-12-18T08:21:03+00:00",
  "takeaways": {
   "written_at": "2026-12-16T05:20:53+00:00",
   "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|programmatic-inference:assess|skydive:trial",

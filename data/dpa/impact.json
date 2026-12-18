@@ -17680,5 +17680,85 @@
   "confidence": "high",
   "model": "gemini/gemini-3.5-flash-lite",
   "at": "2026-12-18T05:21:19+00:00"
+ },
+ "9e4a93adac66": {
+  "relevance": 0,
+  "capabilities": [],
+  "so_what": "",
+  "move": "none",
+  "test": "",
+  "item": "",
+  "kind": "",
+  "confidence": "high",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "at": "2026-12-18T08:21:03+00:00"
+ },
+ "60f9d80fd511": {
+  "relevance": 2,
+  "capabilities": [
+   "productivity"
+  ],
+  "so_what": "Shared token limits across tools could restrict DPA staff when combining reasoning and coding workflows, requiring careful usage monitoring during internal AI adoption.",
+  "move": "assess",
+  "test": "Monitor token usage on combined ChatGPT and Codex plans over one week of mixed coding and reporting tasks to check for throttling.",
+  "item": "ChatGPT and Codex",
+  "kind": "tools",
+  "confidence": "high",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "at": "2026-12-18T08:21:03+00:00"
+ },
+ "87a780fc1b1d": {
+  "relevance": 0,
+  "capabilities": [],
+  "so_what": "",
+  "move": "none",
+  "test": "",
+  "item": "",
+  "kind": "",
+  "confidence": "high",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "at": "2026-12-18T08:21:03+00:00"
+ },
+ "2da4bde09f2c": {
+  "relevance": 0,
+  "capabilities": [],
+  "so_what": "",
+  "move": "none",
+  "test": "",
+  "item": "",
+  "kind": "",
+  "confidence": "high",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "at": "2026-12-18T08:21:03+00:00"
+ },
+ "6f16eb4eb1a5": {
+  "relevance": 2,
+  "capabilities": [
+   "agents",
+   "data_pipelines"
+  ],
+  "so_what": "Prefix-cache thrashing risks latency spikes in multi-step AI agent workflows, so DPA should evaluate admission control and queueing strategies before deployment.",
+  "move": "assess",
+  "test": "Simulate multi-turn agent request surges on vLLM to measure KV-cache thrashing impact on median session latency and prefill tokens.",
+  "item": "SGLang and vLLM",
+  "kind": "tools",
+  "confidence": "high",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "at": "2026-12-18T08:21:03+00:00"
+ },
+ "309c95dcf427": {
+  "relevance": 2,
+  "capabilities": [
+   "agents",
+   "productivity"
+  ],
+  "so_what": "Message compaction loops can cause endless execution in automated coding assistants, reminding DPA to implement safeguards in agent harnesses.",
+  "move": "assess",
+  "test": "Test Hermes or similar agent harnesses on long-running coding tasks to check if message compaction triggers endless execution loops.",
+  "item": "Hermes",
+  "kind": "tools",
+  "confidence": "high",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "at": "2026-12-18T08:21:03+00:00"
  }
 }
