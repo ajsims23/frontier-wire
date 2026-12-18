@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:51:31+00:00",
+  "updated_at": "2026-12-18T16:20:50+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Anthropic used teams of AI agents to analyze publicly available genomics data and generate thousands of potential biology hypotheses. The company has launched an open catalog called Claude Conjectures and is offering up to $100 million in grants for human scientists to test these ideas in real-world labs.",
@@ -1006,6 +1006,110 @@
       "cover": "10-billion",
       "trackers": [
         "india-ai"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Users can now share their phone camera or screen with ChatGPT during voice conversations to get real-time visual answers and guidance. The model listens, speaks, and sees simultaneously, enabling tasks like translating text or assembling furniture while you talk.",
+        "terms": [
+          {
+            "term": "Full-duplex",
+            "meaning": "A communication channel that allows simultaneous two-way transmission, enabling the model to listen and speak at the same time."
+          },
+          {
+            "term": "Full-duplex video",
+            "meaning": "A capability that allows an AI model to process audio, text, and visual input simultaneously in real time."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers can access GPT-Live-1.2 in the OpenAI API with full-duplex video capabilities and 10 new voices.",
+        "business": "OpenAI's launch puts ChatGPT in direct competition with Google's Gemini Live, which added action-taking capabilities earlier in the month.",
+        "investors": "GPT-Live-1.2 is rolling out as the default voice model for paid ChatGPT tiers and powers voice in Codex and dot calls."
+      },
+      "id": "3aeade938fba",
+      "headline": "OpenAI launches GPT-Live-1.2 with native full-duplex video and screen sharing",
+      "summary": "OpenAI released GPT-Live-1.2, a voice model that adds native full-duplex video and screen sharing to ChatGPT on iOS and Android. The model can listen, speak, and see simultaneously, and is now the default voice model for Plus, Pro, Business, and Enterprise users.",
+      "why_it_matters": "The update closes a feature gap that previously required iPhone users to rely on older voice modes for live video and screen sharing, while introducing new API capabilities for developers.",
+      "category": "models",
+      "lab": "OpenAI",
+      "model_name": "GPT-Live-1.2",
+      "model_type": "Voice",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-Live-1.2",
+        "Full-duplex video",
+        "Voice model"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source_id": "openai",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publisher": "OpenAI",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+          "publisher": "TechCrunch",
+          "title": "OpenAI adds live video chat to ChatGPT"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing",
+          "publisher": "9to5Mac",
+          "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "top",
+        "trail": [
+          {
+            "do": "search",
+            "q": "OpenAI GPT Live 1.2 full duplex video",
+            "found": "5"
+          },
+          {
+            "do": "read",
+            "site": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
+          }
+        ],
+        "note": "Independent reputable outlets such as TechCrunch and 9to5Mac report on OpenAI's launch of GPT-Live-1.2 with full-duplex video support in ChatGPT and the API.",
+        "added": [
+          "TechCrunch",
+          "9to5Mac"
+        ]
+      },
+      "editor": null,
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "created_at": "2026-12-18T16:20:50+00:00",
+      "breaking": true,
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "GPT-Live-1.2",
+      "trackers": [
+        "frontier-race"
       ],
       "photo_local": true
     },
@@ -6592,82 +6696,6 @@
         "agent-safety"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "AI agents can design circuit boards, but traditional checks only look at basic geometry rules and miss component-specific limits found in manufacturer datasheets. Researchers introduced PCBUnit, a testing harness that extracts limits from datasheets, runs simulations with error bands, and designates safe bench steps to verify circuit board designs before physical production.",
-        "terms": [
-          {
-            "term": "Unit tests",
-            "meaning": "A test framework that verifies individual units of code or hardware designs against specified requirements."
-          },
-          {
-            "term": "Datasheet",
-            "meaning": "A document provided by a component manufacturer detailing its operating limits and electrical characteristics."
-          },
-          {
-            "term": "Test harness",
-            "meaning": "A component or system used to test other devices under simulated or real operating conditions."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers working on hardware-design agents can use the PCBUnit harness to test part limits from datasheets rather than relying solely on geometry rules.",
-        "business": "Engineering teams can catch component limit violations before physical boards are built, reducing late-stage design failures.",
-        "investors": "The research highlights automated verification methods for AI-designed hardware, reducing physical prototyping risks."
-      },
-      "id": "a3b431b41120",
-      "headline": "PCBUnit brings unit tests to AI-designed circuit boards",
-      "summary": "Researchers presented PCBUnit, a test harness that allows AI-designed circuit boards to be evaluated against limits found in component datasheets. On 15 open-source boards, the harness checked 2.8 times as many parts as a bare agent and left 0.1% of the risk compared to 82% for unassisted agents.",
-      "why_it_matters": "By automating the verification of component limits, the method addresses a major gap where design errors in AI-generated hardware typically only surface weeks later on physical boards.",
-      "category": "research",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "circuit boards",
-        "hardware design",
-        "AI agents",
-        "testing"
-      ],
-      "quotes": [],
-      "score": 7,
-      "url": "https://arxiv.org/abs/2612.27211",
-      "source_id": "arxiv",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://arxiv.org/html/2612.27211v1/teaser.png",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.27211",
-          "publisher": "arXiv (cs.AI, cs.CL, cs.LG)",
-          "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
-        }
-      ],
-      "research": null,
-      "editor": null,
-      "published_at": "2026-12-16T18:56:23+00:00",
-      "created_at": "2026-12-17T06:50:52+00:00",
-      "figure_checked": true,
-      "image_kind": "figure",
-      "sectors": [
-        "manufacturing"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 2,
-        "investors": 1
-      },
-      "cover": "PCBUnit",
-      "trackers": [
-        "agent-safety"
-      ],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -7701,11 +7729,11 @@
     },
     {
       "lab": "OpenAI",
-      "model": "OpenAI users push back against ChatGPT, Work and Codex usage limit merger",
-      "type": "Other",
-      "date": "2026-12-18T05:51:05+00:00",
-      "story_id": "60f9d80fd511",
-      "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger"
+      "model": "GPT-Live-1.2",
+      "type": "Voice",
+      "date": "2026-12-18T08:00:00+00:00",
+      "story_id": "3aeade938fba",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
       "lab": "Thinking Machines Lab",
@@ -8195,8 +8223,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 585,
-    "model_releases_this_month": 86,
+    "stories_this_month": 586,
+    "model_releases_this_month": 87,
     "labs_tracked": 64
   }
 }
