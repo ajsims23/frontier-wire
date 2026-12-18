@@ -1,30 +1,31 @@
 {
- "date": "2026-12-17",
- "written_at": "2026-12-17T02:21:01+00:00",
- "headline": "Gemini's cheap decision model and LiteLLM worth testing amid repo security threats",
+ "date": "2026-12-18",
+ "written_at": "2026-12-18T02:21:28+00:00",
+ "headline": "New decision models and supply-chain threats demand tests and tighter repo security",
  "calls": [
   {
-   "title": "Trial Gemini Decision 2 for document classification",
-   "text": "Test Gemini Decision 2 on 100 financial document classification samples against current models to compare accuracy and token cost. Its low input-only pricing and probability scoring can improve cost efficiency for DPA's document classification and data quality checks.",
+   "title": "Test Gemini Decision 2 for document classification",
+   "text": "Run Gemini Decision 2 on 100 financial document classification samples against current models to compare accuracy and token cost. Its probability-scoring and low input-only pricing improve cost-efficiency for our document classification and data quality checks.",
    "move": "trial",
    "story_ids": [
     "640084b96c94"
    ]
   },
   {
-   "title": "Evaluate LiteLLM proxy for API routing",
-   "text": "Test LiteLLM proxy with three different LLM providers to route our extraction queries and verify failover and cost tracking. LiteLLM helps manage API routing, model fallback, and cost governance across DPA's internal automation pipelines.",
+   "title": "Evaluate Programmatic Inference for self-verifying data pipelines",
+   "text": "Test ProgInf on extracting financial metrics from three messy PDFs and measure how well self-verifying Python checks catch extraction errors. This helps build self-verifying checks into our automated data pipelines and document extraction workflows.",
    "move": "assess",
    "story_ids": [
-    "fedfedecce3e"
+    "91f25bb73689"
    ]
   },
   {
-   "title": "Secure repositories against AI config file threats",
-   "text": "Secure internal repositories and inspect configuration files before letting coding assistants or AI agents ingest external project folders. A malicious campaign named AI Hulud has planted credential-stealing configuration files across hundreds of repositories targeting AI tools.",
+   "title": "Guard internal repositories against AI agent exploits",
+   "text": "Secure internal repositories and inspect configuration files before letting coding assistants or AI agents ingest external project folders, protecting against the AI Hulud campaign planting credential-stealing configuration files in repositories.",
    "move": "caution",
    "story_ids": [
-    "146a1428f803"
+    "146a1428f803",
+    "6efa88f56a07"
    ]
   }
  ],
