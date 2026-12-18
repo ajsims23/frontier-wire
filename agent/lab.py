@@ -51,14 +51,15 @@ def is_chat_model(model_id: str) -> bool:
 
 def radar_match(model_id: str, radar: list[dict]) -> dict | None:
     """The radar model entry this model id is (every word and number of the entry's name appears in the id).
-    One-word names ("Gemini", "Claude") are too broad to count."""
+    One-word names ("Gemini", "Claude") and bare family names ("Nvidia Nemotron") are too broad to count."""
     have = set(tokens(model_id))
     best = None
     for e in radar:
         if e.get("quadrant") != "models":
             continue
         want = tokens(e.get("name", ""))
-        if len(want) >= 2 and set(want) <= have and (best is None or len(want) > len(tokens(best["name"]))):
+        specific = any(any(c.isdigit() for c in t) for t in want) or len(want) >= 3  # "Nvidia Nemotron" is a family, not a model
+        if len(want) >= 2 and specific and set(want) <= have and (best is None or len(want) > len(tokens(best["name"]))):
             best = e
     return best
 
@@ -169,7 +170,9 @@ def run(cfg: Config, now: datetime, env: dict[str, str], http: httpx.Client | No
 
 
 def _detail(log: list[str] | None) -> str:
-    line = next((x for x in reversed(log or []) if x.strip()), "")
+    """The provider's own reason (a status code or quota message), if the log has one; internal waiting notes are left out."""
+    line = next((x for x in reversed(log or []) if re.search(r"\b[45]\d\d\b|quota|limit|not found|unavailable", x, re.I)
+                 and "resting" not in x), "")
     line = re.sub(r"(key|token)=\S+", r"\1=…", line)  # never keep anything that looks like a credential
     return re.sub(r"^[^:]+/[^:]+:\s*", "", line)[:160]
 

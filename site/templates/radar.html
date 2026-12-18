@@ -57,7 +57,8 @@
         </div>
         <p class="dl-entry-meta"><span class="pill">{{ qname[e.quadrant] }}</span><span class="pill">{{ e.cap_name }}</span>
           {% if e.proposed %}<span class="dl-st st-awaiting">Proposed for Adopt · awaiting a person</span>{% endif %}
-          {% if e.human %}<span class="dl-st st-approved">Set by a person</span>{% endif %}</p>
+          {% if e.human %}<span class="dl-st st-approved">Set by a person</span>{% endif %}
+          {% if e.strength %}<span class="rd-ev rd-ev-{{ e.strength.level }}" title="How much this call rests on, counted from the record">Evidence: {{ e.strength.level }} · {{ e.strength.text }}</span>{% endif %}</p>
         <p class="dl-why">{{ e.main }}</p>
         {% if e.why %}<p class="rd-line"><b>Why {{ e.ring_name }}</b>{{ e.why }}</p>{% endif %}
         {% if e.note.test and e.ring != 'hold' %}<p class="rd-line"><b>First step</b>{{ e.note.test }}</p>{% endif %}
@@ -78,7 +79,8 @@
       <li>Every story is assessed for {{ org.name }}. When it is about a specific model, tool, technique or rule that matters to our work, that item becomes a candidate and the agent places it on a ring, logging a reason for every move. It is tracking {{ rv.tracked }} right now.</li>
       <li>Only the {{ rv.top|length or 10 }} that matter most are shown, ranked by how relevant they are to {{ org.name }}, how big the development is, how widely it is covered, whether it calls for action now (try it, or pause), and how recent the evidence is. No more than four come from one quadrant. The rest stay tracked and can rise as evidence grows.</li>
       <li>Adopt is reserved for people. When the agent thinks something is ready, it stays on Trial marked "proposed for Adopt" until a person approves it. People can also override any ring.</li>
-      <li>Models are tested on the <a href="{{ root }}bench/">task bench</a>. The radar, including the full watchlist, is also available to other AI agents through our <a href="{{ root }}api/">MCP server and JSON API</a>.</li>
+      <li>Each entry shows how much evidence it rests on, counted from the record rather than judged by an AI: <b>strong</b> means an official source (the lab's own post, the paper) plus at least three stories or a Frontier Wire test; <b>moderate</b> means an official source or at least two stories; <b>thin</b> means less.</li>
+      <li>New models on the radar are tested by the <a href="{{ root }}bench/#lab">Lab</a> on the task bench, and the result is shown on the entry. The radar may cite only Frontier Wire's own tests, never a test that didn't happen. The radar, including the full watchlist, is also available to other AI agents through our <a href="{{ root }}api/">MCP server and JSON API</a>.</li>
     </ol>
   </section>
 </section>

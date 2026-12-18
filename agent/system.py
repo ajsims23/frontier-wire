@@ -36,6 +36,28 @@ def _group(reason: str) -> str:
     return next((name for key, name in DROP_GROUPS if r.startswith(key) or (key == "duplicate" and key in r)), "Other")
 
 
+def official_source(s: dict, roles: dict[str, str], lab_domains: set[str]) -> bool:
+    """A story backed by the lab's own post, the paper or the person's own post (not only press coverage)."""
+    doms = {domain(x["url"]) for x in s.get("sources", [])}
+    return roles.get(s.get("source_id"), "news") in ("lab", "paper", "voice") or bool(doms & lab_domains) \
+        or any(d.endswith(("arxiv.org", "bsky.app", "huggingface.co")) for d in doms)
+
+
+def evidence_strength(entry: dict, by_id: dict[str, dict], cfg: Any, tested: dict | None = None) -> dict[str, Any]:
+    """How much a radar entry rests on: its stories, whether any has an official source, and FW's own Lab test.
+    Computed from the record, never by an AI, so readers can see how solid each call is."""
+    roles = {x["id"]: x.get("role", "news") for x in cfg.sources}
+    lab_domains = {d.lower().removeprefix("www.") for d in (cfg.lab_domains or {})}
+    stories = [by_id[i] for i in entry.get("evidence", []) if i in by_id]
+    official = any(official_source(s, roles, lab_domains) for s in stories)
+    fw = bool(tested and tested.get("available"))
+    level = "strong" if official and (len(stories) >= 3 or fw) else "moderate" if official or len(stories) >= 2 else "thin"
+    parts = [f"{len(stories)} {'story' if len(stories) == 1 else 'stories'}", "official source" if official else "press reports only"]
+    if fw:
+        parts.append("tested by FW")
+    return {"level": level, "stories": len(stories), "official": official, "fw_tested": fw, "text": ", ".join(parts)}
+
+
 def load_runs(data_dir: Path, since: datetime) -> list[dict]:
     stamp = since.strftime("%Y%m%dT%H%M%SZ")
     runs = []
@@ -97,8 +119,7 @@ def stats(cfg: Any, stories: list[dict], now: datetime, days: int = 7) -> dict[s
     lat = []
     for s in recent:
         doms = {domain(x["url"]) for x in s.get("sources", [])}
-        is_official = roles.get(s.get("source_id"), "news") in ("lab", "paper", "voice") or bool(doms & lab_domains) \
-            or any(d.endswith(("arxiv.org", "bsky.app", "huggingface.co")) for d in doms)
+        is_official = official_source(s, roles, lab_domains)
         official += is_official
         two += len(doms) >= 2
         researched += bool((s.get("research") or {}).get("decision") == "confirmed")

@@ -142,7 +142,7 @@ def contenders(cfg: Config, env: dict[str, str]) -> list[tuple[dict, str]]:
 
 
 def run(cfg: Config, now: datetime, env: dict[str, str], llm_for: Any = None, sleep: Any = time.sleep,
-        tasks_path: Path | None = None, budget_s: float = 34 * 60, model_budget_s: float = 7 * 60) -> dict[str, Any]:
+        tasks_path: Path | None = None, budget_s: float = 50 * 60, model_budget_s: float = 9 * 60) -> dict[str, Any]:
     spec = load_tasks(tasks_path)
     out_dir = cfg.data_dir / "bench"
     limits = Limits({"max_requests_per_run": 260, "max_requests_per_day": 400, "max_tokens_per_day": 900000},

@@ -84,6 +84,7 @@ def build_intel(out: Path, env: Any, common: dict, base: str, cfg: Any, stories:
     tested = lab_mod.for_radar(data, lens["radar"] + lens["watchlist"])
     for e in lens["radar"] + lens["watchlist"]:  # the Lab's own result next to the radar's call, when it has one
         e["lab"] = tested.get(e.get("key", ""))
+        e["strength"] = sys_mod.evidence_strength(e, by_id, cfg, e["lab"])
     mcp_url = (site.get("api_url") or "").rstrip("/") + "/mcp" if site.get("api_url") else ""
 
     # ------------------------------------------------------------------ For DPA (the hub)
@@ -110,9 +111,10 @@ def build_intel(out: Path, env: Any, common: dict, base: str, cfg: Any, stories:
         f'<a href="../radar/">This page has moved to the AI Radar.</a>')
 
     # ------------------------------------------------------------------ the task bench
-    page("bench", "bench.html", title="DPA Task Bench: free AI models tested on financial-document work | Frontier Wire",
+    page("bench", "bench.html", title="DPA Task Bench and Lab: free AI models tested on financial-document work | Frontier Wire",
          description="Every free model our agent can use, tested weekly on DPA-style tasks: extraction from fund reports and statements, "
-                     "reconciliation, checklist QA, ownership and credit arithmetic, document routing. Scored automatically.",
+                     "reconciliation, checklist QA, ownership and credit arithmetic, document routing, plus hard cases. New models are "
+                     "tested daily by the Lab. Scored automatically.",
          canonical=f"{base}bench/", og_image=og, b=bv, lab=lv, org=org, short=short,
          example=next((t for t in bv["spec"]["tasks"] if t["id"] == "capital-call"), bv["spec"]["tasks"][0]))
 
@@ -165,7 +167,8 @@ def write_api(out: Path, base: str, stories: list[dict], lens: dict, fc: dict, s
                                     "first_seen", "updated", "moved", "history")}
              | {"dpa_note": (e.get("note") or {}).get("so_what", ""), "first_step": (e.get("note") or {}).get("test", ""),
                 "evidence": [{"id": i, "page": f"{base}story/{i}/", "headline": headlines.get(i, "")} for i in e.get("evidence", [])],
-                "fw_lab": (e.get("lab") or {}).get("result", "")}
+                "fw_lab": (e.get("lab") or {}).get("result", ""),
+                "evidence_strength": {k: (e.get("strength") or {}).get(k) for k in ("level", "stories", "official", "fw_tested")}}
              for e in lens["radar"]]
     tk = lens["takeaways"]
     files = {

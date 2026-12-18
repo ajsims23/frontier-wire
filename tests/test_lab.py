@@ -62,6 +62,7 @@ def test_radar_match_needs_the_whole_name():
     assert lab.radar_match("nvidia/nemotron-3.5-decision-30b", radar)["key"] == "nemotron-3-5-decision"
     assert lab.radar_match("gemini-4-flash", radar) is None  # one-word names are too broad
     assert lab.radar_match("nvidia/nemotron-3-ultra", radar) is None
+    assert lab.radar_match("nvidia/nemotron-4-mini", [{"key": "n", "name": "Nvidia Nemotron", "quadrant": "models"}]) is None
 
 
 def test_first_run_is_a_baseline_then_new_models_get_tested(tmp_path):
@@ -112,3 +113,15 @@ def test_a_provider_list_that_fails_doesnt_stop_the_others(tmp_path):
             return super().get(url, headers)
     rep = lab.run(cfg, NOW, env, http=Flaky({"nvidia": ["meta/llama-3.1-70b-instruct"]}), llm_for=lambda p, m: None, sleep=lambda s: None)
     assert rep["listed"] == {"nvidia": 1} and "groq: couldn't list models" in rep["notes"][0]
+
+
+def test_hard_tasks_match_their_generator_and_score_known_answers():
+    from agent import bench_hard
+    spec = bench.load_tasks()
+    hard = [t for t in spec["tasks"] if t["type"] == "hard"]
+    assert hard == bench_hard.build()  # answers come from code, never typed by hand
+    assert spec["types"]["hard"] == "Hard cases" and len(hard) == 6
+    for t in hard:
+        perfect = {f["key"]: f["expect"] for f in t["fields"]}
+        assert bench.score_task(t, perfect)[0] == 1.0, t["id"]
+        assert bench.score_task(t, {})[0] == 0.0
