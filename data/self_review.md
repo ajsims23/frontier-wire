@@ -1,32 +1,32 @@
-## Newsroom self-review, 2026-12-17
+## Newsroom self-review, 2026-12-18
 
-Looked at 57 runs over the last 3 days (102 stories written).
+Looked at 66 runs over the last 3 days (98 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
-  _Why:_ A high volume of stories (166 scored 4, 103 scored 3) are being dropped just below the publishing threshold of 5, indicating a quality or scoring calibration bottleneck. Lowering min_score_to_publish_1_to_10 from 5 to 4 will allow more borderline-good stories through without overwhelming the site.
-- [ ] **coverage gap** · `sources`: Add specific RSS or news sources for Alibaba (Qwen) and Microsoft to address tracked labs without stories.  
-  _Why:_ xAI, Alibaba (Qwen), and Microsoft produced zero stories this week, indicating a lack of coverage or working sources for these key labs.
-- [ ] **tune** · `ai_providers_configured`: Reorder ai_providers_configured to prioritize more stable free providers like cerebras or groq ahead of gemini.  
-  _Why:_ Gemini is frequently returning 503 server busy errors and 429 quota/rate limit errors, which may cause run bottlenecks or unnecessary fallbacks.
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4  
+  _Why:_ A large number of stories are dropped because they score 4 (206 drops) or 3 (130 drops), while only score 6+ are published given the min score threshold of 5. Lowering min_score_to_publish_1_to_10 to 4 will capture more valid stories without flooding the site.
+- [ ] **coverage gap** · `sources`: Add Alibaba (Qwen) source feed to improve coverage for major AI labs  
+  _Why:_ xAI, Alibaba (Qwen), and Microsoft have no stories this week, despite xAI and Microsoft being tracked in the sources list. Adding Qwen/Alibaba as a specific source or adjusting feeds will help cover these labs.
+- [ ] **tune** · `ai_providers_configured`: Adjust AI provider fallback order to prioritize more stable free providers over Gemini  
+  _Why:_ Gemini experiences frequent 503 server busy errors and ReadTimeouts, causing failovers and resting periods. Prioritizing more stable free providers like groq, cerebras, or nvidia in the provider order can reduce run latency.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 57,
- "stories_written": 102,
+ "runs": 66,
+ "stories_written": 98,
  "source_failures": {},
  "sources_returning_nothing": {},
  "drop_reasons": {
-  "not AI": 239,
-  "score 4": 166,
-  "score 3": 103,
-  "score 5": 86,
-  "could not verify yet": 77,
-  "could not verify yet after a second try": 20,
-  "variety": 10,
-  "duplicate of 250fe17bbcbb": 9
+  "not AI": 252,
+  "score 4": 206,
+  "score 3": 130,
+  "score 5": 111,
+  "could not verify yet": 80,
+  "could not verify yet after a second try": 26,
+  "variety": 18,
+  "score 2": 8
  },
  "tracked_labs_without_stories_this_week": [
   "xAI",
@@ -34,14 +34,14 @@ Tick the suggestions you want applied; nothing changes until a person approves i
   "Microsoft"
  ],
  "provider_notes": [
-  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room",
-  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room",
   "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
   "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run",
-  "groq: 429 after retry (rate_limit_exceeded tokens Rate limit reached for model `openai/gpt-oss-120b` in); moving to next provider for this run",
-  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room"
+  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
+  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,

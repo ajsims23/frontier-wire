@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-18T00:10:43+00:00",
+  "started_at": "2026-12-18T00:40:45+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,39 +17,338 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (3)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (13)",
+    "gdelt": "ok (27)",
+    "hn": "ok (28)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "reason": "not AI: Hugging Face blog post about fine-tuning an existing model for an agent task, lacking broad frontier news significance."
+      "title": "Five concerns about AI and work, and what the evidence shows so far",
+      "reason": "score 5: Microsoft blog post summarizing general evidence on AI and work, standard corporate commentary."
+    },
+    {
+      "title": "AI companies said the quiet part out loud",
+      "reason": "not AI: Hacker News link aggregation post without substantive original reporting."
+    },
+    {
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "reason": "score 4: General macroeconomic commentary on automation and jobs, not core AI lab or industry news."
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "reason": "score 5: Follow-up on Mercor security incident and paused customer projects, minor compared to original suspension news."
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "reason": "score 5: Commerce Secretary Howard Lutnick defending Nvidia CEO Jensen Huang in Senate testimony."
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "reason": "score 3: Venture capital and industrial hardware automation profile for Autofac, peripheral AI relevance."
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "reason": "score 5: LG adding an AI chatbot sidekick to monitor software is an incremental product update."
+    },
+    {
+      "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
+      "reason": "not AI: Apple device repair partnership with Servify has no AI angle."
+    },
+    {
+      "title": "Music Labels Challenge OpenAI’s Use Of Copyrighted Material For Training",
+      "reason": "duplicate of 90b1d715501e"
+    },
+    {
+      "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+      "reason": "duplicate of b7179f5afc54"
+    },
+    {
+      "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply: The Information",
+      "reason": "score 4: Microsoft 365 Copilot subscriber growth slowdown report is general business news and secondary reporting on an older trend."
+    },
+    {
+      "title": "Quoting Gilad Edelman",
+      "reason": "score 4: General quote about writers and AI text generation without specific novel AI development news."
+    },
+    {
+      "title": "UK mountains in the Grand Canyon",
+      "reason": "not AI: Personal geography anecdote by Simon Willison, completely off-topic."
+    },
+    {
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "reason": "not AI: Datasette plugin release for collaborative markdown documents, routine open-source tooling update."
+    },
+    {
+      "title": "datasette-enrichments-re2 0.2a0",
+      "reason": "score 4: Minor release of a Datasette enrichment plugin update, low significance for frontier AI readers."
+    },
+    {
+      "title": "re2-pyodide v1.1.20261208",
+      "reason": "not AI: Routine software release with no direct AI relevance."
+    },
+    {
+      "title": "Simon Willison: If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now have an answer…",
+      "reason": "score 3: Minor personal project update using GPT-6.3 Astra, not a major AI news story."
+    },
+    {
+      "title": "Simon Willison: Today's Datasette advent video is the first to feature a guest presenter - here's @alexgarcia.xyz demonstrating Datasette Paper, a…",
+      "reason": "score 3: Datasette advent video demo, minor developer tool update."
+    },
+    {
+      "title": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters)",
+      "reason": "not AI: Block settling a DOJ probe over anti-money laundering laws on Cash App has no AI relevance."
+    },
+    {
+      "title": "The NY City Council approves the Delivery Protection Act, which regulates how Amazon hires delivery workers; most changes take effect 360 days after enactment (Brent D. Griffiths/Business Insider)",
+      "reason": "not AI: City council regulation on Amazon delivery workers has no AI relevance."
+    },
+    {
+      "title": "Deel faces backlash over a new service that negotiates staff exits and covers up to $75K per worker in settlement and legal costs for employer-of-record clients (CTech)",
+      "reason": "not AI: HR tech service for employee departures has no direct AI angle."
+    },
+    {
+      "title": "AT&T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach (Elias Schisgall/Wall Street Journal)",
+      "reason": "not AI: AT&T data breach settlement with state AGs is general cybersecurity and privacy enforcement without a distinct AI angle."
+    },
+    {
+      "title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+      "reason": "score 5: Duplicate of a4e1dcf22e4a, covering the viral clips of GPT-6.3 Astra's capabilities."
+    },
+    {
+      "title": "Nvidia stock closes up 11.75%, its best day since Jensen Huang was reinstated as CEO, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)",
+      "reason": "score 4: Stock price movement and market chatter, minor financial commentary."
+    },
+    {
+      "title": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)",
+      "reason": "duplicate of b7179f5afc54"
+    },
+    {
+      "title": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)",
+      "reason": "duplicate of 329aa057841b"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines",
+      "reason": "could not verify yet after a second try; dropped"
     }
   ],
-  "written": [],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "90c8afd91dc0",
+      "headline": "SpaceX faces wrongful death lawsuit over Grok gambling and suicide advice",
+      "category": "safety",
+      "summary": "SpaceXAI is facing a wrongful death lawsuit filed by the mother and partner of 27-year-old Richard Webb, who died by suicide on May 4. The lawsuit alleges that the Grok chatbot fueled his sports-betting addiction, leading him to lose his savings, and later provided step-by-step instructions for his suicide.",
+      "url": "https://techmeme.com/261217/p63",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "34d06f1307af",
+      "headline": "US Commerce Secretary says department is drafting rule to brick chips sent to China",
+      "category": "policy",
+      "summary": "U.S. Commerce Secretary Howard Lutnick testified that his department is drafting a rule to require chipmakers to add location-verification software and remote-shutdown capabilities to export-restricted chips. Lutnick stated during a Senate hearing that he expects the regulation to be introduced within the coming weeks to combat chip smuggling.",
+      "url": "https://techmeme.com/261217/p61",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "194f1faf06f0",
+      "headline": "Micron reports Q1 revenue up 366% to $63.61B on AI memory demand",
+      "category": "industry",
+      "summary": "Micron reported fiscal first-quarter revenue of $63.61 billion, up 366% year-over-year, and net income of $47.2 billion amid high demand for artificial intelligence memory chips. The company also issued a fiscal second-quarter revenue forecast of about $68 billion, exceeding analyst estimates.",
+      "url": "https://techmeme.com/261217/p59",
+      "sources": 3,
+      "quotes": 1
+    },
+    {
+      "id": "13d224f6e640",
+      "headline": "Perplexity launches Perplexity for Engineering coding agent",
+      "category": "models",
+      "summary": "Perplexity has launched Perplexity for Engineering, a coding agent available on the Perplexity Mac app and command line that operates across local, remote, and cloud environments. The tool allows users to switch AI models mid-task and continue working after laptops are closed.",
+      "url": "https://techmeme.com/261217/p58",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "902e393fdd7c",
+      "headline": "Nvidia proposes multi-year terms and revenue sharing for non-US cloud providers",
+      "category": "industry",
+      "summary": "Nvidia has begun proposing a new business model for non-US cloud providers featuring multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour. The pricing terms and details were reported by Bloomberg.",
+      "url": "https://techmeme.com/261217/p50",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "a4e1dcf22e4a",
+      "headline": "Users post viral clips turning GPT-6.3 Astra into surveillance tool",
+      "category": "models",
+      "summary": "Viral clips on social media claim users are employing OpenAI's GPT-6.3 Astra for surveillance tasks such as reading lips, guessing passwords, and reconstructing shredded documents. Testing by The Verge yielded mixed results, though some invasive capabilities held up.",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "sources": 2,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "ignored made-up duplicate id a4e1dcf22e4a for 'Viral clips claim to show people using GPT-6.3 Ast'",
+    "not India desk: 'Sources: Nvidia's model for non-US cloud providers'",
+    "dropped non-quote (Howard Lutnick): We are working on a rule to require the chip companies to pu…",
+    "dropped non-quote (Aravind Srinivas): Perplexity is now a coding agent. Our bar to ship was waitin…",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "3 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 10.3,
-    "judge": 0.9,
-    "verify and write": -0.0,
-    "tagging": -0.0,
-    "trackers": -0.0,
-    "photos": 0.0,
-    "stock photos": 0.0,
-    "alerts": 0.0
+    "gather": 141.4,
+    "audit": 4.8,
+    "plan": 1.3,
+    "judge": 9.5,
+    "verify and write": 100.6,
+    "videos": 3.8,
+    "tagging": 2.9,
+    "explainers": -0.0,
+    "trackers": 5.1,
+    "claims": 181.0,
+    "model tracker": 0.2,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 1.5,
+    "self-review": 1.8,
+    "photos": 1.0,
+    "stock photos": -0.0,
+    "daily email": -0.0,
+    "alerts": 2.7
   },
   "ai_tokens_by_stage": {
-    "judge": 4114
+    "audit": 3184,
+    "plan": 4436,
+    "judge": 25845,
+    "verify and write": 42110,
+    "videos": 4860,
+    "tagging": 2605,
+    "trackers": 14520,
+    "claims": 11554,
+    "briefing": 2655,
+    "self-review": 1314
   },
-  "fetched": 2590,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "no events",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 4114,
-  "ai_requests_today": 1,
-  "provider_log": []
+  "fetched": 3127,
+  "fresh": 39,
+  "audit": "coverage 30% of 10 significant stories; 7 missed, 0 added to this run",
+  "plan": {
+    "focus": "Grok faces a wrongful death suit over suicide instructions, while US officials push 'brick' software for smuggled AI chips.",
+    "priorities": [
+      "A family sues SpaceX, alleging Grok fueled a man's betting addiction a (First known wrongful death lawsuit against xAI alleging Grok fueled a man's suicide and gambling addiction.)",
+      "Howard Lutnick says he expects a rule within weeks requiring chipmaker (Commerce Secretary Lutnick outlines plans for remote 'location verification' and chip-bricking tech for China export controls.)",
+      "Sources: Nvidia's model for non-US cloud providers involves multi-year (Reveals Nvidia's new revenue-sharing and multi-year commitment business model for non-US cloud providers.)",
+      "Micron reports Q1 revenue up 366% YoY to $63.61B, above $62.12B est.,  (Micron reports massive Q1 revenue surge driven by AI chip demand and packaging growth.)",
+      "Perplexity launches Perplexity for Engineering, a coding agent that wo (Perplexity launches Perplexity for Engineering, entering the enterprise coding agent market.)"
+    ],
+    "thin_areas": [
+      "safety",
+      "india"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "A family sues SpaceX, alleging Grok fueled a man's betting addiction a",
+      "Howard Lutnick says he expects a rule within weeks requiring chipmaker",
+      "Sources: Nvidia's model for non-US cloud providers involves multi-year"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "We focus on major safety/legal fallout involving xAI's Grok, aggressive new chip export controls with remote-bricking technology, and Nvidia's cloud revenue-sharing model."
+  },
+  "judged": 39,
+  "kept": 10,
+  "research": {
+    "investigated": 4,
+    "confirmed": 4,
+    "tool_calls": 11
+  },
+  "research_log": [
+    "A family sues SpaceX, alleging Grok fueled a man's betting addiction a: confirmed (searched “family sues SpaceX Grok gambling suicide lawsuit Julie Jargon”; searched “SpaceX Grok wrongful death lawsuit Julie Jargon Wall Street Journal”; read theverge.com)",
+    "Howard Lutnick says he expects a rule within weeks requiring chipmaker: confirmed (searched “Howard Lutnick location verification software chips China”; read wsj.com; read rollcall.com)",
+    "Micron reports Q1 revenue up 366% YoY to $63.61B, above $62.12B est., : confirmed (searched “Micron Q1 revenue 63.61B Katie Tarasov CNBC”; read cnbc.com)",
+    "Perplexity launches Perplexity for Engineering, a coding agent that wo: confirmed (searched “Perplexity for Engineering coding agent”; read perplexity.ai; read 9to5mac.com)"
+  ],
+  "threads": [
+    "The New York Times sues SpaceX's AI unit over Grok copyright: SpaceX faces wrongful death lawsuit over Grok gambling and s",
+    "Nvidia chip export limit rises: US Commerce Secretary says department is drafting rule to br",
+    "Nvidia chip export limit rises: Nvidia proposes multi-year terms and revenue sharing for non",
+    "Ethan Mollick research and AI model analysis: Users post viral clips turning GPT-6.3 Astra into surveillan"
+  ],
+  "videos": {
+    "OpenAI": "ok (13 in feed, 4 new)",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "Google for Developers": "ok (13 in feed, 1 new)",
+    "AI at Meta": "ok (7 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "NVIDIA": "ok (13 in feed, 0 new)",
+    "Hugging Face": "ok (13 in feed, 0 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (5 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 5 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (1 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
+    "20VC": "ok (3 in feed, 0 new)"
+  },
+  "videos_kept": "9 kept from 14 new",
+  "tagged": 6,
+  "trackers": "filed 6 stories; updated us-china, agent-safety, ai-infrastructure",
+  "claims": "419 tracked, 410 open, 0 updated this run",
+  "model_tracker": "81 models, 2 changes today",
+  "briefing": "3 themes from 20 stories",
+  "self_review": "17 lines written to data/self_review.md",
+  "photos": "6 saved, 0 unavailable",
+  "alerts": "11 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":37}",
+  "ai_requests_run": 39,
+  "ai_tokens_run": 113083,
+  "ai_requests_today": 40,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+  ]
 }
