@@ -1,6 +1,246 @@
 [
   {
     "explainer": {
+      "what_it_means": "Gemini Helium runs the same price per token as the older Hydrogen model but needs fewer tokens to produce an answer, so users spend less on API calls. It also processes coding and multi‑step tasks more quickly, cutting live‑coding costs by up to 30%. The model is offered through Google’s Gemini app, API, AI Studio and other developer tools.",
+      "terms": [
+        {
+          "term": "output tokens",
+          "meaning": "The pieces of text the model generates; fewer output tokens mean lower usage charges."
+        },
+        {
+          "term": "thinking levels",
+          "meaning": "Configurable modes (minimal, low, medium, high, xhigh) that trade off speed, cost, and answer quality."
+        },
+        {
+          "term": "Artificial Analysis Intelligence Index",
+          "meaning": "Google’s internal benchmark that rates model intelligence; Helium scores 55, five points higher than Hydrogen."
+        }
+      ],
+      "watch_next": [
+        "Google will expand control over thinking levels in Helium based on developer feedback."
+      ]
+    },
+    "benchmarks": [
+      {
+        "model": "Gemini Helium",
+        "benchmark": "Artificial Analysis Intelligence Index v5.1",
+        "score": "55"
+      },
+      {
+        "model": "Gemini Helium",
+        "benchmark": "Zapier AutomationBench v1.5",
+        "score": "52%"
+      },
+      {
+        "model": "Gemini Helium",
+        "benchmark": "HLE-Diamond (xhigh)",
+        "score": "64.7%"
+      },
+      {
+        "model": "Gemini Helium",
+        "benchmark": "Agents’ Last Exam",
+        "score": "74.3%"
+      }
+    ],
+    "audiences": {
+      "builders": "Helium delivers up to twice‑as‑fast coding turns and 20‑30% lower live‑coding costs while keeping the same token pricing.",
+      "business": "The model’s lower token usage and higher speed can reduce AI spend for high‑volume, multi‑step workflows.",
+      "investors": "Helium shows Google’s strategy of incremental efficiency upgrades to keep its AI offerings competitive and cost‑effective."
+    },
+    "id": "06d6426bd3ad",
+    "headline": "Google launches Gemini Helium, a faster, lower‑cost model to replace Hydrogen",
+    "summary": "Google introduced Gemini Helium, a lightweight model that replaces Gemini 4 Hydrogen and uses over 40% fewer output tokens while keeping the same price. Helium scores 55 on the Artificial Analysis Intelligence Index and completes coding tasks up to twice as fast as Hydrogen.",
+    "why_it_matters": "The efficiency gains let developers and enterprises handle high‑volume, multi‑step AI workloads at lower token usage and reduced compute cost.",
+    "category": "models",
+    "lab": "Google",
+    "model_name": "Gemini Helium",
+    "model_type": "Language",
+    "tags": [],
+    "quotes": [],
+    "score": 7,
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+    "source_id": "ars-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+    "sources": [
+      {
+        "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+        "publisher": "Ars Technica AI",
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+        "publisher": "blog.google",
+        "title": "Gemini Helium"
+      },
+      {
+        "url": "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google",
+        "publisher": "The Next Web",
+        "title": "Google replaces Gemini 4 Hydrogen with Helium after five weeks"
+      },
+      {
+        "url": "https://9to5google.com/2026/12/18/gemini-helium",
+        "publisher": "9to5Google",
+        "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Gemini Helium announcement Google Gemini Helium replaces Gemini 4 Hydrogen",
+          "found": "12"
+        },
+        {
+          "do": "read",
+          "site": "The Next Web",
+          "url": "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google"
+        }
+      ],
+      "note": "Confirmed. Google's own blog (primary source) announces Gemini Helium, and multiple independent outlets (The Next Web, 9to5Google, Ars Technica, CNBC via Techmeme) report the same event: Helium replac",
+      "added": [
+        "blog.google",
+        "The Next Web",
+        "9to5Google"
+      ]
+    },
+    "editor": null,
+    "published_at": "2026-12-18T16:33:45+00:00",
+    "created_at": "2026-12-18T18:51:31+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "40%",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Google has released a new lightweight AI model called Gemini Helium designed to handle high-volume and multi-step tasks faster and more efficiently. It matches previous intelligence scores while using fewer output tokens, reducing costs and latency for both everyday users and developers.",
+      "terms": [
+        {
+          "term": "Model Version",
+          "meaning": "A unique identifier or name given by AI labs to a specific iteration of an artificial intelligence model."
+        },
+        {
+          "term": "Thinking Level",
+          "meaning": "The internal processing steps an AI model performs before generating an answer."
+        },
+        {
+          "term": "Tokens",
+          "meaning": "Digital units of text that AI models process, broken down into input (prompts) and output (responses)."
+        }
+      ],
+      "watch_next": [
+        "Helium will eventually replace Gemini 4 Hydrogen across Google's AI ecosystem."
+      ]
+    },
+    "benchmarks": [
+      {
+        "model": "Gemini Helium (xhigh)",
+        "benchmark": "HLE-Diamond",
+        "score": "64.7 percent"
+      },
+      {
+        "model": "Gemini Helium",
+        "benchmark": "Artificial Analysis Intelligence Index",
+        "score": "55"
+      }
+    ],
+    "audiences": {
+      "builders": "Gemini Helium is available in the Gemini API, AI Studio, and Antigravity at $1.50 per 1M input and $7.50 per 1M output tokens, with expanded thinking-level controls from minimal to xhigh.",
+      "business": "Google says Helium cuts live coding costs by 20% to 30% and is designed for high-volume workloads and multi-step business workflows.",
+      "investors": "Google is dropping version numbers entirely for its Gemini lineup, moving to elemental naming like Helium following the previous Hydrogen release."
+    },
+    "id": "9861c3299277",
+    "headline": "Google releases Gemini Helium as a new lightweight AI model",
+    "summary": "Google released Gemini Helium, a lightweight AI model that matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens. Pricing is set at $1.50 per million input tokens and $7.50 per million output tokens, and Google is dropping version numbers entirely for its models.",
+    "why_it_matters": "By shifting away from traditional version numbers to elemental names like Hydrogen and Helium, Google is changing how it brands incremental model updates while targeting developer efficiency and lower operating costs.",
+    "category": "models",
+    "lab": "Google",
+    "model_name": "Gemini Helium",
+    "model_type": "Language",
+    "tags": [
+      "Google",
+      "Gemini Helium",
+      "AI models",
+      "LLM"
+    ],
+    "quotes": [],
+    "score": 7,
+    "url": "https://techmeme.com/261218/p18",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261218/p18",
+        "publisher": "techmeme.com",
+        "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)"
+      },
+      {
+        "url": "https://techmeme.com/261218/p20",
+        "publisher": "techmeme.com",
+        "title": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)"
+      },
+      {
+        "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+        "publisher": "Ars Technica AI",
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+        "publisher": "blog.google",
+        "title": "Gemini Helium"
+      },
+      {
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
+        "publisher": "Ethan Mollick on Bluesky",
+        "title": "Ethan Mollick: In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago…"
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2026-12-18T16:17:32+00:00",
+    "created_at": "2026-12-18T18:51:31+00:00",
+    "thread": "t-fa14876dd3ed",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "$1.50",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Nvidia is requiring newer cloud operators that rent out its AI chips to vet downstream customers and report any known or suspected violations of U.S. export controls directly to the company. These rules follow tighter U.S. export restrictions announced in November that target Chinese access to advanced AI chips via remote access.",
       "terms": [
         {
