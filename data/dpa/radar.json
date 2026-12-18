@@ -3534,6 +3534,29 @@
    "rationale": "Potentially reduces token usage and latency for document extraction and agentic workflows, but requires DPA‑style benchmarking before adoption.",
    "updated": "2026-12-18",
    "model": "groq/openai/gpt-oss-120b"
+  },
+  "muse-glimmer-1-5": {
+   "key": "muse-glimmer-1-5",
+   "name": "Muse Glimmer 1.5",
+   "first_seen": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "from": "",
+     "to": "assess",
+     "why": "Dense 30B open-weight multimodal model with a 1M token context and local inference engine. Could provide DPA with a private, cost-effective option for local coding assistants and multi-step agent workflows."
+    }
+   ],
+   "evidence": [
+    "d78caeceab7a"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "productivity",
+   "rationale": "Dense 30B open-weight multimodal model with a 1M token context and local inference engine. Could provide DPA with a private, cost-effective option for local coding assistants and multi-step agent workflows.",
+   "updated": "2026-12-18",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3715,6 +3738,7 @@
   "d20ffddf55f2",
   "d4f06bcce2be",
   "d5d97060cb47",
+  "d78caeceab7a",
   "d8887a09bc5e",
   "d8f37751f6bb",
   "dbb2285f26a4",
@@ -3739,7 +3763,7 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-18T20:21:04+00:00",
+ "updated_at": "2026-12-18T23:21:06+00:00",
  "takeaways": {
   "written_at": "2026-12-16T05:20:53+00:00",
   "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|programmatic-inference:assess|skydive:trial",
