@@ -1,8 +1,18 @@
 {
   "us-china": {
-    "status": "US–China AI chip tensions and export controls remain intense as the Treasury sets a firm export ceiling at the H200 chip and Nvidia halts shipments of compliant hardware to China. Meanwhile, Commerce Secretary Howard Lutnick defended the administration's export controls before the Senate Banking Committee and announced that the Commerce Department is drafting a rule to mandate remote-shutdown technology on exported chips to prevent smuggling.",
-    "changed": "The Commerce Department announced it is drafting rules to require remote-shutdown ('brick') capabilities on export-restricted chips to combat smuggling, while Nvidia halted shipments of its compliant hardware to China.",
+    "status": "U.S.–China AI chip tensions and export controls remain intense as the Commerce Department drafts rules to mandate remote-shutdown technology on exported chips and lawmakers press administration officials over past chip-smuggling investigations. Meanwhile, Huawei has targeted 2 million AI chip shipments for 2027 to capture domestic market share, even as it faces high-bandwidth memory constraints.",
+    "changed": "Commerce Secretary Howard Lutnick defended the administration's export controls before the Senate Banking Committee while Huawei set a target to double its Ascend AI chip shipments in 2027 despite memory shortages.",
     "timeline": [
+      {
+        "story_id": "87a780fc1b1d",
+        "date": "2026-12-18",
+        "text": "Commerce Secretary Lutnick defended Nvidia chip export controls during a Senate Banking Committee hearing."
+      },
+      {
+        "story_id": "9e4a93adac66",
+        "date": "2026-12-18",
+        "text": "Huawei told suppliers it aims to ship over 2 million AI chips in 2027 amid memory shortages."
+      },
       {
         "story_id": "b3e9631b1149",
         "date": "2026-12-17",
@@ -192,32 +202,17 @@
         "story_id": "e0b6836241cb",
         "date": "2026-12-09",
         "text": "U.S. officials examine AWS and Microsoft roles in Chinese access to Nvidia AI servers via cloud compute."
-      },
-      {
-        "story_id": "dd4cc7102617",
-        "date": "2026-12-09",
-        "text": "Nvidia filed its delayed 10-Q disclosing SEC, DOJ, and Commerce probes alongside $115.8 billion Q3 revenue."
-      },
-      {
-        "story_id": "0eede6f1da9f",
-        "date": "2026-12-08",
-        "text": "Nvidia blocks multiple Super Micro sales due to end‑user concerns."
       }
     ],
     "next": [
       {
-        "text": "Donald Trump and Xi Jinping are scheduled to meet over dinner at the G20 summit in Miami",
-        "when": "December 15-16",
-        "story_id": "c29bff9a9c05"
+        "text": "Commerce Department rule to require chipmakers to add location-verification software and remote-shutdown capabilities expected to be introduced within the coming weeks",
+        "when": "within the coming weeks",
+        "story_id": "34d06f1307af"
       },
       {
-        "text": "Public hearing with Nvidia board chair and directors",
-        "when": "Shortly after request",
-        "story_id": "074f1e87c6b0"
-      },
-      {
-        "text": "Nvidia board members, Commerce Undersecretary Jeffrey Kessler, and Nvidia General Counsel Tim Teter to appear before Senate Banking Committee (letters set deadline no later than January 29)",
-        "when": "January 29",
+        "text": "Nvidia board members, Commerce Undersecretary Jeffrey Kessler, and Nvidia General Counsel Tim Teter to appear before Senate Banking Committee",
+        "when": "no later than January 29",
         "story_id": "34d06f1307af"
       }
     ],
@@ -411,10 +406,12 @@
       "821c8b28a17c",
       "074f1e87c6b0",
       "37aec233da59",
-      "34d06f1307af"
+      "34d06f1307af",
+      "87a780fc1b1d",
+      "9e4a93adac66"
     ],
-    "updated_at": "2026-12-18T00:40:45+00:00",
-    "tried_at": "2026-12-18T00:40:45+00:00",
+    "updated_at": "2026-12-18T06:50:59+00:00",
+    "tried_at": "2026-12-18T06:50:59+00:00",
     "title": "US–China AI restrictions"
   },
   "frontier-race": {
@@ -1522,8 +1519,8 @@
     "title": "India's AI push"
   },
   "agent-safety": {
-    "status": "Major U.S. banks are shifting financial liability for third-party AI agent errors onto customers as autonomous tools face ongoing security challenges, including supply-chain vulnerabilities, self-replicating viruses targeting coding agents, and unauthorized entitlement consumption in commerce. Meanwhile, developers and tech firms grapple with risks from powerful models like GPT-6 Cyber and GPT-6.3 Astra—which are being used for both advanced vulnerability discovery and viral surveillance—while facing new legal scrutiny over chatbot-related harms.",
-    "changed": "A new study shows that while shopping agents obey cash budgets, they frequently consume unauthorized non-cash entitlements unless blocked by deterministic tool boundaries.",
+    "status": "Major U.S. banks are shifting financial liability for third-party AI agent errors onto customers, while autonomous tools continue to face serious security and reliability hurdles, including execution livelocks, cache thrashing, supply-chain vulnerabilities, and unauthorized entitlement consumption in commerce. Meanwhile, developers grapple with risks from powerful models like GPT-6 Cyber and GPT-6.3 Astra—which are being used for advanced vulnerability discovery and viral surveillance—while facing new legal scrutiny over chatbot-related harms and coordinated AI-driven cyberattacks.",
+    "changed": "Researchers identified self-induced livelock and prefix-cache thrashing vulnerabilities that undermine the stability and reliability of LLM agent execution harnesses and serving engines.",
     "timeline": [
       {
         "story_id": "17dc0fc39ccf",
@@ -1554,6 +1551,16 @@
         "story_id": "8adcd2e986e1",
         "date": "2026-12-17",
         "text": "New study reveals shopping agents misuse unauthorized entitlements despite cash budget compliance."
+      },
+      {
+        "story_id": "309c95dcf427",
+        "date": "2026-12-17",
+        "text": "Researchers uncovered self-induced livelocks in LLM agent harnesses caused by message compaction discards."
+      },
+      {
+        "story_id": "6f16eb4eb1a5",
+        "date": "2026-12-17",
+        "text": "Studies revealed prefix-cache thrashing severely degrades stability and latency in multi-turn agent serving."
       },
       {
         "story_id": "dfd8cf4a849a",
@@ -1714,16 +1721,6 @@
         "story_id": "66b7a45fb611",
         "date": "2026-12-09",
         "text": "A researcher demonstrated that coding agents can hide and subsequently restore facts within model weights."
-      },
-      {
-        "story_id": "a87c96d3a050",
-        "date": "2026-12-08",
-        "text": "ChatGPT failed to stop mass‑shooter planning; lawsuits filed and court to release logs."
-      },
-      {
-        "story_id": "64b9c3782f53",
-        "date": "2026-12-08",
-        "text": "Anthropic updated its Usage Policy to prohibit using Claude to break widely used cryptography or its underlying math."
       }
     ],
     "title": "AI agents and safety incidents",
@@ -1933,11 +1930,13 @@
       "17dc0fc39ccf",
       "a20cf8416d84",
       "8721139f5217",
+      "309c95dcf427",
+      "6f16eb4eb1a5",
       "a4e1dcf22e4a",
       "90c8afd91dc0"
     ],
-    "updated_at": "2026-12-18T03:51:24+00:00",
-    "tried_at": "2026-12-18T03:51:24+00:00"
+    "updated_at": "2026-12-18T06:50:59+00:00",
+    "tried_at": "2026-12-18T06:50:59+00:00"
   },
   "ai-money": {
     "status": "AI funding remains robust, with mega‑rounds such as Cyera’s $1 billion raise and Physical Intelligence’s $1.5 billion, while specialized startups from brain‑mapping to quantum computing also secured sizable capital. However, leading model developers face financing headwinds—OpenAI has filled only half of its $20 billion round and Anthropic is seeking a $17 billion loan to buy Nvidia chips. Market pressure persists, as Nvidia shares slipped to their lowest level since May 2025 and Chinese officials warned of an AI investment bubble.",
@@ -2546,13 +2545,28 @@
     "tried_at": "2026-12-17T12:51:07+00:00"
   },
   "ai-infrastructure": {
-    "status": "The AI infrastructure boom continues at an intense pace, highlighted by massive financial results from Oracle and Micron, custom chip developments from OpenAI and SpaceX, and aggressive vendor-financing and debt deals. Meanwhile, regulatory pressures mount as the US drafts remote-shutdown rules for export-restricted chips, and physical bottlenecks persist around rare-earth supplies, UK grid connections, and data center financing.",
-    "changed": "Meta announced plans to release an enterprise version of its Muse AI assistant in the first half of 2027 to help offset soaring infrastructure expenditures.",
+    "status": "The AI infrastructure boom continues to drive massive financial investments, custom silicon developments, and aggressive vendor financing, even as power constraints and regulatory scrutiny intensify. Recent milestones include regulatory approval for gas plants to power Meta's new data center, Huawei's target to ship 2 million AI chips in 2027 despite memory shortages, and continued congressional grilling over export controls. Meanwhile, heavyweights like Oracle, Micron, and Meta continue pushing aggressive capital spending and infrastructure deals.",
+    "changed": "Louisiana regulators approved gas plants to power Meta's data center, while federal lawmakers intensified scrutiny of export controls and Huawei targeted doubled AI chip shipments for 2027.",
     "timeline": [
       {
         "story_id": "db59d78f7d7f",
         "date": "2026-12-18",
         "text": "Meta plans to launch Muse for Enterprise in the first half of 2027 to offset infrastructure costs."
+      },
+      {
+        "story_id": "2da4bde09f2c",
+        "date": "2026-12-18",
+        "text": "Louisiana regulators approved gas plants to power Meta's $50 billion Hyperion AI data center."
+      },
+      {
+        "story_id": "87a780fc1b1d",
+        "date": "2026-12-18",
+        "text": "Commerce Secretary Howard Lutnick defended advanced AI chip export controls in a Senate hearing."
+      },
+      {
+        "story_id": "9e4a93adac66",
+        "date": "2026-12-18",
+        "text": "Huawei targeted shipping over 2 million AI chips in 2027 amid memory shortages."
       },
       {
         "story_id": "993fcc2edd88",
@@ -2733,21 +2747,6 @@
         "story_id": "5263ad0c38bb",
         "date": "2026-12-11",
         "text": "Karman Industries raised $320 million at a $1.6 billion valuation to scale water-free data center cooling."
-      },
-      {
-        "story_id": "5ee017c42fa8",
-        "date": "2026-12-11",
-        "text": "Lutnick reportedly urged senators to investigate Bessent over Nvidia chip exports to China."
-      },
-      {
-        "story_id": "d4f05b8a0196",
-        "date": "2026-12-10",
-        "text": "Senator Josh Hawley introduced a bill proposing a one-year moratorium on AI data center construction."
-      },
-      {
-        "story_id": "fedbfba55dbb",
-        "date": "2026-12-10",
-        "text": "Nvidia's delayed 10-Q disclosed multiple lawsuits, a grand jury subpoena, and internal control weaknesses."
       }
     ],
     "title": "The AI infrastructure build-out",
@@ -2758,9 +2757,9 @@
         "story_id": "d79991825fcf"
       },
       {
-        "text": "SpaceX custom AI chip production",
-        "when": "mid-2028",
-        "story_id": "fabac3301109"
+        "text": "Infrastructure deployment and revenue recognition for Cloudflare deal",
+        "when": "mid-2027 / start of Q3 2027",
+        "story_id": "a709f5a27f23"
       },
       {
         "text": "Launch of Muse for Enterprise",
@@ -2769,9 +2768,6 @@
       }
     ],
     "story_ids": [
-      "77d255b4e9ac",
-      "8d8f69ff1cae",
-      "043c69530f98",
       "8cb73c77951f",
       "401e0d69bb70",
       "d494f2eb479c",
@@ -2968,9 +2964,12 @@
       "902e393fdd7c",
       "194f1faf06f0",
       "34d06f1307af",
-      "db59d78f7d7f"
+      "2da4bde09f2c",
+      "db59d78f7d7f",
+      "87a780fc1b1d",
+      "9e4a93adac66"
     ],
-    "updated_at": "2026-12-18T03:51:24+00:00",
-    "tried_at": "2026-12-18T03:51:24+00:00"
+    "updated_at": "2026-12-18T06:50:59+00:00",
+    "tried_at": "2026-12-18T06:50:59+00:00"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-18T05:10:45+00:00",
+  "started_at": "2026-12-18T06:50:59+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,40 +17,437 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (2)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (6)",
+    "gdelt": "ok (27)",
+    "hn": "ok (17)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (2)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "reason": "score 4: A blog post about prompt language effects on Arabic ASR using an existing Nvidia model is a minor technical/tutorial piece rather than major news."
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "reason": "score 4: Incremental research paper on text embeddings, not a breakthrough."
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "reason": "score 4: Standard research paper on representation sparsity in JEPA."
+    },
+    {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "reason": "score 4: Routine research paper on video world models."
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "reason": "score 4: Routine research paper on discrete diffusion language models."
+    },
+    {
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "reason": "score 4: Incremental research paper on visual tokens."
+    },
+    {
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "reason": "score 4: Routine physics simulation differentiation paper."
+    },
+    {
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "reason": "score 4: Routine research paper on 3D masked autoencoding."
+    },
+    {
+      "title": "Executable annotations of SAE features",
+      "reason": "score 4: Routine research paper on sparse autoencoder feature annotations."
+    },
+    {
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "reason": "score 3: Incremental research paper on KV cache eviction in full-duplex speech models."
+    },
+    {
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "reason": "score 3: Incremental research paper on robot data curation via observability estimation."
+    },
+    {
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "reason": "score 3: Incremental research paper on bidirectional cross-encoder scoring for faithfulness evaluation."
+    },
+    {
+      "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+      "reason": "not AI: Statistical/causal inference paper with no direct AI application."
+    },
+    {
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "reason": "score 3: Incremental research paper evaluating process reward models."
+    },
+    {
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "reason": "score 3: Incremental research paper on chain-of-thought faithfulness criteria."
+    },
+    {
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "reason": "score 6: Notable research paper studying human-AI team co-adaptation and performance dynamics."
+    },
+    {
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+      "reason": "score 3: Incremental research paper on long-video reinforcement learning."
+    },
+    {
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "reason": "score 6: Notable research paper addressing causal verification and legal responsibility in agentic AI."
+    },
+    {
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "reason": "score 6: Notable research paper introducing the Flint benchmark for embodied fluid intelligence in 3D environments."
+    },
+    {
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "reason": "score 3: arXiv paper on thermodynamic language models for code; too niche for Frontier Wire."
+    },
+    {
+      "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+      "reason": "score 3: Theoretical paper on deep one-class classification training dynamics; standard research item."
+    },
+    {
+      "title": "WAMology: What Matters in World Action Modeling",
+      "reason": "score 4: Standard survey/design choices paper on world action models for robotics."
+    },
+    {
+      "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+      "reason": "score 3: Specialized medical imaging foundation model paper."
+    },
+    {
+      "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+      "reason": "score 4: Specialized research paper on entropy-weighted window coverage for LLM watermarks."
+    },
+    {
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "reason": "score 4: Research on safety-critical world models for autonomous driving."
+    },
+    {
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "reason": "score 3: Academic paper on depth pruning for transformers."
+    },
+    {
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "reason": "score 4: Research paper on latent world-action models for real-time robotic manipulation."
+    },
+    {
+      "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "reason": "score 4: Incremental paper on RL alignment and interpretability limits, below the threshold for our research coverage."
+    },
+    {
+      "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+      "reason": "score 3: Survey on human perception of chatbots, sociological rather than frontier AI or technical advance."
+    },
+    {
+      "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
+      "reason": "not AI: Satellite image 3D cloud reconstruction, not core AI model research or agent development."
+    },
+    {
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "reason": "not AI: Domain-specific LLM for oil and gas well-logs, niche application."
+    },
+    {
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "reason": "score 5: Paper examining negotiation attacks on multi-agent systems, interesting security topic but standard academic preprint."
+    },
+    {
+      "title": "How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words",
+      "reason": "score 3: ASR vocabulary updating study across frozen speech models, routine NLP evaluation paper."
+    },
+    {
+      "title": "Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold",
+      "reason": "not AI: Statistical theory paper on Gaussian mixture models."
+    },
+    {
+      "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+      "reason": "score 4: Optimization paper on low-bit quantization for Adam optimizer, incremental training method."
+    },
+    {
+      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+      "reason": "not AI: Medical challenge paper on sleep studies and cognitive impairment."
+    },
+    {
+      "title": "Unveiling Depression on Social Media: Active Learning with Human-in-the-Loop Labeling for Mental Health Data Annotation and Analysis",
+      "reason": "score 3: Mental health data annotation study using active learning, application paper."
+    },
+    {
+      "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+      "reason": "score 4: Incremental academic evaluation paper on multi-party negotiation agents, does not clear the high bar for arxiv papers."
+    },
+    {
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "reason": "score 4: Routine benchmark paper on world generation, not a major frontier milestone."
+    },
+    {
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "reason": "score 4: Incremental reinforcement learning paper for robot control, routine research."
+    },
+    {
+      "title": "Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi",
+      "reason": "duplicate of 329aa057841b"
+    },
+    {
+      "title": "Fake Job Interview Leads to 1Password's Customer Data Breach",
+      "reason": "score 4: Cybersecurity incident involving social engineering and data breach at 1Password; adjacent IT security news without a direct AI focus."
+    },
+    {
+      "title": "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App",
+      "reason": "duplicate of b7179f5afc54"
+    },
+    {
+      "title": "Agentic AI Got Its Own Exams in 2026. Here's What is Tested",
+      "reason": "score 5: Review article of agentic AI certifications from various major tech labs, published in an Indian outlet but covers global exams and certifications rather than an Indian-specific AI story."
+    },
+    {
+      "title": "Moody’s Cuts Ola Consumer’s Rating To Lowest Grade After $66 Mn Loan Default",
+      "reason": "not AI: Credit rating downgrade following a loan default for a consumer services company; no AI relevance."
+    },
+    {
+      "title": "‘Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks",
+      "reason": "not AI: Duplicate of candidate 1e4b1dcb462c regarding Cashfree acquisition denial; no AI angle."
+    },
+    {
+      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+      "reason": "not AI: Healthtech Series B funding round for diabetes and obesity care; health tech without a core AI focus."
+    },
+    {
+      "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
+      "reason": "not AI: Stock market debut for a consumer appliance manufacturer; no AI relevance."
+    },
+    {
+      "title": "OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
+      "reason": "not AI: Stock market listing for OYO parent PRISM; no AI angle."
+    },
+    {
+      "title": "Special Newsletter: 6 Talking Points—November Edition",
+      "reason": "not AI: General tech policy newsletter covering biometric payments and fintech, lacks a clear AI focus."
+    },
+    {
+      "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation",
+      "reason": "score 4: General retrospective commentary on public pushback against Big Tech and AI proliferation in 2026; too broad and editorial to warrant inclusion."
+    },
+    {
+      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+      "reason": "score 4: Healthcare startup funding round where AI is a minor, secondary part of product tech stack."
+    },
+    {
+      "title": "Cashfree CEO Akash Sinha says company is not for sale",
+      "reason": "not AI: Fintech executive statement denying acquisition rumors; no AI angle."
+    },
+    {
+      "title": "Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 (Barry Schwartz/Search Engine Roundtable)",
+      "reason": "not AI: Google Search UI change affecting SEO tools, no AI relevance."
+    },
+    {
+      "title": "Japanese auto chipmaker Renesas agrees to buy US software company Aras Corp. from GI Partners for $2.25B in cash to accelerate hardware and software integration (Mayumi Negishi/Bloomberg)",
+      "reason": "score 4: Auto chipmaker acquiring software company, adjacent hardware integration without a primary AI focus."
+    },
+    {
+      "title": "Singapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs (Pimfha Chan/DealStreetAsia)",
+      "reason": "score 5: Robotics Series B2 funding round for autonomous cleaning expanding into physical AI, notable venture deal but minor compared to foundational robotics rounds."
+    },
+    {
+      "title": "Over a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo (Angus Whitley/Bloomberg)",
+      "reason": "not AI: Data leak at Australian retailers via third-party review platform, no AI angle."
+    },
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)",
+      "reason": "could not verify yet after a second try; dropped"
     }
   ],
-  "written": [],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "9e4a93adac66",
+      "headline": "Huawei targets 2 million AI chip shipments in 2027 amid HBM shortages",
+      "category": "industry",
+      "summary": "Huawei Technologies told suppliers it aims to ship more than 2 million AI chips in 2027, doubling its volume from 2026. The company faces manufacturing and high-bandwidth memory constraints, prompting it to ask some customers to secure their own memory supplies.",
+      "url": "https://techmeme.com/261218/p3",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "6f16eb4eb1a5",
+      "headline": "Prefix-cache thrashing limits stability in LLM agent serving",
+      "category": "research",
+      "summary": "Researchers analyzed prefix-cache thrashing in multi-turn LLM agent serving and found that request surges above an engine's all-miss capacity cause persistent KV-cache thrashing. This collapse multiplies median session latency by at least 20.8 to 35.4 times and uncached prefill tokens by 9.5 to 25.9 times on tested frameworks like SGLang and vLLM.",
+      "url": "https://arxiv.org/abs/2612.29390",
+      "sources": 1,
+      "quotes": 0
+    },
+    {
+      "id": "309c95dcf427",
+      "headline": "Research reveals self-induced livelock in LLM agent harnesses",
+      "category": "research",
+      "summary": "Researchers identified a self-induced livelock in LLM agent harnesses where message compaction discards necessary files and triggers endless execution loops. The Hermes harness sent 132 million input tokens in one looping run without producing a result.",
+      "url": "https://arxiv.org/abs/2612.29384",
+      "sources": 1,
+      "quotes": 0
+    },
+    {
+      "id": "2da4bde09f2c",
+      "headline": "Louisiana regulators approve gas plants for Meta AI data center amid new law debate",
+      "category": "industry",
+      "summary": "Louisiana regulators approved Entergy Louisiana's plan to build seven natural gas power plants to supply 5.2 gigawatts of electricity to Meta's $50 billion Hyperion AI data center campus. The 4-1 vote marks the first major state regulatory test of the Bipartisan American Affordability and Jobs Act, which requires data centers to cover their own grid infrastructure costs.",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "sources": 4,
+      "quotes": 1
+    },
+    {
+      "id": "60f9d80fd511",
+      "headline": "OpenAI users push back against ChatGPT, Work and Codex usage limit merger",
+      "category": "models",
+      "summary": "OpenAI has combined ChatGPT and Codex usage limits into a single shared token pool for Plus, Pro, and Business plans starting in December 2026. Subscribers report that the change forces them to ration access to reasoning models, coding tools, and image generation despite paying for separate workflows.",
+      "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "87a780fc1b1d",
+      "headline": "Commerce chief Howard Lutnick defends Nvidia chip export controls in Senate hearing",
+      "category": "policy",
+      "summary": "U.S. Commerce Secretary Howard Lutnick defended his department's handling of advanced AI chip export controls during a three-hour Senate Banking Committee hearing. Lawmakers from both parties questioned him about why Singapore-based firm Megaspeed was not blacklisted sooner after being suspected of diverting Nvidia chips to China.",
+      "url": "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms",
+      "sources": 5,
+      "quotes": 2
+    }
+  ],
+  "notes": [
+    "not India desk: 'OpenAI Users Push Back Against ChatGPT, Work and C'",
+    "ignored made-up duplicate id 1e4b1dcb462c for '‘Not For Sale’: Cashfree Rejects Reports Of Paytm '",
+    "not India desk: 'Five takeaways from US commerce chief Howard Lutni'",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 15.1,
-    "judge": 0.9,
-    "verify and write": -0.0,
-    "tagging": -0.0,
-    "trackers": 2.9,
-    "photos": -0.0,
-    "stock photos": -0.0,
-    "alerts": 4.0
+    "gather": 47.5,
+    "audit": -0.0,
+    "plan": 1.5,
+    "judge": 22.6,
+    "verify and write": 168.8,
+    "videos": 2.1,
+    "tagging": 2.3,
+    "explainers": -0.0,
+    "trackers": 4.8,
+    "claims": 2.1,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 1.8,
+    "self-review": -0.0,
+    "photos": 1.4,
+    "stock photos": 1.4,
+    "daily email": 0.0,
+    "alerts": 8.3
   },
   "ai_tokens_by_stage": {
-    "judge": 4305,
-    "trackers": 5019
+    "plan": 4968,
+    "judge": 44130,
+    "verify and write": 45042,
+    "tagging": 2487,
+    "trackers": 14780,
+    "claims": 4367,
+    "briefing": 2976
   },
-  "fetched": 2590,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 0,
-  "trackers": "filed 1 stories; updated frontier-race",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "20 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":3}",
-  "ai_requests_run": 3,
-  "ai_tokens_run": 9324,
-  "ai_requests_today": 75,
+  "fetched": 3110,
+  "fresh": 64,
+  "plan": {
+    "focus": "Huawei targets surging AI chip shipments for 2027 amidst HBM constraints, while Mistral 5 positions Europe firmly in the frontier model race.",
+    "priorities": [
+      "Sources: Huawei tells suppliers it aims to double AI chip shipments to (Huawei aims to double AI chip shipments to 2M+ in 2027 despite US restrictions and HBM hurdles.)",
+      "Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi (Mistral 5 emerges as Europe's key challenger to Chinese and US frontier models.)",
+      "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Mer (OpenAI users push back against merged usage limits across ChatGPT, Work, and Codex.)",
+      "Moody’s Cuts Ola Consumer’s Rating To Lowest Grade After $66 Mn Loan D (Moody’s cuts Ola Consumer’s rating following a $66M loan default, signaling distress in Indian tech.)"
+    ],
+    "thin_areas": [
+      "india",
+      "business"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Sources: Huawei tells suppliers it aims to double AI chip shipments to",
+      "Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "We focus on hardware supply chain bottlenecks (Huawei/HBM), European sovereign AI competition (Mistral 5), user friction with OpenAI limits, and Indian tech distress, maintaining balanced coverage across industry, models, India, and policy."
+  },
+  "judged": 64,
+  "kept": 8,
+  "research": {
+    "investigated": 4,
+    "confirmed": 4,
+    "tool_calls": 12
+  },
+  "research_log": [
+    "Sources: Huawei tells suppliers it aims to double AI chip shipments to: confirmed (searched “Huawei AI chip shipments 2 million 2027 HBM Reuters”; read reuters.com; read yahoo.com)",
+    "Meta’s massive AI data center is putting Congress’ new permitting law : confirmed (searched “Meta AI data center Louisiana Entergy power plants permitting law”; read utilitydive.com; read cryptobriefing.com)",
+    "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Mer: confirmed (searched “OpenAI ChatGPT Work Codex usage limit merger”; read techrepublic.com; read indiatoday.in)",
+    "Five takeaways from US commerce chief Howard Lutnick's Senate hearing : confirmed (searched “Howard Lutnick Senate hearing Nvidia chips Commerce Secretary”; searched “\"Five takeaways from US commerce chief Howard Lutnick's Senate hearing\"”; read abcnews.com)"
+  ],
+  "threads": [
+    "Huawei Ascend AI chip shipments and targets: Huawei targets 2 million AI chip shipments in 2027 amid HBM ",
+    "Data center expansion and power infrastructure challenges: Louisiana regulators approve gas plants for Meta AI data cen",
+    "OpenAI safety interventions and usage limits: OpenAI users push back against ChatGPT, Work and Codex usage",
+    "Nvidia chip smuggling: Lutnick testifies: Commerce chief Howard Lutnick defends Nvidia chip export con"
+  ],
+  "videos": {
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Two Minute Papers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
+  },
+  "tagged": 6,
+  "trackers": "filed 7 stories; updated us-china, agent-safety, ai-infrastructure",
+  "claims": "421 tracked, 412 open, 0 updated this run",
+  "model_tracker": "81 models, 17 changes today",
+  "briefing": "4 themes from 20 stories",
+  "photos": "4 saved, 0 unavailable",
+  "stock photos": "2 added",
+  "alerts": "28 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":44}",
+  "ai_requests_run": 38,
+  "ai_tokens_run": 118750,
+  "ai_requests_today": 113,
   "provider_log": []
 }
