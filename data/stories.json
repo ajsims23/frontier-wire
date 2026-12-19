@@ -1,6 +1,243 @@
 [
   {
     "explainer": {
+      "what_it_means": "OpenAI studied how well its staff understood decisions made by its coding and research tool, Codex. The study found that Codex made 16 times more research design decisions between April and November, but researchers frequently could not identify what the tool had done in their experiments.",
+      "terms": [
+        {
+          "term": "Codex",
+          "meaning": "An AI model used by OpenAI for writing software and running experiments."
+        },
+        {
+          "term": "Context window",
+          "meaning": "The amount of text an AI model can process at one time."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Codex users need to verify agent choices manually since tools disclose less than half of methodological decisions.",
+      "business": "Labs automating research face oversight gaps as staff often cannot identify agent-made choices.",
+      "investors": "Capital efficiency may be impacted if undetected agent errors require costly experiment redos."
+    },
+    "id": "e7d20cd75ef8",
+    "headline": "OpenAI study finds staff struggle to track Codex research decisions",
+    "summary": "An internal OpenAI study revealed that Codex-made research design decisions increased 16-fold from April to November. Researchers correctly answered what their agent had done only 51% of the time on key decisions, while Codex disclosed just under half of its methodological choices.",
+    "why_it_matters": "As labs deploy autonomous agents to build AI, the difficulty humans have in tracking machine-made experimental choices raises questions about oversight and control in research.",
+    "category": "research",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "AI research",
+      "oversight"
+    ],
+    "quotes": [],
+    "score": 10,
+    "url": "https://techmeme.com/261218/p47",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1922795,resizemode-75,msid-136867779/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261218/p47",
+        "publisher": "techmeme.com",
+        "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)"
+      },
+      {
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
+        "publisher": "ET Tech",
+        "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices"
+      },
+      {
+        "url": "https://unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions",
+        "publisher": "Unite.AI",
+        "title": "OpenAI Finds Researchers Struggle to Track Codex Research Decisions"
+      },
+      {
+        "url": "https://officechai.com/ai/openai-researchers-couldnt-say-what-decisions-their-ai-agents-made-even-on-key-experiments-internal-study",
+        "publisher": "OfficeChai",
+        "title": "OpenAI Researchers Couldn’t Say What Decisions Their AI Agents Made, Even on Key Experiments: Internal Study"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "OpenAI study researchers Codex research design decisions rose 16x April November",
+          "found": "6"
+        },
+        {
+          "do": "read",
+          "site": "Unite.AI",
+          "url": "https://unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions"
+        }
+      ],
+      "note": "Multiple independent reputable outlets, including Reuters, Unite.AI, and The Economic Times, report on OpenAI's internal study showing a 16x increase in Codex-made research design decisions from April",
+      "added": [
+        "Unite.AI",
+        "OfficeChai"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "OpenAI study reveals researchers struggle to track 43% of agent-driven research decisions.",
+      "dig": true
+    },
+    "published_at": "2026-12-19T03:05:01+00:00",
+    "created_at": "2026-12-19T03:51:05+00:00",
+    "thread": "t-284d228b61da",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "16-fold",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Developing software for a brand-new chip is usually a slow job requiring specialists, but OpenAI states its models built a working inference kernel for Etched hardware from documentation alone. The resulting code reached 97% of its maximum possible speed within 28 hours.",
+      "terms": [
+        {
+          "term": "kernel",
+          "meaning": "Low-level code that tells a chip exactly how to run one specific chunk of math."
+        },
+        {
+          "term": "roofline",
+          "meaning": "The estimated ceiling on how fast a piece of code can run on given hardware, set by compute power and data movement speed."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "OpenAI's models can write and optimize low-level inference software like Kimi K3 kernels for unfamiliar chips using only documentation, reaching 97% of roofline performance in 28 hours.",
+      "business": "For chip startups, AI-driven software optimization could bypass the traditional software bottleneck that has historically slowed the adoption of new hardware architectures.",
+      "investors": "Demonstrating that AI models can efficiently program unfamiliar hardware suggests potential shifts in development costs and time-to-market for specialized silicon."
+    },
+    "id": "a6713cad8637",
+    "headline": "OpenAI models write inference software for unfamiliar chips in 28 hours",
+    "summary": "OpenAI states its models used documentation to write and optimize a Kimi K3 kernel for Etched hardware in 28 hours, reaching 97% of the chip's performance ceiling. The models worked with an architecture that was not part of their training data.",
+    "why_it_matters": "Software optimization has long been a primary bottleneck for chip startups launching new hardware architectures.",
+    "category": "models",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "OpenAI",
+      "Etched",
+      "chips",
+      "hardware optimization",
+      "Kimi-K3"
+    ],
+    "quotes": [],
+    "score": 10,
+    "url": "https://techmeme.com/261218/p44",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/18173923/library-openai-and-etched-say-ai-models-optimized-a-kimi-k3-kern.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261218/p44",
+        "publisher": "techmeme.com",
+        "title": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)"
+      },
+      {
+        "url": "https://cryptobriefing.com/openai-etched-kimi-k3-kernel-97-roofline",
+        "publisher": "Crypto Briefing",
+        "title": "OpenAI and Etched say AI models optimized a Kimi-K3 kernel to 97% of roofline in 28 hours"
+      },
+      {
+        "url": "https://msn.com/en-us/news/other/openai-models-write-software-for-unfamiliar-chips-hit-97-of-peak-speed-in-28-hours/ar-AA2jTY8H",
+        "publisher": "Interesting Engineering on MSN",
+        "title": "OpenAI models write software for unfamiliar chips, hit 97% of peak speed in 28 hours"
+      },
+      {
+        "url": "https://blockchain.news/news/openai-etched-kimi-k3-optimization",
+        "publisher": "Blockchain News",
+        "title": "OpenAI Achieves Near-Roofline Performance on Etched Chips in 28 Hours"
+      },
+      {
+        "url": "https://unite.ai/openai-models-optimize-inference-on-unfamiliar-etched-hardware",
+        "publisher": "Unite.AI",
+        "title": "OpenAI Models Optimize Inference on Unfamiliar Etched Hardware"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "OpenAI Kimi K3 kernel Etched",
+          "found": "7"
+        },
+        {
+          "do": "search",
+          "q": "OpenAI Etched Kimi K3 kernel",
+          "found": "5"
+        },
+        {
+          "do": "read",
+          "site": "Unite.AI",
+          "url": "https://unite.ai/openai-models-optimize-inference-on-unfamiliar-etched-hardware"
+        }
+      ],
+      "note": "Independent outlets report that OpenAI models wrote and optimized a Kimi-K3 inference kernel for Etched chips in 28 hours, achieving near-roofline performance.",
+      "added": [
+        "Crypto Briefing",
+        "Interesting Engineering on MSN",
+        "Blockchain News",
+        "Unite.AI"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "OpenAI models writing high-performance chip kernels in hours demonstrates major acceleration in software optimization.",
+      "dig": true
+    },
+    "published_at": "2026-12-19T01:35:01+00:00",
+    "created_at": "2026-12-19T03:51:05+00:00",
+    "thread": "t-2d983b0130e4",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "28 hours",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Meta has added a feature called Interests that allows the Muse AI agent to share user interests and shopping preferences with Facebook and Instagram. This feature is turned on by default for new users.",
       "terms": [],
       "watch_next": []
@@ -328,6 +565,129 @@
       "page": "https://commons.wikimedia.org/w/index.php?curid=40704852",
       "via": "Wikimedia"
     }
+  },
+  {
+    "explainer": {
+      "what_it_means": "Tech companies have often acquired artificial intelligence startups by hiring their staff and licensing their technology separately, avoiding traditional merger reviews. Under a new joint policy statement from the FTC and DOJ, these combined deals must now be reported to antitrust regulators if they cross certain financial thresholds. Companies that fail to report these transactions could face legal action from the federal government.",
+      "terms": [
+        {
+          "term": "Reverse acquihire",
+          "meaning": "A transaction where a company acquires both the talent and technology of a startup through hiring and licensing rather than a traditional corporate purchase."
+        },
+        {
+          "term": "Hart-Scott-Rodino (HSR) Antitrust Improv",
+          "meaning": "A US law requiring companies to notify the Federal Trade Commission and Department of Justice before completing large mergers or acquisitions."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers and engineers are unaffected directly by this policy change, as it focuses on corporate merger and acquisition structures rather than API availability or coding tools.",
+      "business": "Executives and strategy teams at major tech companies can no longer bypass federal merger notification rules by structuring deals as separate talent hires and technology licenses.",
+      "investors": "Market power and capital allocation for AI startup acquisitions face increased scrutiny, as transactions previously structured as reverse acquihires now require mandatory pre-merger reporting and face potential legal action if unreported."
+    },
+    "id": "0b9ff3c41c68",
+    "headline": "FTC and DOJ say reverse acquihires require antitrust review",
+    "summary": "The Federal Trade Commission and the Department of Justice issued a joint policy statement requiring companies to submit \"reverse acquihire\" deals to antitrust review. The guidance targets transactions where tech giants absorb startup talent and artificial intelligence technology without traditional merger notifications.",
+    "why_it_matters": "The policy closes a regulatory loophole utilized by firms including Amazon, Alphabet, Meta, and Microsoft to acquire artificial intelligence capabilities without triggering standard premerger waiting periods.",
+    "category": "policy",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "FTC",
+      "DOJ",
+      "antitrust",
+      "reverse acquihire",
+      "regulation"
+    ],
+    "quotes": [
+      {
+        "text": "A reverse acquihire may be a novel way to acquire a business, but the Clayton Act’s substantive standard and the HSR Act’s pre-consummation process equally apply to such transactions.",
+        "speaker": "Stanley E. Woodward, Jr.",
+        "speaker_role": "Associate Attorney General",
+        "source_url": "https://justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability"
+      },
+      {
+        "text": "The Division will continue to calibrate its substantive review in all matters to the needs of the case, consistent with the statutory framework Congress enacted.",
+        "speaker": "G. Charles Beller",
+        "speaker_role": "Deputy Assistant Attorney General",
+        "source_url": "https://justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability"
+      }
+    ],
+    "score": 9,
+    "url": "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "source_id": "verge-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "sources": [
+      {
+        "url": "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "publisher": "The Verge AI",
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
+      },
+      {
+        "url": "https://justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+        "publisher": "United States Department of Justice",
+        "title": "Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires"
+      },
+      {
+        "url": "https://ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+        "publisher": "ftc.gov",
+        "title": "FTC and DOJ say reverse acquihires may need antitrust review"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html",
+        "publisher": "Yahoo Finance",
+        "title": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "FTC DOJ reverse acquihires antitrust",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "United States Department of Justice",
+          "url": "https://justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability"
+        }
+      ],
+      "note": "The FTC and DOJ issued a joint policy statement clarifying that \"reverse acquihire\" transactions (where companies acquire both talent and technology through mechanisms like licensing and hiring) are s",
+      "added": [
+        "United States Department of Justice",
+        "ftc.gov",
+        "Yahoo Finance"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "FTC and DOJ mandate antitrust reviews for reverse acquihires."
+    },
+    "published_at": "2026-12-18T22:37:33+00:00",
+    "created_at": "2026-12-19T03:51:05+00:00",
+    "sectors": [],
+    "regions": [
+      "us"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 0,
+      "business": 3,
+      "investors": 3
+    },
+    "cover": "FTC and DOJ",
+    "trackers": [
+      "ai-money"
+    ],
+    "photo_local": true
   },
   {
     "explainer": {
@@ -3324,6 +3684,142 @@
     ],
     "photo_local": true,
     "thread": "t-dd8ee4026ac8"
+  },
+  {
+    "explainer": {
+      "what_it_means": "Anthropic is updating its AI models to restrict certain types of research, specifically blocking work on pretraining starting with its next Opus model. The company has also adjusted how it trains publicly released models to slow their rate of improvement in LLM research and development. These changes are intended to prevent models from advancing too far past Claude Opus 5.5 in this area and to stop them from assisting with dangerous model development or unauthorized cryptographic research.",
+      "terms": [
+        {
+          "term": "Pretraining",
+          "meaning": "The initial phase of training a large language model on vast amounts of unlabelled text data."
+        },
+        {
+          "term": "Compute multipliers",
+          "meaning": "Improvements in algorithms that allow an AI model to achieve the same capability using fewer computing chips."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers and machine learning researchers face new blocks on LLM pretraining research starting with Anthropic's next Opus model, though coding and machine-learning work on non-LLM models remains unaffected.",
+      "business": "Business leaders must factor in that Anthropic is intentionally slowing how quickly its new models improve at LLM research and development.",
+      "investors": "Market power and competitive dynamics may shift as Anthropic implements safety measures that deliberately limit the speed of its model improvements in AI research."
+    },
+    "id": "64dacc568130",
+    "headline": "Anthropic expands safeguards to block LLM pretraining research on future models",
+    "summary": "Anthropic announced it is expanding safety safeguards by blocking research on large language model pretraining starting with its next Opus model. Co-founder and responsible scaling officer Sam McCandlish stated the measures aim to prevent models from advancing substantially beyond Claude Opus 5.5 in AI research capabilities.",
+    "why_it_matters": "Unlike past safeguards that triggered selectively based on user prompts, these new training-level limits actively constrain what the model knows to deliberately slow down its research capabilities.",
+    "category": "safety",
+    "lab": "Anthropic",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "safety",
+      "pretraining",
+      "cryptography"
+    ],
+    "quotes": [
+      {
+        "text": "I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control.",
+        "speaker": "Sam McCandlish",
+        "speaker_role": "Co-Founder and Responsible Scaling Officer",
+        "source_url": "https://anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+        "text": "I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.",
+        "speaker": "Sam McCandlish",
+        "speaker_role": "Co-Founder and Responsible Scaling Officer",
+        "source_url": "https://anthropic.com/news/expanding-safeguards-ai-research"
+      }
+    ],
+    "score": 10,
+    "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+    "source_id": "anthropic",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+    "sources": [
+      {
+        "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+        "publisher": "Anthropic",
+        "title": "Expanding our safeguards on AI research"
+      },
+      {
+        "url": "https://techmeme.com/261218/p46",
+        "publisher": "techmeme.com",
+        "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)"
+      },
+      {
+        "url": "https://msn.com/en-us/technology/artificial-intelligence/anthropic-expands-claude-safeguards-on-ai-research/ar-AA2jTO3Z",
+        "publisher": "Reuters on MSN",
+        "title": "Anthropic expands Claude safeguards on AI research"
+      },
+      {
+        "url": "https://newsweek.com/anthropics-new-claude-safeguards-explained-what-will-they-change-12807743",
+        "publisher": "Newsweek",
+        "title": "Anthropic’s New Claude Safeguards Explained: What Will They Change"
+      },
+      {
+        "url": "https://yahoo.com/news/politics/articles/anthropic-introduces-restrictions-ai-assisted-111252158.html",
+        "publisher": "Yahoo",
+        "title": "Anthropic Introduces Restrictions on AI-Assisted Cryptography Research and Code-Breaking Techniques"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Anthropic Expanding our safeguards on AI research",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "Reuters on MSN",
+          "url": "https://msn.com/en-us/technology/artificial-intelligence/anthropic-expands-claude-safeguards-on-ai-research/ar-AA2jTO3Z"
+        },
+        {
+          "do": "search",
+          "q": "\"Anthropic\" \"Expanding our safeguards on AI research\"",
+          "found": "0"
+        }
+      ],
+      "note": "Anthropic's announcement \"Expanding our safeguards on AI research\" is widely covered by independent outlets such as Reuters, Newsweek, Yahoo, and others discussing Anthropic expanding its Claude safeg",
+      "added": [
+        "Reuters on MSN",
+        "Newsweek",
+        "Yahoo"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Anthropic restricting its upcoming Opus model from pretraining research marks a major new safety boundary.",
+      "dig": true
+    },
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "created_at": "2026-12-19T03:51:05+00:00",
+    "thread": "t-49354430c31c",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 3
+    },
+    "cover": "Claude Opus 5.5",
+    "trackers": [
+      "agent-safety",
+      "frontier-race"
+    ],
+    "photo_local": true
   },
   {
     "explainer": {
@@ -7490,7 +7986,7 @@
     },
     "id": "fbe4eccbe3db",
     "headline": "Google launches Gemini Live 1 and full-duplex Gemini Live Duplex 1",
-    "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two models built on a low-latency audio-visual dialogue foundation upgrading from Gemini 4 Live. Gemini Live Duplex 1 ranks first on the Artificial Analysis Speech to Speech Index with a score of 90.9.",
+    "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two models built on a low-latency audio-visual dialogue foundation upgrading from Gemini 4 Live. Gemini Live Duplex 1 ranks #1 on the Artificial Analysis Speech to Speech Index.",
     "why_it_matters": "The new models introduce simultaneous two-way audio-visual processing that allows users to talk, listen, and share video feed with an AI model without waiting for conversational turns.",
     "category": "models",
     "lab": "Google",
@@ -10375,7 +10871,8 @@
     "trackers": [
       "ai-infrastructure"
     ],
-    "photo_local": true
+    "photo_local": true,
+    "thread": "t-2d983b0130e4"
   },
   {
     "explainer": {
