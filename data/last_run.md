@@ -1,66 +1,62 @@
-## Frontier Wire newsroom run — 2026-12-19T12:20:12+00:00
+## Frontier Wire newsroom run — 2026-12-19T15:51:14+00:00
 
-Fetched 2260 items · fresh 16 · judged 16 · kept 6 · **written 4**
-AI: 34 requests, 66,232 tokens this run · 190 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 33,331, judge 11,803, trackers 5,134, videos 4,442, claims 3,106, plan 3,042, briefing 2,639, tagging 1,995, explainers 740
-Editor-in-chief: Alibaba's AI recurring revenue hits milestones while cybersecurity threats prompt physical records and rising enterprise concerns.
-  Priorities: Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, h (Alibaba's AI ARR hitting $4.47B early demonstrates massive commercial scaling outside the US.); Some CEOs are hiring negotiators and printing crucial records on paper (AI-assisted hacks surging 91x highlight critical enterprise security shifts and executive precautions.); Sources: FAA officials push for AI to take over some air traffic dutie (FAA pushing for AI to handle high-altitude air traffic control is a major regulatory and safety milestone.); A look at Micron's planned $100B megafab near Syracuse, NY, which aims (Micron's $100B Syracuse fab underscores massive hardware investment despite anti-AI sentiment.); Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in (Indeed data showing agentic AI software jobs doubling illustrates real-world workforce shifts.)
-  Thin areas: india, models
-  Dig deeper: Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, h; Some CEOs are hiring negotiators and printing crucial records on paper; Sources: FAA officials push for AI to take over some air traffic dutie
-Research agent: investigated 5 stories with 13 tool calls, confirmed 4
+Fetched 2263 items · fresh 18 · judged 18 · kept 3 · **written 2**
+AI: 30 requests, 73,942 tokens this run · 220 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: trackers 18,585, verify and write 17,250, plan 12,035, judge 11,913, videos 4,589, briefing 4,236, claims 3,887, tagging 1,447
+Editor-in-chief: Insurance executives warn of unavoidable Chinese model reliance as India addresses critical domestic compute and safety challenges.
+  Priorities: Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company (Axa CEO insights on insurance transformation and the rising inevitability of Chinese AI adoption.); Who will power India’s AI ambitions? The compute question (Fortune India deep-dive on the compute bottleneck powering India's sovereign AI ambitions.); Anthropic Wants to Stop Claude From Building Better AI Models (Analytics India Magazine report on Anthropic's restrictions on recursive model improvement.); Datanix and Science & Technology Park, Pune Sign MoU for Sovereign AI  (Datanix and Pune Science Park partner for sovereign AI infrastructure deployment.)
+  Thin areas: india, business
+  Searches: Datanix Pune Sovereign AI compute: 1 new
+  Dig deeper: Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company; Who will power India’s AI ambitions? The compute question; Anthropic Wants to Stop Claude From Building Better AI Models
+Research agent: investigated 3 stories with 8 tool calls, confirmed 1
 Daily briefing: 4 themes from 20 stories
-Threads updated: Meta expands Muse AI capabilities and WhatsApp restrictions: Meta releases Muse Video 2 and Muse Image 2 for video and im
-Videos: 2 kept from 12 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (13 in feed, 0 new), AI at Meta ok (7 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 3 new), No Priors ok (5 in feed, 0 new), Latent Space ok (15 in feed, 5 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 1 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 1 new), 20VC ok (4 in feed, 0 new)
-Photos: 2 saved, 0 unavailable
-Alerts: 21 events sent: {"subscribers":6,"sent":0,"queued":19}
+Threads updated: India data center and AI infrastructure investments: Datanix and STP Pune partner for sovereign AI infrastructure
+Videos: 12 kept from 12 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (13 in feed, 0 new), AI at Meta ok (7 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 3 new), No Priors ok (5 in feed, 0 new), Latent Space ok (15 in feed, 5 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 1 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 1 new), 20VC ok (4 in feed, 0 new)
+Photos: 1 saved, 0 unavailable
+Alerts: 19 events sent: {"subscribers":6,"sent":0,"queued":24}
 Claims: 425 tracked, 416 open, 0 updated this run
-Trackers: filed 1 stories; updated frontier-race
+Trackers: filed 5 stories; updated us-china, frontier-race, india-ai, agent-safety
 Model tracker: 82 models, 11 changes today
-Explainers: 0 added to earlier stories
-Tagged 4 stories by sector, region and deal
-Time: gather 101s, plan 1s, judge 3s, verify and write 78s, videos 6s, tagging 2s, trackers 37s, briefing 2s, stock photos 2s, alerts 8s
+Tagged 2 stories by sector, region and deal
+India briefing: 4 themes from 9 stories
+Time: gather 104s, plan 4s, judge 4s, verify and write 56s, videos 13s, tagging 1s, trackers 7s, claims 2s, briefing 3s, stock photos 1s, alerts 6s
 
 ### New stories
-- **industry** — [Alibaba AI annualized recurring revenue surpasses ~$4.47B](https://techmeme.com/261219/p4)  
-  Alibaba Group Holding's annualized recurring revenue from artificial intelligence models and application services surpassed approximately $4.47 billion. The company hit its fiscal year target three months early, driven by revenue from its HappyWan video model.  
-  _3 source(s), 0 verified quote(s)_
-- **safety** — [CEOs hire negotiators and print records amid AI cyberattacks](https://techmeme.com/261219/p2)  
-  Executives are hiring negotiators and printing crucial records on paper as hacks increase. CrowdStrike reported that AI-assisted hacks surged 91 times from July to November.  
-  _3 source(s), 0 verified quote(s)_
-- **policy** — [FAA explores expanding AI roles in air traffic control](https://techmeme.com/261218/p48)  
-  Federal Aviation Administration officials are reportedly pushing to expand artificial intelligence roles in air traffic management, including plans to let AI direct high-altitude aircraft. The agency deployed a software tool called SMART nationwide in November to predict traffic flows and identify conflicts.  
-  _5 source(s), 0 verified quote(s)_
-- **models** — [Meta releases Muse Video 2 and Muse Image 2 for video and image generation](https://dev.meta.ai/models/muse-video)  
-  Meta introduced Muse Video 2 and Muse Image 2, its new models for generating and editing video clips up to 30 seconds with synchronized audio. The models allow users to maintain consistent characters and styles, extend clips, and edit specific keyframes via text and reference inputs.  
-  _4 source(s), 2 verified quote(s)_
+- **voices** — [Axa CEO Thomas Buberl says using Chinese AI models is unavoidable](https://techmeme.com/261219/p11)  
+  Axa CEO Thomas Buberl stated that using Chinese artificial intelligence models may become unavoidable for companies. He also argued that the technology could increase rather than reduce demand for workers.  
+  _2 source(s), 0 verified quote(s)_
+- **industry** — [Datanix and STP Pune partner for sovereign AI infrastructure in India](https://finance.yahoo.com/technology/ai/articles/datanix-science-technology-park-pune-123400946.html)  
+  Datanix Corporation and Science & Technology Park, Pune signed a Memorandum of Understanding to build a distributed national network of sovereign, post-quantum-secure AI data centres across India. The partnership aims to connect urban and rural regions by deploying core training campuses, regional hubs, and edge sites.  
+  _2 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Gitlab.com now supports post-quantum SSH keys — not AI: Post-quantum SSH keys support is general security infrastructure, not AI.
-- Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment — not AI: General cybersecurity incident report without an AI angle.
-- India’s 2026 Unicorn Story: A Tale Of Unequal Fortunes — not AI: General startup roundup about a consumer astrology app, no AI focus.
-- NCLT Dismisses Paytm’s Insolvency Plea Against WinZO — not AI: Legal dispute between Paytm and WinZO, no AI relevance.
-- ‘Scale Fast And Leverage AI’: IFA Chief On How Indian Consumer Electronics Startups Can Compete With Giants — score 4: Routine commentary on consumer electronics startups mentioning AI in passing.
-- IPO-Bound Battery Smart Reports 50.5% Employee Attrition In FY26 — not AI: Battery swapping startup attrition report, no AI connection.
-- Bank of Maharashtra reports cybersecurity incident, says preliminary findings show no major impact on operations — not AI: General cybersecurity incident report without an AI angle.
-- Treasures in traditions: Jaigarh Heritage Festival kicks off its third edition — not AI: Cultural festival report without any AI relevance.
-- A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC) — duplicate of 1d651d5fad4b
-- Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times) — could not verify yet after a second try; dropped
-- Can This Indian AI Startup Help End 6 Infectious Diseases? — could not verify yet after a second try; dropped
+- Mistral AI reportedly developing proactive Bytes agents for Mistral Vibe — score 5: Report on Mistral developing proactive agents is brief and lacks sufficient detail for a major release.
+- Anthropic's 'Terminator' Models Were Built To Save Us — score 4: Retrospective commentary on Anthropic models rather than a hard news release or substantive analysis.
+- Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock — score 4: Stock price and market mechanics commentary on Anthropic shares unlocking.
+- Anthropic is becoming one of the greatest threats to scientific freedom — score 3: Opinion piece or discussion thread on Anthropic's policies without new factual reporting.
+- The year AI got better, and the backlash got worse — score 4: End-of-year retrospective review of AI trends and coverage by tech reporters.
+- Of course AI can’t make GTA VI — score 3: Cultural commentary on video game development and human craftsmanship versus AI.
+- Our favorite Installer things of 2026 — not AI: General consumer product roundup with only brief mentions of tech topics.
+- Anthropic Wants to Stop Claude From Building Better AI Models — duplicate of 64dacc568130
+- OpenAI’s GPT-Live-1.2 Lets ChatGPT See, Listen, and Talk in Real-Time — duplicate of 3aeade938fba
+- Inside Swiggy’s Year Of Fighting On Two Fronts — not AI: General food delivery business review with no AI focus.
+- NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms — not AI: General child rights social media guidelines with no specific AI focus.
+- James Bond video game sequel announced: What IO Interactive and Amazon MGM Studios are planning after 007 First Light — not AI: Video game announcement with no AI relevance.
+- Motorola Razr Flex 27 vs iPhone Duo: How the two foldables differ in design, display and specifications — not AI: Smartphone hardware comparison with no AI relevance.
+- Physicswallah acquires 30% stake in College Vidya — not AI: Edtech equity acquisition with no AI angle.
+- Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis) — not AI: Report on cryptocurrency theft statistics and North Korean hacking without an AI focus.
+- Who will power India’s AI ambitions? The compute question — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in: unconfirmed (searched “Indeed agentic AI software jobs US UK Financial Times Clara Murray”; read ft.com; searched “Indeed software jobs mentioning agentic AI rose Financial Times Clara Murray”)
-- Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, h: confirmed (searched “Alibaba AI annualized recurring revenue HappyWan Ann Cao South China Morning Post”; read msn.com; searched “Alibaba HappyWan AI annualized recurring revenue South China Morning Post”)
-- Some CEOs are hiring negotiators and printing crucial records on paper: confirmed (searched “CrowdStrike AI assisted hacks surged 91x Wall Street Journal”; searched “CEOs hiring negotiators printing crucial records on paper CrowdStrike”; searched “Wall Street Journal CEOs hiring negotiators printing crucial records on paper CrowdStrike”)
-- Sources: FAA officials push for AI to take over some air traffic dutie: confirmed (searched “FAA AI air traffic control New York Times November meeting”; read nypost.com)
-- Muse Video 2: confirmed (searched “Muse Video 2 Meta”; read fb.com)
+- Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company: confirmed (searched “Axa CEO Thomas Buberl Chinese models Financial Times”; read ft.com)
+- Datanix and Science & Technology Park, Pune Sign MoU for Sovereign AI : unconfirmed (searched “Datanix Science Technology Park Pune MoU Sovereign AI Infrastructure”; searched “Datanix Science Technology Park Pune”; searched “Datanix MoU India”)
+- Who will power India’s AI ambitions? The compute question: unconfirmed (searched “India AI ambitions compute question Fortune India”; searched “Who will power Indias AI ambitions the compute question”; searched “Fortune India Who will power Indias AI ambitions the compute question”)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 9d67004c2909 for 'Now, Bank Of Maharashtra Hit By A Cybersecurity Br'
-- not India desk: 'Sources: FAA officials push for AI to take over so'
-- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
+- 1 kept item(s) carried over to the next run
