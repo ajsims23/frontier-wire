@@ -3557,6 +3557,29 @@
    "rationale": "Dense 30B open-weight multimodal model with a 1M token context and local inference engine. Could provide DPA with a private, cost-effective option for local coding assistants and multi-step agent workflows.",
    "updated": "2026-12-18",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "muse-ai": {
+   "key": "muse-ai",
+   "name": "Muse AI",
+   "first_seen": "2026-12-19",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "from": "",
+     "to": "hold",
+     "why": "Default sharing of user data with consumer platforms presents a client confidentiality risk. DPA must ensure client data handled via conversational tools remains isolated."
+    }
+   ],
+   "evidence": [
+    "b88d0cebb573"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "Default sharing of user data with consumer platforms presents a client confidentiality risk. DPA must ensure client data handled via conversational tools remains isolated.",
+   "updated": "2026-12-19",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3720,6 +3743,7 @@
   "b607b0928983",
   "b61856a48aba",
   "b621aa11e7e8",
+  "b88d0cebb573",
   "b898a1b2127c",
   "ba049826a989",
   "be55de3d45eb",
@@ -3763,39 +3787,39 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-18T23:21:06+00:00",
+ "updated_at": "2026-12-19T02:21:25+00:00",
  "takeaways": {
-  "written_at": "2026-12-16T05:20:53+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ember:assess|muse-personal-ai-agent:assess|programmatic-inference:assess|skydive:trial",
-  "headline": "Evaluating new models and desktop agents while tightening repository security and regulatory compliance",
+  "written_at": "2026-12-19T02:21:25+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ai:hold|muse-ember:assess|muse-personal-ai-agent:assess|skydive:trial",
+  "headline": "New models arrive for trial as security threats target coding agents and config files",
   "items": [
    {
-    "title": "Testing new models for extraction and research",
-    "meaning": "New models offer cost-effective options for document extraction, financial reporting, and credit research. DPA can test these models to improve performance and lower operating costs across research and data pipelines.",
-    "use": "Run GPT-6.2 Astra on 30 private equity fund reports and compare extraction accuracy against current production models using synthetic or public filings.",
-    "items": [
-     "gpt-6-2-astra",
-     "gemini-decision-2",
-     "muse-ember",
-     "ergo"
-    ]
-   },
-   {
-    "title": "Automating workflows with desktop and agent tools",
-    "meaning": "Desktop control interfaces and personal agents can automate legacy UI workflows and multi-step data retrieval. DPA must ensure proper user control and error handling in agentic process automation.",
-    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
-    "items": [
-     "skydive",
-     "muse-personal-ai-agent"
-    ]
-   },
-   {
-    "title": "Securing repositories and aligning with regulations",
-    "meaning": "Risks from poisoned repositories, IP exfiltration, and emerging financial sector regulations require strict access controls, secure configuration checks, and compliance monitoring for data pipelines.",
-    "use": "Secure internal repositories and inspect configuration files before letting coding assistants ingest any external project folders or public test repositories.",
+    "title": "Securing repositories against AI agent threats",
+    "meaning": "Malicious campaigns targeting coding agents and data exposure risks mean DPA must tighten repository security, inspect configuration files, and block data sharing on conversational tools before teams use them.",
+    "use": "Review all internal repository settings and configuration files to ensure no credentials or approval files are exposed before letting coding assistants ingest external project folders on public data first.",
     "items": [
      "ai-hulud",
      "claude-code",
+     "muse-ai"
+    ]
+   },
+   {
+    "title": "Testing new models and desktop automation",
+    "meaning": "New multimodal models and desktop control interfaces offer ways to automate document classification, quality checks, and legacy portal workflows across agentic process automation projects.",
+    "use": "Run Gemini Decision 2 on one hundred financial document classification samples, or test Skydive on ten portal login tasks using public sample files to evaluate accuracy and speed.",
+    "items": [
+     "gemini-decision-2",
+     "skydive"
+    ]
+   },
+   {
+    "title": "Evaluating new models and regulatory compliance",
+    "meaning": "New models and emerging regulatory standards require DPA to benchmark extraction costs and align data pipelines with financial sector accountability guidelines.",
+    "use": "Test Muse Ember on one hundred dense financial PDFs for table extraction, and map existing data pipelines against the new RBI guidance using public test documents.",
+    "items": [
+     "gpt-6-2-astra",
+     "muse-ember",
+     "ergo",
      "guidance-on-responsible-adoption-of-artificial"
     ]
    }
