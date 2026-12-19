@@ -1,32 +1,32 @@
-## Newsroom self-review, 2026-12-18
+## Newsroom self-review, 2026-12-19
 
-Looked at 66 runs over the last 3 days (98 stories written).
+Looked at 61 runs over the last 3 days (101 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4  
-  _Why:_ A large number of stories are dropped because they score 4 (206 drops) or 3 (130 drops), while only score 6+ are published given the min score threshold of 5. Lowering min_score_to_publish_1_to_10 to 4 will capture more valid stories without flooding the site.
-- [ ] **coverage gap** · `sources`: Add Alibaba (Qwen) source feed to improve coverage for major AI labs  
-  _Why:_ xAI, Alibaba (Qwen), and Microsoft have no stories this week, despite xAI and Microsoft being tracked in the sources list. Adding Qwen/Alibaba as a specific source or adjusting feeds will help cover these labs.
-- [ ] **tune** · `ai_providers_configured`: Adjust AI provider fallback order to prioritize more stable free providers over Gemini  
-  _Why:_ Gemini experiences frequent 503 server busy errors and ReadTimeouts, causing failovers and resting periods. Prioritizing more stable free providers like groq, cerebras, or nvidia in the provider order can reduce run latency.
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4 to capture viable stories currently being filtered out.  
+  _Why:_ A significant number of stories (125 stories with score 3 and 191 with score 4) are being dropped just below the publication threshold of 5, indicating that lowering the threshold slightly could increase coverage without sacrificing quality.
+- [ ] **coverage gap** · `sources`: Add or verify specific news feeds and RSS endpoints for xAI, Alibaba (Qwen), and Microsoft to address the tracked labs coverage gap.  
+  _Why:_ Major labs xAI, Alibaba (Qwen), and Microsoft produced zero stories this week, despite xAI and microsoft-ai being listed as sources.
+- [ ] **tune** · `ai_providers_configured`: Adjust provider priorities or add backoff delays to reduce frequency of Groq per-minute limit hits.  
+  _Why:_ Groq provider is frequently hitting per-minute rate limits and failing tool calls, causing fallback delays.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 66,
- "stories_written": 98,
+ "runs": 61,
+ "stories_written": 101,
  "source_failures": {},
  "sources_returning_nothing": {},
  "drop_reasons": {
-  "not AI": 252,
-  "score 4": 206,
-  "score 3": 130,
-  "score 5": 111,
-  "could not verify yet": 80,
-  "could not verify yet after a second try": 26,
-  "variety": 18,
-  "score 2": 8
+  "not AI": 256,
+  "score 4": 191,
+  "score 3": 125,
+  "score 5": 99,
+  "could not verify yet": 71,
+  "could not verify yet after a second try": 23,
+  "variety": 21,
+  "score 6": 12
  },
  "tracked_labs_without_stories_this_week": [
   "xAI",
@@ -34,12 +34,12 @@ Tick the suggestions you want applied; nothing changes until a person approves i
   "Microsoft"
  ],
  "provider_notes": [
+  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
   "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
   "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
   "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
   "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
  ],

@@ -1,49 +1,95 @@
 {
-  "focus": "Anthropic crosses $2T market cap, OpenAI shifts safety oversight back to Mark Chen, and Meta drops Muse Glimmer 1.5 open-weight model.",
+  "focus": "Anthropic crosses $2 trillion valuation, Google DeepMind interpretability lead Neel Nanda resigns over safety, and OpenAI restructures safety oversight.",
   "priorities": [
     {
       "id": "d351c974c5de",
-      "why": "Anthropic hitting $2T valuation marks a massive milestone for the AI market amid surging Wall Street confidence."
+      "why": "Anthropic surpasses $2 trillion market cap for the first time following a 12.78% stock surge."
+    },
+    {
+      "id": "4233e6a7fcb6",
+      "why": "Neel Nanda resigns from Google DeepMind to join METR, warning of an AI Chernobyl."
     },
     {
       "id": "291ec868c002",
-      "why": "OpenAI reverses course on safety oversight, putting Chief Research Officer Mark Chen back in direct charge of safety teams."
+      "why": "OpenAI shifts safety oversight back to Chief Research Officer Mark Chen, reversing previous structural changes."
     },
     {
-      "id": "d78caeceab7a",
-      "why": "Meta releases Muse Glimmer 1.5, a dense 30B open-weight model directly challenging Anthropic's Haiku 5.5."
+      "id": "b88d0cebb573",
+      "why": "Meta turns on default user data sharing between Muse and Instagram/Facebook for new accounts."
     },
     {
-      "id": "c9a7b93877dd",
-      "why": "US Commerce Department blacklists 47 entities over chip diversion concerns, tightening enforcement on chip export controls."
-    },
-    {
-      "id": "22565b48d3b4",
-      "why": "Microsoft accelerates its post-quantum cryptography transition timeline to the end of 2027."
+      "id": "056f282c45ab",
+      "why": "Major US retailers pull AI chatbot toys after troubling consumer safety tests."
     }
   ],
   "thin_areas": [
     "safety",
-    "research"
+    "business"
   ],
-  "searches": [],
+  "searches": [
+    {
+      "query": "Neel Nanda METR AI Chernobyl",
+      "purpose": "Check Neel Nanda resignation and METR move",
+      "thread_id": "",
+      "engine": "bing",
+      "found": 6,
+      "step": 1
+    },
+    {
+      "query": "Anthropic stock $2T market cap CNBC",
+      "purpose": "Check Anthropic $2T market cap and stock surge",
+      "thread_id": "",
+      "engine": "bing",
+      "found": 1,
+      "step": 1
+    },
+    {
+      "query": "OpenAI Mark Chen safety teams oversight",
+      "purpose": "Check OpenAI safety oversight change Mark Chen",
+      "thread_id": "",
+      "engine": "bing",
+      "found": 4,
+      "step": 1
+    }
+  ],
   "dig_deeper": [
+    "4233e6a7fcb6",
     "d351c974c5de",
-    "291ec868c002",
-    "d78caeceab7a"
+    "291ec868c002"
   ],
   "research_budget": 4,
-  "reasoning": "We are prioritizing major financial, governance, and model release developments across Anthropic, OpenAI, Meta, and U.S. export policy, with extra reporting on Anthropic's valuation, OpenAI's safety restructuring, and Meta's new open-weight model.",
+  "reasoning": "Focusing on major market and safety milestones: Anthropic hitting $2T, Neel Nanda's high-profile resignation from Google DeepMind, and OpenAI's internal safety leadership shift.",
   "log": [
     {
       "step": 1,
+      "action": "search",
+      "query": "Neel Nanda METR AI Chernobyl",
+      "found": 6,
+      "purpose": "Check Neel Nanda resignation and METR move"
+    },
+    {
+      "step": 1,
+      "action": "search",
+      "query": "Anthropic stock $2T market cap CNBC",
+      "found": 1,
+      "purpose": "Check Anthropic $2T market cap and stock surge"
+    },
+    {
+      "step": 1,
+      "action": "search",
+      "query": "OpenAI Mark Chen safety teams oversight",
+      "found": 4,
+      "purpose": "Check OpenAI safety oversight change Mark Chen"
+    },
+    {
+      "step": 2,
       "action": "plan",
       "priorities": 5,
       "dig": 3,
       "budget": 4
     }
   ],
-  "steps": 1,
+  "steps": 2,
   "mode": "loop",
-  "written_at": "2026-12-18T21:51:10+00:00"
+  "written_at": "2026-12-19T00:51:11+00:00"
 }

@@ -1,41 +1,5 @@
 {
   "posts": {
-    "5a2875a6e06f": {
-      "id": "5a2875a6e06f",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
-      "person": "Ethan Mollick",
-      "text": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant to work with. For a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. mossmere.netlify.app",
-      "published": "2026-12-11T19:36:36.571Z",
-      "via": "Bluesky",
-      "kind": "post"
-    },
-    "8582da8610c6": {
-      "id": "8582da8610c6",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "person": "Simon Willison",
-      "text": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11). Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , dataset",
-      "published": "2026-12-11T23:52:35+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "65d9fa73708d": {
-      "id": "65d9fa73708d",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-      "person": "Simon Willison",
-      "text": "GPT-6.3 Astra. GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notabl",
-      "published": "2026-12-11T22:30:41+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "a23d0fd29f30": {
-      "id": "a23d0fd29f30",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
-      "person": "Simon Willison",
-      "text": "datasette-graphql 3.2a0. Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
-      "published": "2026-12-11T21:16:05+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
     "7d0f7d4662a1": {
       "id": "7d0f7d4662a1",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n",
@@ -632,6 +596,78 @@
       "via": "CNBCTV18",
       "kind": "reported",
       "headline": "Mark Zuckerberg and Priscilla Chan welcome fourth child, baby boy named Leo"
+    },
+    "f3a3fa97a48c": {
+      "id": "f3a3fa97a48c",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "person": "Simon Willison",
+      "text": "Search open data portals and import data into Datasette (Datasette Advent Day 18). Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+      "published": "2026-12-18T21:31:00+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "2865f0bf5356": {
+      "id": "2865f0bf5356",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "person": "Simon Willison",
+      "text": "datasette-import-from-url 0.1a1. Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "published": "2026-12-18T19:58:31+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "e8be404c71f0": {
+      "id": "e8be404c71f0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "person": "Simon Willison",
+      "text": "datasette-open-data-search 0.1a0. Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "published": "2026-12-18T19:54:46+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "545cacf34dc7": {
+      "id": "545cacf34dc7",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "person": "Simon Willison",
+      "text": "ijson-pyodide 3.6.0.post1. Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+      "published": "2026-12-18T17:30:39+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "acb691f532d0": {
+      "id": "acb691f532d0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "person": "Simon Willison",
+      "text": "datasette-unsafe-root-for-all 0.1a0. Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+      "published": "2026-12-18T15:33:37+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "254199b1bec0": {
+      "id": "254199b1bec0",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4y5bkymss27",
+      "person": "Simon Willison",
+      "text": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import! datasette.io/videos/day-1...",
+      "published": "2026-12-18T23:24:25.823Z",
+      "via": "Bluesky",
+      "kind": "post"
+    },
+    "3e8f48a3dde9": {
+      "id": "3e8f48a3dde9",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4xyp5wg322c",
+      "person": "Simon Willison",
+      "text": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California) us.pycon.org/2027/speakin...",
+      "published": "2026-12-18T22:02:33.170Z",
+      "via": "Bluesky",
+      "kind": "post"
+    },
+    "35a7fabf1701": {
+      "id": "35a7fabf1701",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
+      "person": "Ethan Mollick",
+      "text": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake \"Piranesi City Builder\" and it one-shotted a little toy into reality. You can see both video & results below Play: capriccio-vestigia.netlify.app",
+      "published": "2026-12-18T17:21:58.524Z",
+      "via": "Bluesky",
+      "kind": "post"
     }
   },
   "digest": {
