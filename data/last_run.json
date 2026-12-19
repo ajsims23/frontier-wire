@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-19T03:51:05+00:00",
+  "started_at": "2026-12-19T06:51:12+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -18,12 +18,12 @@
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)",
-    "mistral-news": "ok (3)",
+    "mistral-news": "ok (2)",
     "hf-models": "ok (57)",
     "arxiv": "ok (40)",
     "hf-papers": "ok (17)",
-    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (24)",
+    "gdelt": "ok (11)",
+    "hn": "ok (20)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -34,7 +34,7 @@
     "mint-tech": "ok (35)",
     "et-tech": "ok (50)",
     "yourstory": "ok (20)",
-    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "gdelt-india": "ok (4) via Bing News (GDELT unavailable)",
     "crunchbase-news": "ok (10)",
     "import-ai": "ok (10)",
     "simon-willison": "ok (30)",
@@ -44,203 +44,318 @@
   },
   "dropped": [
     {
-      "title": "MediaNama This Week: Top 10 Stories (12 December – 18 December 2026)",
-      "reason": "not AI: Weekly roundup listing top stories without unique AI reporting."
+      "title": "Can AI Help Us Hear The Rivers ?",
+      "reason": "score 3: Speculative local article on rivers and environmental monitoring with minor AI mention."
     },
     {
-      "title": "Who is using Nvidia’s AI chips? How the China diversion row is forcing tougher checks | Explained",
-      "reason": "duplicate of d93ee23b1ba7"
+      "title": "OpenAI announces Skydive for Windows , with a holiday freebie on a timer · Digg",
+      "reason": "not AI: Unverified or fictional/joke product announcement ('Skydive for Windows')."
     },
     {
-      "title": "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
-      "reason": "duplicate of 4233e6a7fcb6"
+      "title": "Andrew Garfield on how he prepared to play OpenAI CEO Sam Altman in Artificial – ALT AZ 93 . 3",
+      "reason": "not AI: Pop culture / movie casting gossip about playing Sam Altman."
     },
     {
-      "title": "Why deep work is becoming more important in the age of AI",
-      "reason": "not AI: Generic commentary piece on deep work and AI without concrete news value."
+      "title": "IT minister on why govt wants to question Meta over its restrictive WhatsApp AI policy",
+      "reason": "score 4: Snippet about IT minister questioning Meta's WhatsApp AI policy lacks substantial details or new policy announcement."
     },
     {
-      "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr",
-      "reason": "duplicate of e6299f833d3d"
+      "title": "Harnessing AI and InsurTech to accelerate market expansion and service delivery in West Africa – Ghanamma . com",
+      "reason": "score 3: Regional InsurTech and AI marketing post for West Africa."
     },
     {
-      "title": "A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro's ouster, but clears him of commodities fraud (Kate Knibbs/Wired)",
-      "reason": "not AI: Polymarket prediction market and criminal trial story lacks a core AI angle."
+      "title": "Atlantic . Net CEO : 10 Tech Predictions That Will Shape AI , Cybersecurity and Infrastructure in 2027",
+      "reason": "score 4: CEO predictions listicle for 2027 infrastructure and AI trends."
     },
     {
-      "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
-      "reason": "could not verify yet; will retry next run"
+      "title": "OpenAI wants Tumbler Ridge lawsuits moved from California to B . C .",
+      "reason": "score 4: Legal venue dispute regarding OpenAI lawsuits."
     },
     {
-      "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
-      "reason": "could not verify yet after a second try; dropped"
+      "title": "Ghana Banking Cyberattack Is a Wake - Up Call : Are We Prepared for the Dark Side of AI ? – Ghanamma . com",
+      "reason": "not AI: General commentary on cyberattacks without specific AI news."
     },
     {
-      "title": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)",
-      "reason": "could not verify yet after a second try; dropped"
+      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal , sources say",
+      "reason": "duplicate of 9e4a93adac66"
+    },
+    {
+      "title": "Anthropic Levent Alpöge Apologizes for Unusual Behavior",
+      "reason": "not AI: Routine personnel matter without broader frontier AI relevance."
+    },
+    {
+      "title": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+      "reason": "score 4: Review and summary listicle of 2026 funding rounds."
+    },
+    {
+      "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+      "reason": "not AI: EV infrastructure startup IPO filing with no AI relevance."
+    },
+    {
+      "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
+      "reason": "not AI: Weekly startup funding roundup covering general e-commerce and consumer brands with no specific AI focus."
+    },
+    {
+      "title": "Chinese tech company DJI's India arm announces price revision for select products: Here's why",
+      "reason": "score 4: General hardware pricing update citing semiconductor costs, minor adjacent mention."
     },
     {
       "title": "Chuck Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "reason": "score 5: General report on US Democratic legislative agenda for AI regulation; derivative commentary."
+    },
+    {
+      "title": "21-day reset for 2027: Small habits that change your year",
+      "reason": "not AI: General self-improvement lifestyle article with no AI angle."
+    },
+    {
+      "title": "Battery Smart files draft papers for Rs 1,650-Cr IPO",
+      "reason": "not AI: Battery-swapping network IPO filing, no AI relevance."
+    },
+    {
+      "title": "Cow Group seeks Rs 3,000 Cr govt equity infusion to revive SpiceJet",
+      "reason": "not AI: Airline revival plan with no AI relevance."
+    },
+    {
+      "title": "WhatsApp rolls out SIM binding in India, warns users about service deactivation",
+      "reason": "not AI: SIM binding rules for messaging apps with no specific AI relevance."
+    },
+    {
+      "title": "We're Not Ready: Google DeepMind Researcher Neel Nanda Resigns Amid AI Safety Concerns",
+      "reason": "score 5: Duplicate of story 4233e6a7fcb6 covering Neel Nanda's resignation from Google DeepMind."
+    },
+    {
+      "title": "Telangana Open Data & AI Summit in Hyderabad on Jan 28",
+      "reason": "score 4: Announcement of a local regional AI summit in Hyderabad; routine event notice."
+    },
+    {
+      "title": "‘We got lucky with chain-of-thought’: Google DeepMind researcher Neel Nanda resigns over AI safety concerns; is technology really advancing too fast?",
+      "reason": "score 5: Duplicate of story 4233e6a7fcb6 covering Neel Nanda's resignation from Google DeepMind."
+    },
+    {
+      "title": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
+      "reason": "variety: already 2 stories from financial times this run"
+    },
+    {
+      "title": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "IEA launches global platform to address AI growing energy demands",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "US data center power capacity likely to rise by 28 GW in 2027: Goldman Sachs",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
       "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "e7d20cd75ef8",
-      "headline": "OpenAI study finds staff struggle to track Codex research decisions",
-      "category": "research",
-      "summary": "An internal OpenAI study revealed that Codex-made research design decisions increased 16-fold from April to November. Researchers correctly answered what their agent had done only 51% of the time on key decisions, while Codex disclosed just under half of its methodological choices.",
-      "url": "https://techmeme.com/261218/p47",
+      "id": "338c38f08a7a",
+      "headline": "Google co-founder Sergey Brin takes control of AI strategy and chip access",
+      "category": "industry",
+      "summary": "Google co-founder Sergey Brin has taken direct control of the company's artificial intelligence strategy and TPU chip distribution. His involvement has created a parallel system where some employees bypass CEO Sundar Pichai to request computing resources.",
+      "url": "https://ndtv.com/artificial-intelligence/googles-sergey-brin-takes-ai-control-employees-bypass-sundar-pichai-for-chips-report-12485992",
       "sources": 4,
       "quotes": 0
     },
     {
-      "id": "64dacc568130",
-      "headline": "Anthropic expands safeguards to block LLM pretraining research on future models",
+      "id": "0b6780f9cf38",
+      "headline": "Marsh receives 141 US cyber insurance claims in a single week",
       "category": "safety",
-      "summary": "Anthropic announced it is expanding safety safeguards by blocking research on large language model pretraining starting with its next Opus model. Co-founder and responsible scaling officer Sam McCandlish stated the measures aim to prevent models from advancing substantially beyond Claude Opus 5.5 in AI research capabilities.",
-      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
-      "sources": 5,
-      "quotes": 2
-    },
-    {
-      "id": "a6713cad8637",
-      "headline": "OpenAI models write inference software for unfamiliar chips in 28 hours",
-      "category": "models",
-      "summary": "OpenAI states its models used documentation to write and optimize a Kimi K3 kernel for Etched hardware in 28 hours, reaching 97% of the chip's performance ceiling. The models worked with an architecture that was not part of their training data.",
-      "url": "https://techmeme.com/261218/p44",
-      "sources": 5,
+      "summary": "Insurance broker Marsh received 141 US cyber insurance claims in a single week in December, more than ten times its normal weekly rate of 13. The spike coincides with a surge in AI-driven attacks that are straining insurers and service providers.",
+      "url": "https://techmeme.com/261219/p1",
+      "sources": 2,
       "quotes": 0
     },
     {
-      "id": "0b9ff3c41c68",
-      "headline": "FTC and DOJ say reverse acquihires require antitrust review",
+      "id": "b1d65b80abd5",
+      "headline": "India's IT minister says government will summon Meta over WhatsApp AI restrictions",
       "category": "policy",
-      "summary": "The Federal Trade Commission and the Department of Justice issued a joint policy statement requiring companies to submit \"reverse acquihire\" deals to antitrust review. The guidance targets transactions where tech giants absorb startup talent and artificial intelligence technology without traditional merger notifications.",
-      "url": "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "sources": 4,
-      "quotes": 2
+      "summary": "Meta began deactivating third‑party AI assistants on WhatsApp from Dec 14, two days before launching its own Muse agent in India. Union IT Minister Ashwini Vaishnaw said the government will call Meta to discuss the restrictive policy.",
+      "url": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+      "sources": 5,
+      "quotes": 1
     }
   ],
   "notes": [
-    "not India desk: 'Chuck Schumer says putting guardrails on AI will t'",
-    "not India desk: 'OpenAI study of its researchers: Codex-made resear'",
+    "not India desk: 'Anthropic Debuts Rattle, a Programming Language Bu'",
+    "not India desk: 'US data center power capacity likely to rise by 28'",
+    "not India desk: 'Google's Sergey Brin Takes AI Control, Employees B'",
+    "not India desk: 'Sources: FAA officials push for AI to take over so'",
+    "dropped non-quote (Meredith Schnur): We're seeing it all…",
     "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
-    "2 kept item(s) carried over to the next run"
+    "10 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 99.6,
-    "audit": -0.0,
-    "plan": 2.2,
-    "judge": 4.7,
-    "verify and write": 83.7,
-    "videos": 4.1,
-    "tagging": 1.7,
-    "explainers": 0.0,
-    "trackers": 40.7,
-    "claims": 2.1,
+    "gather": 141.1,
+    "audit": 0.0,
+    "plan": 1.4,
+    "judge": 8.7,
+    "verify and write": 101.6,
+    "videos": 7.4,
+    "tagging": 16.9,
+    "explainers": -0.0,
+    "trackers": 41.0,
+    "claims": 49.3,
     "model tracker": 0.1,
-    "weekly": 0.0,
-    "builders": 0.0,
-    "top voices": 0.0,
-    "briefing": 2.7,
+    "weekly": -0.0,
+    "builders": 51.7,
+    "top voices": 240.3,
+    "briefing": 4.5,
     "self-review": 0.0,
-    "photos": 1.3,
+    "photos": 0.4,
     "stock photos": -0.0,
     "daily email": -0.0,
-    "alerts": 6.4
+    "alerts": 3.1
   },
   "ai_tokens_by_stage": {
-    "plan": 6482,
-    "judge": 12583,
-    "verify and write": 37121,
-    "videos": 4371,
-    "tagging": 1997,
-    "trackers": 14150,
-    "claims": 3953,
-    "briefing": 3937
+    "plan": 4190,
+    "judge": 25000,
+    "verify and write": 33499,
+    "videos": 3072,
+    "tagging": 2435,
+    "trackers": 12295,
+    "claims": 4146,
+    "builders": 5945,
+    "top voices": 43602,
+    "briefing": 5965
   },
-  "fetched": 2263,
-  "fresh": 17,
+  "fetched": 2273,
+  "fresh": 37,
   "plan": {
-    "focus": "Anthropic restricts LLM pretraining research, OpenAI flags agent transparency challenges, and new chip architecture milestones surface.",
+    "focus": "Government and industry leaders grapple with AI security threats, infrastructure limits, and regulatory clashes across global markets.",
     "priorities": [
-      "Anthropic says it will block LLM pretraining research starting with it (Anthropic restricting its upcoming Opus model from pretraining research marks a major new safety boundary.)",
-      "OpenAI study of its researchers: Codex-made research design decisions  (OpenAI study reveals researchers struggle to track 43% of agent-driven research decisions.)",
-      "OpenAI says its models can write inference software for unfamiliar chi (OpenAI models writing high-performance chip kernels in hours demonstrates major acceleration in software optimization.)",
-      "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives (India issues new chip design incentive guidelines under Semicon 2.0.)",
-      "FTC and DOJ say that reverse acquihires need to go through antitrust r (FTC and DOJ mandate antitrust reviews for reverse acquihires.)"
+      "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse  (Indian IT ministry steps in to question Meta over WhatsApp cutting off rival AI agents amid Muse launch.)",
+      "Some CEOs are hiring negotiators and printing crucial records on paper (CrowdStrike reports 91x surge in AI-assisted hacks as CEOs resort to negotiators and paper records.)",
+      "Google's Sergey Brin Takes AI Control, Employees Bypass Sundar Pichai  (Reports reveal Sergey Brin taking deeper control of Google AI development as chip competition intensifies.)",
+      "World's biggest insurance broker Marsh received 141 US cyber insurance (Marsh records massive surge in US cyber insurance claims amid escalating AI-driven attacks.)",
+      "Sources: Anthropic staff have discussed whether sentient AI might one  (Anthropic staff discuss sentient AI and moral rights in internal speculative debates.)"
     ],
     "thin_areas": [
-      "safety",
-      "business"
+      "india",
+      "safety"
     ],
     "searches": [],
     "dig_deeper": [
-      "Anthropic says it will block LLM pretraining research starting with it",
-      "OpenAI study of its researchers: Codex-made research design decisions ",
-      "OpenAI says its models can write inference software for unfamiliar chi"
+      "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse ",
+      "Some CEOs are hiring negotiators and printing crucial records on paper",
+      "Google's Sergey Brin Takes AI Control, Employees Bypass Sundar Pichai "
     ],
     "mode": "loop",
-    "steps": 2,
+    "steps": 1,
     "research_budget": 4,
-    "reasoning": "Focusing on safety boundary shifts at Anthropic, transparency risks in agent-driven AI research at OpenAI, and new hardware/policy developments."
+    "reasoning": "Selected top priority stories covering escalating cybersecurity threats, regulatory scrutiny on Meta's WhatsApp AI policies, and internal shifts at Google and Anthropic."
   },
-  "judged": 16,
-  "kept": 8,
+  "judged": 37,
+  "kept": 14,
   "research": {
     "investigated": 4,
-    "confirmed": 4,
+    "confirmed": 3,
     "tool_calls": 11
   },
   "research_log": [
-    "OpenAI study of its researchers: Codex-made research design decisions : confirmed (searched “OpenAI study researchers Codex research design decisions rose 16x April November”; read reuters.com; read unite.ai)",
-    "Expanding our safeguards on AI research: confirmed (searched “Anthropic Expanding our safeguards on AI research”; read msn.com; searched “\"Anthropic\" \"Expanding our safeguards on AI research\"”)",
-    "OpenAI says its models can write inference software for unfamiliar chi: confirmed (searched “OpenAI Kimi K3 kernel Etched”; searched “OpenAI Etched Kimi K3 kernel”; read unite.ai)",
-    "FTC and DOJ say that reverse acquihires need to go through antitrust r: confirmed (searched “FTC DOJ reverse acquihires antitrust”; read justice.gov)"
+    "Google's Sergey Brin Takes AI Control, Employees Bypass Sundar Pichai : confirmed (searched “Sergey Brin Sundar Pichai AI chips Google report”; searched “Financial Times Sergey Brin Google AI chips Sundar Pichai”; read indiatoday.in)",
+    "Some CEOs are hiring negotiators and printing crucial records on paper: unconfirmed (searched “CrowdStrike AI assisted hacks surged 91x Wall Street Journal CEO negotiators paper”; searched “CEOs hiring negotiators printing crucial records on paper Wall Street Journal CrowdStrike”; searched “\"CrowdStrike\" \"91x\" OR \"91 times\" AI hacks”)",
+    "World's biggest insurance broker Marsh received 141 US cyber insurance: confirmed (searched “Marsh cyber insurance claims AI driven attacks Lee Harris Financial Times”; searched “\"Marsh\" \"141\" cyber insurance claims Financial Times Lee Harris”; read insurancebusinessmag.com)",
+    "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse : confirmed (searched “Govt Meta WhatsApp rival AI agents Vaishnaw Muse launch”; read hindustantimes.com)"
   ],
   "threads": [
-    "Former AI researchers and OpenAI internal safety standards: OpenAI study finds staff struggle to track Codex research de",
-    "Anthropic data center financing and safety safeguards: Anthropic expands safeguards to block LLM pretraining resear",
-    "OpenAI chip performance and AI inference software benchmarks: OpenAI models write inference software for unfamiliar chips "
+    "Meta expands Muse AI capabilities and WhatsApp restrictions: India's IT minister says government will summon Meta over Wh"
   ],
   "videos": {
-    "OpenAI": "ok (12 in feed, 0 new)",
-    "Anthropic": "ok (11 in feed, 0 new)",
-    "Google DeepMind": "ok (13 in feed, 0 new)",
-    "Google for Developers": "ok (13 in feed, 0 new)",
-    "AI at Meta": "ok (7 in feed, 0 new)",
-    "Microsoft Research": "ok (9 in feed, 0 new)",
-    "NVIDIA": "ok (12 in feed, 0 new)",
-    "Hugging Face": "ok (13 in feed, 1 new)",
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google DeepMind": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Mistral AI": "ok (0 in feed, 0 new)",
-    "xAI": "ok (1 in feed, 0 new)",
+    "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Two Minute Papers": "ok (15 in feed, 0 new)",
-    "AI Explained": "ok (15 in feed, 1 new)",
+    "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Lex Fridman": "ok (15 in feed, 1 new)",
-    "Dwarkesh Patel": "ok (15 in feed, 3 new)",
+    "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "No Priors": "ok (5 in feed, 1 new)",
-    "Latent Space": "ok (15 in feed, 6 new)",
-    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
-    "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (14 in feed, 1 new)",
-    "Hard Fork": "ok (2 in feed, 0 new)",
-    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
-    "Lenny's Podcast": "ok (3 in feed, 1 new)",
-    "20VC": "ok (3 in feed, 0 new)"
+    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
   },
-  "videos_kept": "11 kept from 12 new",
-  "tagged": 4,
-  "trackers": "filed 5 stories; updated frontier-race, agent-safety, ai-money",
-  "claims": "423 tracked, 414 open, 0 updated this run",
-  "model_tracker": "82 models, 8 changes today",
+  "videos_kept": "2 kept from 2 new",
+  "tagged": 3,
+  "trackers": "filed 2 stories; updated india-ai, agent-safety",
+  "claims": "425 tracked, 416 open, 0 updated this run",
+  "model_tracker": "82 models, 9 changes today",
+  "builders_sources": {
+    "show-hn": "ok (7)",
+    "github-new": "ok (31)",
+    "hf-spaces": "ok (24)",
+    "product-hunt": "ok (19)",
+    "r-localllama": "failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more i",
+    "r-sideproject": "failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'\nF"
+  },
+  "builders": "picked 8 from 55 candidates; 5 with pictures, 0 with videos",
+  "top_voices_sources": {
+    "tv-mollick": "ok (0)",
+    "tv-lambert": "ok (2)",
+    "tv-swyx": "ok (8)",
+    "tv-dwarkesh": "ok (0)",
+    "tv-raschka": "ok (1)",
+    "tv-karpathy": "ok (0)",
+    "tv-evans": "ok (0)",
+    "x-coverage": "ok (3 of 17 articles, bing)",
+    "hn": "ok (0)"
+  },
+  "top_voices": "4 debates from 50 posts by 5 people; 3 portraits, 2 pictures",
   "briefing": "4 themes from 20 stories",
-  "india_briefing": "3 themes from 6 stories",
-  "photos": "4 saved, 0 unavailable",
-  "alerts": "17 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":33}",
-  "ai_requests_run": 35,
-  "ai_tokens_run": 84594,
-  "ai_requests_today": 78,
-  "provider_log": []
+  "india_briefing": "4 themes from 6 stories",
+  "photos": "3 saved, 0 unavailable",
+  "alerts": "18 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":23}",
+  "ai_requests_run": 41,
+  "ai_tokens_run": 140149,
+  "ai_requests_today": 119,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
+    "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: request over its 8,000-token limit; retrying with a 2,695-token answer",
+    "groq/openai/gpt-oss-120b: request too large for this model; trying next model",
+    "groq/qwen/qwen3.8-27b: request over its 7,000-token limit; retrying with a 1,511-token answer",
+    "groq/qwen/qwen3.8-27b: request too large for this model; trying next model",
+    "groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-20b: answer cut off; retrying with more room",
+    "groq/openai/gpt-oss-20b: request over its 8,000-token limit; retrying with a 3,365-token answer",
+    "groq/openai/gpt-oss-20b: answer cut off; retrying with more room",
+    "groq/openai/gpt-oss-20b: request too large for this model; trying next model",
+    "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room"
+  ]
 }
