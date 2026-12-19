@@ -1,44 +1,75 @@
 {
-  "focus": "Examining Anthropic's new Rattle verification language, safety whistleblowing on lab priorities, and infrastructure challenges in AI.",
+  "focus": "Anthropic restricts Claude for pretraining research to slow autonomous advancement, while FAA faces whistleblower pushback over AI air traffic tools.",
   "priorities": [
     {
-      "id": "af3d2a248381",
-      "why": "Anthropic introduces Rattle for verifying AI-written code with formal verification."
+      "id": "a0810aa18a74",
+      "why": "Anthropic's move to block Claude use in LLM pretraining research sparks fierce debate over safety vs anti-competitive gatekeeping."
     },
     {
-      "id": "92c3c7709d0a",
-      "why": "Former employees allege OpenAI and Anthropic prioritized winning over safety."
+      "id": "db3842156396",
+      "why": "FAA air traffic controller whistleblower warns that hasty AI rollout increases flight risk and causes severe confusion."
     },
     {
-      "id": "e969d9c8bf69",
-      "why": "Analysis on Anthropic's restrictions blocking Claude from LLM pretraining research."
+      "id": "6627ce2c1c3a",
+      "why": "Amazon scales up deployment of AI smart glasses for delivery drivers to 20K+ units, reducing errors and managing pets."
     }
   ],
   "thin_areas": [
-    "india",
-    "business"
+    "business",
+    "models"
   ],
-  "searches": [],
+  "searches": [
+    {
+      "query": "Anthropic Sam McCandlish research restrictions Opus",
+      "purpose": "Check Anthropic research restrictions and competitor reactions",
+      "thread_id": "t-284d228b61da",
+      "engine": "bing",
+      "found": 6,
+      "step": 2
+    },
+    {
+      "query": "FAA whistleblower air traffic control AI",
+      "purpose": "Check FAA AI whistleblower details",
+      "thread_id": "t-534eeb0b56be",
+      "engine": "bing",
+      "found": 6,
+      "step": 3
+    }
+  ],
   "dig_deeper": [
-    "af3d2a248381",
-    "92c3c7709d0a",
-    "e969d9c8bf69"
+    "db3842156396",
+    "a0810aa18a74",
+    "6627ce2c1c3a"
   ],
   "research_budget": 3,
-  "reasoning": "Evaluating high-impact research releases, safety policy shifts, and developer tools to keep Frontier Wire readers informed on critical industry trends.",
+  "reasoning": "We selected major developments covering high-stakes safety and policy friction—specifically Anthropic's controversial research restrictions and the FAA air traffic control whistleblower—alongside a major enterprise hardware deployment by Amazon.",
   "log": [
     {
       "step": 1,
       "action": "open",
-      "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-w"
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustra"
+    },
+    {
+      "step": 1,
+      "action": "open",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
     },
     {
       "step": 2,
-      "action": "open",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety"
+      "action": "search",
+      "query": "Anthropic Sam McCandlish research restrictions Opus",
+      "found": 6,
+      "purpose": "Check Anthropic research restrictions and competitor reactions"
     },
     {
       "step": 3,
+      "action": "search",
+      "query": "FAA whistleblower air traffic control AI",
+      "found": 6,
+      "purpose": "Check FAA AI whistleblower details"
+    },
+    {
+      "step": 4,
       "action": "plan",
       "priorities": 3,
       "dig": 3,
@@ -47,5 +78,5 @@
   ],
   "steps": 4,
   "mode": "loop",
-  "written_at": "2026-12-19T18:51:25+00:00"
+  "written_at": "2026-12-19T21:51:13+00:00"
 }
