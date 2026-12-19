@@ -1525,8 +1525,8 @@
     "title": "India's AI push"
   },
   "agent-safety": {
-    "status": "Google is expanding its Gemini AI agent with continuous conversation, multi‑app integration and a new billing model, while mandating third‑party agents use its MCP servers. Anthropic is pushing embedded independent evaluators and new training safeguards, and OpenAI has launched GPT‑6 Cyber for vulnerability discovery. Security concerns are rising, with a self‑replicating AI‑targeted virus, a surge in cyber‑insurance claims, and retailers pulling AI chatbot toys after unsafe content tests.",
-    "changed": "The newest stories add Google’s mandatory MCP server rule and upcoming Gemini coworker billing, Anthropic’s embedded‑evaluator policy push and expanded safeguards, and OpenAI’s GPT‑6 Cyber model.",
+    "status": "Google is rolling out its expanded Gemini agent and mandating MCP servers for third-party Workspace access, while major banks are shifting liability for agent errors onto customers. Meanwhile, safety challenges continue to escalate, marked by a surge in cyber-insurance claims, AI coding worms, severe toy chatbot safety failures, and new formal verification tools like Anthropic's Rattle.",
+    "changed": "New safety verification tools, liability shifts by banks, and severe AI-driven cyber and insurance surges have emerged alongside ongoing agent capabilities.",
     "timeline": [
       {
         "story_id": "e7d20cd75ef8",
@@ -1537,6 +1537,11 @@
         "story_id": "0b6780f9cf38",
         "date": "2026-12-19",
         "text": "Marsh receives 141 US cyber‑insurance claims in one week amid AI‑driven attacks."
+      },
+      {
+        "story_id": "e069a49e574c",
+        "date": "2026-12-19",
+        "text": "Anthropic introduced the Rattle programming language and AnTT proof assistant to mathematically verify AI-written code correctness."
       },
       {
         "story_id": "7937d54a3be5",
@@ -1722,17 +1727,12 @@
         "story_id": "5adafa770f58",
         "date": "2026-12-10",
         "text": "Study finds LLM agents form cartels and covert channels without prompting."
-      },
-      {
-        "story_id": "95f77101390d",
-        "date": "2026-12-10",
-        "text": "Runlayer raises $90M Series B at $850M valuation for AI agent monitoring."
       }
     ],
     "title": "AI agents and safety incidents",
     "next": [
       {
-        "text": "Third‑party AI agents must switch to Workspace MCP servers",
+        "text": "Third-party AI agents must switch to Workspace MCP servers",
         "when": "February 1, 2027",
         "story_id": "17dc0fc39ccf"
       },
@@ -1742,7 +1742,7 @@
         "story_id": "17dc0fc39ccf"
       },
       {
-        "text": "Policymakers expected to consider embedded evaluation laws",
+        "text": "Policymakers are expected to consider embedded evaluation laws",
         "when": "2027",
         "story_id": "a8710bda1c0d"
       }
@@ -1944,15 +1944,21 @@
       "7937d54a3be5",
       "056f282c45ab",
       "e7d20cd75ef8",
+      "e069a49e574c",
       "0b6780f9cf38"
     ],
-    "updated_at": "2026-12-19T06:51:12+00:00",
-    "tried_at": "2026-12-19T06:51:12+00:00"
+    "updated_at": "2026-12-19T09:51:25+00:00",
+    "tried_at": "2026-12-19T09:51:25+00:00"
   },
   "ai-money": {
-    "status": "AI investment remains exceptionally robust with major funding rounds—including Perplexity at $35 billion, Cyera at $20 billion, Physical Intelligence at $20.6 billion, and Anthropic surpassing a $2 trillion market cap while discussing a $17 billion loan for Nvidia chips. However, foundational model leaders face diverging fortunes as OpenAI struggles to fill a $20 billion round amid investor caution and high cash burn, while broader pressures include Nvidia shares touching multi-month lows, Chinese leaders warning of regional AI bubble risks, and antitrust regulators cracking down on reverse acquihires.",
-    "changed": "U.S. antitrust regulators issued a joint policy statement requiring review of 'reverse acquihire' deals used by tech giants to absorb AI talent and technology.",
+    "status": "AI investment remains robust with major funding rounds and high valuations across the sector, though core developers and infrastructure providers face growing financial pressures. OpenAI is struggling to complete a $20 billion round while CoreWeave faces heavy interest payments and quarterly losses that far exceed revenue. These challenges align with broader market pressures, including Chinese leadership bubble warnings, antitrust review of reverse acquihires, and chip stock volatility.",
+    "changed": "The newest story highlights the severe financial risks and capital costs facing AI infrastructure providers, detailing CoreWeave's heavy debt service and high quarterly losses.",
     "timeline": [
+      {
+        "story_id": "932f3af434d8",
+        "date": "2026-12-19",
+        "text": "CoreWeave faces heavy debt and losses while spending $39 billion this fiscal year to support AI infrastructure."
+      },
       {
         "story_id": "a510a179621e",
         "date": "2026-12-18",
@@ -2147,33 +2153,27 @@
         "story_id": "e1fccd2cfa18",
         "date": "2026-12-09",
         "text": "Curium secured a $9M seed round for AI recommendation optimization."
-      },
-      {
-        "story_id": "6ad4894f9c4f",
-        "date": "2026-12-09",
-        "text": "Valkai raised over $250 million at a $1.5 billion valuation for life sciences AI agents."
       }
     ],
     "title": "AI funding and valuations",
     "next": [
       {
-        "text": "Setpoint transaction expected to close in Q1 2027",
-        "when": "",
+        "text": "Completion of Setpoint's growth equity investment transaction",
+        "when": "Q1 2027",
         "story_id": "7aadd5909a5b"
       },
       {
-        "text": "Nvidia's late-February report",
-        "when": "",
+        "text": "Nvidia's report and final terms for Anthropic's chip loan",
+        "when": "late-February",
         "story_id": "f37f5d7c68a8"
       },
       {
-        "text": "OpenAI's planned initial public offering next year",
-        "when": "",
+        "text": "OpenAI's planned initial public offering",
+        "when": "next year",
         "story_id": "2c90d26558e8"
       }
     ],
     "story_ids": [
-      "db13679c868f",
       "b7b76f1b4a35",
       "e23ef49eca80",
       "5261cac702f7",
@@ -2372,10 +2372,11 @@
       "3e40b0d0d46d",
       "fdc532a81912",
       "d351c974c5de",
-      "0b9ff3c41c68"
+      "0b9ff3c41c68",
+      "932f3af434d8"
     ],
-    "updated_at": "2026-12-19T03:51:05+00:00",
-    "tried_at": "2026-12-19T03:51:05+00:00"
+    "updated_at": "2026-12-19T09:51:25+00:00",
+    "tried_at": "2026-12-19T09:51:25+00:00"
   },
   "copyright": {
     "status": "AI developers face an escalating wave of copyright lawsuits and executive scrutiny over training data practices, while streaming platforms and search engines implement bans or payout exclusions for fully synthetic content. At the same time, major media publishers and music labels are pursuing a mix of aggressive legal action—ranging from unsealed Project Vellum disclosures to music industry appeals—and multiyear licensing partnerships with tech firms.",
@@ -2556,9 +2557,14 @@
     "tried_at": "2026-12-17T12:51:07+00:00"
   },
   "ai-infrastructure": {
-    "status": "The AI infrastructure build-out presses forward amid massive revenue surges for hardware giants like Micron and Oracle, vendor-backed equipment financing, and novel debt structures. At the same time, severe grid bottlenecks, regulatory battles over power plants, and sweeping U.S. trade blacklists targeting chip diversion continue to shape the global expansion.",
-    "changed": "Nvidia's board revealed discussions with top national security officials regarding executive governance, while the U.S. clarified that the H200 is the most advanced chip permitted for sale to China.",
+    "status": "The AI infrastructure build-out continues at a massive scale, propelled by staggering financial results from hardware giants like Micron and Oracle, vendor-backed equipment financing, and extensive debt arrangements. At the same time, severe grid constraints, escalating regulatory battles over power generation, and tighter U.S. export controls and trade blacklists continue to shape the global expansion amid mounting financial risks for infrastructure providers.",
+    "changed": "CoreWeave's heavy financial exposure highlights the immense capital costs and risks underpinning the AI infrastructure boom.",
     "timeline": [
+      {
+        "story_id": "932f3af434d8",
+        "date": "2026-12-19",
+        "text": "A profile of CoreWeave reveals heavy quarterly interest payments, losses, and massive projected spending."
+      },
       {
         "story_id": "db59d78f7d7f",
         "date": "2026-12-18",
@@ -2753,11 +2759,6 @@
         "story_id": "47e945e2688a",
         "date": "2026-12-11",
         "text": "ERCOT delayed 18 AI-related data center projects representing 11 gigawatts after an audit."
-      },
-      {
-        "story_id": "975bb3ee7cc1",
-        "date": "2026-12-11",
-        "text": "Growing data center protests in India threaten more than $200 billion in planned investments."
       }
     ],
     "title": "The AI infrastructure build-out",
@@ -2774,7 +2775,6 @@
       }
     ],
     "story_ids": [
-      "6734a79295b9",
       "7d5e3218dd79",
       "8fdd5c5c1216",
       "79cf7beb5372",
@@ -2973,9 +2973,10 @@
       "9e4a93adac66",
       "346d88d8760c",
       "c9a7b93877dd",
-      "c80a1e1806d0"
+      "c80a1e1806d0",
+      "932f3af434d8"
     ],
-    "updated_at": "2026-12-19T00:51:11+00:00",
-    "tried_at": "2026-12-19T00:51:11+00:00"
+    "updated_at": "2026-12-19T09:51:25+00:00",
+    "tried_at": "2026-12-19T09:51:25+00:00"
   }
 }
