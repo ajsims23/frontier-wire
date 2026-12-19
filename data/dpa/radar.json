@@ -3603,6 +3603,29 @@
    "rationale": "OpenAI study shows researchers struggled to track agent research decisions, highlighting why DPA must maintain rigorous human-in-the-loop oversight and audit trails when deploying autonomous research agents.",
    "updated": "2026-12-19",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "rattle": {
+   "key": "rattle",
+   "name": "Rattle",
+   "first_seen": "2026-12-19",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "from": "",
+     "to": "assess",
+     "why": "Rattle and its proof assistant AnTT could help DPA mathematically verify AI-generated scripts in data pipelines and engineering tasks. Worth monitoring as a research preview."
+    }
+   ],
+   "evidence": [
+    "e069a49e574c"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "techniques",
+   "capability": "data_pipelines",
+   "rationale": "Rattle and its proof assistant AnTT could help DPA mathematically verify AI-generated scripts in data pipelines and engineering tasks. Worth monitoring as a research preview.",
+   "updated": "2026-12-19",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3791,6 +3814,7 @@
   "dbb2285f26a4",
   "dc78a3e837b5",
   "dfd8cf4a849a",
+  "e069a49e574c",
   "e1842b672534",
   "e1872195c96c",
   "e7d20cd75ef8",
@@ -3811,16 +3835,16 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-19T05:21:01+00:00",
+ "updated_at": "2026-12-19T11:21:02+00:00",
  "takeaways": {
-  "written_at": "2026-12-19T02:21:25+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ai:hold|muse-ember:assess|muse-personal-ai-agent:assess|skydive:trial",
-  "headline": "New models arrive for trial as security threats target coding agents and config files",
+  "written_at": "2026-12-19T11:21:02+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ai:hold|muse-ember:assess|rattle:assess|skydive:trial",
+  "headline": "Model choices expand while coding security and data isolation require strict guardrails",
   "items": [
    {
-    "title": "Securing repositories against AI agent threats",
-    "meaning": "Malicious campaigns targeting coding agents and data exposure risks mean DPA must tighten repository security, inspect configuration files, and block data sharing on conversational tools before teams use them.",
-    "use": "Review all internal repository settings and configuration files to ensure no credentials or approval files are exposed before letting coding assistants ingest external project folders on public data first.",
+    "title": "Securing coding tools and data isolation",
+    "meaning": "Risks around autonomous coding tools, malicious configuration files, and default data sharing require strict repository checks, strict access boundaries, and total data isolation to protect client confidentiality.",
+    "use": "Pause new autonomous tool deployments on sensitive codebases. Inspect configuration files before letting AI ingest external folders, ensure robust .gitignore rules, and verify conversational tool settings do not share data.",
     "items": [
      "ai-hulud",
      "claude-code",
@@ -3828,23 +3852,24 @@
     ]
    },
    {
-    "title": "Testing new models and desktop automation",
-    "meaning": "New multimodal models and desktop control interfaces offer ways to automate document classification, quality checks, and legacy portal workflows across agentic process automation projects.",
-    "use": "Run Gemini Decision 2 on one hundred financial document classification samples, or test Skydive on ten portal login tasks using public sample files to evaluate accuracy and speed.",
+    "title": "Testing new models for extraction and costs",
+    "meaning": "New low-cost reasoning and multimodal models offer potential efficiency gains for document extraction, document classification, financial reporting, and agentic task execution workflows.",
+    "use": "Run a trial comparing Gemini Decision 2 against current models on 100 financial document classification samples to measure accuracy and token costs on public or synthetic files.",
     "items": [
+     "gpt-6-2-astra",
      "gemini-decision-2",
-     "skydive"
+     "muse-ember",
+     "ergo"
     ]
    },
    {
-    "title": "Evaluating new models and regulatory compliance",
-    "meaning": "New models and emerging regulatory standards require DPA to benchmark extraction costs and align data pipelines with financial sector accountability guidelines.",
-    "use": "Test Muse Ember on one hundred dense financial PDFs for table extraction, and map existing data pipelines against the new RBI guidance using public test documents.",
+    "title": "Automating workflows and aligning with regulations",
+    "meaning": "Emerging desktop automation tools, proof assistants for code verification, and new regulatory guidance impact agentic workflows, data pipelines, and compliance for financial-services automation.",
+    "use": "Test Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling before considering broader agentic process automation use.",
     "items": [
-     "gpt-6-2-astra",
-     "muse-ember",
-     "ergo",
-     "guidance-on-responsible-adoption-of-artificial"
+     "skydive",
+     "guidance-on-responsible-adoption-of-artificial",
+     "rattle"
     ]
    }
   ],
