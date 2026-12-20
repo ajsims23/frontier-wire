@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-20T15:51:20+00:00",
+  "started_at": "2026-12-20T18:51:17+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -18,7 +18,7 @@
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)",
-    "mistral-news": "ok (1)",
+    "mistral-news": "ok (0)",
     "hf-models": "ok (57)",
     "arxiv": "ok (40)",
     "hf-papers": "ok (17)",
@@ -44,113 +44,162 @@
   },
   "dropped": [
     {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "reason": "not AI: General anti-fingerprinting policy discussion without a specific AI focus."
+      "title": "Block Anthropic traffic from your websites",
+      "reason": "score 3: A GitHub‑hosted script to block Anthropic traffic is a minor tooling update, not a newsworthy AI development."
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "reason": "could not verify yet; will retry next run"
+      "title": "It's already too late",
+      "reason": "not AI: A personal blog post with no clear AI‑related announcement; lacks news value."
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "reason": "score 4: Celebrity SNL appearance calling for AI guardrails is a cultural note, not a core AI development."
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "reason": "score 4: Story about an a16z partner building a personal Westworld‑style project; not a significant AI industry event."
     },
     {
       "title": "10 Big developments in India's deep-tech and defence sectors",
+      "reason": "score 4: A '10 big developments' roundup listicle mixing defence (laser weapons, drones, satellite nav) with only a passing mention of indigenous chips; not a single AI story and not genuinely newsworthy on its own."
+    },
+    {
+      "title": "Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
+      "reason": "not AI: Data‑breach report unrelated to AI; AI relevance is none."
+    },
+    {
+      "title": "Senate Passes AI Chip Export-Control Package, Sending It to House",
+      "reason": "score 8: Same event as the already-kept story a731a331b107 (Senate passes the AI OVERWATCH/MATCH/Chip Security chip export package). Duplicate coverage."
+    },
+    {
+      "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia",
+      "reason": "score 8: Same Senate chip export-control package as a731a331b107; duplicate."
+    },
+    {
+      "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+      "reason": "score 8: Same Senate chip export-control package as a731a331b107; duplicate."
+    },
+    {
+      "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
+      "reason": "score 8: Same Senate chip export-control package as a731a331b107; duplicate."
+    },
+    {
+      "title": "AI Chip and Equipment Export Control Bills Clear the Senate",
+      "reason": "score 8: Same Senate chip export-control package as a731a331b107; duplicate."
+    },
+    {
+      "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
       "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "0317a5db0bd1",
-      "headline": "Experts warn Europe to plan for AI job automation and tax loss",
+      "id": "a731a331b107",
+      "headline": "Senate passes AI chip export control package targeting China",
       "category": "policy",
-      "summary": "Policy experts warn that European governments must plan for how to replace labor tax revenue if AI automates more jobs. Europe's modest AI sector leaves the region particularly exposed, as much of the profit flows to the US and China.",
-      "url": "https://techmeme.com/261220/p11",
-      "sources": 3,
-      "quotes": 2
+      "summary": "The U.S. Senate approved a package of three bills—the AI Overwatch Act, Chip Security Act and MATCH Act—to tighten export controls on advanced AI chips and semiconductor equipment to China and other adversaries. A House vote on the measures is scheduled for Monday.",
+      "url": "https://techmeme.com/261220/p14",
+      "sources": 6,
+      "quotes": 0
     },
     {
-      "id": "3e7bc6979220",
-      "headline": "Cyber expert flags AI risks after Bank of Maharashtra breach",
-      "category": "policy",
-      "summary": "Cyber fraudsters allegedly siphoned off ₹ 92.54 crore from the Bank of Maharashtra by tampering with its maker-checker system and OTP facility. The cyberattack involved 1,113 unauthorized transactions across 57 banks between December 14 and 17.",
-      "url": "https://livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html",
-      "sources": 2,
+      "id": "14adc611d997",
+      "headline": "Ethan Mollick says government holds strong sway over AI labs and their releases",
+      "category": "voices",
+      "summary": "On Bluesky, Ethan Mollick warned that the government has considerable power over what AI labs can do and release, and that professions with government influence such as doctors, lawyers and teachers are likely to slow AI use and keep humans in certain roles.",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q",
+      "sources": 1,
       "quotes": 2
     }
   ],
   "notes": [
+    "ignored made-up duplicate id a731a331b107 for 'Senate Passes AI Chip Export-Control Package, Send'",
+    "ignored made-up duplicate id a731a331b107 for 'Senate passes tougher AI chip export controls, rai'",
+    "ignored made-up duplicate id a731a331b107 for 'Senate unanimously passes chip bills amid Nvidia f'",
+    "ignored made-up duplicate id a731a331b107 for 'AI Chip Export Controls Pass US Senate in Measure '",
+    "ignored made-up duplicate id a731a331b107 for 'AI Chip and Equipment Export Control Bills Clear t'",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
     "2 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 97.0,
+    "gather": 96.4,
     "audit": -0.0,
-    "plan": 4.1,
-    "judge": 1.4,
-    "verify and write": 75.2,
-    "videos": 12.0,
-    "tagging": 1.2,
-    "explainers": -0.0,
-    "trackers": 8.4,
-    "claims": 2.8,
-    "model tracker": 0.0,
-    "weekly": 0.0,
-    "builders": 0.0,
-    "top voices": 0.0,
-    "briefing": 8.8,
-    "self-review": -0.0,
-    "photos": 0.3,
-    "stock photos": -0.0,
+    "plan": 4.6,
+    "judge": 90.3,
+    "verify and write": 148.6,
+    "videos": 80.0,
+    "tagging": 1.8,
+    "explainers": 0.0,
+    "trackers": 52.3,
+    "claims": 1.7,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 19.7,
+    "self-review": 0.0,
+    "photos": 0.2,
+    "stock photos": 0.9,
     "daily email": -0.0,
-    "alerts": 5.5
+    "alerts": 3.1
   },
   "ai_tokens_by_stage": {
-    "plan": 7699,
-    "judge": 4384,
-    "verify and write": 22022,
-    "videos": 4656,
-    "tagging": 1474,
-    "trackers": 4836,
-    "claims": 3948,
-    "briefing": 2660
+    "plan": 11963,
+    "judge": 18614,
+    "verify and write": 27309,
+    "videos": 11618,
+    "tagging": 2195,
+    "trackers": 10737,
+    "claims": 3731,
+    "briefing": 3362
   },
-  "fetched": 2252,
-  "fresh": 5,
+  "fetched": 2251,
+  "fresh": 10,
   "plan": {
-    "focus": "Europe weighs labor tax replacement for AI job displacement, and Indian banks face rising AI cyber threats.",
+    "focus": "Senate passes tough AI chip export controls as lenders tighten terms on OpenAI financing.",
     "priorities": [
-      "Policy experts say governments in Europe, whose AI sector is modest in (Connects directly to Mustafa Suleyman's recent warnings on tax redistribution and AI labor displacement.)",
-      "'Not just a tick-box approach': Cyber expert flags AI risks following  (Highlights critical AI-related cyber risks and regulatory compliance following major Indian banking breaches.)",
-      "Block Anthropic traffic from your websites (Reflects growing publisher pushback and technical countermeasures against Anthropic web scrapers.)",
-      "10 Big developments in India's deep-tech and defence sectors (Captures essential movements in India's deep-tech and defence sectors for builders and strategists.)"
+      "The Senate passes a chip export package of the AI OVERWATCH, MATCH, an (Senate passes major AI chip export control package targeting China, heading to the House.)",
+      "Sources: lenders now demand three vs. five years on OpenAI's chip-back (Lenders shorten terms on OpenAI's chip-backed debt amid ballooning losses and spending.)",
+      "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it (Grok's usage share in Cursor/Grok Build drops significantly as developers switch back to Claude.)",
+      "Ethan Mollick: Undervalued lesson of 2026 is that the government has c (Ethan Mollick notes government power over AI labs as an undervalued lesson of 2026.)"
     ],
     "thin_areas": [
       "india",
-      "safety"
+      "voices"
     ],
     "searches": [
-      "Block Anthropic traffic websites: 0 new"
+      "Senate chip export package AI: 6 new"
     ],
     "dig_deeper": [
-      "Policy experts say governments in Europe, whose AI sector is modest in",
-      "'Not just a tick-box approach': Cyber expert flags AI risks following ",
-      "Block Anthropic traffic from your websites"
+      "Sources: lenders now demand three vs. five years on OpenAI's chip-back",
+      "The Senate passes a chip export package of the AI OVERWATCH, MATCH, an",
+      "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it"
     ],
     "mode": "loop",
-    "steps": 3,
-    "research_budget": 4,
-    "reasoning": "We are prioritizing major policy and security shifts regarding AI labor taxation, publisher blocks on scrapers, and banking cybersecurity in India."
+    "steps": 4,
+    "research_budget": 3,
+    "reasoning": "We're tracking major legislative developments on chip exports alongside tightening credit terms for foundational labs and shifting developer preferences."
   },
-  "judged": 5,
+  "judged": 16,
   "kept": 4,
   "research": {
-    "investigated": 4,
-    "confirmed": 2,
+    "investigated": 3,
+    "confirmed": 1,
     "tool_calls": 11
   },
   "research_log": [
-    "Block Anthropic traffic from your websites: unconfirmed (searched “Block Anthropic traffic from your websites robotic github”; searched “Block Anthropic traffic from your websites Hacker News”; searched “LEXUGE robotic github”)",
-    "Policy experts say governments in Europe, whose AI sector is modest in: confirmed (searched “Financial Times policy experts Europe AI labor tax automation”; searched “Experts warn AI could shrink Europe’s tax revenues FT”; read thenextweb.com)",
-    "'Not just a tick-box approach': Cyber expert flags AI risks following : confirmed (searched “Bank of Maharashtra cyber breach Pavan Duggal AI risks”; searched “Pavan Duggal Bank of Maharashtra cyber breach AI risks”; searched “\"Pavan Duggal\" \"Bank of Maharashtra\"”)",
-    "10 Big developments in India's deep-tech and defence sectors: unconfirmed (searched “India deep tech defence 51 kW laser weapon autonomous drone interceptors YourStory”; searched “10 Big developments in India's deep-tech and defence sectors YourStory”)"
+    "The Senate passes a chip export package of the AI OVERWATCH, MATCH, an: confirmed (searched “Senate passes AI OVERWATCH MATCH Chip Security Acts export package”; read bloomberg.com; read unite.ai)",
+    "Ethan Mollick: Undervalued lesson of 2026 is that the government has c: unconfirmed (searched “Ethan Mollick government power AI labs 2026 undervalued lesson”; searched “\"Ethan Mollick\" government power AI labs”; searched “\"Undervalued lesson of 2026\"”)",
+    "Sources: lenders now demand three vs. five years on OpenAI's chip-back: unconfirmed (searched “OpenAI chip-backed debt lenders Broadcom Jalapeño”; searched “OpenAI debt lenders three years Broadcom backstop”; read cryptobriefing.com; read seekingalpha.com; read ft.com)"
+  ],
+  "threads": [
+    "Chip export controls move to Senate approval: Senate passes AI chip export control package targeting China",
+    "Mollick warns government power over AI: Ethan Mollick says government holds strong sway over AI labs"
   ],
   "videos": {
     "OpenAI": "ok (11 in feed, 0 new)",
@@ -177,17 +226,31 @@
     "Lenny's Podcast": "ok (3 in feed, 1 new)",
     "20VC": "ok (5 in feed, 0 new)"
   },
-  "videos_kept": "12 kept from 12 new",
+  "videos_kept": "2 kept from 12 new",
   "tagged": 2,
-  "trackers": "filed 1 stories; updated ai-regulation",
-  "claims": "428 tracked, 419 open, 0 updated this run",
+  "trackers": "filed 2 stories; updated us-china, ai-regulation",
+  "claims": "429 tracked, 420 open, 0 updated this run",
   "model_tracker": "82 models, 8 changes today",
-  "briefing": "3 themes from 11 stories",
-  "india_briefing": "4 themes from 4 stories",
-  "photos": "2 saved, 0 unavailable",
-  "alerts": "14 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":13}",
-  "ai_requests_run": 29,
-  "ai_tokens_run": 51679,
-  "ai_requests_today": 155,
-  "provider_log": []
+  "briefing": "3 themes from 13 stories",
+  "photos": "1 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "15 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":16}",
+  "ai_requests_run": 30,
+  "ai_tokens_run": 89529,
+  "ai_requests_today": 185,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: answer cut off; retrying with more room",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
+  ]
 }
