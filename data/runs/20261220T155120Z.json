@@ -1,0 +1,193 @@
+{
+  "started_at": "2026-12-20T15:51:20+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1481)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (100)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (1)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (17)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (16)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (24)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "reason": "not AI: General anti-fingerprinting policy discussion without a specific AI focus."
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "10 Big developments in India's deep-tech and defence sectors",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "0317a5db0bd1",
+      "headline": "Experts warn Europe to plan for AI job automation and tax loss",
+      "category": "policy",
+      "summary": "Policy experts warn that European governments must plan for how to replace labor tax revenue if AI automates more jobs. Europe's modest AI sector leaves the region particularly exposed, as much of the profit flows to the US and China.",
+      "url": "https://techmeme.com/261220/p11",
+      "sources": 3,
+      "quotes": 2
+    },
+    {
+      "id": "3e7bc6979220",
+      "headline": "Cyber expert flags AI risks after Bank of Maharashtra breach",
+      "category": "policy",
+      "summary": "Cyber fraudsters allegedly siphoned off ₹ 92.54 crore from the Bank of Maharashtra by tampering with its maker-checker system and OTP facility. The cyberattack involved 1,113 unauthorized transactions across 57 banks between December 14 and 17.",
+      "url": "https://livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html",
+      "sources": 2,
+      "quotes": 2
+    }
+  ],
+  "notes": [
+    "2 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 97.0,
+    "audit": -0.0,
+    "plan": 4.1,
+    "judge": 1.4,
+    "verify and write": 75.2,
+    "videos": 12.0,
+    "tagging": 1.2,
+    "explainers": -0.0,
+    "trackers": 8.4,
+    "claims": 2.8,
+    "model tracker": 0.0,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 8.8,
+    "self-review": -0.0,
+    "photos": 0.3,
+    "stock photos": -0.0,
+    "daily email": -0.0,
+    "alerts": 5.5
+  },
+  "ai_tokens_by_stage": {
+    "plan": 7699,
+    "judge": 4384,
+    "verify and write": 22022,
+    "videos": 4656,
+    "tagging": 1474,
+    "trackers": 4836,
+    "claims": 3948,
+    "briefing": 2660
+  },
+  "fetched": 2252,
+  "fresh": 5,
+  "plan": {
+    "focus": "Europe weighs labor tax replacement for AI job displacement, and Indian banks face rising AI cyber threats.",
+    "priorities": [
+      "Policy experts say governments in Europe, whose AI sector is modest in (Connects directly to Mustafa Suleyman's recent warnings on tax redistribution and AI labor displacement.)",
+      "'Not just a tick-box approach': Cyber expert flags AI risks following  (Highlights critical AI-related cyber risks and regulatory compliance following major Indian banking breaches.)",
+      "Block Anthropic traffic from your websites (Reflects growing publisher pushback and technical countermeasures against Anthropic web scrapers.)",
+      "10 Big developments in India's deep-tech and defence sectors (Captures essential movements in India's deep-tech and defence sectors for builders and strategists.)"
+    ],
+    "thin_areas": [
+      "india",
+      "safety"
+    ],
+    "searches": [
+      "Block Anthropic traffic websites: 0 new"
+    ],
+    "dig_deeper": [
+      "Policy experts say governments in Europe, whose AI sector is modest in",
+      "'Not just a tick-box approach': Cyber expert flags AI risks following ",
+      "Block Anthropic traffic from your websites"
+    ],
+    "mode": "loop",
+    "steps": 3,
+    "research_budget": 4,
+    "reasoning": "We are prioritizing major policy and security shifts regarding AI labor taxation, publisher blocks on scrapers, and banking cybersecurity in India."
+  },
+  "judged": 5,
+  "kept": 4,
+  "research": {
+    "investigated": 4,
+    "confirmed": 2,
+    "tool_calls": 11
+  },
+  "research_log": [
+    "Block Anthropic traffic from your websites: unconfirmed (searched “Block Anthropic traffic from your websites robotic github”; searched “Block Anthropic traffic from your websites Hacker News”; searched “LEXUGE robotic github”)",
+    "Policy experts say governments in Europe, whose AI sector is modest in: confirmed (searched “Financial Times policy experts Europe AI labor tax automation”; searched “Experts warn AI could shrink Europe’s tax revenues FT”; read thenextweb.com)",
+    "'Not just a tick-box approach': Cyber expert flags AI risks following : confirmed (searched “Bank of Maharashtra cyber breach Pavan Duggal AI risks”; searched “Pavan Duggal Bank of Maharashtra cyber breach AI risks”; searched “\"Pavan Duggal\" \"Bank of Maharashtra\"”)",
+    "10 Big developments in India's deep-tech and defence sectors: unconfirmed (searched “India deep tech defence 51 kW laser weapon autonomous drone interceptors YourStory”; searched “10 Big developments in India's deep-tech and defence sectors YourStory”)"
+  ],
+  "videos": {
+    "OpenAI": "ok (11 in feed, 0 new)",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "Google for Developers": "ok (13 in feed, 0 new)",
+    "AI at Meta": "ok (7 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "NVIDIA": "ok (12 in feed, 0 new)",
+    "Hugging Face": "ok (13 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "AI Explained": "ok (15 in feed, 1 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 3 new)",
+    "No Priors": "ok (5 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 5 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 1 new)",
+    "Hard Fork": "ok (1 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 1 new)",
+    "20VC": "ok (5 in feed, 0 new)"
+  },
+  "videos_kept": "12 kept from 12 new",
+  "tagged": 2,
+  "trackers": "filed 1 stories; updated ai-regulation",
+  "claims": "428 tracked, 419 open, 0 updated this run",
+  "model_tracker": "82 models, 8 changes today",
+  "briefing": "3 themes from 11 stories",
+  "india_briefing": "4 themes from 4 stories",
+  "photos": "2 saved, 0 unavailable",
+  "alerts": "14 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":13}",
+  "ai_requests_run": 29,
+  "ai_tokens_run": 51679,
+  "ai_requests_today": 155,
+  "provider_log": []
+}

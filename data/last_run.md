@@ -1,48 +1,49 @@
-## Frontier Wire newsroom run — 2026-12-20T12:27:04+00:00
+## Frontier Wire newsroom run — 2026-12-20T15:51:20+00:00
 
-Fetched 2253 items · fresh 7 · judged 13 · kept 3 · **written 2**
-AI: 27 requests, 61,329 tokens this run · 126 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 20,762, trackers 9,762, judge 9,751, plan 8,553, videos 4,447, claims 3,975, briefing 2,539, tagging 1,540
-Editor-in-chief: OpenAI claims an AI breakthrough on a Millennium Prize math problem, while Indian data centers face mounting water stress risks.
-  Priorities: OpenAI claims to have solved another prestigious Millennium Prize prob (OpenAI claims proof of the Birch and Swinnerton-Dyer conjecture, a major math milestone.); S&P Global: 60% to 80% of data centers in India, Asia's second-largest (S&P Global warns 60-80% of Indian data centers face high water stress this decade.); AI disruption could turn Indian IT firms into global AI deployment par (Goldman Sachs report explores Indian IT firms transitioning into global AI deployment partners.)
-  Thin areas: india, research
-  Searches: OpenAI Birch Swinnerton Dyer Millennium Prize: 6 new
-  Dig deeper: OpenAI claims to have solved another prestigious Millennium Prize prob; S&P Global: 60% to 80% of data centers in India, Asia's second-largest; AI disruption could turn Indian IT firms into global AI deployment par
-Research agent: investigated 3 stories with 8 tool calls, confirmed 2
-Daily briefing: 4 themes from 10 stories
-Threads updated: OpenAI claims breakthroughs on advanced mathematical problem: OpenAI claims proof for rank part of Birch and Swinnerton-Dy
+Fetched 2252 items · fresh 5 · judged 5 · kept 4 · **written 2**
+AI: 29 requests, 51,679 tokens this run · 155 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: verify and write 22,022, plan 7,699, trackers 4,836, videos 4,656, judge 4,384, claims 3,948, briefing 2,660, tagging 1,474
+Editor-in-chief: Europe weighs labor tax replacement for AI job displacement, and Indian banks face rising AI cyber threats.
+  Priorities: Policy experts say governments in Europe, whose AI sector is modest in (Connects directly to Mustafa Suleyman's recent warnings on tax redistribution and AI labor displacement.); 'Not just a tick-box approach': Cyber expert flags AI risks following  (Highlights critical AI-related cyber risks and regulatory compliance following major Indian banking breaches.); Block Anthropic traffic from your websites (Reflects growing publisher pushback and technical countermeasures against Anthropic web scrapers.); 10 Big developments in India's deep-tech and defence sectors (Captures essential movements in India's deep-tech and defence sectors for builders and strategists.)
+  Thin areas: india, safety
+  Searches: Block Anthropic traffic websites: 0 new
+  Dig deeper: Policy experts say governments in Europe, whose AI sector is modest in; 'Not just a tick-box approach': Cyber expert flags AI risks following ; Block Anthropic traffic from your websites
+Research agent: investigated 4 stories with 11 tool calls, confirmed 2
+Daily briefing: 3 themes from 11 stories
 Videos: 12 kept from 12 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (13 in feed, 0 new), AI at Meta ok (7 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 0 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 3 new), No Priors ok (5 in feed, 0 new), Latent Space ok (15 in feed, 5 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 1 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 1 new), 20VC ok (5 in feed, 0 new)
 Photos: 2 saved, 0 unavailable
-Alerts: 13 events sent: {"subscribers":6,"sent":0,"queued":20}
+Alerts: 14 events sent: {"subscribers":6,"sent":0,"queued":13}
 Claims: 428 tracked, 419 open, 0 updated this run
-Trackers: filed 2 stories; updated frontier-race, india-ai
+Trackers: filed 1 stories; updated ai-regulation
 Model tracker: 82 models, 8 changes today
 Tagged 2 stories by sector, region and deal
-India briefing: 3 themes from 4 stories
-Time: gather 94s, plan 6s, judge 5s, verify and write 73s, videos 4s, tagging 9s, trackers 6s, claims 4s, briefing 7s, photos 1s, alerts 2s
+India briefing: 4 themes from 4 stories
+Time: gather 97s, plan 4s, judge 1s, verify and write 75s, videos 12s, tagging 1s, trackers 8s, claims 3s, briefing 9s, alerts 6s
 
 ### New stories
-- **research** — [OpenAI claims proof for rank part of Birch and Swinnerton-Dyer conjecture](https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)  
-  OpenAI released a preprint and Lean-verified proof claiming to solve the rank part of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem. MIT mathematician Andrew Sutherland reported that 40 checks of the formalized proofs successfully completed, while independent review by the global mathematics community remains pending.  
-  _10 source(s), 0 verified quote(s)_
-- **industry** — [Report: AI disruption could turn Indian IT firms into deployment partners](https://livemint.com/technology/ai-disruption-could-turn-indian-it-firms-into-global-ai-deployment-partners-report-11797761755331.html)  
-  A report by the Goldman Sachs Global Institute states that artificial intelligence could transform Indian IT services firms into global partners for adopting and integrating the technology. India's software services exports grew 8.2 per cent year-on-year to USD 221.4 billion in FY26, according to the Reserve Bank of India.  
-  _2 source(s), 0 verified quote(s)_
+- **policy** — [Experts warn Europe to plan for AI job automation and tax loss](https://techmeme.com/261220/p11)  
+  Policy experts warn that European governments must plan for how to replace labor tax revenue if AI automates more jobs. Europe's modest AI sector leaves the region particularly exposed, as much of the profit flows to the US and China.  
+  _3 source(s), 2 verified quote(s)_
+- **policy** — [Cyber expert flags AI risks after Bank of Maharashtra breach](https://livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html)  
+  Cyber fraudsters allegedly siphoned off ₹ 92.54 crore from the Bank of Maharashtra by tampering with its maker-checker system and OTP facility. The cyberattack involved 1,113 unauthorized transactions across 57 banks between December 14 and 17.  
+  _2 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip — not AI: General hardware tinkering project with no AI angle.
-- DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap — not AI: General startup credit scheme update without a specific AI focus.
-- Andhra Pradesh to build India's largest electronics components plant — not AI: Electronics manufacturing and PCB facility without a specific AI compute or semiconductor focus.
-- A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source "world model of protein biology" in May to advance AI-driven medical research (Harry McCracken/Fast Company) — score 5: Retrospective feature on a May release rather than breaking news.
-- S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times) — could not verify yet after a second try; dropped
+- Cloudflare blocks users who try to avoid being fingerprinted — not AI: General anti-fingerprinting policy discussion without a specific AI focus.
+- Block Anthropic traffic from your websites — could not verify yet; will retry next run
+- 10 Big developments in India's deep-tech and defence sectors — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- OpenAI claims to have solved another prestigious Millennium Prize prob: confirmed (searched “OpenAI Millennium Prize mathematics problem Birch Swinnerton Dyer”; read cryptobriefing.com)
-- S&P Global: 60% to 80% of data centers in India, Asia's second-largest: unconfirmed (searched “Financial Times SP Global India data centers water stress”; searched “SP Global data centers India water stress Financial Times”; searched “60% to 80% of data centers in India water stress SP Global”)
-- AI disruption could turn Indian IT firms into global AI deployment par: confirmed (searched “Goldman Sachs Global Institute report Indian IT firms AI deployment partners”; read newsbytesapp.com; read malaysiasun.com)
+- Block Anthropic traffic from your websites: unconfirmed (searched “Block Anthropic traffic from your websites robotic github”; searched “Block Anthropic traffic from your websites Hacker News”; searched “LEXUGE robotic github”)
+- Policy experts say governments in Europe, whose AI sector is modest in: confirmed (searched “Financial Times policy experts Europe AI labor tax automation”; searched “Experts warn AI could shrink Europe’s tax revenues FT”; read thenextweb.com)
+- 'Not just a tick-box approach': Cyber expert flags AI risks following : confirmed (searched “Bank of Maharashtra cyber breach Pavan Duggal AI risks”; searched “Pavan Duggal Bank of Maharashtra cyber breach AI risks”; searched “"Pavan Duggal" "Bank of Maharashtra"”)
+- 10 Big developments in India's deep-tech and defence sectors: unconfirmed (searched “India deep tech defence 51 kW laser weapon autonomous drone interceptors YourStory”; searched “10 Big developments in India's deep-tech and defence sectors YourStory”)
 
 </details>
+
+### Notes
+- 2 kept item(s) carried over to the next run
