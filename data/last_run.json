@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-20T00:51:02+00:00",
+  "started_at": "2026-12-20T03:51:16+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -20,10 +20,10 @@
     "mistral": "ok (6)",
     "mistral-news": "ok (1)",
     "hf-models": "ok (57)",
-    "arxiv": "ok (40)",
+    "arxiv": "failed: ReadTimeout: The read operation timed out",
     "hf-papers": "ok (17)",
-    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (28)",
+    "gdelt": "ok (14)",
+    "hn": "ok (27)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -44,131 +44,132 @@
   },
   "dropped": [
     {
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "reason": "not AI: License plate camera legality in Pennsylvania has no direct AI angle."
+      "title": "FAA officials push for AI to take some air traffic control duties , NYT reports",
+      "reason": "score 3: Rehash of FAA exploring AI roles in air traffic control, already covered in [bca2ddb0f097]."
     },
     {
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "reason": "score 4: Routine technical post about Datasette and advent calendar build details, minor AI tooling mention."
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "reason": "not AI: Pure mathematics paper on elliptic curves without an AI angle."
     },
     {
-      "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
-      "reason": "not AI: Sentencing of a hacker in a cyber espionage case lacks a core AI focus."
-    },
-    {
-      "title": "Notes from atop the A.I. summit",
-      "reason": "could not verify yet; will retry next run"
+      "title": "Claudnt: A chatbot that refuses every request",
+      "reason": "score 3: Hacker News community project/joke chatbot, not a frontier lab release or significant research."
     },
     {
       "title": "Don't pay Claude API rates",
-      "reason": "could not verify yet; will retry next run"
+      "reason": "score 3: Hacker News discussion on API cost optimization, tutorial/tips territory rather than core news."
     },
     {
       "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+      "reason": "score 4: Profile of an automated wastewater plant in China utilizing automation, adjacent robotics/industrial tech rather than core AI model or infrastructure news."
+    },
+    {
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
       "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "9b30f26c1cb8",
-      "headline": "Developers cancel Claude subscriptions under #DeClaude campaign",
+      "id": "833c2e78dd82",
+      "headline": "Higher taxes and redistribution only viable answer to AI job displacement: Suleyman",
       "category": "voices",
-      "summary": "Developers and researchers are organizing under the #DeClaude hashtag to cancel their Claude subscriptions in response to Anthropic's upcoming restrictions on LLM pretraining research. The backlash was triggered by an announcement that the next Claude Opus model will block pretraining research queries for all users except the company itself.",
-      "url": "https://cryptobriefing.com/developers-cancel-claude-declaude-movement",
-      "sources": 3,
+      "summary": "Microsoft AI CEO Mustafa Suleyman stated that artificial intelligence will cause massive job displacement over the next five to 20 years. He argued that higher taxes and wealth redistribution are necessary to fund a universal basic income and ease the burden on workers.",
+      "url": "https://livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
+      "sources": 4,
       "quotes": 1
     },
     {
-      "id": "4f6bc478807e",
-      "headline": "Maciej Cegłowski on the divide over AI utility in practice",
+      "id": "afa9b6ad482c",
+      "headline": "Ethan Mollick highlights AI use in healthcare and finance",
       "category": "voices",
-      "summary": "Maciej Cegłowski highlighted a sharp divide between participants who used AI coding assistants and those who only interacted with them in text. Those using AI for coding viewed it as transformative, while humanities and social science participants viewed it as overhyped.",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "summary": "Ethan Mollick stated that many extended families have a story of a family member whose medical issue was caught by a large language model. He also suggested that future positive AI stories will involve money saved by an agent.",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y",
       "sources": 1,
-      "quotes": 0
+      "quotes": 1
     }
   ],
   "notes": [
-    "dropped non-quote (Yann LeCun): Time to declaude…",
     "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
-    "dropped non-quote (Maciej Cegłowski): There was a sharp divide between participants who used AI co…",
-    "3 kept item(s) carried over to the next run"
+    "2 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 104.7,
-    "audit": 3.4,
-    "plan": 4.1,
+    "gather": 194.3,
+    "audit": -0.0,
+    "plan": 2.6,
     "judge": 2.1,
-    "verify and write": 63.9,
-    "videos": 8.8,
+    "verify and write": 24.6,
+    "videos": 61.5,
     "tagging": 1.3,
-    "explainers": 0.0,
-    "trackers": 0.6,
-    "claims": 2.3,
+    "explainers": 1.1,
+    "trackers": 0.5,
+    "claims": 2.0,
     "model tracker": 0.1,
-    "weekly": 3.3,
-    "builders": -0.0,
-    "top voices": -0.0,
-    "briefing": 2.0,
-    "self-review": 1.3,
-    "photos": 0.2,
-    "stock photos": 1.6,
-    "daily email": 0.0,
-    "alerts": 3.0
+    "weekly": -0.0,
+    "builders": 10.0,
+    "top voices": 10.5,
+    "briefing": 2.9,
+    "self-review": -0.0,
+    "photos": 0.1,
+    "stock photos": 3.4,
+    "daily email": -0.0,
+    "alerts": 3.4
   },
   "ai_tokens_by_stage": {
-    "audit": 2717,
-    "plan": 10162,
-    "judge": 5729,
-    "verify and write": 12288,
-    "videos": 4284,
-    "tagging": 1461,
-    "trackers": 706,
-    "claims": 3756,
-    "weekly": 7550,
-    "briefing": 2207,
-    "self-review": 1229
+    "plan": 5557,
+    "judge": 5491,
+    "verify and write": 18031,
+    "videos": 4461,
+    "tagging": 1468,
+    "explainers": 704,
+    "trackers": 686,
+    "claims": 3792,
+    "builders": 4731,
+    "top voices": 8593,
+    "briefing": 3517
   },
-  "fetched": 2264,
-  "fresh": 8,
-  "audit": "coverage 100% of 7 significant stories; 0 missed, 0 added to this run",
+  "fetched": 2237,
+  "fresh": 9,
   "plan": {
-    "focus": "Developers launch #DeClaude boycott over Anthropic's restrictions on LLM pretraining research for external users.",
+    "focus": "Microsoft AI CEO Mustafa Suleyman warns AI will drive massive job displacement, arguing wealth redistribution and higher taxes are essential.",
     "priorities": [
-      "Developers say they’re canceling Claude subscriptions under #DeClaude  (Covers the developer backlash and #DeClaude boycott against Anthropic's pretraining restrictions.)",
-      "Cancel Claude and Keep AI Research Open (Highlights the self-reported cancellation ledger for the #DeClaude campaign.)",
-      "Don't pay Claude API rates (Reflects developer sentiment moving away from Claude API pricing and policies.)",
-      "A look at Shenzhen's AI-powered wastewater plant, which treats 100K to (Offers an interesting look at Shenzhen's AI-powered wastewater management in China.)",
-      "Notes from atop the A.I. summit (Maciej Cegłowski's notes from atop the A.I. summit provide critical commentary on industry trends.)"
+      "Higher taxes, redistribution only viable answer to AI job displacement (Mustafa Suleyman's stark warning on AI job displacement and UBI/wealth redistribution.)",
+      "At six universities in India, IT hiring of graduates has dropped sharp (Reuters data showing sharp drops in IT graduate hiring across Indian universities in 2026.)",
+      "Google releases an open-source tool that reduces coding agent token us (Google's open-source tool reducing coding agent token usage is practical for developers.)",
+      "Ethan Mollick: I suspect that many extended families now have a story  (Ethan Mollick on the growing trend of LLMs catching critical medical issues in families.)"
     ],
     "thin_areas": [
-      "voices",
-      "india"
+      "india",
+      "business"
     ],
-    "searches": [
-      "Cancel Claude research open: 1 new"
-    ],
+    "searches": [],
     "dig_deeper": [
-      "Developers say they’re canceling Claude subscriptions under #DeClaude ",
-      "Cancel Claude and Keep AI Research Open",
-      "Don't pay Claude API rates"
+      "Higher taxes, redistribution only viable answer to AI job displacement",
+      "At six universities in India, IT hiring of graduates has dropped sharp"
     ],
     "mode": "loop",
-    "steps": 4,
-    "research_budget": 2,
-    "reasoning": "The incoming #DeClaude developer boycott against Anthropic's research restrictions is a major industry development. We will prioritize this along with international AI infrastructure and critical commentary."
+    "steps": 2,
+    "research_budget": 3,
+    "reasoning": "Focusing on economic and workforce impacts of AI, highlighting Microsoft AI CEO Mustafa Suleyman's comments on wealth redistribution and dropping IT hiring in India."
   },
   "judged": 9,
-  "kept": 5,
+  "kept": 4,
   "research": {
-    "investigated": 2,
+    "investigated": 3,
     "confirmed": 1,
-    "tool_calls": 6
+    "tool_calls": 8
   },
   "research_log": [
-    "Notes from atop the A.I. summit: unconfirmed (searched “Notes from atop the AI summit idlewords”; searched “Notes from atop the AI summit”; searched “idlewords notes from atop the AI summit”)",
-    "Developers say they’re canceling Claude subscriptions under #DeClaude : confirmed (searched “DeClaude developers cancel Claude subscriptions”; read cryptobriefing.com; searched “OfficeChai Declaude Anthropic”)"
+    "Higher taxes, redistribution only viable answer to AI job displacement: confirmed (searched “Mustafa Suleyman higher taxes redistribution AI job displacement Microsoft AI CEO”; read cryptobriefing.com)",
+    "Google releases an open-source tool that reduces coding agent token us: unconfirmed (searched “Google open-source tool coding agent token usage code graphs spanner”; searched “Google cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner”; searched “\"cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner\"”)",
+    "Ethan Mollick: I suspect that many extended families now have a story : unconfirmed (searched “Ethan Mollick LLM medical issue family story”; searched “Ethan Mollick medical issue caught by an LLM”; searched “Mollick medical issue caught by an LLM”)"
+  ],
+  "threads": [
+    "Ethan Mollick research and AI model analysis: Ethan Mollick highlights AI use in healthcare and finance"
   ],
   "videos": {
     "OpenAI": "ok (11 in feed, 0 new)",
@@ -197,17 +198,38 @@
   },
   "videos_kept": "12 kept from 12 new",
   "tagged": 2,
+  "explainers": "1 added to earlier stories",
   "trackers": "filed 0 stories; no tracker changed",
-  "claims": "426 tracked, 417 open, 0 updated this run",
+  "claims": "427 tracked, 418 open, 0 updated this run",
   "model_tracker": "82 models, 4 changes today",
-  "weekly": "wrote 2026-W51 with 5 shifts",
-  "briefing": "4 themes from 16 stories",
-  "self_review": "17 lines written to data/self_review.md",
+  "builders_sources": {
+    "show-hn": "ok (6)",
+    "github-new": "ok (32)",
+    "hf-spaces": "ok (23)",
+    "product-hunt": "ok (4)",
+    "r-localllama": "failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more i",
+    "r-sideproject": "failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'\nF"
+  },
+  "builders": "picked 5 from 44 candidates; 5 with pictures, 0 with videos",
+  "top_voices_sources": {
+    "tv-mollick": "ok (0)",
+    "tv-lambert": "ok (3)",
+    "tv-swyx": "ok (8)",
+    "tv-dwarkesh": "ok (0)",
+    "tv-raschka": "ok (1)",
+    "tv-karpathy": "ok (0)",
+    "tv-evans": "ok (0)",
+    "x-coverage": "ok (0 of 3 articles, bing)",
+    "hn": "ok (1)"
+  },
+  "top_voices": "2 debates from 50 posts by 6 people; 2 portraits, 1 pictures",
+  "briefing": "4 themes from 15 stories",
+  "india_briefing": "3 themes from 8 stories",
   "photos": "1 saved, 0 unavailable",
   "stock photos": "1 added",
-  "alerts": "6 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":16}",
-  "ai_requests_run": 23,
-  "ai_tokens_run": 52089,
-  "ai_requests_today": 23,
+  "alerts": "6 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":12}",
+  "ai_requests_run": 27,
+  "ai_tokens_run": 57031,
+  "ai_requests_today": 50,
   "provider_log": []
 }
