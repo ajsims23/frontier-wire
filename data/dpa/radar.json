@@ -3649,6 +3649,29 @@
    "rationale": "Could drive developer productivity gains, though internal AI Champion Initiative should focus on hands-on adoption rather than abstract consensus to bridge the perception gap.",
    "updated": "2026-12-20",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "maker-checker-system": {
+   "key": "maker-checker-system",
+   "name": "maker-checker system",
+   "first_seen": "2026-12-20",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "from": "",
+     "to": "hold",
+     "why": "Highlights core control risks in financial systems that DPA must account for in data pipelines and quality checks to protect client data and transactions."
+    }
+   ],
+   "evidence": [
+    "3e7bc6979220"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "data_pipelines",
+   "rationale": "Highlights core control risks in financial systems that DPA must account for in data pipelines and quality checks to protect client data and transactions.",
+   "updated": "2026-12-20",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3702,6 +3725,7 @@
   "3d20d5465eb7",
   "3decd8b5d056",
   "3e50b2261d70",
+  "3e7bc6979220",
   "3f1ac81e6e95",
   "3f6a1b00c524",
   "42a733130eca",
@@ -3862,16 +3886,25 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-20T08:21:02+00:00",
+ "updated_at": "2026-12-20T17:21:05+00:00",
  "takeaways": {
-  "written_at": "2026-12-19T11:21:02+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ai:hold|muse-ember:assess|rattle:assess|skydive:trial",
-  "headline": "Model choices expand while coding security and data isolation require strict guardrails",
+  "written_at": "2026-12-20T17:21:05+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|maker-checker-system:hold|muse-ai:hold|muse-ember:assess|skydive:trial",
+  "headline": "New foundation models and desktop automation enter trials while security risks demand repository controls",
   "items": [
    {
-    "title": "Securing coding tools and data isolation",
-    "meaning": "Risks around autonomous coding tools, malicious configuration files, and default data sharing require strict repository checks, strict access boundaries, and total data isolation to protect client confidentiality.",
-    "use": "Pause new autonomous tool deployments on sensitive codebases. Inspect configuration files before letting AI ingest external folders, ensure robust .gitignore rules, and verify conversational tool settings do not share data.",
+    "title": "Trials for classification and desktop automation",
+    "meaning": "Gemini Decision 2 and Skydive could reduce costs and automate multi-step browser tasks across data quality checks and agentic process automation workflows.",
+    "use": "Run Gemini Decision 2 on 100 financial document classification samples against current models, and test Skydive on 10 portal login tasks using public filings first.",
+    "items": [
+     "gemini-decision-2",
+     "skydive"
+    ]
+   },
+   {
+    "title": "Security controls for AI coding tools",
+    "meaning": "Self-replicating viruses targeting coding agent configs, repository credential leaks, and consumer platform data-sharing settings pose risks to team productivity, developer tools, and client data security.",
+    "use": "Pause unverified configuration ingestion, tighten .gitignore rules to prevent credential leaks, and ensure client data never touches consumer-facing conversational tools.",
     "items": [
      "ai-hulud",
      "claude-code",
@@ -3879,24 +3912,14 @@
     ]
    },
    {
-    "title": "Testing new models for extraction and costs",
-    "meaning": "New low-cost reasoning and multimodal models offer potential efficiency gains for document extraction, document classification, financial reporting, and agentic task execution workflows.",
-    "use": "Run a trial comparing Gemini Decision 2 against current models on 100 financial document classification samples to measure accuracy and token costs on public or synthetic files.",
+    "title": "Assessments and regulatory checks for models",
+    "meaning": "New models and regulatory guidance require ongoing testing across research and document extraction while reinforcing financial pipeline quality controls and accountability standards.",
+    "use": "Benchmark GPT-6.2 Astra and Muse Ember on 30 complex private equity fund reports, and review data pipeline checks against emerging financial sector accountability standards.",
     "items": [
      "gpt-6-2-astra",
-     "gemini-decision-2",
      "muse-ember",
-     "ergo"
-    ]
-   },
-   {
-    "title": "Automating workflows and aligning with regulations",
-    "meaning": "Emerging desktop automation tools, proof assistants for code verification, and new regulatory guidance impact agentic workflows, data pipelines, and compliance for financial-services automation.",
-    "use": "Test Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling before considering broader agentic process automation use.",
-    "items": [
-     "skydive",
-     "guidance-on-responsible-adoption-of-artificial",
-     "rattle"
+     "ergo",
+     "guidance-on-responsible-adoption-of-artificial"
     ]
    }
   ],
