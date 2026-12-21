@@ -1,6 +1,430 @@
 [
   {
     "explainer": {
+      "what_it_means": "OpenAI has released a specialized model called GPT-6.2 Cyber for vetted cybersecurity professionals participating in its Daybreak Red program. The model is designed to assist with authorized vulnerability discovery and patch testing by analyzing compiled software and raw firmware without source code. OpenAI is also relaxing certain guardrails that previously limited how security experts could use its models for online defense.",
+      "terms": [
+        {
+          "term": "Kernel",
+          "meaning": "An operating system's core component that has complete control over everything in the system."
+        },
+        {
+          "term": "Red-teaming",
+          "meaning": "Simulated attacks conducted to find weak spots in systems."
+        },
+        {
+          "term": "Open-weight models",
+          "meaning": "Models with publicly available weights that often have fewer or no usage restrictions."
+        }
+      ],
+      "watch_next": [
+        "OpenAI plans to add more organizations to Daybreak Blue, its lower-tier security partnership program."
+      ]
+    },
+    "benchmarks": [
+      {
+        "model": "GPT-6.2 Cyber",
+        "benchmark": "ExploitBench Plus",
+        "score": "higher"
+      },
+      {
+        "model": "GPT-6.2 Cyber",
+        "benchmark": "Binary ExploitBench",
+        "score": "93.3%"
+      }
+    ],
+    "audiences": {
+      "builders": "Security professionals can use GPT-6.2 Cyber through Codex, the OpenAI API, or Amazon Bedrock to analyze compiled software and raw firmware for authorized vulnerability discovery, exploit development, and patch testing.",
+      "business": "Organizations securing critical information face significant strain and costs from LLM-enabled exploit attempts, with concerns raised about paying increasing amounts for protection.",
+      "investors": "OpenAI has launched a specialized security model tier and previously pledged $1 billion in subsidized Daybreak access for under-resourced defenders."
+    },
+    "id": "6d7f51d51a1d",
+    "headline": "OpenAI releases GPT-6.2 Cyber for vetted security teams",
+    "summary": "OpenAI released GPT-6.2 Cyber for vetted security professionals in its Daybreak Red program while relaxing guardrails on its models for cybersecurity work. The model scored higher than competing models on ExploitBench Plus and was used by an early precursor to uncover vulnerabilities in a major mobile operating system.",
+    "why_it_matters": "The release highlights growing tensions between frontier AI labs and tech industry leaders over the rising costs and security burdens placed on businesses by powerful new models.",
+    "category": "safety",
+    "lab": "OpenAI",
+    "model_name": "GPT-6.2 Cyber",
+    "model_type": "Language",
+    "tags": [
+      "OpenAI",
+      "GPT-6.2 Cyber",
+      "Cybersecurity",
+      "Daybreak Red"
+    ],
+    "quotes": [
+      {
+        "text": "We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before",
+        "speaker": "Satya Nadella",
+        "speaker_role": "Microsoft CEO",
+        "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
+      }
+    ],
+    "score": 9,
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+    "source_id": "techcrunch-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+        "publisher": "TechCrunch AI",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros"
+      },
+      {
+        "url": "https://unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams",
+        "publisher": "Unite.AI",
+        "title": "OpenAI Releases GPT-6.2 Cyber for Vetted Security Teams"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "OpenAI cybersecurity model defenders patch enterprise December 2026",
+          "found": "12"
+        },
+        {
+          "do": "read",
+          "site": "Unite.AI",
+          "url": "https://unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams"
+        },
+        {
+          "do": "search",
+          "q": "OpenAI cybersecurity model TechCrunch 2026-12-21",
+          "found": "12"
+        }
+      ],
+      "note": "Multiple independent sources confirm OpenAI releasing its new cybersecurity model (GPT-6.2 Cyber / loosening restrictions for security professionals to help patch and analyze systems).",
+      "added": [
+        "Unite.AI"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "OpenAI loosens model restrictions for cybersecurity professionals alongside its new cyber release."
+    },
+    "published_at": "2026-12-21T21:35:40+00:00",
+    "created_at": "2026-12-21T21:51:35+00:00",
+    "thread": "t-3d89605b6d78",
+    "sectors": [
+      "cybersecurity",
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "GPT-6.2 Cyber",
+    "trackers": [
+      "frontier-race",
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Anthropic delayed the general release of its Opus 5.6 model to strengthen safeguards in high-risk areas. When users make requests involving biology, cybersecurity, cryptography, or LLM pretraining, the system will often redirect those prompts to an older model.",
+      "terms": [
+        {
+          "term": "LLM pretraining",
+          "meaning": "Large language model pretraining, the phase where an AI model learns from vast datasets of text."
+        },
+        {
+          "term": "Rerouting",
+          "meaning": "The process of redirecting incoming queries or instructions to a different system."
+        },
+        {
+          "term": "System card",
+          "meaning": "A formal document detailing a model's safety testing, capabilities, and limitations."
+        }
+      ],
+      "watch_next": [
+        "Usage limits increased up to 2x for customers on eligible paid plans from December 21 to January 3."
+      ]
+    },
+    "benchmarks": [
+      {
+        "model": "Opus 5.6",
+        "benchmark": "FrontierCode 2.0 Main",
+        "score": "57.6% Xhigh effort"
+      },
+      {
+        "model": "Sonnet 5.6",
+        "benchmark": "FrontierCode 2.0 Main",
+        "score": "52.1% Xhigh effort"
+      }
+    ],
+    "audiences": {
+      "builders": "Builders face request redirection to older models when performing certain tasks related to bio, cyber, cryptography, and LLM pretraining.",
+      "business": "Enterprises adopting newer models must navigate new restrictions that reroute specific high-risk queries to older versions.",
+      "investors": "Anthropic held back the general release of Opus 5.6 to strengthen protections, impacting rollout timing and safety posture."
+    },
+    "id": "3135069b3eac",
+    "headline": "Anthropic delays Opus 5.6 to strengthen safety guards",
+    "summary": "Anthropic delayed the general release of Opus 5.6 to enhance biology safeguards and implemented measures that redirect certain sensitive requests to older models. The company launched Opus 5.6 alongside Sonnet 5.6, introducing improved capabilities in coding, analysis, and spatial awareness.",
+    "why_it_matters": "Model developers are increasingly holding back releases to patch high-risk capability gaps before deployment, balancing advanced performance with tighter usage restrictions.",
+    "category": "safety",
+    "lab": "Anthropic",
+    "model_name": "Opus 5.6",
+    "model_type": "Language",
+    "tags": [
+      "Anthropic",
+      "Opus 5.6",
+      "Sonnet 5.6",
+      "safety safeguards",
+      "LLM pretraining"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techmeme.com/261221/p40",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261221/p40",
+        "publisher": "techmeme.com",
+        "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)"
+      },
+      {
+        "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "publisher": "anthropic.com",
+        "title": "Opus 5.6 and Sonnet 5.6"
+      },
+      {
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+        "publisher": "assets.claude.com",
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]"
+      }
+    ],
+    "research": null,
+    "editor": {
+      "priority": true,
+      "why": "Anthropic delayed Opus 5.6 to strengthen biology safeguards and reroute risky queries.",
+      "dig": true
+    },
+    "published_at": "2026-12-21T21:15:01+00:00",
+    "created_at": "2026-12-21T21:51:35+00:00",
+    "thread": "t-49354430c31c",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "Opus 5.6",
+    "trackers": [
+      "frontier-race",
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Anthropic released version 5.6 of its Claude Opus and Sonnet AI models, featuring better performance in coding, analysis, and spatial tasks. The models introduce a new 3D Builds feature for creating 3D models from user instructions, while including strict safeguards in sensitive areas like biology and cybersecurity.",
+      "terms": [
+        {
+          "term": "Artifact",
+          "meaning": "A digital object created by AI that users can view, edit, and interact with directly."
+        },
+        {
+          "term": "CAD",
+          "meaning": "Computer-Aided Design software used for creating precise 3D models and engineering drawings."
+        },
+        {
+          "term": "Safety redirect",
+          "meaning": "A safeguard that redirects certain user prompts to an earlier model instead of fulfilling them."
+        }
+      ],
+      "watch_next": [
+        "Usage limits are increased up to 2x for customers on eligible paid plans from December 21 to January 3."
+      ]
+    },
+    "benchmarks": [
+      {
+        "model": "Opus 5.6",
+        "benchmark": "FrontierCode 2.0 Main (Xhigh effort)",
+        "score": "57.6%"
+      },
+      {
+        "model": "Opus 5.6",
+        "benchmark": "FrontierCode 2.0 Main (High effort)",
+        "score": "52.1%"
+      },
+      {
+        "model": "Sonnet 5.6",
+        "benchmark": "FrontierCode 2.0 Main (High effort)",
+        "score": "44.1%"
+      },
+      {
+        "model": "GPT-6.3 Astra",
+        "benchmark": "FrontierCode 2.0 Main",
+        "score": "46.2%"
+      },
+      {
+        "model": "Gemini 4 Neon",
+        "benchmark": "FrontierCode 2.0 Main",
+        "score": "37.0%"
+      }
+    ],
+    "audiences": {
+      "builders": "Opus 5.6 and Sonnet 5.6 bring improved spatial awareness, vision, and coding capabilities, along with 3D Builds for generating and refining 3D models.",
+      "business": "Sonnet 5.6 is the new default model on the Free plan, while usage limits are increased up to 2x for eligible paid plans from December 21 to January 3.",
+      "investors": "Anthropic launched version 5.6 of its Claude Opus and Sonnet models, priced the same per token as their predecessors."
+    },
+    "id": "4600b918ad26",
+    "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with 3D build tools",
+    "summary": "Anthropic released version 5.6 of its Claude Opus and Sonnet models, featuring improved intelligence for coding, analysis, and spatial tasks. Sonnet 5.6 becomes the new default model on the Free plan, while Opus 5.6 introduces enhanced vision capabilities and 3D build tools.",
+    "why_it_matters": "The release introduces conservative safety safeguards across high-risk domains such as biology and cryptography, alongside specialized spatial features that allow users to generate exportable CAD-compatible 3D models.",
+    "category": "models",
+    "lab": "Anthropic",
+    "model_name": "Claude Opus 5.6 and Sonnet 5.6",
+    "model_type": "Language",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Opus 5.6",
+      "Sonnet 5.6",
+      "AI Models"
+    ],
+    "quotes": [],
+    "score": 10,
+    "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source_id": "hn",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+    "sources": [
+      {
+        "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "publisher": "anthropic.com",
+        "title": "Opus 5.6 and Sonnet 5.6"
+      },
+      {
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+        "publisher": "assets.claude.com",
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]"
+      },
+      {
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57c6jhk4c2r",
+        "publisher": "Ethan Mollick on Bluesky",
+        "title": "Ethan Mollick: I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious. I have many things to share. In this post alone:…"
+      },
+      {
+        "url": "https://techmeme.com/261221/p38",
+        "publisher": "techmeme.com",
+        "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+        "publisher": "TechCrunch AI",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+      },
+      {
+        "url": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "publisher": "The Verge AI",
+        "title": "Anthropic debuts new models with controversial restrictions on AI research"
+      },
+      {
+        "url": "https://techmeme.com/261221/p36",
+        "publisher": "techmeme.com",
+        "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors (Anthropic)"
+      },
+      {
+        "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+        "publisher": "VentureBeat",
+        "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution"
+      },
+      {
+        "url": "https://zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown",
+        "publisher": "ZDNET",
+        "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions"
+      },
+      {
+        "url": "https://digitaltrends.com/computing/anthropic-claude-opus-5-6-sonnet-5-6-launch",
+        "publisher": "Digital Trends",
+        "title": "Claude Opus 5.6 and Sonnet 5.6 are here, and even free users get an upgrade"
+      },
+      {
+        "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+        "publisher": "THE DECODER",
+        "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning"
+      },
+      {
+        "url": "https://xda-developers.com/anthropic-releases-claude-opus-56-and-sonnet-56-with-big-enhancements-to-simulations",
+        "publisher": "XDA Developers",
+        "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, with big enhancements to simulations"
+      },
+      {
+        "url": "https://msn.com/en-us/technology/artificial-intelligence/anthropic-launches-claude-5-6-models-with-tighter-safeguards/ar-AA2k4i7x",
+        "publisher": "Reuters on MSN",
+        "title": "Anthropic launches Claude 5.6 models with tighter safeguards"
+      }
+    ],
+    "research": {
+      "steps": 1,
+      "read": 0,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Anthropic Claude Opus 5 6 Sonnet 5 6",
+          "found": "12"
+        }
+      ],
+      "note": "Independent reputable outlets such as VentureBeat, ZDNet, Digital Trends, The Decoder, XDA Developers, and Reuters report on Anthropic's release of Opus 5.6 and Sonnet 5.6.",
+      "added": [
+        "VentureBeat",
+        "ZDNET",
+        "Digital Trends",
+        "THE DECODER"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Anthropic releases Opus 5.6 and Sonnet 5.6 with enhanced coding, 3D design artifacts, and biology safeguards.",
+      "dig": true
+    },
+    "published_at": "2026-12-21T19:36:02+00:00",
+    "created_at": "2026-12-21T21:51:35+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "Opus 5.6",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Training data startup Micro1 is buying open-source AI coding agent platform OpenHands for more than $100 million. The deal brings OpenHands co-founders Robert Brennan and Graham Neubig alongside about 25 staff members into Micro1, and aims to secure real-world interaction data from agents working in production to train future AI models.",
       "terms": [
         {
@@ -2297,6 +2721,157 @@
     },
     "cover": "v2",
     "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "OpenAI has released GPT-6.2 Cyber, a specialized model designed to autonomously find software vulnerabilities, patch compiled binaries without source code, and test its fixes. The model is being rolled out to select enterprise customers enrolled in the Daybreak Red program, including availability via Amazon Bedrock. OpenAI is also broadening access to other general-purpose models like GPT-6.3 Astra, GPT-6 Astra, and GPT-6.1 Sol with fewer restrictions for cybersecurity tasks.",
+      "terms": [
+        {
+          "term": "Zero-day vulnerability",
+          "meaning": "A software flaw unknown to the vendor, making it unpatched and highly valuable for attackers."
+        },
+        {
+          "term": "Redteaming",
+          "meaning": "A security test where an AI model attempts to find flaws and break defenses in software or systems."
+        },
+        {
+          "term": "Arbitrary code execution",
+          "meaning": "Achieving full administrative control (root privileges) over a target operating system or device."
+        }
+      ],
+      "watch_next": []
+    },
+    "benchmarks": [
+      {
+        "model": "GPT-6.2 Cyber",
+        "benchmark": "ExploitBench Plus",
+        "score": "82.7%"
+      },
+      {
+        "model": "GPT-6.3 Astra",
+        "benchmark": "ExploitBench Plus",
+        "score": "71.2%"
+      },
+      {
+        "model": "Gemini Titanium",
+        "benchmark": "ExploitBench Plus",
+        "score": "63.5%"
+      },
+      {
+        "model": "Claude Mythos 5.2",
+        "benchmark": "ExploitBench Plus",
+        "score": "36.5%"
+      }
+    ],
+    "audiences": {
+      "builders": "Developers and security engineers gain access to GPT-6.2 Cyber and related models with fewer restrictions for finding, validating, and patching zero-day vulnerabilities.",
+      "business": "Enterprises in the Daybreak Red program can utilize GPT-6.2 Cyber via Amazon Bedrock for autonomous vulnerability discovery and binary patching.",
+      "investors": "OpenAI is expanding enterprise product tiers and commercial availability for specialized cybersecurity models like GPT-6.2 Cyber through platforms such as Amazon Bedrock."
+    },
+    "id": "996a2b0ffaad",
+    "headline": "OpenAI introduces GPT-6.2 Cyber for autonomous exploit discovery and patching",
+    "summary": "OpenAI released GPT-6.2 Cyber as its strongest model for finding exploits, patching bugs, and testing fixes without source code. The model achieved an 82.7% success rate on ExploitBench Plus and is initially available to select Daybreak Red customers.",
+    "why_it_matters": "GPT-6.2 Cyber significantly outperforms competing models like Gemini Titanium and Claude Mythos 5.2 on exploit benchmarks while using a fraction of the output tokens, demonstrating a leap in autonomous security research capabilities.",
+    "category": "models",
+    "lab": "OpenAI",
+    "model_name": "GPT-6.2 Cyber",
+    "model_type": "Language",
+    "tags": [
+      "cybersecurity",
+      "exploitbench plus",
+      "daybreak",
+      "amazon bedrock"
+    ],
+    "quotes": [],
+    "score": 10,
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source_id": "openai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "publisher": "OpenAI",
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+      },
+      {
+        "url": "https://techmeme.com/261221/p41",
+        "publisher": "techmeme.com",
+        "title": "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI)"
+      },
+      {
+        "url": "https://theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+        "publisher": "The Register",
+        "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains"
+      },
+      {
+        "url": "https://cryptobriefing.com/openai-gpt-6-2-cyber-daybreak",
+        "publisher": "Crypto Briefing",
+        "title": "OpenAI introduces GPT-6.2 Cyber and Cyber-Critical models in Daybreak"
+      },
+      {
+        "url": "https://blockchain.news/news/openai-gpt-6-2-cyber-launch",
+        "publisher": "Blockchain News",
+        "title": "OpenAI Launches GPT-6.2 Cyber for Advanced Cybersecurity Research"
+      },
+      {
+        "url": "https://unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams",
+        "publisher": "Unite.AI",
+        "title": "OpenAI Releases GPT-6.2 Cyber for Vetted Security Teams"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "GPT 6 2 Cyber OpenAI Daybreak",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "The Register",
+          "url": "https://theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+        }
+      ],
+      "note": "Independent, reputable outlets such as The Register, Crypto Briefing, and Blockchain News have published reports confirming OpenAI's introduction of GPT-6.2 Cyber and cyber-critical models in Daybreak",
+      "added": [
+        "The Register",
+        "Crypto Briefing",
+        "Blockchain News",
+        "Unite.AI"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "OpenAI introduces GPT-6.2 Cyber for specialized exploit discovery and bug patching under Daybreak.",
+      "dig": true
+    },
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "created_at": "2026-12-21T21:51:35+00:00",
+    "sectors": [
+      "cybersecurity",
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "82.7%",
+    "trackers": [
+      "frontier-race",
       "agent-safety"
     ],
     "photo_local": true

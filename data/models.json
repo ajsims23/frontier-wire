@@ -1,6 +1,46 @@
 {
   "models": [
     {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "lab": "Anthropic",
+      "released": "2026-12-21",
+      "context": 1000000,
+      "price_in": 4.0,
+      "price_out": 20.0,
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ]
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "lab": "Anthropic",
+      "released": "2026-12-21",
+      "context": 1000000,
+      "price_in": 2.0,
+      "price_out": 10.0,
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ]
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "lab": "OpenAI",
+      "released": "2026-12-21",
+      "context": 1050000,
+      "price_in": 40.0,
+      "price_out": 200.0,
+      "inputs": [
+        "text"
+      ]
+    },
+    {
       "id": "google/gemini-helium",
       "name": "Gemini Helium",
       "lab": "Google",
@@ -378,19 +418,6 @@
       ]
     },
     {
-      "id": "openai/gpt-5.6-cyber",
-      "name": "GPT-5.6 Cyber",
-      "lab": "OpenAI",
-      "released": "2026-10-29",
-      "context": 400000,
-      "price_in": 12.5,
-      "price_out": 75.0,
-      "inputs": [
-        "text",
-        "image"
-      ]
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "lab": "Moonshot AI",
@@ -459,20 +486,6 @@
       ]
     },
     {
-      "id": "anthropic/claude-haiku-5.5",
-      "name": "Claude Haiku 5.5",
-      "lab": "Anthropic",
-      "released": "2026-10-07",
-      "context": 1000000,
-      "price_in": 0.1,
-      "price_out": 0.5,
-      "inputs": [
-        "text",
-        "image",
-        "file"
-      ]
-    },
-    {
       "id": "mistralai/mistral-large-4-0",
       "name": "Mistral Large 4",
       "lab": "Mistral AI",
@@ -483,20 +496,6 @@
       "inputs": [
         "text",
         "image"
-      ]
-    },
-    {
-      "id": "anthropic/claude-sonnet-5.5",
-      "name": "Claude Sonnet 5.5",
-      "lab": "Anthropic",
-      "released": "2026-09-28",
-      "context": 1000000,
-      "price_in": 2.0,
-      "price_out": 10.0,
-      "inputs": [
-        "text",
-        "image",
-        "file"
       ]
     },
     {
@@ -1103,27 +1102,6 @@
   "changes": [
     {
       "date": "2026-12-18",
-      "model": "Mistral 5 Flash",
-      "lab": "Mistral AI",
-      "kind": "price_cut",
-      "text": "Mistral 5 Flash output price cut: $0.3 → $0.24 per 1M tokens"
-    },
-    {
-      "date": "2026-12-18",
-      "model": "Mistral 5 Nano",
-      "lab": "Mistral AI",
-      "kind": "price_cut",
-      "text": "Mistral 5 Nano input price cut: $0.0525 → $0.042 per 1M tokens"
-    },
-    {
-      "date": "2026-12-18",
-      "model": "Mistral 5 Nano",
-      "lab": "Mistral AI",
-      "kind": "price_cut",
-      "text": "Mistral 5 Nano output price cut: $0.15 → $0.12 per 1M tokens"
-    },
-    {
-      "date": "2026-12-18",
       "model": "DeepSeek V4.1 Flash 1214 (TEE)",
       "lab": "DeepSeek",
       "kind": "new",
@@ -1520,7 +1498,28 @@
       "lab": "Moonshot AI",
       "kind": "price_rise",
       "text": "Kimi K3.1 Pro output price raised: $8.1 → $8.991 per 1M tokens"
+    },
+    {
+      "date": "2026-12-21",
+      "model": "Claude Opus 5.6",
+      "lab": "Anthropic",
+      "kind": "new",
+      "text": "Now available: Claude Opus 5.6 ($4 in / $20 out per 1M tokens)"
+    },
+    {
+      "date": "2026-12-21",
+      "model": "Claude Sonnet 5.6",
+      "lab": "Anthropic",
+      "kind": "new",
+      "text": "Now available: Claude Sonnet 5.6 ($2 in / $10 out per 1M tokens)"
+    },
+    {
+      "date": "2026-12-21",
+      "model": "GPT-6.2 Cyber",
+      "lab": "OpenAI",
+      "kind": "new",
+      "text": "Now available: GPT-6.2 Cyber ($40 in / $200 out per 1M tokens)"
     }
   ],
-  "updated_at": "2026-12-21T18:51:30+00:00"
+  "updated_at": "2026-12-21T21:51:35+00:00"
 }
