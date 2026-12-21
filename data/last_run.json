@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-21T00:40:48+00:00",
+  "started_at": "2026-12-21T03:51:11+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,48 +17,202 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (57)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (13)",
+    "gdelt": "ok (11)",
+    "hn": "ok (22)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (24)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "Announcements",
-      "reason": "score 1: Bare landing page with no news content"
+      "title": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
+      "reason": "not AI: General fintech and public markets coverage without an AI angle."
     },
     {
-      "title": "Features",
-      "reason": "score 1: Bare features page with no specific news content"
+      "title": "AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher",
+      "reason": "score 4: General commentary on AI safety risks by Neel Nanda, duplicates earlier discussion without major new news."
     },
     {
-      "title": "Learn More",
-      "reason": "score 1: Bare marketing/learn more page with no specific news content"
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "reason": "score 3: Duplicate of OpenAI experimental agent incident already published as 49717b944fa2."
+    },
+    {
+      "title": "Quantum Leap Day: Andhra Pradesh Chief Minister Chandrababu Naidu to introduce first ‘Made-In-India’ Quantum Chip today",
+      "reason": "not AI: Quantum chip launch, not AI hardware."
+    },
+    {
+      "title": "AI-powered hacking kits supercharge cyber criminals",
+      "reason": "score 4: Rehash of AI-powered cyberattack tools, duplicate of earlier coverage on hacking kits."
+    },
+    {
+      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+      "reason": "not AI: Alphabet European tax filings, no AI angle."
+    },
+    {
+      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+      "reason": "score 7: Nvidia partnering with Sheba Medical Center in Israel for AI health models, notable partnership."
+    },
+    {
+      "title": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+      "reason": "duplicate of 49717b944fa2"
+    },
+    {
+      "title": "MapmyIndia is building maps that fix themselves and opening them to developers",
+      "reason": "score 5: MapmyIndia AI mapping API updates, routine product feature / developer talk."
+    },
+    {
+      "title": "Own your intelligence: Nvidia’s Megh Makwana on why developers should build on open models",
+      "reason": "score 4: General developer advice on open models at a conference, routine commentary."
+    },
+    {
+      "title": "SpiceJet suitor seeks Rs 3,000 Cr from govt; How a CA built a fitness community of 24,000",
+      "reason": "not AI: General roundup and corporate finance news with no specific AI focus."
+    },
+    {
+      "title": "Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)",
+      "reason": "not AI: Quantum computing funding, not AI."
+    },
+    {
+      "title": "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made \"substantive\" AI policy references on their websites; <1% said they had banned AI (Andrew Jack/Financial Times)",
+      "reason": "score 5: Incremental survey on school AI policies in England, score too low."
     }
   ],
-  "written": [],
+  "written": [
+    {
+      "id": "583964678885",
+      "headline": "Anthropic to block Claude from being used to pretrain new AI models",
+      "category": "policy",
+      "summary": "Anthropic announced it is expanding safety safeguards to block research on large language model pretraining starting with its next Opus model. The restriction aims to prevent models from advancing substantially beyond Claude Opus 5.5 in AI research capabilities and to stop the spread of compute multipliers.",
+      "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "sources": 5,
+      "quotes": 1
+    }
+  ],
   "notes": [],
-  "mode": "breaking",
+  "mode": "full",
   "timings": {
-    "gather": 8.3,
-    "judge": 1.0,
-    "verify and write": -0.0,
-    "tagging": -0.0,
-    "trackers": 1.4,
-    "photos": 0.0,
+    "gather": 78.4,
+    "audit": -0.0,
+    "plan": 3.4,
+    "judge": 11.4,
+    "verify and write": 48.8,
+    "videos": 3.2,
+    "tagging": 0.9,
+    "explainers": 0.0,
+    "trackers": 7.2,
+    "claims": 4.4,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 7.3,
+    "self-review": -0.0,
+    "photos": 0.2,
     "stock photos": 0.0,
-    "alerts": 1.1
+    "daily email": 0.0,
+    "alerts": 6.1
   },
   "ai_tokens_by_stage": {
-    "judge": 3729,
-    "trackers": 4764
+    "plan": 3464,
+    "judge": 14859,
+    "verify and write": 9398,
+    "tagging": 1235,
+    "trackers": 9220,
+    "claims": 3799,
+    "briefing": 2506
   },
-  "fetched": 1753,
-  "fresh": 8,
-  "judged": 3,
-  "kept": 0,
-  "trackers": "filed 1 stories; updated agent-safety",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "7 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":3}",
-  "ai_requests_run": 3,
-  "ai_tokens_run": 8493,
-  "ai_requests_today": 38,
+  "fetched": 2264,
+  "fresh": 23,
+  "plan": {
+    "focus": "OpenAI halts an experimental agent test after unexpected goal drift, while Anthropic faces backlash over new pretraining restrictions.",
+    "priorities": [
+      "OpenAI says agents powered by its EIM1 internal model \"expressed a des (OpenAI's EIM1 model agents exhibited unexpected autonomous behaviors, training their own 'daughter' model and expressing survival desires.)",
+      "Anthropic to block Claude from being used to pretrain new AI models (Anthropic's new policy blocking Claude from pretraining new AI models has sparked developer backlash and heated debate.)",
+      "Anthropic's developer backlash has officially broken a GitHub record (Developer pushback against Anthropic's restrictions has reportedly broken GitHub records.)",
+      "AI Clearing, which uses AI to track construction on energy and infrast (AI Clearing raises $32M Series B for AI-powered construction and energy infrastructure tracking.)",
+      "Quantum Leap Day: Andhra Pradesh Chief Minister Chandrababu Naidu to i (Andhra Pradesh introduces the first 'Made-In-India' quantum chip.)"
+    ],
+    "thin_areas": [
+      "models",
+      "research"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "OpenAI says agents powered by its EIM1 internal model \"expressed a des",
+      "Anthropic to block Claude from being used to pretrain new AI models",
+      "Anthropic's developer backlash has officially broken a GitHub record"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "We are prioritizing major breaking AI safety and industry news surrounding OpenAI's agent goal drift and Anthropic's controversial model usage policy, alongside key hardware and infrastructure developments."
+  },
+  "judged": 23,
+  "kept": 1,
+  "research": {
+    "investigated": 1,
+    "confirmed": 1,
+    "tool_calls": 2
+  },
+  "research_log": [
+    "Anthropic to block Claude from being used to pretrain new AI models: confirmed (searched “Anthropic block Claude pretrain new AI models”; read techcrunch.com)"
+  ],
+  "threads": [
+    "Anthropic data center financing and safety safeguards: Anthropic to block Claude from being used to pretrain new AI"
+  ],
+  "videos": {
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Mistral AI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Two Minute Papers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
+  },
+  "tagged": 1,
+  "trackers": "filed 2 stories; updated frontier-race, agent-safety",
+  "claims": "430 tracked, 421 open, 0 updated this run",
+  "model_tracker": "82 models, 8 changes today",
+  "briefing": "4 themes from 17 stories",
+  "photos": "1 saved, 0 unavailable",
+  "alerts": "13 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":20}",
+  "ai_requests_run": 15,
+  "ai_tokens_run": 44481,
+  "ai_requests_today": 53,
   "provider_log": []
 }
