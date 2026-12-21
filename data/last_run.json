@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-21T17:10:49+00:00",
+  "started_at": "2026-12-21T18:20:48+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -19,37 +19,49 @@
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)"
   },
-  "dropped": [
+  "dropped": [],
+  "written": [
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "reason": "score 4: Minor technical blog post about agentic control of simulation environments, not a major frontier model release or significant news."
+      "id": "a1a890e0b687",
+      "headline": "Liquid AI releases LFM3-DFlash2 drafters for faster edge inference",
+      "category": "models",
+      "summary": "Liquid AI released the LFM3-DFlash2 family of speculative-decoding draft models, achieving up to 4.5x faster token generation on laptops and phones. The drafters feature 338.8M parameters and are tuned for 4-bit versions of LFM3-1.7B and LFM3-VL-2B.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "sources": 1,
+      "quotes": 0
     }
   ],
-  "written": [],
   "notes": [],
   "mode": "breaking",
   "timings": {
-    "gather": 11.3,
-    "judge": 1.0,
-    "verify and write": 0.0,
-    "tagging": 0.0,
-    "trackers": 0.0,
-    "photos": 0.0,
+    "gather": 10.4,
+    "judge": 8.9,
+    "verify and write": 7.8,
+    "tagging": 10.8,
+    "trackers": 50.3,
+    "photos": 0.2,
     "stock photos": 0.0,
-    "alerts": 3.4
+    "alerts": 1.8
   },
   "ai_tokens_by_stage": {
-    "judge": 3315
+    "judge": 3304,
+    "verify and write": 2792,
+    "tagging": 1263,
+    "trackers": 14738
   },
   "fetched": 1756,
   "fresh": 1,
   "judged": 1,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "21 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 3315,
-  "ai_requests_today": 191,
-  "provider_log": []
+  "kept": 1,
+  "tagged": 1,
+  "trackers": "filed 1 stories; updated frontier-race",
+  "photos": "1 saved, 0 unavailable",
+  "alerts": "22 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":9}",
+  "ai_requests_run": 6,
+  "ai_tokens_run": 22097,
+  "ai_requests_today": 197,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+  ]
 }
