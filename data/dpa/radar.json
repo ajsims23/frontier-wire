@@ -3719,6 +3719,29 @@
    "rationale": "DPA could monitor Voyager program access for early testing of unreleased models on document workflows, though it remains in the assess ring until hands-on evaluation occurs.",
    "updated": "2026-12-21",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "claude-s-constitution": {
+   "key": "claude-s-constitution",
+   "name": "Claude's constitution",
+   "first_seen": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "from": "",
+     "to": "assess",
+     "why": "Provides a useful benchmark for DPA's governance framework when designing autonomous agent pipelines for financial-services clients, supporting the evaluation of human-in-the-loop checks."
+    }
+   ],
+   "evidence": [
+    "34ea1fa977bb"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "Provides a useful benchmark for DPA's governance framework when designing autonomous agent pipelines for financial-services clients, supporting the evaluation of human-in-the-loop checks.",
+   "updated": "2026-12-21",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3763,6 +3786,7 @@
   "33459b9ff99a",
   "342b02683d2c",
   "34df69ab9cbb",
+  "34ea1fa977bb",
   "358581b16764",
   "366ea4cc69c5",
   "3973f080fe72",
@@ -3937,16 +3961,26 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-21T14:21:04+00:00",
+ "updated_at": "2026-12-21T19:58:35+00:00",
  "takeaways": {
-  "written_at": "2026-12-21T11:21:01+00:00",
-  "sig": "ai-hulud:hold|artex:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|model-risk-management-guidance:hold|muse-ember:assess|skydive:trial",
-  "headline": "New AI models offer cost-saving tests while security threats demand strict guardrails",
+  "written_at": "2026-12-21T19:58:35+00:00",
+  "sig": "ai-hulud:hold|artex:hold|claude-code:assess|claude-s-constitution:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|model-risk-management-guidance:hold|muse-ember:assess|skydive:trial",
+  "headline": "New financial AI regulations, secure agent workflows, and cost-efficient models reshape operations",
   "items": [
    {
-    "title": "Evaluate new models for cost and extraction efficiency",
-    "meaning": "New models from Google, OpenAI, Meta, and Amazon offer lower pricing and multimodal improvements that could reduce operating costs for document extraction, classification, and research workflows.",
-    "use": "Run Gemini Decision 2 on 100 financial document classification samples against current models to compare accuracy and token cost using public test documents.",
+    "title": "Securing AI pipelines and complying with financial regulations",
+    "meaning": "New financial regulations demand strict kill switches and human oversight for automated pipelines, while emerging threats to repositories and cloud environments require tight security and defensive audits to protect sensitive client data.",
+    "use": "Audit internal repositories, inspect configuration files before letting coding assistants ingest external folders, and review access boundaries to ensure strict compliance with financial risk guidelines.",
+    "items": [
+     "ai-hulud",
+     "artex",
+     "model-risk-management-guidance"
+    ]
+   },
+   {
+    "title": "Evaluating new models for document extraction and research",
+    "meaning": "New foundation models and low-cost reasoning variants offer potential cost reductions and accuracy gains for document classification, data quality checks, credit research, and high-volume parsing tasks across reporting workflows.",
+    "use": "Run Gemini Decision 2 on 100 financial document classification samples against current production models to compare accuracy and token costs using public datasets.",
     "items": [
      "gemini-decision-2",
      "gpt-6-2-astra",
@@ -3955,24 +3989,13 @@
     ]
    },
    {
-    "title": "Strengthen repository security and regulatory compliance guardrails",
-    "meaning": "Emerging security threats to coding agents and stringent RBI model risk rules mean DPA must enforce strict repository controls, kill switches, and human oversight for automated financial pipelines.",
-    "use": "Audit internal repositories and inspect configuration files for potential vulnerabilities before letting coding assistants ingest any project folders on internal test environments.",
-    "items": [
-     "ai-hulud",
-     "model-risk-management-guidance",
-     "artex",
-     "guidance-on-responsible-adoption-of-artificial"
-    ]
-   },
-   {
-    "title": "Pilot agentic tools under strict access controls",
-    "meaning": "Desktop control tools and coding assistants can accelerate agentic process automation and prototyping, but misuse risks require strict access boundaries and monitoring for engineering staff.",
-    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling using non-sensitive data.",
+    "title": "Managing coding assistants and desktop automation tools",
+    "meaning": "Desktop control tools and autonomous coding assistants could speed up legacy UI tasks and pipeline prototyping, but create risks of IP leakage, credential exposure, and inadequate multi-agent oversight.",
+    "use": "Compare multi-agent oversight rules against current approval workflows for data pipelines, and verify that proper ignore rules protect version control systems from credential leaks.",
     "items": [
      "skydive",
      "claude-code",
-     "guidance-on-responsible-adoption-of-artificial"
+     "claude-s-constitution"
     ]
    }
   ],
