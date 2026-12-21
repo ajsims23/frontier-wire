@@ -3673,6 +3673,29 @@
    "rationale": "Highlights core control risks in financial systems that DPA must account for in data pipelines and quality checks to protect client data and transactions.",
    "updated": "2026-12-20",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "model-risk-management-guidance": {
+   "key": "model-risk-management-guidance",
+   "name": "Model Risk Management Guidance",
+   "first_seen": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "from": "",
+     "to": "hold",
+     "why": "RBI's final rules require strict kill switches and human oversight for financial AI, restricting how DPA deploys automated pipelines for clients."
+    }
+   ],
+   "evidence": [
+    "858ffb01e0e4"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "RBI's final rules require strict kill switches and human oversight for financial AI, restricting how DPA deploys automated pipelines for clients.",
+   "updated": "2026-12-21",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3794,6 +3817,7 @@
   "820bd24a41c4",
   "84a41c24a3f1",
   "853b24ff0d6e",
+  "858ffb01e0e4",
   "88d7432c1d48",
   "8a6ff6fe0e79",
   "8adcd2e986e1",
@@ -3889,40 +3913,41 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-21T02:21:02+00:00",
+ "updated_at": "2026-12-21T11:21:01+00:00",
  "takeaways": {
-  "written_at": "2026-12-21T02:21:02+00:00",
-  "sig": "ai-hulud:hold|artex:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|muse-ai:hold|muse-ember:assess|skydive:trial",
-  "headline": "New models offer extraction and automation gains while security threats demand strict repository and tool controls",
+  "written_at": "2026-12-21T11:21:01+00:00",
+  "sig": "ai-hulud:hold|artex:hold|claude-code:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|guidance-on-responsible-adoption-of-artificial:assess|model-risk-management-guidance:hold|muse-ember:assess|skydive:trial",
+  "headline": "New AI models offer cost-saving tests while security threats demand strict guardrails",
   "items": [
    {
-    "title": "Testing new models for extraction and research",
-    "meaning": "New models and open-weight architectures could improve cost-efficiency and accuracy across document extraction, classification, and financial research workflows.",
-    "use": "Run GPT-6.2 Astra on 30 complex private equity fund reports to compare extraction accuracy and latency against current production models, using public test documents only.",
+    "title": "Evaluate new models for cost and extraction efficiency",
+    "meaning": "New models from Google, OpenAI, Meta, and Amazon offer lower pricing and multimodal improvements that could reduce operating costs for document extraction, classification, and research workflows.",
+    "use": "Run Gemini Decision 2 on 100 financial document classification samples against current models to compare accuracy and token cost using public test documents.",
     "items": [
-     "gpt-6-2-astra",
      "gemini-decision-2",
+     "gpt-6-2-astra",
      "muse-ember",
      "ergo"
     ]
    },
    {
-    "title": "Evaluating automation tools with strict boundaries",
-    "meaning": "Desktop control interfaces and coding assistants could automate legacy UI workflows and prototyping, but require careful boundary monitoring to protect credentials and prevent misuse.",
-    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling without using client credentials.",
+    "title": "Strengthen repository security and regulatory compliance guardrails",
+    "meaning": "Emerging security threats to coding agents and stringent RBI model risk rules mean DPA must enforce strict repository controls, kill switches, and human oversight for automated financial pipelines.",
+    "use": "Audit internal repositories and inspect configuration files for potential vulnerabilities before letting coding assistants ingest any project folders on internal test environments.",
     "items": [
-     "skydive",
-     "claude-code"
+     "ai-hulud",
+     "model-risk-management-guidance",
+     "artex",
+     "guidance-on-responsible-adoption-of-artificial"
     ]
    },
    {
-    "title": "Securing repositories and aligning with financial regulations",
-    "meaning": "Malicious campaigns targeting coding config files, open-source hacking tools, and platform data-sharing defaults threaten security and client confidentiality, requiring strict repository checks and compliance alignment.",
-    "use": "Inspect internal configuration files and repository settings before letting coding assistants ingest folders, and audit internal testing endpoints against exposed penetration tools.",
+    "title": "Pilot agentic tools under strict access controls",
+    "meaning": "Desktop control tools and coding assistants can accelerate agentic process automation and prototyping, but misuse risks require strict access boundaries and monitoring for engineering staff.",
+    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling using non-sensitive data.",
     "items": [
-     "ai-hulud",
-     "artex",
-     "muse-ai",
+     "skydive",
+     "claude-code",
      "guidance-on-responsible-adoption-of-artificial"
     ]
    }
