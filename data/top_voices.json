@@ -1,38 +1,11 @@
 {
   "posts": {
-    "dcc27e5ec751": {
-      "id": "dcc27e5ec751",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "person": "Simon Willison",
-      "text": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13). shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
-      "published": "2026-12-13T23:45:15+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "ee9a46c1cdca": {
-      "id": "ee9a46c1cdca",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "person": "Simon Willison",
-      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling. It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra",
-      "published": "2026-12-13T22:16:51+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
     "4f6e0bfe3098": {
       "id": "4f6e0bfe3098",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
       "person": "Simon Willison",
       "text": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work datasette.io/videos/day-1...",
       "published": "2026-12-14T00:51:05.495Z",
-      "via": "Bluesky",
-      "kind": "post"
-    },
-    "fd148a2597df": {
-      "id": "fd148a2597df",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
-      "person": "Simon Willison",
-      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/...",
-      "published": "2026-12-13T22:18:16.426Z",
       "via": "Bluesky",
       "kind": "post"
     },
@@ -662,54 +635,38 @@
       "published": "2026-12-20T17:51:02.346Z",
       "via": "Bluesky",
       "kind": "post"
+    },
+    "d1d09a2cb41d": {
+      "id": "d1d09a2cb41d",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "person": "Simon Willison",
+      "text": "The <datasette-lite> Web Component (Datasette Advent Day 20). The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-past",
+      "published": "2026-12-20T22:50:17+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "5d6372188d9c": {
+      "id": "5d6372188d9c",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n555pt2hvk2p",
+      "person": "Simon Willison",
+      "text": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a <datasette-lite> web Component, making it trivial to drop into any web page with any data - here's a video demo datasette.io/videos/day-2...",
+      "published": "2026-12-20T23:15:42.726Z",
+      "via": "Bluesky",
+      "kind": "post"
     }
   },
   "digest": {
-    "written_at": "2026-12-20T03:51:16+00:00",
-    "range": "13 Dec – 20 Dec 2026",
-    "headline": "AI leaders are debating the real-world value of code assistants, the impact of safety guardrails on science, and the sharp divide in public perception.",
+    "written_at": "2026-12-21T00:25:50+00:00",
+    "range": "14 Dec – 21 Dec 2026",
+    "headline": "This week, AI watchers debated the divide between technical and non-technical perceptions of AI, alongside growing concerns over privacy and institutional contr",
     "debates": [
       {
-        "title": "Do safety guardrails and data limit scientific risk?",
-        "summary": "Researchers debate how safety rules and the availability of data shape scientific inquiry, with concerns that current safeguards may restrict open science and push researchers toward safer topics.",
+        "title": "Is AI transformative or just overhyped slop?",
+        "summary": "Observers debate whether generative AI is a genuine technological breakthrough or an overhyped tool that damages writing, with a sharp divide between technical and non-technical users. This touches on how AI is perceived across different professions and daily life.",
         "positions": [
           {
             "person": "Ethan Mollick",
-            "stance": "Argues that while AI helps scientists save hours weekly and explore impossible questions, it paradoxically steers them toward safer research.",
-            "posts": [
-              {
-                "id": "254104cb737e",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qzf6pktc2d",
-                "via": "Bluesky",
-                "kind": "post",
-                "date": "2026-12-16"
-              }
-            ]
-          },
-          {
-            "person": "Nathan Lambert",
-            "stance": "Warns that Anthropic's expanded safeguards and research restrictions will increase AI risk by attempting to control frontier knowledge.",
-            "posts": [
-              {
-                "id": "947910fc3df9",
-                "url": "https://interconnects.ai/p/anthropics-guardrails-against-open",
-                "via": "Interconnects",
-                "kind": "post",
-                "date": "2026-12-19"
-              }
-            ]
-          }
-        ],
-        "image": "img/voices/947910fc3df9.jpg",
-        "image_credit": "Interconnects"
-      },
-      {
-        "title": "Is there a divide in how we value AI?",
-        "summary": "Tech commentators explore the wide chasm in how different groups perceive AI's value, contrasting personal productivity gains with deep skepticism from humanities scholars.",
-        "positions": [
-          {
-            "person": "Ethan Mollick",
-            "stance": "Highlights that users report significant personal benefits from AI outside work, including saving time and money as well as catching medical issues.",
+            "stance": "Points to practical real-world benefits across fields, such as LLMs catching significant medical issues for families and historians making major discoveries in Shakespeare scholarship.",
             "posts": [
               {
                 "id": "afa9b6ad482c",
@@ -719,24 +676,30 @@
                 "date": "2026-12-20"
               },
               {
-                "id": "378e9f2767bb",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4q3cz5l4c2d",
+                "id": "90fada522b4e",
+                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4sgwwyolc2w",
                 "via": "Bluesky",
                 "kind": "post",
-                "date": "2026-12-15"
+                "date": "2026-12-16"
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "title": "Navigating the limits of AI control and privacy",
+        "summary": "As AI agents and multimodal capabilities expand into daily life, researchers examine the growing friction between technological capabilities, institutional control, and individual privacy. These tensions highlight the real-world limits and regulatory pressures shaping AI's deployment.",
+        "positions": [
           {
-            "person": "Simon Willison",
-            "stance": "Points to a sharp divide between technical workers who find AI transformative through coding and humanities scholars who view it as copyright violations and bad writing.",
+            "person": "Ethan Mollick",
+            "stance": "Argues that the government holds considerable power over AI labs and releases, expecting professions with government influence to slow AI adoption and require humans.",
             "posts": [
               {
-                "id": "4f6bc478807e",
-                "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-                "via": "Simon Willison",
+                "id": "14adc611d997",
+                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q",
+                "via": "Bluesky",
                 "kind": "post",
-                "date": "2026-12-19"
+                "date": "2026-12-20"
               }
             ]
           }
@@ -747,35 +710,33 @@
       {
         "id": "4f6bc478807e",
         "person": "Simon Willison",
-        "why": "Captures the fundamental cultural split between those who build with code and those who evaluate through text.",
+        "why": "Offers a striking look at the divide between those who use AI coding assistants and those who view AI through a text-only lens.",
         "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
         "via": "Simon Willison",
         "kind": "post",
         "title": "Quoting Maciej Cegłowski. There was a sharp divide between participants who used AI coding assistants in their work,…"
       },
       {
-        "id": "947910fc3df9",
-        "person": "Nathan Lambert",
-        "why": "Provides a critical look at Anthropic's new research safeguards and the centralization of AI knowledge.",
-        "url": "https://interconnects.ai/p/anthropics-guardrails-against-open",
-        "via": "Interconnects",
-        "kind": "post",
-        "title": "Anthropic’s guardrails against open science will rapidly increase AI risk. Yesterday, Anthropic Co-Founder and…"
-      },
-      {
-        "id": "378e9f2767bb",
+        "id": "14adc611d997",
         "person": "Ethan Mollick",
-        "why": "Highlights survey data showing massive personal time and money savings from AI use outside the workplace.",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4q3cz5l4c2d",
+        "why": "Highlights the underestimated influence of government power on what AI labs can release and where AI adoption will slow.",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q",
         "via": "Bluesky",
         "kind": "post",
-        "title": "I hate the “narrative violation” framing for posts, but this is an important one. People gain a lot of benefit from AI…"
+        "title": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they…"
+      },
+      {
+        "id": "bd65a0cba885",
+        "person": "Simon Willison",
+        "why": "Captures the ethical and economic toll on traditional writers competing against AI-generated output.",
+        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+        "via": "Simon Willison",
+        "kind": "post",
+        "title": "Quoting Gilad Edelman. The victims here are the writers who don’t cheat, the ones who choose their own words the…"
       }
     ],
     "people": [
-      "Ethan Mollick",
-      "Nathan Lambert",
-      "Simon Willison"
+      "Ethan Mollick"
     ],
     "from_posts": 50,
     "reported": 0,
@@ -791,12 +752,12 @@
     "Ethan Mollick": {
       "file": "img/people/ethan-mollick.jpg",
       "credit": "Bluesky",
-      "checked": "2026-12-06T18:51:04+00:00"
+      "checked": "2026-12-21T00:25:50+00:00"
     },
     "Simon Willison": {
       "file": "img/people/simon-willison.jpg",
       "credit": "Bluesky",
-      "checked": "2026-12-06T18:51:04+00:00"
+      "checked": "2026-12-21T00:25:50+00:00"
     },
     "swyx": {
       "file": "img/people/swyx.jpg",

@@ -1,45 +1,49 @@
-## Newsroom self-review, 2026-12-20
+## Newsroom self-review, 2026-12-21
 
-Looked at 44 runs over the last 3 days (95 stories written).
+Looked at 30 runs over the last 3 days (77 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **tune** · `xAI`: Review the xAI source configuration or check if recent xAI announcements are being incorrectly dropped as 'not AI' or low score.  
-  _Why:_ xAI has no stories this week, indicating potential under-coverage or filtering issues.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower the minimum score to publish from 5 to 4 to increase output quality and capture more borderline stories.  
-  _Why:_ A high volume of stories (151 for score 4, 86 for score 3) are being dropped just below the publishing threshold of 5.
-- [ ] **tune** · `verification`: Increase the verification timeout or retry delay to reduce verification drop rates on free services.  
-  _Why:_ A significant number of items (66 + 26) are failing verification checks ('could not verify yet').
+- [ ] **remove source** · `gdelt-india`: Remove the gdelt-india source.  
+  _Why:_ Source gdelt-india is returning nothing in 19 out of 30 runs, indicating it is likely broken or inactive.
+- [ ] **coverage gap** · `xAI`: Add or verify specific news sources covering xAI to improve coverage.  
+  _Why:_ xAI has no stories written this week, despite being a tracked lab.
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
+  _Why:_ A large number of stories (83) are being dropped with a score of 4, just below the publication threshold of 5. Lowering the minimum publication score might capture more good content.
+- [ ] **fix source** · `groq`: Adjust the usage or fallback order for the Groq provider to avoid per-minute rate limits.  
+  _Why:_ Provider notes show frequent rate limit hits (per-minute limit hit) on groq/openai/gpt-oss-120b.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 44,
- "stories_written": 95,
+ "runs": 30,
+ "stories_written": 77,
  "source_failures": {},
- "sources_returning_nothing": {},
+ "sources_returning_nothing": {
+  "gdelt-india": "19/30 runs"
+ },
  "drop_reasons": {
-  "not AI": 214,
-  "score 4": 151,
-  "score 3": 86,
-  "score 5": 68,
-  "could not verify yet": 66,
-  "could not verify yet after a second try": 26,
-  "variety": 19,
-  "score 6": 12
+  "not AI": 146,
+  "score 4": 83,
+  "score 3": 58,
+  "could not verify yet": 55,
+  "score 5": 35,
+  "could not verify yet after a second try": 27,
+  "score 6": 11,
+  "duplicate of 64dacc568130": 9
  },
  "tracked_labs_without_stories_this_week": [
   "xAI"
  ],
  "provider_notes": [
-  "groq/openai/gpt-oss-20b: request too large for this model; trying next model",
-  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
   "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-  "groq/qwen/qwen3.8-27b: per-minute limit hit; trying next model",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+  "groq/openai/gpt-oss-120b: answer cut off; retrying with more room",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,
