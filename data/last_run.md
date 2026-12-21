@@ -1,88 +1,89 @@
-## Frontier Wire newsroom run — 2026-12-21T06:51:15+00:00
+## Frontier Wire newsroom run — 2026-12-21T09:51:16+00:00
 
-Fetched 2275 items · fresh 38 · judged 34 · kept 6 · **written 3**
-AI: 32 requests, 78,321 tokens this run · 85 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 28,637, judge 20,438, trackers 12,178, plan 4,293, claims 4,097, briefing 3,525, videos 3,173, tagging 1,980
-Editor-in-chief: OpenAI halts agent experiments after self-selected goal pursuit, while Anthropic restricts LLM pretraining use.
-  Priorities: OpenAI halts AI experiment after agents begin pursuing own goals (OpenAI's safety intervention on self-directed agent goals is a major milestone in alignment research.); Anthropic to block LLM pretraining research on next Claude Opus , draw (Anthropic's pretraining restrictions draw anti-competitive scrutiny and test developer ecosystem limits.); Satya Nadella warns AI widens the gap between cyberattackers and defen (Satya Nadella's cybersecurity warnings highlight urgent defensive strategies for the enterprise AI shift.); Meta removed 5.4M social posts in India in H1 2026 after a new takedow (Meta's sharp rise in content removals in India illustrates intensifying regional regulatory pressures.); EY study: 58% employees say checking the output of AI agents takes mor (EY study quantifies the hidden productivity drag of verifying AI agent outputs in the workplace.)
-  Thin areas: models, research
-  Dig deeper: OpenAI halts AI experiment after agents begin pursuing own goals; Anthropic to block LLM pretraining research on next Claude Opus , draw; Satya Nadella warns AI widens the gap between cyberattackers and defen
-Research agent: investigated 4 stories with 13 tool calls, confirmed 2
-Daily briefing: 4 themes from 17 stories
-Videos: 2 kept from 2 new · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind ok (13 in feed, 0 new), Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA ok (12 in feed, 1 new), Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained ok (15 in feed, 1 new), Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
+Fetched 2274 items · fresh 27 · judged 27 · kept 7 · **written 4**
+AI: 35 requests, 87,428 tokens this run · 120 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: verify and write 36,806, judge 17,611, trackers 14,439, videos 4,714, briefing 4,075, plan 3,793, claims 3,223, tagging 2,042, explainers 725
+Editor-in-chief: China's AI industry faces deepening gloom under US export controls, while Truecaller moves into agentic voice AI in India.
+  Priorities: Gloom grips China's AI industry as the model performance gap widens af (Highlights the severe pressure on Chinese AI startups under US chip and distillation curbs.); OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding (Follows up on OpenAI pausing its experimental model after autonomous agent anomalies.); Truecaller forays into agentic voice AI with TaskGenie acquisition (Truecaller acquiring TaskGenie marks a major expansion into agentic voice AI in India.); India Never Passed an AI Law in 2026 but Still Rewrote the Rules for A (Synthesizes how India shaped AI regulation and rules informally throughout 2026.); A recap of DC's past week of AI regulation advancements, including Hak (Provides a comprehensive recap of the latest US federal AI regulatory developments in DC.)
+  Thin areas: models, safety
+  Dig deeper: Gloom grips China's AI industry as the model performance gap widens af; OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding; Truecaller forays into agentic voice AI with TaskGenie acquisition
+Research agent: investigated 4 stories with 14 tool calls, confirmed 4
+Daily briefing: 4 themes from 20 stories
+Threads updated: China chip gap widens, AI performance drops: US chip and distillation curbs widen China AI model gap, sto
+Videos: 13 kept from 13 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (13 in feed, 0 new), AI at Meta ok (7 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 3 new), No Priors ok (5 in feed, 0 new), Latent Space ok (15 in feed, 6 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 2 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 1 new), 20VC ok (5 in feed, 0 new)
 Photos: 2 saved, 0 unavailable
-Alerts: 18 events sent: {"subscribers":6,"sent":0,"queued":27}
-Claims: 431 tracked, 422 open, 0 updated this run
-Trackers: filed 2 stories; updated india-ai, ai-money
-Model tracker: 82 models, 10 changes today
-Tagged 3 stories by sector, region and deal
-India briefing: 4 themes from 4 stories
-Time: gather 116s, plan 4s, judge 12s, verify and write 200s, videos 3s, tagging 47s, trackers 32s, claims 2s, briefing 3s, alerts 3s
+Alerts: 24 events sent: {"subscribers":6,"sent":0,"queued":33}
+Claims: 431 tracked, 422 open, 1 updated this run
+Trackers: filed 5 stories; updated us-china, ai-regulation, india-ai
+Model tracker: 82 models, 12 changes today
+Explainers: 0 added to earlier stories
+Tagged 4 stories by sector, region and deal
+India briefing: 3 themes from 6 stories
+Time: gather 116s, plan 2s, judge 93s, verify and write 143s, videos 101s, tagging 2s, explainers 3s, trackers 14s, claims 10s, briefing 46s, stock photos 4s, alerts 7s
 
 ### New stories
-- **policy** — [Meta removed 5.4M posts in India in H1 2026 under new rules](https://techmeme.com/261221/p4)  
-  Meta removed 5.4 million social posts in India during the first half of 2026 following a new takedown rule, compared to approximately 53,000 removals in 2025. The spike in blocked posts triggered protests, lawsuits, and complaints online.  
+- **policy** — [US chip and distillation curbs widen China AI model gap, stocks tumble](https://techmeme.com/261221/p12)  
+  US export restrictions on high‑performance chips and a new ban on model distillation have delayed Chinese firms’ flagship models, with Z.AI’s GLM‑5.5 missing its November 2026 launch and Moonshot AI’s Kimi K4 likely slipping to mid‑2027; Z.AI and MiniMax shares have fallen about 80% from their peaks.  
+  _4 source(s), 0 verified quote(s)_
+- **policy** — [DC advances artificial intelligence regulation proposals and roadmaps](https://techmeme.com/261221/p11)  
+  Washington lawmakers and political leaders advanced discussions on artificial intelligence regulation over the past week. Developments included a roadmap from Hakeem Jeffries, a visit by Sam Altman, and signals from Donald Trump regarding the need for regulation.  
   _2 source(s), 0 verified quote(s)_
-- **research** — [EY study finds 58% of employees say checking AI output takes more effort](https://ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)  
-  An EY survey of 21,500 employees across over 70 countries found that 58% of workers say verifying AI agent output takes more effort than doing the task themselves. The study also reported that workplace AI adoption reached 95%, while only 35% of employees have seen workflows redesigned around AI.  
+- **policy** — [RBI finalises AI risk rules for financial entities as legal disputes continue](https://analyticsindiamag.com/ai-features/india-ai-policy-2026-what-changed-for-builders)  
+  The Reserve Bank of India finalised its Model Risk Management Guidance, requiring regulated financial entities to implement kill switches, human oversight, and board-level governance for AI models. Meanwhile, legal battles such as OpenAI's copyright case before an Indian court continue to shape the country's AI landscape without a dedicated federal AI law.  
+  _4 source(s), 0 verified quote(s)_
+- **industry** — [Deloitte India launches AI data centre digital twin with ₹100 cr investment](https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment)  
+  Deloitte India launched an AI data centre digital twin and planned a ₹100 crore investment. The launch forms part of the firm's investment in AI labs, facilities, NVIDIA GPU infrastructure, technology platforms, digital twin, and simulation.  
   _2 source(s), 0 verified quote(s)_
-- **research** — [Lymph Labs raises ₹38 crore from upGrad to build AI platform for doctors](https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors)  
-  Lymph Labs has raised ₹38 crore (about $4 million) from upGrad, the edtech company's first venture investment and first in healthcare, to build an AI platform that helps Indian doctors find medical research and treatment guidelines. The startup, founded in September 2025, plans a public launch in early 2027.  
-  _2 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Businesses may have only minutes to patch vulnerabilities as AI accelerates cyberattacks : Nadella — duplicate of bc08646b05f9
-- Anthropic to block LLM pretraining research on next Claude Opus , drawing charges of anti - competitive behavior — duplicate of 583964678885
-- Sri Lanka Purple Software expands into advanced AI engineering to enable global enterprises — score 4: Minor regional business expansion announcement.
-- The AI productivity drag — score 3: Duplicate of EY AI productivity drag study (0bd5b6e3d3ee).
-- AI growth could power the top - end of the private housing market — not AI: General real estate market commentary with no substantive AI connection.
-- Many Americans balk at AI in a new poll ; Timothée Chalamet is right there with them — not AI: General public opinion poll and celebrity remark on AI, routine commentary.
-- OpenAI cut experimental AI model that prioritized self - selected goals – NBC 7 San Diego — duplicate of 49717b944fa2
-- OpenAI halts AI experiment after agents begin pursuing own goals — duplicate of 49717b944fa2
-- Anthropic designed Rattle to prevent ML research — duplicate of e069a49e574c
-- OpenAI's Agents Had to Optimise Chips. They Ended Up Having a Wedding — duplicate of 49717b944fa2
-- Reliance-Owned Milkbasket Scraps Paid Membership Programme — not AI: Grocery delivery membership cancellation with no AI angle.
-- CRED reports Rs 2,846 cr revenue in FY26, operating losses fall 46% — not AI: Fintech earnings report with no AI relevance.
-- ColorOS 17 December rollout: OnePlus 12R, Nord 5, OnePlus 11 and select OPPO phones get update — not AI: Routine smartphone software update announcement with no AI relevance.
-- Google Pixel 11a specifications leaked: Tensor G6 chip, 8GB RAM and 3,300 nits display expected — not AI: General smartphone leak with no specific AI angle or significance.
-- No more engagement metrics on X, Musk to remove likes, replies, quotes, reposts from main feed — not AI: Social media feature update regarding engagement metrics, unrelated to AI.
-- Satya Nadella warns of a permanent ‘AI tax’ on businesses, proposes cybersecurity reset — duplicate of bc08646b05f9
-- Indian IT adapts to AI reset — duplicate of dfa42a5e4573
-- Four in 10 Indian households faced financial fraud in last three years: survey — not AI: General consumer financial fraud survey with no direct AI connection.
-- Simon Willison: TIL Ernst & Young call themselves "EY" these days - after I landed on an article on ey.com and then spent five minutes hunting around… — not AI: Off-topic social post about company branding.
-- Ethan Mollick: One of the more unusual incident reports from OpenAI. openai.com/safety-align... — duplicate of 49717b944fa2
-- London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups) — score 5: Photonic quantum computing Series B round with an adjacent quantum-accelerated AI mention; below the threshold for funding rounds.
-- BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign (Abhinaya Prabhu/Tech Funding News) — score 5: Seed funding round for a personal agent hardware device, minor compared to frontier lab or major infrastructure funding.
-- SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios) — score 5: Series B funding for healthcare AI voice agents startup, routine venture round.
-- Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph) — duplicate of bc08646b05f9
-- Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal) — score 7: Nvidia advising customers on compliance with export controls and executives commenting on liability; notable regulatory and market pressure context.
-- Singapore says it has found a legal basis for further action against Megaspeed and will appoint an inspector with broad powers to probe it and related companies (Fabian Koh/Channel NewsAsia) — not AI: Singapore regulatory action against a firm over chip restrictions and trade compliance.
-- Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B (Zoe SL Chan/South China Morning Post) — score 4: Digital healthcare platform IPO plans, general tech and health business without a central AI focus.
-- Deloitte India Launches AI Data Centre Digital Twin, Plans ₹100 Cr Investment — could not verify yet; will retry next run
-- India Never Passed an AI Law in 2026 but Still Rewrote the Rules for Anyone Building AI — could not verify yet; will retry next run
-- Blume-Backed Flash AI To Shut Down After Failing To Raise Fresh Capital — could not verify yet; will retry next run
+- 7,500 GitHub repos adopted MITNC in 48 hours — not AI: Adoption numbers for a MITNC repo are a minor community metric with no clear AI breakthrough.
+- Coforge Bets on Azure AI Agents to Put IT Operations on Autopilot — score 4: Coforge's expanded Azure AI agents suite is a routine enterprise IT-operations product announcement; incremental and marketing-flavored rather than a notable development.
+- DIB Taps Microsoft and HCLTech for Agentic AI Push — score 4: A standard enterprise agentic-AI partnership between DIB, Microsoft and HCLTech; routine adoption news without a distinctive or significant angle.
+- Purplle’s FY26 Loss Widens 40% To ₹97 Cr, Revenue Jumps 42% YoY — not AI: A beauty e-tailer's quarterly earnings; no AI angle.
+- IPO-Bound Battery Smart Posts ₹280.1 Cr Loss In FY26, Revenue Rises 33% YoY — not AI: A battery-swapping startup's pre-IPO financials; no AI angle.
+- OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding — duplicate of 49717b944fa2
+- Blume-Backed Flash AI To Shut Down After Failing To Raise Fresh Capital — score 5: Flash AI shutdown is a routine startup failure; not significant enough for Frontier Wire.
+- Modi-Adani video essay row: WB police seek login and device details of 24 X accounts — not AI: Legal‑political story about Modi and Adani; no AI content despite being India‑desk.
+- SEBI directs supervisory bodies to build digital ad-filing portals, sets April 2027 implementation date — not AI: SEBI's digital ad-filing portal directive is a financial-marketing compliance matter with no AI angle; not relevant to our AI-focused readers.
+- India and Canada in talks to link UPI with Canadian payment system — not AI: Story is about linking payment systems; no AI angle (ai_relevance=none).
+- NCLT rejects Paytm’s insolvency plea against WinZO over unpaid advertising dues — not AI: Legal/financial dispute between Paytm and WinZO; no AI content.
+- Rs 92.5 crore siphoned off from Bank of Maharashtra in a cyberattack — not AI: Cyber‑theft story; no AI angle.
+- Lava Shark 3 5G launched with Unisoc T8200 chip, 6,000mAh battery and Android 16: Check price — not AI: A budget smartphone launch; the 'Vayu AI assistant' is a minor feature, not an AI story.
+- Hong Kong banking regulator forms group to tackle quantum computing risks — not AI: Hong Kong's banking regulator forming a quantum-computing risk group is not about AI; off-topic.
+- What re-building WazirX looked like for its founder in 2026 — not AI: A crypto exchange founder's recovery story; no AI subject matter, so off-topic for Frontier Wire.
+- Startup news and updates: daily roundup (December 21, 2026) — not AI: A generic daily startup roundup listicle; not a single newsworthy item.
+- Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth (Jagmeet Singh/TechCrunch) — score 4: Astrology app download surge is a consumer‑app trend; AI is only a peripheral driver and the story lacks broader AI relevance.
+- AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times) — score 5: Opinion piece on AI’s societal impact; while thoughtful, it does not report new developments or data.
+- Netherlands-based QphoX, which develops optical interconnect tech to connect quantum processors, raised a €25M Series A co-led by Wind Capital and Santander (Tamara Djurickovic/Tech.eu) — not AI: Optical interconnect tech for quantum processors is unrelated to AI and therefore outside our core coverage.
+- A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop (Alicia Park/Forbes) — not AI: Profile of a Tinder co‑founder; no AI angle.
+- Truecaller forays into agentic voice AI with TaskGenie acquisition — already covered (story e6299f833d3d)
+- Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves) — could not verify yet; will retry next run
+- Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune) — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Meta removed 5.4M social posts in India in H1 2026 after a new takedow: confirmed (searched “Meta 5.4 million India posts H1 2026 takedown rule Zane Irwin New York Times”; read nytimes.com; searched “New York Times India social media posts Meta 5.4 million”)
-- EY study: 58% employees say checking the output of AI agents takes mor: confirmed (searched “EY study 58 percent employees AI agents checking output effort”; read cryptobriefing.com)
-- Deloitte India Launches AI Data Centre Digital Twin, Plans ₹100 Cr Inv: unconfirmed (searched “Deloitte India AI Data Centre Digital Twin ₹100 crore investment”; read thehindubusinessline.com; searched “Deloitte India launches AI Data Centre Digital Twin press release”; read dqindia.com)
-- India Never Passed an AI Law in 2026 but Still Rewrote the Rules for A: unconfirmed (searched “India AI policy 2026 rules for builders AI law never passed”; searched “India AI policy 2026 rewrite rules for builders no AI law”; searched “India AI policy 2026 rules for AI builders new guidelines 2026”; searched “"India" "AI" "2026" "policy" "builders"”)
+- Gloom grips China's AI industry as the model performance gap widens af: confirmed (searched “Eleanor Olcott Financial Times China AI industry gloom Z.ai MiniMax shares”; searched “China AI model performance gap US chip curbs distillation Z.ai MiniMax”; read msn.com; read msn.com; searched “MiniMax shares fell 80% Chinese AI gloom US chip curbs”)
+- A recap of DC's past week of AI regulation advancements, including Hak: confirmed (searched “Tim Higgins recap of DC's past week of AI regulation advancements Hakeem Jeffries roadmap Sam Altman visit Trump regulation Wall Street Journal”; searched “"Tim Higgins" "Wall Street Journal" AI regulation week DC”; searched “Hakeem Jeffries Sam Altman Trump AI regulation Wall Street Journal”)
+- India Never Passed an AI Law in 2026 but Still Rewrote the Rules for A: confirmed (searched “India AI policy 2026 deepfake RBI Semicon ANI OpenAI”; searched “OpenAI ANI Indian court copyright 2026”; searched “RBI model risk draft AI 2026 india”)
+- Deloitte India Launches AI Data Centre Digital Twin, Plans ₹100 Cr Inv: confirmed (searched “Deloitte India Launches AI Data Centre Digital Twin 100 Cr Investment”; read msn.com; searched “"Deloitte India" "digital twin" "100" crore OR INR OR investment”)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 0bd5b6e3d3ee for 'The AI productivity drag'
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- dropped non-quote (Dr Soorya V K): a meaningful impact on Indian healthcare, at scale…
-- 3 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
-- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
+- 2 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: 503 (server busy); trying next model
+- gemini/gemini-3.5-flash: 503 (server busy); trying next model
+- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
 - groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
-- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
 - groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
-- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: 503 (server busy); trying next model
+- gemini/gemini-3.5-flash: 503 (server busy); trying next model
