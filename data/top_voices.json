@@ -1,50 +1,5 @@
 {
   "posts": {
-    "6d9e85c50382": {
-      "id": "6d9e85c50382",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "person": "Simon Willison",
-      "text": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14). Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube , datasette , sqlite-utils",
-      "published": "2026-12-14T23:52:55+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "9225170b8e4b": {
-      "id": "9225170b8e4b",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-      "person": "Simon Willison",
-      "text": "Quoting Sarah Drasner. AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
-      "published": "2026-12-14T23:01:10+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "12f4fbba9e3c": {
-      "id": "12f4fbba9e3c",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-      "person": "Simon Willison",
-      "text": "sqlite-utils 4.4. Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
-      "published": "2026-12-14T22:41:58+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "7eef519837e2": {
-      "id": "7eef519837e2",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n4o6kpzyts2z",
-      "person": "Simon Willison",
-      "text": "New in Datasette: \"extract columns\" - a tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table Here's the demo video datasette.io/videos/day-1...",
-      "published": "2026-12-15T00:20:49.458Z",
-      "via": "Bluesky",
-      "kind": "post"
-    },
-    "4611ed2cc0b1": {
-      "id": "4611ed2cc0b1",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4o7b7t2hk2m",
-      "person": "Ethan Mollick",
-      "text": "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up. I just want to be able to swap it out for any other AI agent at this point.",
-      "published": "2026-12-15T00:33:24.207Z",
-      "via": "Bluesky",
-      "kind": "post"
-    },
     "4fd020e67994": {
       "id": "4fd020e67994",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4oomuvq722m",
@@ -716,6 +671,42 @@
       "via": "The Hollywood Reporter",
       "kind": "reported",
       "headline": "Elon Musk Is Hiding Engagement Numbers on X and “You Really Won’t Like” What He’s Doing Next"
+    },
+    "cc61d6e21455": {
+      "id": "cc61d6e21455",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "person": "Simon Willison",
+      "text": "Quoting Artificial Analysis. Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+      "published": "2026-12-21T23:59:32+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "7f261ffd7950": {
+      "id": "7f261ffd7950",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "person": "Simon Willison",
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you. Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretra",
+      "published": "2026-12-21T23:47:39+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "a267ba98c6b0": {
+      "id": "a267ba98c6b0",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+      "person": "Simon Willison",
+      "text": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/Dec/21/...",
+      "published": "2026-12-21T23:50:37.414Z",
+      "via": "Bluesky",
+      "kind": "post"
+    },
+    "64078678f935": {
+      "id": "64078678f935",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
+      "person": "Ethan Mollick",
+      "text": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.",
+      "published": "2026-12-21T22:22:50.468Z",
+      "via": "Bluesky",
+      "kind": "post"
     }
   },
   "digest": {
