@@ -3835,6 +3835,29 @@
    "rationale": "Self-hosted multilingual speech models could assist in processing alternative audio data or earnings call recordings securely.",
    "updated": "2026-12-22",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "kimi-k3-2-flash": {
+   "key": "kimi-k3-2-flash",
+   "name": "Kimi K3.2 Flash",
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "from": "",
+     "to": "assess",
+     "why": "Kimi K3.2 Flash matches predecessor performance with improved coding and physics scores, offering a lightweight option for research and internal tasks that warrants evaluation on scripting and data analysis prompts."
+    }
+   ],
+   "evidence": [
+    "8ad8a17236cc"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "research",
+   "rationale": "Kimi K3.2 Flash matches predecessor performance with improved coding and physics scores, offering a lightweight option for research and internal tasks that warrants evaluation on scripting and data analysis prompts.",
+   "updated": "2026-12-22",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3966,6 +3989,7 @@
   "858ffb01e0e4",
   "88d7432c1d48",
   "8a6ff6fe0e79",
+  "8ad8a17236cc",
   "8adcd2e986e1",
   "8c5d30bc595d",
   "8c9d6e96813e",
@@ -4059,35 +4083,36 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-22T05:20:55+00:00",
+ "updated_at": "2026-12-22T08:21:05+00:00",
  "takeaways": {
-  "written_at": "2026-12-22T02:21:04+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:assess|claude-s-constitution:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|model-risk-management-guidance:hold|muse-ai-agent:hold|muse-ember:assess|skydive:trial",
-  "headline": "New models and tools open extraction and automation trials as security rules tighten",
+  "written_at": "2026-12-22T08:21:05+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:assess|claude-s-constitution:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|model-risk-management-guidance:hold|muse-ai-agent:hold|skydive:trial",
+  "headline": "New frontier models and desktop agents enter testing while security rules tighten",
   "items": [
    {
-    "title": "Test new models on extraction and QA",
-    "meaning": "New models could improve accuracy and cost-efficiency for document and PDF extraction, data quality checks, and research workflows.",
-    "use": "Run Gemini Decision 2 on 100 financial document classification samples against current models to compare accuracy and token cost using public datasets first.",
+    "title": "Testing new models for extraction and research",
+    "meaning": "New models could improve complex financial document extraction, fund report analysis, and data quality checks while reducing processing costs. DPA can test these improvements across research and extraction pipelines.",
+    "use": "Run Gemini Decision 2 on 100 financial document classification samples using synthetic data to compare accuracy and token cost against current production models.",
     "items": [
+     "gpt-6-3-astra",
      "gpt-6-2-astra",
      "claude-opus-5-6",
-     "gemini-decision-2",
-     "muse-ember"
+     "gemini-decision-2"
     ]
    },
    {
-    "title": "Trial desktop control for agent workflows",
-    "meaning": "Desktop control tools could automate legacy UI workflows and multi-step data retrieval tasks within agentic process automation projects.",
-    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
+    "title": "Evaluating desktop tools and coding assistants",
+    "meaning": "Desktop control interfaces and coding assistants could automate legacy UI workflows and speed up development, but require careful handling to avoid accidental data leaks or unauthorized access.",
+    "use": "Run Skydive on 10 portal login and statement export tasks using synthetic public portals to evaluate execution speed, reliability, and error handling.",
     "items": [
-     "skydive"
+     "skydive",
+     "claude-code"
     ]
    },
    {
-    "title": "Tighten security, governance, and compliance rules",
-    "meaning": "Security threats, Indian data privacy laws, and financial regulations require stricter governance, repository checks, and human oversight on AI pipelines.",
-    "use": "Inspect internal repositories and configuration files before letting coding assistants or AI agents ingest external project folders, ensuring no client data is used.",
+    "title": "Tightening security, compliance, and governance controls",
+    "meaning": "Stricter regulatory rules, privacy concerns, and agent malware require tighter security controls, mandatory human oversight, and compliance reviews for all financial data pipelines.",
+    "use": "Inspect all internal repository configuration files and run virus scans before allowing coding assistants or AI agents to ingest external project folders.",
     "items": [
      "ai-hulud",
      "muse-ai-agent",
