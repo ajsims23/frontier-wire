@@ -1,85 +1,86 @@
-## Frontier Wire newsroom run — 2026-12-22T15:51:31+00:00
+## Frontier Wire newsroom run — 2026-12-22T18:51:13+00:00
 
-Fetched 2255 items · fresh 32 · judged 32 · kept 16 · **written 4**
-AI: 40 requests, 110,892 tokens this run · 235 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 38,051, trackers 23,917, judge 21,729, claims 12,379, briefing 4,066, plan 4,045, videos 4,036, tagging 1,970, explainers 699
-Editor-in-chief: Meta faces antitrust and regulatory pressure in India over WhatsApp AI agent integration, while AI startup margins and agentic coding evolve rapidly.
-  Priorities: Indian nonprofit asks competition regulator to block Muse on WhatsApp  (Indian nonprofit petitions competition regulator regarding Meta's Muse on WhatsApp, escalating regulatory scrutiny.); Sources and docs: AI model costs push startups like Sierra, Harvey, Pe (Bloomberg report reveals negative gross margins for high-profile AI startups driven by model costs.); AI evaluator Vals details using 200 Codex agents running GPT-Ada to bu (Fascinating technical report on using 200 Codex agents to build a 100M-parameter model by hand without training.); The EU, Japan, and China criticize the US chip export bills; Ursula vo (Global diplomatic pushback against US chip export legislation from the EU, Japan, and China.); Claude Code's creator says "we are entering the software singularity"  (Claude Code creator's bold thesis on the software singularity and faster-than-planning development.)
-  Thin areas: india, business
-  Dig deeper: Indian nonprofit asks competition regulator to block Muse on WhatsApp ; Sources and docs: AI model costs push startups like Sierra, Harvey, Pe; AI evaluator Vals details using 200 Codex agents running GPT-Ada to bu
-Research agent: investigated 4 stories with 12 tool calls, confirmed 4
+Fetched 2266 items · fresh 19 · judged 18 · kept 8 · **written 4**
+AI: 38 requests, 130,657 tokens this run · 273 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: verify and write 62,835, judge 29,517, trackers 20,972, videos 4,127, briefing 4,014, claims 3,824, plan 3,250, tagging 2,118
+Editor-in-chief: Claude Opus 5.6 mandates data retention, while Congress passes sweeping chip curbs and White House memos target AI liability.
+  Priorities: Claude Opus 5.6 requires data retention by default (Claude Opus 5.6 introducing default data retention is a significant policy shift for enterprise users and builders.); Congress' AI policy feels like bringing a chainsaw to surgery, as it u (Congress unanimously passing chip curbs and DOJ scrutiny highlights mounting legislative pressure on tech.); A leaked White House AI task force memo identifies federal laws that a (Leaked White House memo on holding companies and users accountable for unlawful AI conduct marks a major shift in policy.); Rattle, Anthropic's new language: 70% from open source, under 6% net-n (Anthropic's Rattle language reportedly built mostly from open source code offers a fascinating glimpse into AI development economics.); The Browser Company shuts down its Arc browser after over five years o (The Browser Company shutting down Arc due to AI cybersecurity pressures is a striking industry milestone.)
+  Thin areas: india, safety
+  Dig deeper: Claude Opus 5.6 requires data retention by default; Rattle, Anthropic's new language: 70% from open source, under 6% net-n; A leaked White House AI task force memo identifies federal laws that a
+Research agent: investigated 4 stories with 13 tool calls, confirmed 3
 Daily briefing: 4 themes from 20 stories
-Threads updated: US chip curbs and China silicon curtain warning: EU, Japan, and China criticize US chip export legislation
-Videos: 8 kept from 9 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 1 new), Google for Developers ok (12 in feed, 1 new), AI at Meta ok (7 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 1 new), 20VC ok (5 in feed, 1 new)
-Photos: 3 saved, 0 unavailable
-Alerts: 15 events sent: {"subscribers":6,"sent":0,"queued":30}
-Claims: 439 tracked, 429 open, 0 updated this run
-Trackers: filed 3 stories; updated us-china, india-ai, ai-money
-Model tracker: 82 models, 5 changes today
-Explainers: 1 added to earlier stories
+Threads updated: Chip export controls: Congress passes curbs: Congress unanimously passes AI chip export controls as Democ; Claude Opus 5.6 adds default data retention: Anthropic enforces default data retention for Claude Opus 5.; Nvidia retains ownership of infrastructure, Huang interview: Nvidia details succession plan and GPU rental model amid S&P
+Videos: 10 kept from 10 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 1 new), Google for Developers ok (12 in feed, 2 new), AI at Meta ok (6 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 2 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Photos: 4 saved, 0 unavailable
+Alerts: 16 events sent: {"subscribers":6,"sent":0,"queued":32}
+Claims: 440 tracked, 430 open, 0 updated this run
+Trackers: filed 5 stories; updated us-china, frontier-race, ai-infrastructure, ai-money
+Model tracker: 81 models, 5 changes today
 Tagged 4 stories by sector, region and deal
-India briefing: 3 themes from 6 stories
-Time: gather 101s, plan 19s, judge 21s, verify and write 146s, videos 8s, tagging 6s, explainers 7s, trackers 203s, claims 135s, briefing 21s, photos 3s, alerts 9s
+Time: gather 102s, plan 6s, judge 239s, verify and write 334s, videos 4s, tagging 4s, trackers 52s, claims 24s, briefing 34s, photos 2s, alerts 4s
 
 ### New stories
-- **research** — [Vals AI builds 100M-parameter language model Loch Ericht by hand using 200 agents](https://techmeme.com/261222/p24)  
-  Vals AI researcher Geby Jaff detailed an experiment where 200 Codex agents running GPT-Ada built a 100-million-parameter language model named Loch Ericht by hand in 73 hours without training. The model achieved 1.54 bits per byte on the enwik8 dataset, outperforming gzip but trailing a trained GPT-2.  
-  _3 source(s), 0 verified quote(s)_
-- **policy** — [Indian nonprofit asks antitrust watchdog to block Muse on WhatsApp](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed)  
-  An Indian nonprofit asked the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp unless rival AI bots are allowed. The complaint follows Meta's restriction of third-party AI agents on WhatsApp in its largest market of over 500 million users.  
-  _3 source(s), 1 verified quote(s)_
-- **industry** — [AI model costs push startups to negative gross margins](https://techmeme.com/261222/p25)  
-  High AI model costs pushed startups such as Rogo, Sierra, Harvey, and Perplexity to record negative gross margins. At the end of the third quarter, Rogo's gross margins were negative 167% due to computing power consumed by its AI agent.  
+- **policy** — [Congress unanimously passes AI chip export controls as Democrats push DOJ review of Nvidia‑Hugging Face deal](https://techmeme.com/261222/p34)  
+  The House voted 331‑0 to send three AI chip export control bills—the AI Overwatch Act, MATCH Act and Chip Security Act—to the president, after the Senate approved them by unanimous consent. At the same time, four Senate Democrats urged the DOJ to closely scrutinize Nvidia’s $13 billion acquisition of Hugging Face, citing antitrust concerns.  
+  _5 source(s), 0 verified quote(s)_
+- **policy** — [Anthropic enforces default data retention for Claude Opus 5.6 across all providers](https://claude.com/changelog/claude-opus-5-6-data-retention)  
+  Anthropic has mandated data retention by default for Claude Opus 5.6, whether accessed directly or through third-party cloud providers. API accounts with Zero Data Retention that are ineligible for an exception will receive error responses until retention is turned on.  
+  _4 source(s), 1 verified quote(s)_
+- **industry** — [Nvidia details succession plan and GPU rental model amid S&P credit downgrade](https://techmeme.com/261222/p33)  
+  Nvidia CEO Jensen Huang revealed on the No Priors podcast that the company has established an interim operating team for executive succession and plans to retain ownership of hardware by renting out computing power. The announcements coincided with S&P Global Ratings downgrading Nvidia's credit rating from AA to AA- citing executive oversight deficiencies, after which Nvidia shares fell over 4%.  
+  _4 source(s), 2 verified quote(s)_
+- **industry** — [Google removes blog post admitting AI search reduces website traffic](https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)  
+  Google deleted a Google Cloud blog post acknowledging that AI search features result in far fewer people clicking through to source websites. Representatives Vinod Muralidhar and Mike Hansen stated in the removed post that the traditional contract between websites and crawlers is breaking.  
   _2 source(s), 0 verified quote(s)_
-- **policy** — [EU, Japan, and China criticize US chip export legislation](https://techmeme.com/261222/p22)  
-  The European Union, Japan, and China criticized new United States chip export bills that await President Trump's approval. European Commission President Ursula von der Leyen urged the US and Europe to find common ground before the law is enforced.  
-  _4 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Opening an OpenAI Office in Canada — score 5: Routine regional office opening announcement by OpenAI.
-- Strengthening security through modernization — not AI: General IT security modernization post without a substantive AI angle.
-- IACR Board Statement on AI and the Future of Open Cryptographic Research — score 4: Discussion and board statement on open cryptographic research rather than a core AI breakthrough.
-- Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals — not AI: Community plugin project on GitHub; minor developer utility.
-- Have your Muse talk to my Muse, and we’ll get something on the calendar — duplicate of 0fb05fe4c4ec
-- AI Startups That Made It to the Billion-Dollar Club in 2026 — score 4: General year-end round-up of global billion-dollar AI startups.
-- Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027? — score 4: Broad lookahead piece on deeptech startups entering 2027 without specific AI news.
-- SEBI Halves Minimum SME IPO Application Size To ₹1 Lakh — not AI: SEBI SME IPO minimum application size reduction is general financial regulation, not AI.
-- Centre Summons Meta Officials Over Content Takedown — score 4: MeitY summoning Meta over content takedowns is general content moderation policy, not specific AI news.
-- TRAI leaves dedicated private telecom connections pricing to open markets under its watch — not AI: TRAI pricing framework for telecom leased circuits is general telecom regulation.
-- Lenovo is developing a pocket-sized Windows 11 computer with a foldable screen and a weight under 449 grams — not AI: Lenovo foldable PC concept has no direct AI relevance.
-- WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents — score 6: Duplicate of 8623c0de10b7 covering the Indian antitrust scrutiny on WhatsApp's AI agent blocking.
-- Congress' chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administration, and China (Punchbowl News) — duplicate of 3b069da0863c
-- The US DOJ unseals a grand jury indictment charging two French nationals for their involvement in ShinyHunters and operating the BreachForums cybercrime forum (Sergiu Gatlan/BleepingComputer) — not AI: Cybercrime indictment of BreachForums operators without a direct AI focus.
-- Xbox says it is investigating a major global Xbox Live outage starting at around 5:30am ET, blocking users from signing into accounts and accessing most games (Jess Weatherbed/The Verge) — not AI: General gaming server outage (Xbox Live) without AI relevance.
-- AI industry sources: Anthropic's pledge to "pace the frontier" by delaying AI pre-training is largely hollow and "meaningless", as its own RSI work continues (Madison Mills/Axios) — duplicate of 54e59e78cd45
-- Pickle, a six-person startup that develops South Korea's most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two months from launch (Yoolim Lee/Bloomberg) — variety: already 2 stories from bloomberg this run
-- India's Trade Deals Sorted. GCC Relief? Not So Much — variety: already 2 stories from analyticsindiamag.com this run
-- Claude Code's creator says "we are entering the software singularity" where "software becomes faster to build than to plan", signaling "a general singularity" (Boris Cherny/Boris Cherny's Blog) — could not verify yet after a second try; dropped
-- Israel signs $780 million deal with Nebius for AI computing power — could not verify yet; will retry next run
-- Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg) — could not verify yet after a second try; dropped
-- HCLTech Launches AMD AI Factory Hub in Chennai — could not verify yet; will retry next run
-- India's Biggest AI Fundraises of 2026 — could not verify yet after a second try; dropped
-- India's quantum ambitions: 10-qubit processor unveiled, how AP CM Naidu plans to turn Amaravati into Silicon Valley — could not verify yet; will retry next run
+- Meet GPT-Ada, an AI model designed to keep working on tough problems — duplicate of 161319e6b534
+- Mistral AI launches Mistral Discovery to build open AI tools for science — duplicate of 89ef39eb0c8b
+- Cognition brings its AI coding agent Devin to iPhone and iPad — score 5: Cognition's Devin AI coding agent for iOS is a modest product launch without broader industry impact.
+- Are we in the middle of the next crypto war? — score 4: Discussion of a potential crypto war is peripheral to AI; AI angle is only tangential (lab cryptanalysis restrictions).
+- Congress just made it a lot harder for Trump to keep his trade truce with China — score 7: Same event as the already-published Senate AI chip export control package story (a731a331b107); this is a rehash of the same legislation.
+- Microsoft confirms Xbox Live outage as players face sign-in problems, games and online features affected — not AI: Xbox Live outage is general consumer tech news with no AI angle.
+- India's quantum ambitions: 10-qubit processor unveiled, how AP CM Naidu plans to turn Amaravati into Silicon Valley — not AI: Quantum computing and a 10-qubit processor are not AI; no AI angle in the source, so it is off-topic for Frontier Wire.
+- Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog) — duplicate of 89ef39eb0c8b
+- The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike (David Pierce/The Verge) — score 5: Arc browser shutdown is an industry footnote driven by AI‑related security pressures; impact is limited and not core AI news.
+- A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico) — could not verify yet; will retry next run
+- Rattle, Anthropic's new language: 70% from open source, under 6% net-new code? — could not verify yet; will retry next run
+- On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an "interim chief operating team" if he is "hit by a bus" (Bloomberg) — could not verify yet; will retry next run
+- HCLTech Launches AMD AI Factory Hub in Chennai — could not verify yet after a second try; dropped
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- AI evaluator Vals details using 200 Codex agents running GPT-Ada to bu: confirmed (searched “Vals AI Loch Ericht 200 Codex agents GPT Ada”; searched “Vals AI Loch Ericht”; searched “"Loch Ericht" Vals AI”)
-- Indian nonprofit asks competition regulator to block Muse on WhatsApp : confirmed (searched “Indian nonprofit competition regulator block Muse WhatsApp rival AI assistants Meta”; read indiatimes.com; read cryptobriefing.com)
-- Sources and docs: AI model costs push startups like Sierra, Harvey, Pe: confirmed (searched “Bloomberg AI model costs Sierra Harvey Perplexity Rogo negative gross margins”; searched “Bloomberg Sierra Harvey Perplexity Rogo negative gross margins”; searched “Bloomberg Tech Startups Confront the Cost of AI Powered Growth Sierra Harvey Perplexity Rogo”)
-- The EU, Japan, and China criticize the US chip export bills; Ursula vo: confirmed (searched “EU Japan China criticize US chip export bills Ursula von der Leyen”; read nytimes.com; read msn.com)
+- Congress' AI policy feels like bringing a chainsaw to surgery, as it u: confirmed (searched “Congress unanimously passes chip curbs Democrats seek DOJ scrutiny Nvidia Hugging Face deal”; searched “Democrats seek DOJ scrutiny Nvidia Hugging Face deal”; read gizmodo.com; read theverge.com)
+- A leaked White House AI task force memo identifies federal laws that a: unconfirmed (searched “leaked White House AI task force memo federal laws agencies hold companies users accountable unlawful AI conduct Politico Sophia Cai”; read msn.com; searched “"White House AI task force" memo federal laws agencies could use to hold companies accountable”; searched “leaked memo White House AI task force 18-page memo federal laws agencies could use hold companies accountable”)
+- Claude Opus 5.6 requires data retention by default: confirmed (searched “Claude Opus 5.6 data retention”; searched “"Claude Opus 5.6" data retention”; read simonwillison.net)
+- An interview with Jensen Huang about his return to Nvidia, the company: confirmed (searched “Jensen Huang No Priors YouTube”; read thenextweb.com)
 
 </details>
 
 ### Notes
-- not India desk: 'Israel signs $780 million deal with Nebius for AI '
-- ignored made-up duplicate id 8623c0de10b7 for 'WhatsApp hit with India antitrust scrutiny over it'
+- dropped non-quote (Senators Elizabeth Warren, Chuck Schumer, Maria Cantwell and Adam Schiff): Through this acquisition, NVIDIA would gain control of a pla…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 7 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: answer cut off; retrying with more room
+- dropped non-quote (Vinod Muralidhar): far fewer people…
+- dropped non-quote (Laura Wheeler): This post was written by our Cloud Networking team for custo…
+- 3 kept item(s) carried over to the next run
+- explainers skipped: saving the rest of today's AI budget for news
+- builders skipped: saving the rest of today's AI budget for news
+- top voices skipped: saving the rest of today's AI budget for news
+- self-review skipped: saving the rest of today's AI budget for news
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
+- groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
 - gemini/gemini-3.6-flash: answer cut off; retrying with more room
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
 - gemini/gemini-3.6-flash: answer cut off; retrying with more room
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run
