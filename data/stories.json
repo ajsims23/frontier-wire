@@ -1215,6 +1215,99 @@
   },
   {
     "explainer": {
+      "what_it_means": "OpenAI now requires written safety cases before running novel research workloads that involve inference. These cases must address alignment, perimeter protection, and monitoring, and they are enforced automatically by a central tracking system called Control Room.",
+      "terms": [
+        {
+          "term": "Safety case",
+          "meaning": "Structured arguments backed by evidence demonstrating that a system is safe to operate."
+        },
+        {
+          "term": "Control Room",
+          "meaning": "A central system used by OpenAI to track model workloads across research infrastructure."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Every research job at OpenAI involving inference must now be covered by an approved safety case enforced by Control Room before running.",
+      "business": "OpenAI requires approved safety cases for novel research workloads, balancing safety reviews with research speed impacts.",
+      "investors": "OpenAI implements structured safety cases overseen by internal governance and the board's Safety and Security Committee."
+    },
+    "id": "c0efd3bb69fc",
+    "headline": "OpenAI updates its approach to safety cases for research workloads",
+    "summary": "OpenAI updated its approach to safety cases by requiring approved safety cases for all research jobs involving inference. The requirement is automatically enforced by a central tracking system called Control Room.",
+    "why_it_matters": "The change introduces structured pre-approval hurdles that temporarily slow down research speed at OpenAI to ensure safeguards are established before training runs.",
+    "category": "safety",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "safety",
+      "governance",
+      "research"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source_id": "openai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+    "sources": [
+      {
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "publisher": "OpenAI",
+        "title": "An update on OpenAI’s approach to safety cases"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 0,
+      "decision": "unconfirmed",
+      "why": "top",
+      "trail": [
+        {
+          "do": "search",
+          "q": "OpenAI approach to safety cases",
+          "found": "10"
+        },
+        {
+          "do": "search",
+          "q": "\"OpenAI\" \"safety cases\"",
+          "found": "9"
+        },
+        {
+          "do": "search",
+          "q": "site:openai.com \"safety cases\"",
+          "found": "0"
+        }
+      ],
+      "note": "The primary source is OpenAI's own blog post (\"An update on OpenAI’s approach to safety cases\"), but no independent news outlets have reported on or published coverage specifically about this update.",
+      "added": []
+    },
+    "editor": null,
+    "published_at": "2026-12-22T12:00:00+00:00",
+    "created_at": "2026-12-22T19:40:47+00:00",
+    "breaking": true,
+    "thread": "t-3d89605b6d78",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 0
+    },
+    "cover": "Control Room",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "In practice, more than half of the tasks that build Anthropic’s models are performed by Claude‑powered agents, with researchers only reviewing and approving outputs. This reduces the manual coding and analysis effort required from each researcher and speeds up internal workflows.",
       "terms": [
         {
