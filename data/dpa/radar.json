@@ -3061,6 +3061,7 @@
     }
    ],
    "evidence": [
+    "aeb6ccc70b9b",
     "1c9692f31592",
     "7792ec3fc913",
     "f9fc4e764801",
@@ -3071,7 +3072,7 @@
    "proposed": "",
    "quadrant": "models",
    "capability": "research",
-   "rationale": "Could streamline multi-step financial research and analysis workflows for private equity and M&A clients, though further hands-on evaluation on standard tasks is needed before trials.",
+   "rationale": "Stronger financial reasoning and lower cost could improve DPA's research and reporting workflows, but it remains in assess pending trial completion.",
    "updated": "2026-12-22",
    "model": "gemini/gemini-3.5-flash-lite"
   },
@@ -3754,18 +3755,26 @@
      "from": "",
      "to": "assess",
      "why": "Could enhance complex financial document extraction and research synthesis. Worth evaluating against current pipelines to compare field and table accuracy on unstructured fund reports."
+    },
+    {
+     "date": "2026-12-22",
+     "from": "assess",
+     "to": "hold",
+     "why": "Mandatory default data retention restricts client work, placing it on hold until compliance and cloud agreements are reviewed."
     }
    ],
    "evidence": [
+    "817f3317d116",
     "4600b918ad26"
    ],
-   "ring": "assess",
+   "ring": "hold",
    "proposed": "",
    "quadrant": "models",
    "capability": "doc_extraction",
-   "rationale": "Could enhance complex financial document extraction and research synthesis. Worth evaluating against current pipelines to compare field and table accuracy on unstructured fund reports.",
-   "updated": "2026-12-21",
-   "model": "gemini/gemini-3.5-flash-lite"
+   "rationale": "Mandatory default data retention restricts client work, placing it on hold until compliance and cloud agreements are reviewed.",
+   "updated": "2026-12-22",
+   "model": "gemini/gemini-3.5-flash-lite",
+   "moved": "2026-12-22"
   },
   "gpt-6-2-cyber": {
    "key": "gpt-6-2-cyber",
@@ -3983,6 +3992,7 @@
   "7f37f170fafc",
   "7f620094f3e0",
   "8176e92ea46f",
+  "817f3317d116",
   "820bd24a41c4",
   "84a41c24a3f1",
   "853b24ff0d6e",
@@ -4024,6 +4034,7 @@
   "a8fc84dcded8",
   "a9e589eb2ddb",
   "ae8cfecfa51e",
+  "aeb6ccc70b9b",
   "afe5d96a9d46",
   "b00f82b6db94",
   "b01b9ec457a2",
@@ -4083,41 +4094,41 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-22T08:21:05+00:00",
+ "updated_at": "2026-12-22T20:03:55+00:00",
  "takeaways": {
-  "written_at": "2026-12-22T08:21:05+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:assess|claude-s-constitution:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|model-risk-management-guidance:hold|muse-ai-agent:hold|skydive:trial",
-  "headline": "New frontier models and desktop agents enter testing while security rules tighten",
+  "written_at": "2026-12-22T20:03:55+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:hold|claude-s-constitution:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|model-risk-management-guidance:hold|muse-ai-agent:hold|skydive:trial",
+  "headline": "New frontier models and security rules reshape DPA's research, extraction, and compliance guardrails",
   "items": [
    {
-    "title": "Testing new models for extraction and research",
-    "meaning": "New models could improve complex financial document extraction, fund report analysis, and data quality checks while reducing processing costs. DPA can test these improvements across research and extraction pipelines.",
-    "use": "Run Gemini Decision 2 on 100 financial document classification samples using synthetic data to compare accuracy and token cost against current production models.",
+    "title": "Evaluating frontier models for research and extraction",
+    "meaning": "New models like GPT-6.3 Astra, GPT-6.2 Astra, and Gemini Decision 2 could improve research and document extraction workflows, while data retention rules pause Claude Opus 5.6.",
+    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts to compare cost, speed, and accuracy against current models.",
     "items": [
      "gpt-6-3-astra",
-     "gpt-6-2-astra",
      "claude-opus-5-6",
+     "gpt-6-2-astra",
      "gemini-decision-2"
     ]
    },
    {
-    "title": "Evaluating desktop tools and coding assistants",
-    "meaning": "Desktop control interfaces and coding assistants could automate legacy UI workflows and speed up development, but require careful handling to avoid accidental data leaks or unauthorized access.",
-    "use": "Run Skydive on 10 portal login and statement export tasks using synthetic public portals to evaluate execution speed, reliability, and error handling.",
+    "title": "Managing automation tools and privacy rules",
+    "meaning": "Skydive could automate multi-step tasks in agentic process automation, while Muse AI agent highlights local privacy compliance risks for financial workflows.",
+    "use": "Run Skydive on 10 portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
     "items": [
      "skydive",
-     "claude-code"
+     "muse-ai-agent"
     ]
    },
    {
-    "title": "Tightening security, compliance, and governance controls",
-    "meaning": "Stricter regulatory rules, privacy concerns, and agent malware require tighter security controls, mandatory human oversight, and compliance reviews for all financial data pipelines.",
-    "use": "Inspect all internal repository configuration files and run virus scans before allowing coding assistants or AI agents to ingest external project folders.",
+    "title": "Securing code repositories and model governance",
+    "meaning": "AI Hulud and Claude Code risks require strict security controls, while RBI rules and constitutional safety guide agent governance and compliance.",
+    "use": "Pause new automated pipeline deployments until teams review RBI risk rules to ensure strict kill switches and human oversight.",
     "items": [
      "ai-hulud",
-     "muse-ai-agent",
      "model-risk-management-guidance",
-     "claude-s-constitution"
+     "claude-s-constitution",
+     "claude-code"
     ]
    }
   ],
