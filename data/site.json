@@ -1,65 +1,83 @@
 {
-  "updated_at": "2026-12-22T15:40:48+00:00",
+  "updated_at": "2026-12-22T15:51:31+00:00",
   "lead": {
     "explainer": {
-      "what_it_means": "In practice, more than half of the tasks that build Anthropic’s models are performed by Claude‑powered agents, with researchers only reviewing and approving outputs. This reduces the manual coding and analysis effort required from each researcher and speeds up internal workflows.",
+      "what_it_means": "Researchers used 200 AI agents to construct a 100-million-parameter language model named Loch Ericht over 73 hours without using training or gradient descent. Instead of learning from data, the agents manually derived and explained the model's weights and circuits while communicating via a shared message board.",
       "terms": [
         {
-          "term": "Automation Level 4 (AL4)",
-          "meaning": "A stage where an AI system leads a task end‑to‑end while a human provides high‑level direction and final approval."
+          "term": "Transformer",
+          "meaning": "A type of AI model architecture commonly used for processing sequential data like text."
         },
         {
-          "term": "AI agents",
-          "meaning": "Software entities that can perform tasks such as coding, analysis, or building without step‑by‑step human instruction."
+          "term": "Gradient descent",
+          "meaning": "The method of adjusting model parameters iteratively to minimize errors during training."
         },
         {
-          "term": "R&D Automation Index",
-          "meaning": "Anthropic’s internal metric that tracks the share of research work at each automation level across 542 workstreams."
+          "term": "Weights",
+          "meaning": "The numerical values within a neural network that determine the output based on inputs."
         }
       ],
       "watch_next": []
     },
+    "benchmarks": [
+      {
+        "model": "Loch Ericht",
+        "benchmark": "enwik8",
+        "score": "1,54 бита на байт"
+      },
+      {
+        "model": "Loch Ericht",
+        "benchmark": "BIG-Bench Hard",
+        "score": "около 94%"
+      },
+      {
+        "model": "Loch Ericht",
+        "benchmark": "GSM8K",
+        "score": "28,4%"
+      }
+    ],
     "audiences": {
-      "builders": "Developers can expect more AI‑driven tooling for code generation and research tasks as Anthropic scales agent‑led workflows.",
-      "business": "Executives see AI agents taking on a majority of R&D work, potentially lowering labor costs and accelerating product development.",
-      "investors": "The rapid rise to half‑automation suggests Anthropic’s internal efficiency is improving, which could enhance its competitive position."
+      "builders": "Developers and researchers can examine how 200 Codex agents coordinated to build a 100M-parameter language model by hand without gradient descent.",
+      "business": "Strategy teams can evaluate a new experimental approach to constructing AI models without traditional training data or optimizers.",
+      "investors": "Investors tracking AI research can monitor Vals AI's explorations into alternative, non-training model construction methods."
     },
-    "id": "b112c1053cb7",
-    "headline": "Anthropic reports about half of AI R&D work at Automation Level 4 in November 2026",
-    "summary": "Anthropic says roughly 51% of its internal AI research and development tasks reached Automation Level 4 by late November 2026, up from under 1% in February. At AL4, humans set high‑level goals and supervise while AI agents execute most of the work.",
-    "why_it_matters": "The shift shows AI agents can now lead the majority of complex R&D work, changing how researchers allocate their time and how AI labs manage development pipelines.",
+    "id": "da9bf8af3efc",
+    "headline": "Vals AI builds 100M-parameter language model Loch Ericht by hand using 200 agents",
+    "summary": "Vals AI researcher Geby Jaff detailed an experiment where 200 Codex agents running GPT-Ada built a 100-million-parameter language model named Loch Ericht by hand in 73 hours without training. The model achieved 1.54 bits per byte on the enwik8 dataset, outperforming gzip but trailing a trained GPT-2.",
+    "why_it_matters": "This experiment demonstrates that AI agents can collaboratively construct functional transformer models and solve specific tasks without conventional training datasets or optimizers.",
     "category": "research",
-    "lab": "Anthropic",
-    "model_name": "",
-    "model_type": "",
-    "tags": [],
+    "lab": "Vals AI",
+    "model_name": "Loch Ericht",
+    "model_type": "Language",
+    "tags": [
+      "Vals AI",
+      "Loch Ericht",
+      "Codex",
+      "Language Model",
+      "Research"
+    ],
     "quotes": [],
     "score": 10,
-    "url": "https://techmeme.com/261222/p16",
+    "url": "https://techmeme.com/261222/p24",
     "source_id": "auto-techmeme.com",
     "desk": "",
     "ai_relevance": "core",
-    "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-says-human-supervised-agents-lead-about-half-of-its-ai-rd.webp",
+    "image": "https://resizer.mail.ru/p/b29102bc-e6bc-55bd-aced-8633a4cc24b7/AQAKcPLPs6WY4ISbc4lX7N68YwyPQ5vXUYQTBDyXSqzhQo1IpFwr1KQbKos12zeIW7uIdYHnyI1xuq83KEVsfHmTXFg.jpg",
     "sources": [
       {
-        "url": "https://techmeme.com/261222/p16",
+        "url": "https://techmeme.com/261222/p24",
         "publisher": "techmeme.com",
-        "title": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February (Anthropic)"
+        "title": "AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)"
       },
       {
-        "url": "https://unite.ai/anthropic-says-human-supervised-agents-lead-about-half-of-its-ai-r-and-d",
-        "publisher": "Unite.AI",
-        "title": "Anthropic Says Human-Supervised Agents Lead About Half of Its AI R&D"
+        "url": "https://hi-tech.mail.ru/news/164270-sotni-ii-agentov-za-tri-dnya-sobrali-model-na-100-mln-parametrov",
+        "publisher": "Hi-Tech Mail.ru",
+        "title": "Сотни ИИ-агентов за три дня собрали модель на 100 млн параметров"
       },
       {
-        "url": "https://cryptobriefing.com/anthropic-claude-leads-51-percent-ai-research",
-        "publisher": "Crypto Briefing",
-        "title": "Anthropic says Claude now leads 51% of its AI R&D work"
-      },
-      {
-        "url": "https://officechai.com/ai/a-majority-of-ai-rd-work-at-anthropic-is-now-done-by-ai",
-        "publisher": "OfficeChai",
-        "title": "A Majority Of AI R&D Work At Anthropic Is Now Done By AI"
+        "url": "https://diariobitcoin.com/curiosidades/una-ia-construida-a-mano-por-200-agentes-desafio-los-limites-del-entrenamiento",
+        "publisher": "DiarioBitcoin",
+        "title": "Una IA construida a mano por 200 agentes desafió los límites del entrenamiento"
       }
     ],
     "research": {
@@ -70,50 +88,47 @@
       "trail": [
         {
           "do": "search",
-          "q": "Anthropic AI R D Automation Level 4 November February",
-          "found": "7"
+          "q": "Vals AI Loch Ericht 200 Codex agents GPT Ada",
+          "found": "2"
         },
         {
           "do": "search",
-          "q": "site:anthropic.com AI research update November February Automation Level 4",
-          "found": "8"
+          "q": "Vals AI Loch Ericht",
+          "found": "2"
         },
         {
           "do": "search",
-          "q": "\"Automation Level 4\" Anthropic",
-          "found": "5"
+          "q": "\"Loch Ericht\" Vals AI",
+          "found": "2"
         }
       ],
-      "note": "Multiple independent outlets report on Anthropic's update regarding its AI R&D automation levels reaching Level 4 (~50% or 51% of its AI R&D work) in November, up from under 1% in February.",
+      "note": "The story regarding Vals AI using 200 Codex agents running GPT-Ada to build the 100M-parameter language model Loch Ericht by hand in 73 hours without training is confirmed by multiple tech and news ou",
       "added": [
-        "Unite.AI",
-        "Crypto Briefing",
-        "OfficeChai"
+        "Hi-Tech Mail.ru",
+        "DiarioBitcoin"
       ]
     },
     "editor": {
       "priority": true,
-      "why": "Anthropic hits Level 4 R&D automation with ~50% of tasks handled by agents, marking a major industry milestone.",
+      "why": "Fascinating technical report on using 200 Codex agents to build a 100M-parameter model by hand without training.",
       "dig": true
     },
-    "published_at": "2026-12-22T11:10:00+00:00",
-    "created_at": "2026-12-22T12:51:16+00:00",
-    "thread": "t-9a1e301c2527",
-    "sectors": [],
+    "published_at": "2026-12-22T12:40:01+00:00",
+    "created_at": "2026-12-22T15:51:31+00:00",
+    "sectors": [
+      "software"
+    ],
     "regions": [
       "global"
     ],
     "deal": null,
     "relevance": {
       "builders": 3,
-      "business": 3,
-      "investors": 3
+      "business": 1,
+      "investors": 1
     },
-    "cover": "51%",
-    "trackers": [
-      "agent-safety",
-      "frontier-race"
-    ],
+    "cover": "100M-parameter",
+    "trackers": [],
     "photo_local": true
   },
   "stories": [
@@ -287,7 +302,463 @@
       "trackers": [
         "agent-safety"
       ],
+      "photo_local": true,
+      "explainer": {
+        "what_it_means": "Google DeepMind published a blog post discussing real-time security oversight for AI agents, outlining the importance of securing future AI agent deployments.",
+        "terms": [],
+        "watch_next": [
+          "June 2026"
+        ]
+      }
+    },
+    {
+      "explainer": {
+        "what_it_means": "An Indian nonprofit filed a complaint asking regulators to block Meta's AI assistant Muse on WhatsApp unless rival AI bots are permitted on the platform. Meta previously restricted third-party AI agents from using WhatsApp's Business API shortly before launching Muse in India, where WhatsApp has over 500 million users.",
+        "terms": [
+          {
+            "term": "Antitrust watchdog",
+            "meaning": "A government agency that enforces antitrust laws to prevent anti-competitive business practices and monopolies."
+          },
+          {
+            "term": "AI agent",
+            "meaning": "An AI system that can perform tasks and act on a user's behalf rather than just answering questions."
+          }
+        ],
+        "watch_next": [
+          "The Competition Commission of India is examining the complaint and has acknowledged receipt.",
+          "Government officials will summon Meta executives to discuss the policy of blocking rival AI agents."
+        ]
+      },
+      "audiences": {
+        "builders": "Policy decisions could impact how third-party AI agents integrate with messaging platforms like WhatsApp.",
+        "business": "Meta faces antitrust complaints in India, the UK, the European Union, and Brazil over restricting rival AI assistants on WhatsApp.",
+        "investors": "Regulatory scrutiny and potential restrictions on Meta's Muse in key markets like India could impact its AI distribution strategy."
+      },
+      "id": "8623c0de10b7",
+      "headline": "Indian nonprofit asks antitrust watchdog to block Muse on WhatsApp",
+      "summary": "An Indian nonprofit asked the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp unless rival AI bots are allowed. The complaint follows Meta's restriction of third-party AI agents on WhatsApp in its largest market of over 500 million users.",
+      "why_it_matters": "Meta is facing simultaneous antitrust scrutiny over its AI assistant restrictions from regulators in India, Britain, the European Union, and Brazil.",
+      "category": "policy",
+      "lab": "Meta",
+      "model_name": "Muse",
+      "model_type": "Agent",
+      "tags": [
+        "Meta",
+        "WhatsApp",
+        "Muse",
+        "India",
+        "antitrust"
+      ],
+      "quotes": [
+        {
+          "text": "We hope that this initiative encourages Meta to revisit its practices in the interest of greater consumer choice, fair competition and innovation",
+          "speaker": "Mohit",
+          "speaker_role": "treasurer at Together We Fight Society",
+          "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed"
+        }
+      ],
+      "score": 9,
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "source_id": "techcrunch-ai",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+          "publisher": "TechCrunch AI",
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms",
+          "publisher": "ET Tech",
+          "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents"
+        },
+        {
+          "url": "https://cryptobriefing.com/indian-nonprofit-cci-meta-muse-whatsapp",
+          "publisher": "Crypto Briefing",
+          "title": "Indian nonprofit asks CCI to block Meta’s Muse on WhatsApp unless rival AI assistants return"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 2,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Indian nonprofit competition regulator block Muse WhatsApp rival AI assistants Meta",
+            "found": "10"
+          },
+          {
+            "do": "read",
+            "site": "ET Tech",
+            "url": "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms"
+          },
+          {
+            "do": "read",
+            "site": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/indian-nonprofit-cci-meta-muse-whatsapp"
+          }
+        ],
+        "note": "Multiple reputable outlets (including Economic Times, Crypto Briefing, and TechCrunch) independently report that an Indian nonprofit (Together We Fight Society) has asked the Competition Commission of",
+        "added": [
+          "ET Tech",
+          "Crypto Briefing"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Indian nonprofit petitions competition regulator regarding Meta's Muse on WhatsApp, escalating regulatory scrutiny.",
+        "dig": true
+      },
+      "published_at": "2026-12-22T13:33:18+00:00",
+      "created_at": "2026-12-22T15:51:31+00:00",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "india",
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 0,
+        "business": 3,
+        "investors": 2
+      },
+      "cover": "500 million",
+      "trackers": [
+        "india-ai"
+      ],
       "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "AI startups face high operating costs because running advanced AI models requires expensive computing power from labs like OpenAI, Anthropic, and Alphabet. When users run complex tasks, these computing costs can exceed the revenue generated, leading to negative gross margins.",
+        "terms": [],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers and engineers face increasing compute costs from AI labs when building tools that handle more complex tasks.",
+        "business": "Executives and strategy teams face negative gross margins driven by high AI model and computing costs.",
+        "investors": "Investors are evaluating the sustainability of high AI computing costs and negative gross margins at startups like Rogo, Sierra, Harvey, and Perplexity."
+      },
+      "id": "3d0f75c8cda3",
+      "headline": "AI model costs push startups to negative gross margins",
+      "summary": "High AI model costs pushed startups such as Rogo, Sierra, Harvey, and Perplexity to record negative gross margins. At the end of the third quarter, Rogo's gross margins were negative 167% due to computing power consumed by its AI agent.",
+      "why_it_matters": "While popular startups see surging demand on Wall Street and among users, heavy reliance on computing power from major AI labs creates financial pressure on their balance sheets.",
+      "category": "industry",
+      "lab": "",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "ai startups",
+        "gross margins",
+        "compute costs",
+        "rogo"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261222/p25",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://news-cdn.bindg.com/indg/assets/news/images/Fallback-image.webp",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261222/p25",
+          "publisher": "techmeme.com",
+          "title": "Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive (Bloomberg)"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/tech-startups-confront-the-cost-of-ai-powered-growth",
+          "publisher": "Bloomberg Law News",
+          "title": "Tech Startups Confront the Cost of AI-Powered Growth"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Bloomberg AI model costs Sierra Harvey Perplexity Rogo negative gross margins",
+            "found": "0"
+          },
+          {
+            "do": "search",
+            "q": "Bloomberg Sierra Harvey Perplexity Rogo negative gross margins",
+            "found": "1"
+          },
+          {
+            "do": "search",
+            "q": "Bloomberg Tech Startups Confront the Cost of AI Powered Growth Sierra Harvey Perplexity Ro",
+            "found": "1"
+          }
+        ],
+        "note": "The Bloomberg report on AI startups like Sierra, Harvey, Perplexity, and Rogo facing high AI model costs and gross margin challenges is confirmed by Bloomberg Law and indexed on Techmeme.",
+        "added": [
+          "Bloomberg Law News"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Bloomberg report reveals negative gross margins for high-profile AI startups driven by model costs.",
+        "dig": true
+      },
+      "published_at": "2026-12-22T13:01:40+00:00",
+      "created_at": "2026-12-22T15:51:31+00:00",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 1,
+        "business": 3,
+        "investors": 3
+      },
+      "cover": "negative 167%",
+      "trackers": [
+        "ai-money"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Researchers used 200 AI agents to construct a 100-million-parameter language model named Loch Ericht over 73 hours without using training or gradient descent. Instead of learning from data, the agents manually derived and explained the model's weights and circuits while communicating via a shared message board.",
+        "terms": [
+          {
+            "term": "Transformer",
+            "meaning": "A type of AI model architecture commonly used for processing sequential data like text."
+          },
+          {
+            "term": "Gradient descent",
+            "meaning": "The method of adjusting model parameters iteratively to minimize errors during training."
+          },
+          {
+            "term": "Weights",
+            "meaning": "The numerical values within a neural network that determine the output based on inputs."
+          }
+        ],
+        "watch_next": []
+      },
+      "benchmarks": [
+        {
+          "model": "Loch Ericht",
+          "benchmark": "enwik8",
+          "score": "1,54 бита на байт"
+        },
+        {
+          "model": "Loch Ericht",
+          "benchmark": "BIG-Bench Hard",
+          "score": "около 94%"
+        },
+        {
+          "model": "Loch Ericht",
+          "benchmark": "GSM8K",
+          "score": "28,4%"
+        }
+      ],
+      "audiences": {
+        "builders": "Developers and researchers can examine how 200 Codex agents coordinated to build a 100M-parameter language model by hand without gradient descent.",
+        "business": "Strategy teams can evaluate a new experimental approach to constructing AI models without traditional training data or optimizers.",
+        "investors": "Investors tracking AI research can monitor Vals AI's explorations into alternative, non-training model construction methods."
+      },
+      "id": "da9bf8af3efc",
+      "headline": "Vals AI builds 100M-parameter language model Loch Ericht by hand using 200 agents",
+      "summary": "Vals AI researcher Geby Jaff detailed an experiment where 200 Codex agents running GPT-Ada built a 100-million-parameter language model named Loch Ericht by hand in 73 hours without training. The model achieved 1.54 bits per byte on the enwik8 dataset, outperforming gzip but trailing a trained GPT-2.",
+      "why_it_matters": "This experiment demonstrates that AI agents can collaboratively construct functional transformer models and solve specific tasks without conventional training datasets or optimizers.",
+      "category": "research",
+      "lab": "Vals AI",
+      "model_name": "Loch Ericht",
+      "model_type": "Language",
+      "tags": [
+        "Vals AI",
+        "Loch Ericht",
+        "Codex",
+        "Language Model",
+        "Research"
+      ],
+      "quotes": [],
+      "score": 10,
+      "url": "https://techmeme.com/261222/p24",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://resizer.mail.ru/p/b29102bc-e6bc-55bd-aced-8633a4cc24b7/AQAKcPLPs6WY4ISbc4lX7N68YwyPQ5vXUYQTBDyXSqzhQo1IpFwr1KQbKos12zeIW7uIdYHnyI1xuq83KEVsfHmTXFg.jpg",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261222/p24",
+          "publisher": "techmeme.com",
+          "title": "AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)"
+        },
+        {
+          "url": "https://hi-tech.mail.ru/news/164270-sotni-ii-agentov-za-tri-dnya-sobrali-model-na-100-mln-parametrov",
+          "publisher": "Hi-Tech Mail.ru",
+          "title": "Сотни ИИ-агентов за три дня собрали модель на 100 млн параметров"
+        },
+        {
+          "url": "https://diariobitcoin.com/curiosidades/una-ia-construida-a-mano-por-200-agentes-desafio-los-limites-del-entrenamiento",
+          "publisher": "DiarioBitcoin",
+          "title": "Una IA construida a mano por 200 agentes desafió los límites del entrenamiento"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Vals AI Loch Ericht 200 Codex agents GPT Ada",
+            "found": "2"
+          },
+          {
+            "do": "search",
+            "q": "Vals AI Loch Ericht",
+            "found": "2"
+          },
+          {
+            "do": "search",
+            "q": "\"Loch Ericht\" Vals AI",
+            "found": "2"
+          }
+        ],
+        "note": "The story regarding Vals AI using 200 Codex agents running GPT-Ada to build the 100M-parameter language model Loch Ericht by hand in 73 hours without training is confirmed by multiple tech and news ou",
+        "added": [
+          "Hi-Tech Mail.ru",
+          "DiarioBitcoin"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Fascinating technical report on using 200 Codex agents to build a 100M-parameter model by hand without training.",
+        "dig": true
+      },
+      "published_at": "2026-12-22T12:40:01+00:00",
+      "created_at": "2026-12-22T15:51:31+00:00",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 1,
+        "investors": 1
+      },
+      "cover": "100M-parameter",
+      "trackers": [],
+      "photo_local": true
+    },
+    {
+      "audiences": {
+        "builders": "Builders face potential restrictions on advanced American technology and pressure for the Netherlands and Japan to tighten curbs.",
+        "business": "International businesses and allies face tougher rules for buying advanced American technology under the pending legislation.",
+        "investors": "Valuations and market access are affected as trade barriers rise around advanced AI chips and equipment."
+      },
+      "id": "bf0c5694ebf1",
+      "headline": "EU, Japan, and China criticize US chip export legislation",
+      "summary": "The European Union, Japan, and China criticized new United States chip export bills that await President Trump's approval. European Commission President Ursula von der Leyen urged the US and Europe to find common ground before the law is enforced.",
+      "why_it_matters": "The international criticism highlights geopolitical friction over American trade restrictions that could compel allied nations like Japan and the Netherlands to align their own export curbs.",
+      "category": "policy",
+      "lab": "",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "chips",
+        "export controls",
+        "EU",
+        "Japan",
+        "China"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261222/p22",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": null,
+      "sources": [
+        {
+          "url": "https://techmeme.com/261222/p22",
+          "publisher": "techmeme.com",
+          "title": "The EU, Japan, and China criticize the US chip export bills; Ursula von der Leyen urges the US and Europe to \"find common ground\" before the law is enforced (New York Times)"
+        },
+        {
+          "url": "https://nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+          "publisher": "The New York Times",
+          "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs"
+        },
+        {
+          "url": "https://msn.com/en-nz/news/other/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink/ar-AA2k5Dlm",
+          "publisher": "Euronews on MSN",
+          "title": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink"
+        },
+        {
+          "url": "https://firstpost.com/business/us-house-chips-export-bill-nvidia-china-japan-netherlands-14068178.html",
+          "publisher": "Firstpost",
+          "title": "US House passes chips export bill that could force Japan, Netherlands to tighten China curbs"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "unconfirmed",
+        "trail": [
+          {
+            "do": "search",
+            "q": "EU Japan China criticize US chip export bills Ursula von der Leyen",
+            "found": "8"
+          },
+          {
+            "do": "read",
+            "site": "Euronews on MSN",
+            "url": "https://msn.com/en-nz/news/other/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink/ar-AA2k5Dlm"
+          }
+        ],
+        "note": "Multiple reputable outlets including The New York Times, Euronews, Firstpost, and DW confirm that the EU, Japan, and China have criticized the new US chip export bills/restrictions, and Ursula von der",
+        "added": [
+          "The New York Times",
+          "Euronews on MSN",
+          "Firstpost",
+          "DW on MSN"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Global diplomatic pushback against US chip export legislation from the EU, Japan, and China."
+      },
+      "published_at": "2026-12-22T12:15:02+00:00",
+      "created_at": "2026-12-22T15:51:31+00:00",
+      "thread": "t-a1a993cb90a5",
+      "sectors": [],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 0,
+        "business": 3,
+        "investors": 2
+      },
+      "cover": "US",
+      "explainer": null,
+      "trackers": [
+        "us-china"
+      ],
+      "stock_tried": "2026-12-22T15:51:31+00:00"
     },
     {
       "explainer": {
@@ -6308,476 +6779,6 @@
         "ai-money"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Noetra, a Japanese consortium backed by companies like SoftBank, Sony, and Honda, has released its first two large language models as part of a project aimed at building multimodal AI for robots. The released models are text-only foundation models—specifically the Noetra-110B dense model and the Noetra-226B-A20B mixture-of-experts model—rather than the finished physical AI systems promised on their roadmap. Access is restricted to qualifying non-commercial Japanese organizations running the models locally.",
-        "terms": [
-          {
-            "term": "Mixture-of-experts",
-            "meaning": "A model design that uses only a portion of its parameters for each input, improving efficiency."
-          },
-          {
-            "term": "Physical AI",
-            "meaning": "AI embedded in robots and other real-world operating systems."
-          },
-          {
-            "term": "Context window",
-            "meaning": "The amount of data a model can process at one time."
-          }
-        ],
-        "watch_next": [
-          "Review and approval process for organizations applying to access and run the Noetra models.",
-          "Future integration of images, video, and audio into the FRONTia physical AI project."
-        ]
-      },
-      "audiences": {
-        "builders": "Developers and engineers can apply to run Noetra's two newly released text-based foundation models (Noetra-110B and Noetra-226B-A20B) in their own environments using trained parameters supplied free of charge after review.",
-        "business": "Japanese corporations and organizations meeting eligibility criteria can use the models for non-commercial work within Japan, excluding commercial deployments, individuals, and overseas offices.",
-        "investors": "The government-backed Noetra consortium, led by SoftBank, Sony, and Honda, is funding development of domestic multimodal foundation models for physical AI systems and robots."
-      },
-      "id": "451a8c26b616",
-      "headline": "Japan's Noetra consortium releases two text-only AI foundation models",
-      "summary": "Japanese AI consortium Noetra released two text-only foundation models, Noetra-110B and Noetra-226B-A20B, as the initial phase of a government-backed project targeting multimodal AI for robots. Free access is restricted to qualifying non-commercial organizations within Japan.",
-      "why_it_matters": "While the models show strong Japanese instruction-following and safety performance, they trail competitors on STEM benchmarks like GPQA Diamond, highlighting specific areas for improvement in technical reasoning.",
-      "category": "models",
-      "lab": "Noetra",
-      "model_name": "Noetra-110B and Noetra-226B-A20B",
-      "model_type": "Language",
-      "tags": [
-        "Noetra",
-        "SoftBank",
-        "Sony",
-        "Honda",
-        "Foundation Models"
-      ],
-      "quotes": [],
-      "score": 10,
-      "url": "https://techmeme.com/261220/p6",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/noetra-opens-applications-for-first-frontia-language-models.webp",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261220/p6",
-          "publisher": "techmeme.com",
-          "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)"
-        },
-        {
-          "url": "https://unite.ai/noetra-opens-applications-for-first-frontia-language-models",
-          "publisher": "Unite.AI",
-          "title": "Noetra Opens Applications for First FRONTia Language Models"
-        },
-        {
-          "url": "https://itmedia.co.jp/aiplus/article/2612/18/2000004177",
-          "publisher": "ITmedia",
-          "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で（1/2 ページ）"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Noetra Japanese sovereign AI consortium SoftBank Sony Honda",
-            "found": "1"
-          },
-          {
-            "do": "search",
-            "q": "Noetra SoftBank Sony Honda foundation models",
-            "found": "10"
-          },
-          {
-            "do": "search",
-            "q": "\"Noetra\" Qwen3",
-            "found": "8"
-          }
-        ],
-        "note": "Noetra, the Japanese sovereign AI consortium backed by SoftBank, Sony, Honda, and others, has released its first foundation models under the FRONTia project, specifically targeting physical AI applica",
-        "added": [
-          "Unite.AI",
-          "ITmedia"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Japanese sovereign AI consortium releases physical foundation models outperforming Qwen3.",
-        "dig": true
-      },
-      "published_at": "2026-12-20T06:30:01+00:00",
-      "created_at": "2026-12-20T06:51:03+00:00",
-      "sectors": [],
-      "regions": [
-        "asia_pacific"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 1,
-        "investors": 0
-      },
-      "cover": "Noetra-110B",
-      "trackers": [
-        "frontier-race"
-      ],
-      "photo_failed": true,
-      "stock_tried": "2026-12-20T06:51:03+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:cd7b48cd-a3ec-4150-8eff-15063e37c476",
-        "by": "Phasmatisnox",
-        "license": "CC BY 3.0",
-        "page": "https://commons.wikimedia.org/w/index.php?curid=79553342",
-        "via": "Wikimedia"
-      }
-    },
-    {
-      "explainer": {
-        "what_it_means": "Palo Alto Networks is buying Clutch Security to add tools that discover, map, and secure the digital credentials and permissions used by AI agents across corporate systems. This technology helps companies maintain visibility over automated software tools and control their access to cloud environments and SaaS applications.",
-        "terms": [
-          {
-            "term": "Non-human identities",
-            "meaning": "Digital credentials like tokens, API keys, and service accounts used by software systems and AI agents rather than people."
-          },
-          {
-            "term": "Shadow AI",
-            "meaning": "Unauthorized use of AI applications within a company without IT or security department approval."
-          },
-          {
-            "term": "Identity Lineage Graph",
-            "meaning": "A graph-based feature helping security teams trace credentials to their origin, associated users, and access permissions."
-          }
-        ],
-        "watch_next": [
-          "The transaction is expected to close in Palo Alto’s fiscal third quarter of 2027, pending the usual closing conditions."
-        ]
-      },
-      "audiences": {
-        "builders": "Palo Alto Networks is integrating Clutch Security tech into Prisma AIRS and Idira APIs and security platforms for agent discovery and identity management.",
-        "business": "Palo Alto Networks is acquiring Clutch Security, an Israeli startup focused on non-human identities and AI agent credentials, reported at around $500M.",
-        "investors": "Palo Alto Networks is acquiring Clutch Security, which has raised $28.5 million since its late 2023 founding, in a reported ~$500M deal expected to close in fiscal Q3 2027."
-      },
-      "id": "2fd0c65ff55e",
-      "headline": "Palo Alto Networks agrees to acquire Clutch Security",
-      "summary": "Palo Alto Networks announced plans to acquire Israeli startup Clutch Security to secure AI agents' credentials in a deal reportedly valued at around $500 million. Founded in late 2023, Clutch develops technology for mapping non-human identities and access permissions across cloud and SaaS environments.",
-      "why_it_matters": "The deal highlights how major cybersecurity firms are racing to incorporate specialized tools for managing non-human identities as AI agents gain deeper access to enterprise software.",
-      "category": "industry",
-      "lab": "Palo Alto Networks",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Palo Alto Networks",
-        "Clutch Security",
-        "Cybersecurity",
-        "AI agents",
-        "Acquisitions"
-      ],
-      "quotes": [
-        {
-          "text": "Joining Palo Alto Networks will allow us to pair our discovery and Identity Lineage with the real-time protection inside Prisma AIRS, bringing comprehensive agent security to the world’s largest enterprises.",
-          "speaker": "Ofir Har-Chen",
-          "speaker_role": "Clutch co-founder and CEO",
-          "source_url": "https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks"
-        }
-      ],
-      "score": 9,
-      "url": "https://techmeme.com/261220/p3",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2024/07/30/S111kB9NIYC/S111kB9NIYC_0_174_2500_1408_0_large.jpg",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261220/p3",
-          "publisher": "techmeme.com",
-          "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech)"
-        },
-        {
-          "url": "https://calcalistech.com/ctechnews/article/46krmv61s",
-          "publisher": "CTech",
-          "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal"
-        },
-        {
-          "url": "https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks",
-          "publisher": "SecurityWeek",
-          "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Palo Alto Networks Clutch Security 500M Meir Orbach CTech",
-            "found": "3"
-          },
-          {
-            "do": "read",
-            "site": "CTech",
-            "url": "https://calcalistech.com/ctechnews/article/46krmv61s"
-          }
-        ],
-        "note": "The acquisition of Israeli startup Clutch Security by Palo Alto Networks for approximately $500M is reported and confirmed by reputable tech and cybersecurity news outlets including CTech (Calcalist) ",
-        "added": [
-          "CTech",
-          "SecurityWeek"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Palo Alto Networks acquires agent credential security startup Clutch Security for ~$500M.",
-        "dig": true
-      },
-      "published_at": "2026-12-20T06:05:02+00:00",
-      "created_at": "2026-12-20T06:51:03+00:00",
-      "thread": "t-96b909c982d5",
-      "sectors": [
-        "cybersecurity"
-      ],
-      "regions": [
-        "us"
-      ],
-      "deal": {
-        "type": "acquisition",
-        "company": "Palo Alto Networks",
-        "amount": "around $500 million",
-        "usd": 500000000.0
-      },
-      "relevance": {
-        "builders": 2,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "$500 million",
-      "trackers": [
-        "ai-money"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Microsoft AI CEO Mustafa Suleyman stated that artificial intelligence will cause significant job displacement in the coming years. He suggested that higher taxes and wealth redistribution, including a form of basic income, will be required to ease the transition and support affected workers.",
-        "terms": [
-          {
-            "term": "Universal Basic Income (UBI)",
-            "meaning": "A regular government cash payment given to all citizens regardless of employment status."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "business": "Microsoft AI CEO Mustafa Suleyman argued that higher taxes and redistribution are necessary to address AI-driven job displacement.",
-        "investors": "Microsoft is spending heavily on the technology Suleyman expects to cause labor disruption."
-      },
-      "id": "833c2e78dd82",
-      "headline": "Higher taxes and redistribution only viable answer to AI job displacement: Suleyman",
-      "summary": "Microsoft AI CEO Mustafa Suleyman stated that artificial intelligence will cause massive job displacement over the next five to 20 years. He argued that higher taxes and wealth redistribution are necessary to fund a universal basic income and ease the burden on workers.",
-      "why_it_matters": "Calls for universal basic income typically originate from economists, activists, or politicians rather than executives leading major artificial intelligence companies.",
-      "category": "voices",
-      "lab": "Microsoft",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Mustafa Suleyman",
-        "Microsoft AI",
-        "Universal Basic Income",
-        "AI job displacement",
-        "taxation"
-      ],
-      "quotes": [
-        {
-          "text": "The only answer that is viable in that situation is tax. There can only be a redistribution to ease the suffering and the burden, the transition",
-          "speaker": "Mustafa Suleyman",
-          "speaker_role": "Microsoft AI CEO",
-          "source_url": "https://livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
-        }
-      ],
-      "score": 9,
-      "url": "https://livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
-      "source_id": "mint-tech",
-      "desk": "india",
-      "ai_relevance": "core",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/18/600x338/tech4_1734536476058_1734536482186.png",
-      "sources": [
-        {
-          "url": "https://livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
-          "publisher": "Mint Technology",
-          "title": "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman"
-        },
-        {
-          "url": "https://cryptobriefing.com/microsoft-ai-ceo-suleyman-ubi-taxes",
-          "publisher": "Crypto Briefing",
-          "title": "Microsoft AI CEO Mustafa Suleyman says higher taxes should fund UBI as AI displaces jobs"
-        },
-        {
-          "url": "https://newsbytesapp.com/news/science/mustafa-suleyman-calls-for-taxes-to-fund-basic-income/tldr",
-          "publisher": "NewsBytes",
-          "title": "Mustafa Suleyman calls for taxes to fund basic income"
-        },
-        {
-          "url": "https://msn.com/en-us/money/technology/microsoft-s-ai-chief-says-you-ll-live-like-a-millionaire-in-a-decade-but-first-inequality-is-gonna-get-worse/ar-AA2jT6ZL",
-          "publisher": "Benzinga on MSN",
-          "title": "Microsoft's AI chief says you'll live like a millionaire in a decade. But first, inequality is 'gonna get worse'"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Mustafa Suleyman higher taxes redistribution AI job displacement Microsoft AI CEO",
-            "found": "4"
-          },
-          {
-            "do": "read",
-            "site": "Crypto Briefing",
-            "url": "https://cryptobriefing.com/microsoft-ai-ceo-suleyman-ubi-taxes"
-          }
-        ],
-        "note": "Independent reputable outlets (Crypto Briefing, NewsBytes, ANI, Benzinga) have reported on Microsoft AI CEO Mustafa Suleyman's comments regarding higher taxes, redistribution, and universal basic inco",
-        "added": [
-          "Crypto Briefing",
-          "NewsBytes",
-          "Benzinga on MSN"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Mustafa Suleyman's stark warning on AI job displacement and UBI/wealth redistribution.",
-        "dig": true
-      },
-      "published_at": "2026-12-20T03:29:39+00:00",
-      "created_at": "2026-12-20T03:51:16+00:00",
-      "sectors": [
-        "finance",
-        "government"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 0,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "five to 20 year",
-      "trackers": [],
-      "photo_local": true
-    },
-    {
-      "id": "afa9b6ad482c",
-      "headline": "Ethan Mollick highlights AI use in healthcare and finance",
-      "summary": "Ethan Mollick stated that many extended families have a story of a family member whose medical issue was caught by a large language model. He also suggested that future positive AI stories will involve money saved by an agent.",
-      "why_it_matters": "This perspective highlights the growing anecdotal integration of AI tools into everyday personal and financial matters.",
-      "category": "voices",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "ethan-mollick",
-        "healthcare",
-        "ai-agents"
-      ],
-      "quotes": [
-        {
-          "text": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM.",
-          "speaker": "Ethan Mollick",
-          "speaker_role": "Author",
-          "source_url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y"
-        }
-      ],
-      "score": 8,
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y",
-      "source_id": "bluesky",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y",
-          "publisher": "Ethan Mollick on Bluesky",
-          "title": "Ethan Mollick: I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM.…"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "unconfirmed",
-        "why": "top",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Ethan Mollick LLM medical issue family story",
-            "found": "1"
-          },
-          {
-            "do": "search",
-            "q": "Ethan Mollick medical issue caught by an LLM",
-            "found": "2"
-          },
-          {
-            "do": "search",
-            "q": "Mollick medical issue caught by an LLM",
-            "found": "0"
-          }
-        ],
-        "note": "The claim is a direct quote from Ethan Mollick's social media post on Bluesky, but there are no independent journalistic reports or secondary sources covering this specific observation as an external ",
-        "added": []
-      },
-      "editor": {
-        "priority": true,
-        "why": "Ethan Mollick on the growing trend of LLMs catching critical medical issues in families."
-      },
-      "published_at": "2026-12-20T01:31:14.395000+00:00",
-      "created_at": "2026-12-20T03:51:16+00:00",
-      "thread": "t-d4d8877f4d66",
-      "sectors": [
-        "healthcare",
-        "finance"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 1,
-        "business": 2,
-        "investors": 2
-      },
-      "audiences": {
-        "builders": "Ethan Mollick highlights growing anecdotal integration of LLMs in catching medical issues and saving money through agents.",
-        "business": "Ethan Mollick points to the practical integration of AI tools in healthcare and finance as early indicators of real-world consumer value.",
-        "investors": "Ethan Mollick's observations highlight the everyday consumer and financial integration of LLM tools."
-      },
-      "cover": "Ethan Mollick",
-      "explainer": {
-        "what_it_means": "Artificial intelligence tools like large language models are increasingly being used to help catch medical issues and assist in healthcare and finance. In practice, this means families may benefit from AI catching health problems early or helping save money through automated agents.",
-        "terms": [],
-        "watch_next": []
-      },
-      "trackers": [],
-      "stock_tried": "2026-12-20T03:51:16+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:31303a61-70e0-4d59-ad59-e0c7c7958c78",
-        "by": "libraryofcongress",
-        "license": "CC0",
-        "page": "https://www.rawpixel.com/image/6306949/mt-sinai-hospital-radiation-treatment-new-york",
-        "via": "Rawpixel"
-      }
     }
   ],
   "voices": [
@@ -6929,6 +6930,14 @@
       "guest": "Clem Delangue, Hugging Face CEO"
     },
     {
+      "id": "jYb8SDka3aw",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "channel": "Lenny's Podcast",
+      "published": "2026-12-22T13:30:00+00:00",
+      "blurb": "Jack Brody discusses Suno's growth and the emergence of a new AI-driven creator economy.",
+      "guest": "<span>Jack Brody, Chief Product Officer at Suno</span>"
+    },
+    {
       "id": "Lhz1Sd8bnlo",
       "title": "Hugging Face CEO: Why We Chose to Join Nvidia",
       "channel": "Big Technology Podcast",
@@ -6953,14 +6962,6 @@
       "guest": "Mike Cannon-Brookes, Atlassian CEO"
     },
     {
-      "id": "VulNGheboo4",
-      "title": "AWS CEO: Should Powerful AI Models Be Open Source?",
-      "channel": "Big Technology Podcast",
-      "published": "2026-12-12T16:48:28+00:00",
-      "blurb": "AWS CEO discusses the debate around open-source AI models on the Big Technology Podcast.",
-      "guest": "AWS CEO"
-    },
-    {
       "id": "Ghu6Od2nCuA",
       "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "channel": "Lex Fridman",
@@ -6970,12 +6971,12 @@
     }
   ],
   "briefing": {
-    "written_at": "2026-12-22T12:51:16+00:00",
-    "one_line": "Anthropic launched Claude 5.6 models with safety delays and self-improvement timelines, while OpenAI released GPT-6.2 Cyber and Meta expanded its Muse AI agent.",
+    "written_at": "2026-12-22T15:51:31+00:00",
+    "one_line": "Anthropic released Claude 5.6 models with safety delays and self-improvement projections, while new model releases and agent networks advanced across the industry.",
     "themes": [
       {
-        "title": "Anthropic launches Claude 5.6 and details safety limits",
-        "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with 3D build tools, while delaying Opus 5.6 to enhance biology safeguards and detailing its multi-stage alignment limits. The lab also reported that about half of its internal AI R&D reached Automation Level 4, completed a speed-limit pilot for Model 8, and projected recursive self-improvement by mid-2027.",
+        "title": "Anthropic releases Claude 5.6 models",
+        "text": "Anthropic launched its Claude Opus 5.6 and Sonnet 5.6 models featuring improved coding and spatial capabilities, while delaying Opus 5.6 to strengthen biology safeguards. The lab also reported that half of its internal AI research reached Automation Level 4 and projected self-improving AI by mid-2027.",
         "stories": [
           {
             "id": "4600b918ad26",
@@ -7001,63 +7002,74 @@
             "id": "b112c1053cb7",
             "headline": "Anthropic reports about half of AI R&D work at Automation Level 4 in November 2026",
             "url": "https://techmeme.com/261222/p16"
-          },
-          {
-            "id": "7238a75466f3",
-            "headline": "Anthropic details Claude safety training, admits testing limits",
-            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms"
           }
         ]
       },
       {
-        "title": "OpenAI and Meta expand agent tools",
-        "text": "OpenAI released its GPT-6.2 Cyber model for vetted security teams alongside a new Voyager early-access program featuring GPT-Ada. Meanwhile, Meta launched its Muse Network to allow personal Muse agents to communicate and coordinate, drawing privacy concerns over its data access in India.",
+        "title": "New model releases and agent experiments",
+        "text": "Prime Intellect Team released the 284-billion-parameter Intellect-4 open-weight model, and Kimi Moonshot introduced Kimi K3.2 Flash. Meanwhile, researchers built a 100-million-parameter language model by hand using 200 agents without training.",
         "stories": [
           {
-            "id": "6d7f51d51a1d",
-            "headline": "OpenAI releases GPT-6.2 Cyber for vetted security teams",
-            "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
+            "id": "ccd16fd03871",
+            "headline": "Prime Intellect Team releases 284B‑parameter Intellect‑4 model",
+            "url": "https://arxiv.org/abs/2612.35428"
           },
           {
-            "id": "6c6bf9729b70",
-            "headline": "OpenAI launches Voyager program to give businesses early model access",
-            "url": "https://openai.com/index/voyager"
+            "id": "8ad8a17236cc",
+            "headline": "Kimi K3.2 Flash matches K3.1 Pro with 43 score on Artificial Analysis Intelligence Index",
+            "url": "https://techmeme.com/261222/p3"
+          },
+          {
+            "id": "da9bf8af3efc",
+            "headline": "Vals AI builds 100M-parameter language model Loch Ericht by hand using 200 agents",
+            "url": "https://techmeme.com/261222/p24"
+          }
+        ]
+      },
+      {
+        "title": "Meta launches Muse Network agent features",
+        "text": "Meta introduced Muse Network to let personal AI agents communicate and coordinate across WhatsApp. The assistant faced an antitrust complaint in India and scrutiny from legal experts regarding privacy and data access.",
+        "stories": [
+          {
+            "id": "0fb05fe4c4ec",
+            "headline": "Meta launches Muse Network to let AI agents communicate and coordinate",
+            "url": "https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+          },
+          {
+            "id": "8623c0de10b7",
+            "headline": "Indian nonprofit asks antitrust watchdog to block Muse on WhatsApp",
+            "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed"
           },
           {
             "id": "348713c1d368",
             "headline": "Legal experts raise privacy and consent concerns over Meta's Muse AI agent in India",
             "url": "https://livemint.com/technology/tech-news/trust-meta-muse-ai-agent-tests-india-consent-payment-rules-11797823838582.html"
-          },
-          {
-            "id": "0fb05fe4c4ec",
-            "headline": "Meta launches Muse Network to let AI agents communicate and coordinate",
-            "url": "https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
           }
         ]
       },
       {
-        "title": "Startups consolidate as commerce agents grow",
-        "text": "Training data startup Micro1 acquired open-source coding platform OpenHands for over $100 million, and agent platform Earendil raised a $25 million seed round. Additionally, Amazon partnered with Instinct to bring AI shopping to messaging apps via the Shopping Model Context Protocol, while ASML noted potential China service limits under the US MATCH Act.",
+        "title": "Startup margins, acquisitions, and trade policies",
+        "text": "High AI model costs pushed several prominent startups to record negative gross margins. In industry developments, Micro1 acquired OpenHands for over $100 million, and international critics pushed back against new US chip export legislation.",
         "stories": [
+          {
+            "id": "3d0f75c8cda3",
+            "headline": "AI model costs push startups to negative gross margins",
+            "url": "https://techmeme.com/261222/p25"
+          },
           {
             "id": "7622a6430524",
             "headline": "Micro1 acquires AI coding startup OpenHands for over $100M",
             "url": "https://techmeme.com/261221/p33"
           },
           {
-            "id": "db275b75280f",
-            "headline": "Earendil raises $25M seed and releases Pi Roam for shared AI agents",
-            "url": "https://techmeme.com/261221/p31"
-          },
-          {
-            "id": "45919f18e2cf",
-            "headline": "Amazon partners with Instinct to bring AI shopping to messaging apps",
-            "url": "https://techmeme.com/261221/p27"
-          },
-          {
             "id": "c81e60dcb7c3",
             "headline": "ASML says MATCH Act will not change operations now but could limit China service",
             "url": "https://techmeme.com/261222/p9"
+          },
+          {
+            "id": "bf0c5694ebf1",
+            "headline": "EU, Japan, and China criticize US chip export legislation",
+            "url": "https://techmeme.com/261222/p22"
           }
         ]
       }
@@ -7065,8 +7077,8 @@
     "from_stories": 20
   },
   "plan": {
-    "focus": "Anthropic reports 50% AI R&D automation as chip curbs pass and Indian antitrust targets WhatsApp AI restrictions.",
-    "updated_at": "2026-12-22T12:51:16+00:00",
+    "focus": "Meta faces antitrust and regulatory pressure in India over WhatsApp AI agent integration, while AI startup margins and agentic coding evolve rapidly.",
+    "updated_at": "2026-12-22T15:51:31+00:00",
     "thin_areas": [
       "AI in India",
       "deals and business"
@@ -7076,7 +7088,7 @@
     "steps": 1,
     "found": 0,
     "research_budget": 4,
-    "reasoning": "Focusing on Anthropic's staggering R&D automation metrics, the 'software singularity' claims, major regulatory actions in India regarding WhatsApp AI, and severe semiconductor trade curbs.",
+    "reasoning": "We are prioritizing significant developments in AI agent integration antitrust (India/Meta), startup unit economics, agent-driven model construction, and geopolitical chip policy.",
     "log": [
       {
         "step": 1,
@@ -7315,6 +7327,41 @@
       ]
     },
     {
+      "id": "t-a1a993cb90a5",
+      "title": "US chip curbs and China silicon curtain warning",
+      "updated_at": "2026-12-22T12:15:02+00:00",
+      "stories": [
+        {
+          "id": "bf0c5694ebf1",
+          "headline": "EU, Japan, and China criticize US chip export legislation",
+          "url": "https://techmeme.com/261222/p22",
+          "published_at": "2026-12-22T12:15:02+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "3b069da0863c",
+          "headline": "China warns of 'silicon curtain' as US Senate passes new chip curbs",
+          "url": "https://techmeme.com/261221/p17",
+          "published_at": "2026-12-21T11:10:00+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "db5b99f195f6",
+          "headline": "US chip and distillation curbs widen China AI model gap, stocks tumble",
+          "url": "https://techmeme.com/261221/p12",
+          "published_at": "2026-12-21T09:30:55+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "b63023b25912",
+          "headline": "SMIC co-founder says China chip gap with TSMC is widening",
+          "url": "https://techmeme.com/261214/p8",
+          "published_at": "2026-12-14T06:40:00+00:00",
+          "category": "industry"
+        }
+      ]
+    },
+    {
       "id": "t-9a1e301c2527",
       "title": "Anthropic workforce and AI agent automation metrics",
       "updated_at": "2026-12-22T11:10:00+00:00",
@@ -7332,27 +7379,6 @@
           "url": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
           "published_at": "2026-12-16T12:28:10+00:00",
           "category": "industry"
-        }
-      ]
-    },
-    {
-      "id": "t-e759fc609888",
-      "title": "ASML warns US MATCH Act ecosystem disruption",
-      "updated_at": "2026-12-22T09:25:04+00:00",
-      "stories": [
-        {
-          "id": "c81e60dcb7c3",
-          "headline": "ASML says MATCH Act will not change operations now but could limit China service",
-          "url": "https://techmeme.com/261222/p9",
-          "published_at": "2026-12-22T09:25:04+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "28581a0a203e",
-          "headline": "ASML warns US MATCH Act will cause wider semiconductor ecosystem disruption",
-          "url": "https://techmeme.com/261209/p25",
-          "published_at": "2026-12-09T12:40:02+00:00",
-          "category": "policy"
         }
       ]
     }
@@ -7910,7 +7936,7 @@
     }
   ],
   "stats": {
-    "stories_this_month": 678,
+    "stories_this_month": 682,
     "model_releases_this_month": 103,
     "labs_tracked": 69
   }
