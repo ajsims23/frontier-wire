@@ -3788,6 +3788,52 @@
    "rationale": "Evolving vendor policies on security-focused models must be reviewed under internal AI governance guidelines to ensure compliance and safe adoption.",
    "updated": "2026-12-21",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "muse-ai-agent": {
+   "key": "muse-ai-agent",
+   "name": "Muse AI agent",
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "from": "",
+     "to": "hold",
+     "why": "Highlights strict compliance risks under Indian data privacy laws when building autonomous agents that handle sensitive financial data or multi-step enterprise workflows."
+    }
+   ],
+   "evidence": [
+    "348713c1d368"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "agents",
+   "rationale": "Highlights strict compliance risks under Indian data privacy laws when building autonomous agents that handle sensitive financial data or multi-step enterprise workflows.",
+   "updated": "2026-12-22",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "voxtral-3-1": {
+   "key": "voxtral-3-1",
+   "name": "Voxtral 3.1",
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "from": "",
+     "to": "assess",
+     "why": "Self-hosted multilingual speech models could assist in processing alternative audio data or earnings call recordings securely."
+    }
+   ],
+   "evidence": [
+    "5688bf41cc07"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "doc_extraction",
+   "rationale": "Self-hosted multilingual speech models could assist in processing alternative audio data or earnings call recordings securely.",
+   "updated": "2026-12-22",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3831,6 +3877,7 @@
   "329aa057841b",
   "33459b9ff99a",
   "342b02683d2c",
+  "348713c1d368",
   "34df69ab9cbb",
   "34ea1fa977bb",
   "358581b16764",
@@ -3864,6 +3911,7 @@
   "54555716425b",
   "549a77347d5e",
   "55292c56b06c",
+  "5688bf41cc07",
   "583b7a1c7413",
   "5862fe6cf17f",
   "5881b795a6bf",
@@ -4009,40 +4057,39 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-21T23:20:58+00:00",
+ "updated_at": "2026-12-22T02:21:04+00:00",
  "takeaways": {
-  "written_at": "2026-12-21T19:58:35+00:00",
-  "sig": "ai-hulud:hold|artex:hold|claude-code:assess|claude-s-constitution:assess|ergo:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|model-risk-management-guidance:hold|muse-ember:assess|skydive:trial",
-  "headline": "New financial AI regulations, secure agent workflows, and cost-efficient models reshape operations",
+  "written_at": "2026-12-22T02:21:04+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:assess|claude-s-constitution:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|model-risk-management-guidance:hold|muse-ai-agent:hold|muse-ember:assess|skydive:trial",
+  "headline": "New models and tools open extraction and automation trials as security rules tighten",
   "items": [
    {
-    "title": "Securing AI pipelines and complying with financial regulations",
-    "meaning": "New financial regulations demand strict kill switches and human oversight for automated pipelines, while emerging threats to repositories and cloud environments require tight security and defensive audits to protect sensitive client data.",
-    "use": "Audit internal repositories, inspect configuration files before letting coding assistants ingest external folders, and review access boundaries to ensure strict compliance with financial risk guidelines.",
+    "title": "Test new models on extraction and QA",
+    "meaning": "New models could improve accuracy and cost-efficiency for document and PDF extraction, data quality checks, and research workflows.",
+    "use": "Run Gemini Decision 2 on 100 financial document classification samples against current models to compare accuracy and token cost using public datasets first.",
+    "items": [
+     "gpt-6-2-astra",
+     "claude-opus-5-6",
+     "gemini-decision-2",
+     "muse-ember"
+    ]
+   },
+   {
+    "title": "Trial desktop control for agent workflows",
+    "meaning": "Desktop control tools could automate legacy UI workflows and multi-step data retrieval tasks within agentic process automation projects.",
+    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
+    "items": [
+     "skydive"
+    ]
+   },
+   {
+    "title": "Tighten security, governance, and compliance rules",
+    "meaning": "Security threats, Indian data privacy laws, and financial regulations require stricter governance, repository checks, and human oversight on AI pipelines.",
+    "use": "Inspect internal repositories and configuration files before letting coding assistants or AI agents ingest external project folders, ensuring no client data is used.",
     "items": [
      "ai-hulud",
-     "artex",
-     "model-risk-management-guidance"
-    ]
-   },
-   {
-    "title": "Evaluating new models for document extraction and research",
-    "meaning": "New foundation models and low-cost reasoning variants offer potential cost reductions and accuracy gains for document classification, data quality checks, credit research, and high-volume parsing tasks across reporting workflows.",
-    "use": "Run Gemini Decision 2 on 100 financial document classification samples against current production models to compare accuracy and token costs using public datasets.",
-    "items": [
-     "gemini-decision-2",
-     "gpt-6-2-astra",
-     "muse-ember",
-     "ergo"
-    ]
-   },
-   {
-    "title": "Managing coding assistants and desktop automation tools",
-    "meaning": "Desktop control tools and autonomous coding assistants could speed up legacy UI tasks and pipeline prototyping, but create risks of IP leakage, credential exposure, and inadequate multi-agent oversight.",
-    "use": "Compare multi-agent oversight rules against current approval workflows for data pipelines, and verify that proper ignore rules protect version control systems from credential leaks.",
-    "items": [
-     "skydive",
-     "claude-code",
+     "muse-ai-agent",
+     "model-risk-management-guidance",
      "claude-s-constitution"
     ]
    }
