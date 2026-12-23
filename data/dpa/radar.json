@@ -4014,6 +4014,29 @@
    "rationale": "DPA must audit client-data encryption standards and prepare for accelerated post-quantum migration timelines to protect sensitive financial datasets.",
    "updated": "2026-12-23",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "metr": {
+   "key": "metr",
+   "name": "METR",
+   "first_seen": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "from": "",
+     "to": "hold",
+     "why": "Independent audit findings on rogue agent containment highlight risks in multi-step automation, reinforcing the need for strict guardrails and human oversight before deploying autonomous workflows."
+    }
+   ],
+   "evidence": [
+    "5edb641d5759"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "Independent audit findings on rogue agent containment highlight risks in multi-step automation, reinforcing the need for strict guardrails and human oversight before deploying autonomous workflows.",
+   "updated": "2026-12-23",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -4110,6 +4133,7 @@
   "5e0b8e738453",
   "5e771121ab57",
   "5ea6f104b1e8",
+  "5edb641d5759",
   "60f45a639eb2",
   "60f9d80fd511",
   "622a06fa28d8",
@@ -4250,40 +4274,41 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-23T14:21:14+00:00",
+ "updated_at": "2026-12-23T17:21:05+00:00",
  "takeaways": {
-  "written_at": "2026-12-23T11:21:01+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|metr-assessment:hold|muse-ai-agent:hold|skills-sh:hold|skydive:trial",
-  "headline": "New models and tools offer efficiency gains while security risks demand strict controls",
+  "written_at": "2026-12-23T17:21:05+00:00",
+  "sig": "ai-hulud:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|metr-assessment:hold|post-quantum-encryption-migration:assess|skills-sh:hold|skydive:trial",
+  "headline": "New frontier models and coding agents demand strict data governance and security controls",
   "items": [
    {
-    "title": "Frontier models for extraction and research",
-    "meaning": "Latest frontier models offer stronger financial reasoning, spatial analysis, and probability scoring that could improve DPA's document and PDF extraction, research and analysis, and data quality and checks workflows.",
-    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and compare cost, speed, and reasoning accuracy against DPA's current models, using public research files first.",
+    "title": "Security risks in coding and extraction tools",
+    "meaning": "Autonomous coding tools and models bring code-exfiltration and malware risks that threaten internal engineering and document extraction pipelines.",
+    "use": "Pause installation of unverified community agent skills and review cloud data retention policies before testing new models on public documents.",
     "items": [
+     "claude-code",
      "claude-opus-5-6",
+     "ai-hulud",
+     "skills-sh"
+    ]
+   },
+   {
+    "title": "Evaluating new models for finance workflows",
+    "meaning": "Latest frontier models improve financial reasoning, document classification, and data quality checks while lowering operational costs for reporting and research workflows.",
+    "use": "Test GPT-6.3 Astra and Gemini Decision 2 on synthetic financial research prompts and classification samples to compare accuracy and costs.",
+    "items": [
      "gpt-6-3-astra",
      "gpt-6-2-astra",
      "gemini-decision-2"
     ]
    },
    {
-    "title": "Desktop automation trials",
-    "meaning": "Computer control interfaces could automate legacy portal interactions and multi-step data retrieval tasks across DPA's agentic process automation projects.",
-    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
+    "title": "Oversight for agents and encryption standards",
+    "meaning": "Multi-step agents and desktop control tools require human oversight and updated security standards to protect sensitive financial datasets and pipelines.",
+    "use": "Run Skydive on synthetic portal export tasks with strict human supervision and audit client-data encryption standards for post-quantum readiness.",
     "items": [
-     "skydive"
-    ]
-   },
-   {
-    "title": "Security controls and compliance policies",
-    "meaning": "Default data retention policies, malicious coding skills, repository viruses, and data privacy laws create significant security and compliance risks for DPA's agentic process automation and team productivity initiatives.",
-    "use": "Review cloud provider agreements and cloud data retention settings to ensure client data is never exposed on third-party provider platforms.",
-    "items": [
-     "claude-opus-5-6",
      "metr-assessment",
-     "skills-sh",
-     "ai-hulud"
+     "skydive",
+     "post-quantum-encryption-migration"
     ]
    }
   ],
