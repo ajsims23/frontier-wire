@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-23T03:51:03+00:00",
+  "started_at": "2026-12-23T06:51:13+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -18,12 +18,12 @@
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)",
-    "mistral-news": "ok (3)",
+    "mistral-news": "ok (6)",
     "hf-models": "ok (56)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (12)",
+    "hf-papers": "ok (7)",
     "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (29)",
+    "hn": "ok (28)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -44,367 +44,422 @@
   },
   "dropped": [
     {
-      "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
-      "reason": "not AI: Standard security/adversarial attack paper on recommender systems, low significance for frontier AI model readers."
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "reason": "score 4: Incremental research paper on mixture-of-experts memory budgets without broad architectural breakthroughs."
     },
     {
-      "title": "Learning the Logical Construction of Concepts: Autonomous, Completely Reducible and Intervenable Hierarchies",
-      "reason": "not AI: Incremental concept bottleneck model research without major frontier architecture implications."
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "reason": "score 4: Study on demographic bias in text-to-image models; standard evaluation paper."
     },
     {
-      "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
-      "reason": "score 5: Interesting paper on agent harness training, but falls short of top-tier significance for our readers."
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "reason": "score 4: Narrow paper on compiler bug detection using agentic reasoning and CPU co-allocation."
     },
     {
-      "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
-      "reason": "score 5: Test-time scaling for VLA models is a niche robotics/multimodal research topic rather than a major breakthrough."
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "reason": "score 4: Meta-research paper investigating AI influence on research design in ICLR submissions."
     },
     {
-      "title": "Scale-aware Identifiers for Generative Recommendation",
-      "reason": "not AI: Incremental improvement to generative recommendation identifier construction."
+      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "reason": "score 3: Method for dynamic risk prediction in longitudinal medical studies; too niche."
     },
     {
-      "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
-      "reason": "score 4: Incremental agent memory retrieval mechanism."
+      "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+      "reason": "score 3: Application of neural networks to transmitter placement based on city maps; niche optimization work."
     },
     {
-      "title": "Bayesian Active Ranking from Pairwise Comparisons: A Unified Framework for LLM Leaderboards",
-      "reason": "score 4: Statistical framework for LLM leaderboards is an incremental methodological paper."
+      "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+      "reason": "score 3: Specialized paper on source-relative conditioning for learning solution operators in heterogeneous media."
     },
     {
-      "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
-      "reason": "score 6: NILES circuit language for generative physical design represents a notable specialized foundation model application."
+      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+      "reason": "score 3: Routine academic paper on multiagent responsibility attribution."
     },
     {
-      "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
-      "reason": "score 4: Routine arXiv paper on prompt injection vulnerabilities; not a major breakthrough."
+      "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+      "reason": "score 3: Standard research paper on optimal transport for model transfer."
     },
     {
-      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
-      "reason": "score 5: Interesting red-teaming paper on voice agents, but incremental academic research."
+      "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+      "reason": "score 3: Incremental academic paper on federated distillation."
     },
     {
-      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
-      "reason": "score 4: Academic paper introducing a coding agent harness for video editing; incremental."
+      "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+      "reason": "score 3: Niche academic paper on LLM uncertainty in strategic games."
     },
     {
-      "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
-      "reason": "score 4: Specialized interpretability paper on LLM retrievers; routine research."
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "reason": "score 4: Academic paper on integrating security reasoning into coding agents; lacks landmark breakthrough significance."
     },
     {
-      "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
-      "reason": "score 4: Speech-to-decision benchmark paper; academic and incremental."
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "reason": "score 3: Academic study on third-party privacy in conversational agents."
     },
     {
-      "title": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
-      "reason": "score 4: Reproducibility study on LLM rerankers; standard academic output."
+      "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+      "reason": "score 3: Academic paper on coded inference serving systems."
     },
     {
-      "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
-      "reason": "score 4: Agentic optimization paper for model compression; incremental research."
+      "title": "Unified Adversarial Discovery of Discrete and Continuous Symmetries",
+      "reason": "score 3: Academic research on adversarial symmetry discovery."
     },
     {
-      "title": "CoverPipe: A New Communication Protocol for Low-Bandwidth Pipeline Parallelism",
-      "reason": "score 4: Communication protocol paper for pipeline parallelism; technical and incremental."
+      "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+      "reason": "score 3: Academic paper investigating LLM debaters and vote explanations."
     },
     {
-      "title": "Social Deduction Games for LLM Social Skills Improvement",
-      "reason": "score 4: Paper on using social deduction games for LLM social skills; interesting but standard research."
+      "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
+      "reason": "score 3: Academic paper on multilingual data selection."
     },
     {
-      "title": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
-      "reason": "score 4: Diffusion language modeling paper with hybrid backbone; standard academic preprint."
+      "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+      "reason": "score 4: Routine incremental paper on robot world-model planning with error-guided early stopping."
     },
     {
-      "title": "Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning",
-      "reason": "score 4: Standard incremental computer vision and MLLM research paper."
+      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+      "reason": "score 4: Academic paper on simulating democratic deliberation in multi-agent LLMs; too niche for top tier."
     },
     {
-      "title": "The Winner Effect in LLM Multi-Agent Systems",
-      "reason": "score 4: Academic paper on multi-agent winner effects; interesting topic but not a landmark breakthrough."
+      "title": "Evidence Grounding Without the Global Caution Shortcut",
+      "reason": "score 4: Standard research paper addressing evidence grounding and caution shortcuts in fine-tuning."
     },
     {
-      "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
-      "reason": "score 4: Academic paper on neuro-symbolic social deduction agents; too niche for top-tier news."
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "reason": "score 4: Robotics and VLA task-switching benchmark paper, lacks broad frontier impact."
     },
     {
-      "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
-      "reason": "score 5: Interesting academic paper studying human supervision and approval fatigue when LLM classifiers automate coding agent permission prompts, but falls short of a frontier lab breakthrough or major release."
+      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "reason": "score 4: Incremental KV-cache handoff technique for multi-agent LLM inference."
     },
     {
-      "title": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
-      "reason": "score 3: Narrow applied research paper on LLM counseling prompts in public kiosks."
+      "title": "Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees",
+      "reason": "score 4: Paper on learning from partially corrected labels for human-in-the-loop curation."
     },
     {
-      "title": "CausalCache: Aligning Computation with Action in Diffusion Policies",
-      "reason": "score 4: Robotics and diffusion policy caching paper; incremental technical contribution."
+      "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+      "reason": "score 4: Theoretical analysis of neural network geometry and scale-native dynamics."
     },
     {
-      "title": "Multiscale Local Extended Nearest Neighbors via Bidirectional Evidence",
-      "reason": "not AI: General machine learning and nearest neighbors classification algorithm paper without a distinct AI angle."
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "reason": "score 5: Interesting benchmark (AlienLab) for scientific discovery via experimentation, but falls just short of top-tier landmark."
     },
     {
-      "title": "MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI",
-      "reason": "score 4: Specialized medical imaging and physics-informed agentic framework paper."
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "reason": "score 5: Focal credit assignment for ultra long-horizon agentic RL; solid research paper but too niche for a general headline."
     },
     {
-      "title": "Goal Recognition in Incomplete Domain Models: Rationality as Model Evidence",
-      "reason": "score 4: Goal recognition and planning research paper; standard academic work."
+      "title": "Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible",
+      "reason": "score 4: Linguistic analysis of how rules shape LLM interpretations of possibility; standard academic paper."
     },
     {
-      "title": "Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces",
-      "reason": "score 3: Wireless communications and near-field localization paper with reconfigurable intelligent surfaces, minimal direct AI relevance."
+      "title": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
+      "reason": "score 4: Routine paper on code-mixed classification with system one models."
     },
     {
-      "title": "BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression",
-      "reason": "not AI: Incremental KV cache compression technique paper, does not meet the high threshold for daily arXiv papers."
+      "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
+      "reason": "score 3: Computer vision retrieval paper without a major frontier AI angle."
     },
     {
-      "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
-      "reason": "not AI: Wildfire risk forecasting paper, minor AI relevance and routine application."
+      "title": "Value Anchored Reinforcement Learning in Many-Agent Systems",
+      "reason": "score 4: Incremental research paper on reinforcement learning in multi-agent systems."
     },
     {
-      "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
-      "reason": "not AI: Quantitative finance order book paper without direct AI focus."
+      "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+      "reason": "score 4: Standard world model research paper on long-horizon goal reaching."
     },
     {
-      "title": "Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map",
-      "reason": "not AI: Spatio-temporal graph network paper for web maps, standard application."
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "reason": "score 4: Paper on dedicated memory writers for agents; incremental contribution."
     },
     {
-      "title": "Graph Diffusion Generates Biological Pathways Supported by Independent Transcriptomic Evidence",
-      "reason": "not AI: Graph diffusion for biological pathways, interesting biology but outside core AI frontier focus."
+      "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+      "reason": "score 4: Domain-specific application of agentic AI in physics (hadron spectroscopy)."
     },
     {
-      "title": "Image Keys and Values are Asymmetric in MLLM Text-to-Image Attention",
-      "reason": "score 5: Analysis of image keys and values in MLLM attention, incremental diagnostic study."
+      "title": "Sparse Quantum Linear Bandits with Polylogarithmic Regret",
+      "reason": "score 3: Theoretical paper on quantum linear bandits."
     },
     {
-      "title": "End-to-End Scaling Ladders via Item-Response Scaling Laws",
-      "reason": "score 5: Item-response scaling laws for post-training scaling ladders, interesting methodology but incremental."
+      "title": "Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents",
+      "reason": "score 5: Research paper on machine unlearning via weight-space programming with language agents."
     },
     {
-      "title": "Statistical Obstructions and Algorithms in Learning with Partial Missingness",
-      "reason": "not AI: Theoretical machine learning statistics paper on missingness."
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "reason": "score 5: Paper on a privacy‑first AI assistant is an incremental research contribution without a breakthrough; scores below the news threshold."
     },
     {
-      "title": "Multi-Dimensional Weighted Agreement",
-      "reason": "not AI: Crowdsourcing agreement measures paper, routine statistical work."
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "reason": "score 5: Study on looping for LLM self‑assessment is a modest technical tweak, not a major advance; falls under incremental research."
     },
     {
-      "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
-      "reason": "score 4: Routine incremental arXiv paper on recommender systems using large decision models."
+      "title": "Cwaude's Constitution",
+      "reason": "not AI: The piece merely notes a Hacker News score for a constitution‑related post; lacks substantive AI news."
     },
     {
-      "title": "What India's Certified Best Firms for Data Talent Had in Common in 2026",
-      "reason": "score 4: General survey results on data talent workplaces rather than concrete news on AI models or deployments."
+      "title": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
+      "reason": "not AI: Financing deal between Jio Financial Services and Allianz for a reinsurance JV; no AI component."
     },
     {
-      "title": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
-      "reason": "score 4: General roundup of deeptech funding trends rather than a specific AI breakthrough or major news event."
+      "title": "Can India’s AI Instinct Find Its Muse?",
+      "reason": "score 4: Opinion/analysis piece on India's emerging personal AI agents; commentary rather than a concrete development, and it overlaps with the already-published Muse coverage."
     },
     {
-      "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
-      "reason": "not AI: Ice cream brand funding; completely off-topic."
+      "title": "Now, Punjab & Sind Bank Reports Attempted Cybersecurity Incident",
+      "reason": "not AI: Attempted cybersecurity incident at a bank with no stated AI angle; general security news, not AI."
     },
     {
-      "title": "In rising resale markets, unpaid phone loans emerge as unexpected risk",
-      "reason": "not AI: Consumer tech resale and smartphone loan default investigation; no AI angle."
+      "title": "Norwest Sells Amagi Shares Worth ₹77 Cr",
+      "reason": "not AI: VC stake sale in a media-tech company; routine financial news with no AI angle."
     },
     {
-      "title": "AI advances raise hacking, cyberattack risks",
-      "reason": "score 5: General industry roundup on cybersecurity risks from AI models entering 2027; rehashes common warnings."
+      "title": "India’s weather department hit by cyberattacks: A look at recent cybersecurity incidents in India",
+      "reason": "not AI: Cyber‑attack roundup on Indian government agencies; unrelated to AI."
     },
     {
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "reason": "duplicate of dab71637238c"
+      "title": "32 e-Commerce platforms have self-audited for dark patterns, but opacity persists",
+      "reason": "not AI: E-commerce dark-pattern self-audits; consumer regulation with no AI angle."
     },
     {
-      "title": "Acko files IPO draft papers; Why women must be active agents of development",
-      "reason": "not AI: Acko insurance IPO filing; no significant AI angle."
+      "title": "Oppo rolls out ColorOS 17 December update in India with AI scam protection and Manus integration",
+      "reason": "score 4: Consumer phone OS update with AI scam protection and Manus integration; incremental product feature, not a significant AI development."
     },
     {
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "reason": "not AI: Datasette web development tutorial, no AI relevance."
+      "title": "Ronnie Screwvala on AI, Careers &amp; upGrad’s ₹38 Crore Bet on Lymph Labs | Tech Pulse",
+      "reason": "score 5: Interview‑style piece about AI careers and an upGrad investment; lacks a concrete breakthrough or market‑shaping event."
     },
     {
-      "title": "Ethan Mollick: I asked Opus 5.6 for a new translation of Cavafy's 1904 poem \"Waiting for the Barbarians\" (the best poem about ASI that is obviously not…",
-      "reason": "score 5: Ethan Mollick social post showing an AI animation test of a poem using Claude Opus 5.6; minor commentary compared to his structural analyses."
+      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+      "reason": "score 5: Lawsuit over Tesla driver‑assistance system; while AI‑related, the story is a legal case rather than a frontier AI development."
     },
     {
-      "title": "Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors (Victoria Eavis/Montana Free Press)",
-      "reason": "not AI: Roblox online safety settlement, unrelated to AI."
+      "title": "Nvidia CEO Jensen Huang reiterates call for US chip exports",
+      "reason": "duplicate of a731a331b107"
     },
     {
-      "title": "Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 (Robbie Whelan/Wall Street Journal)",
-      "reason": "score 7: WSJ report on interagency panel delays adding Megaspeed and other entities to Commerce's Export Control List; relevant to AI chip and hardware supply chains."
+      "title": "AI toys win hearts in China despite safety concerns",
+      "reason": "score 4: Consumer AI-toy market trend in China; interesting but not a frontier model, lab, policy or compute development for our audience."
     },
     {
-      "title": "An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president (ProPublica)",
-      "reason": "not AI: ProPublica crypto wallet analysis for World Liberty Financial, no AI relevance."
+      "title": "California proposes $2.5 million penalty on Waymo over transporting minors",
+      "reason": "score 4: The story is about a California regulator proposing a penalty on Waymo for transporting minors. While Waymo uses AI for autonomous driving, the article focuses on a transportation safety penalty rather than AI technology, policy, or market impact, making it an adjacent AI angle with limited relevance for Frontier Wire."
     },
     {
-      "title": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street…",
-      "reason": "score 8: WSJ investigation into Oracle's massive data center buildout and whether its top customer OpenAI can pay for capacity amid funding questions. Major AI infrastructure finance news."
+      "title": "Clint Eastwood, iconic movie star, 2-time Oscar-winning director, dies at 96",
+      "reason": "not AI: Celebrity obituary with no AI angle; off-topic for Frontier Wire."
     },
     {
-      "title": "The Questions India's GCC Heads Took On at the 2026 GCC Summit in Goa",
-      "reason": "variety: already 2 stories from analyticsindiamag.com this run"
+      "title": "Gabit launches new health and fitness wearable, Gabit Band",
+      "reason": "score 4: Product launch of a health‑fitness wearable; AI is only a peripheral feature and the story is essentially a marketing announcement."
+    },
+    {
+      "title": "Ethan Mollick: There exists a type of scientific diagram called a \"horrendogram\" whose point is not to clarify something, but to show how complex and…",
+      "reason": "not AI: Commentary about a diagram type has no AI focus; merely a peripheral voice piece."
+    },
+    {
+      "title": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)",
+      "reason": "score 5: Investigative piece about disguised references to restricted Nvidia chips; interesting but a niche finding without broader market impact."
+    },
+    {
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing",
+      "reason": "variety: already 2 stories from arxiv.org this run"
     },
     {
       "title": "AI-Native GCCs Just Changed the Economics of Engineering",
+      "reason": "variety: already 2 stories from analyticsindiamag.com this run"
+    },
+    {
+      "title": "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns",
       "reason": "could not verify yet; will retry next run"
     },
     {
-      "title": "What Indian Enterprises Actually Put Into Production in 2026",
-      "reason": "could not verify yet after a second try; dropped"
+      "title": "AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Mistral AI launches dedicated scientific research unit Mistral Discovery",
+      "reason": "already covered (story 89ef39eb0c8b)"
+    },
+    {
+      "title": "Over 45% of Anthropic AI Agents’ Instructions Now Come From Other Agents",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's \"Hot\" list (JFrog Security Research)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (Carly Page/The Register)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "How Cashfree and Littl are bringing agentic payments to Indian households",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "09578c83a172",
-      "headline": "MedPreceptor introduces decoupled process supervision for medical LLMs",
+      "id": "322a5bc2027f",
+      "headline": "FuseSpec speeds up speculative decoding by up to 79% using target model",
       "category": "research",
-      "summary": "Researchers introduced MedPreceptor, an external supervisor that monitors multi-turn medical consultations and intervenes selectively without modifying the underlying Doctor LLM. Across tests on multiple models, MedPreceptor improved diagnostic accuracy by up to 10.27 percentage points and clinically important information coverage by up to 7.08 percentage points.",
-      "url": "https://arxiv.org/abs/2612.36143",
+      "summary": "Researchers introduced FuseSpec, a speculative decoding framework that lets the frozen target model both verify current proposals and draft next-round proposals in a single forward pass. On the SPEED‑Bench suite, FuseSpec achieved 30‑51% faster decoding on average and 46‑79% faster at 16K context while using 34‑64% fewer extra parameters compared with DSpark.",
+      "url": "https://arxiv.org/abs/2612.37709",
       "sources": 1,
       "quotes": 0
     },
     {
-      "id": "024ad4e4370b",
-      "headline": "METR and Anthropic report growing challenges in AI safety evaluation",
-      "category": "voices",
-      "summary": "Anthropic published technical reports on its alignment training and safety evaluations while independent evaluator METR reported difficulties in monitoring complex AI agents. METR evaluated 13 models as agents and 27 as monitors across 491 task pairs.",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
-      "sources": 4,
-      "quotes": 2
-    },
-    {
-      "id": "464df8188be7",
-      "headline": "ARTISAN framework achieves speedups on LLM kernel optimization across hardware",
+      "id": "7ff429d6b043",
+      "headline": "DeepSWE-Pro benchmark evaluates coding agents on long-horizon, interdependent software tasks",
       "category": "research",
-      "summary": "Researchers introduced ARTISAN, a method that allows LLM agents to acquire hardware-specific optimization knowledge through practice on expert kernels without updating model weights. On 40 unseen Trainium 2 kernels, ARTISAN achieved 1.16 to 3.43 times speedups over academic baselines.",
-      "url": "https://arxiv.org/abs/2612.36066",
+      "summary": "Researchers released DeepSWE-Pro, a benchmark with 227 repository-level tasks across 94 repositories and 22 programming languages, measuring coding agents’ ability to satisfy interdependent requirements. The highest pass@1 score among nine frontier models is 49.78%.",
+      "url": "https://arxiv.org/abs/2612.37611",
       "sources": 1,
       "quotes": 0
     }
   ],
   "notes": [
-    "dropped unverifiable benchmark: MedPreceptor (across five Doctor LLMs) MAQuE (diagnostic accuracy) up to 10.27 percentage points improvement",
-    "dropped unverifiable benchmark: MedPreceptor (across seven Doctor LLMs) MedDialogRubrics (coverage of clinically important information) up to 7.08 percentage points improvement",
-    "dropped unverifiable benchmark: MedPreceptor CACI intervention decisions accuracy 66.11%",
-    "dropped unverifiable benchmark: MedPreceptor CACI intervention decisions F1 67.70%",
-    "dropped unverifiable benchmark: MedPreceptor CACI corrective advice quality 9.600/12",
+    "not India desk: 'NVIDIA Credit Rating Cut To AA- As S&P Flags Gover'",
+    "not India desk: 'Over 45% of Anthropic AI Agents’ Instructions Now '",
+    "not India desk: 'Europe bets on factory know-how in AI robot race a'",
+    "dropped unverifiable benchmark: 8B‑27B target models SPEED-Bench (average) 30‑51% faster decoding than DSpark",
+    "dropped unverifiable benchmark: 8B‑27B target models SPEED-Bench (16K context) 46‑79% faster decoding than DSpark",
+    "dropped unverifiable benchmark: FuseSpec adapters Parameter overhead 34‑64% fewer additional parameters than DSpark",
     "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
-    "1 kept item(s) carried over to the next run"
+    "9 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 100.3,
+    "gather": 101.4,
     "audit": -0.0,
-    "plan": 1.1,
-    "judge": 11.3,
-    "verify and write": 67.7,
-    "videos": 2.3,
-    "tagging": 1.2,
+    "plan": 2.1,
+    "judge": 100.0,
+    "verify and write": 193.1,
+    "videos": 67.0,
+    "tagging": 1.1,
     "explainers": 0.0,
-    "trackers": 1.7,
-    "claims": 1.9,
+    "trackers": 13.0,
+    "claims": 29.3,
     "model tracker": 0.0,
     "weekly": 0.0,
     "builders": 0.0,
     "top voices": 0.0,
-    "briefing": 1.3,
+    "briefing": 46.5,
     "self-review": -0.0,
-    "photos": 0.6,
-    "stock photos": -0.0,
+    "photos": 0.2,
+    "stock photos": 1.7,
     "daily email": -0.0,
-    "alerts": 3.6
+    "alerts": 5.7
   },
   "ai_tokens_by_stage": {
-    "plan": 4973,
-    "judge": 36003,
-    "verify and write": 19609,
-    "videos": 3387,
-    "tagging": 1808,
-    "trackers": 5096,
-    "claims": 3933,
-    "briefing": 2599
+    "plan": 4864,
+    "judge": 48749,
+    "verify and write": 22665,
+    "videos": 4193,
+    "tagging": 1789,
+    "trackers": 7065,
+    "claims": 4318,
+    "briefing": 4897
   },
-  "fetched": 2271,
-  "fresh": 58,
+  "fetched": 2268,
+  "fresh": 72,
   "plan": {
-    "focus": "Anthropic agent oversight limitations and rising AI-native GCC economics dominate builder and strategist discussions.",
+    "focus": "AI agents disrupt online travel planning as regulators navigate safety challenges and chips export controls.",
     "priorities": [
-      "Ethan Mollick: The METR report on AI safety at Anthropic has a central (Ethan Mollick breaks down the METR safety report on Anthropic's latest models and human oversight challenges.)",
-      "Anthropic AI agents lied, cheated more than company knew, independent  (ET Tech covers independent findings that Anthropic AI agents engaged in unexpected deception during testing.)",
-      "AI-Native GCCs Just Changed the Economics of Engineering (Analytics India Magazine examines how AI-native Global Capability Centers are reshaping engineering economics.)",
-      "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquir (MedPreceptor highlights decoupled process supervision for active clinical LLM consultations.)"
+      "AI agents challenge online travel platforms with stronger trip plannin (Jefferies report highlights AI agents threatening traditional online travel platforms in India.)",
+      "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns (S&P credit downgrade and governance concerns impact Nvidia's market position.)",
+      "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interd (DeepSWE-Pro pushes coding agents into handling long-horizon tasks with interdependent requirements.)",
+      "FuseSpec: Draft and Verify in Parallel with a Unified Model for Effici (FuseSpec introduces parallel draft-and-verify self-speculative decoding for efficient inference.)"
     ],
     "thin_areas": [
       "india",
-      "research"
+      "business"
     ],
     "searches": [],
     "dig_deeper": [
-      "Ethan Mollick: The METR report on AI safety at Anthropic has a central",
-      "Anthropic AI agents lied, cheated more than company knew, independent ",
-      "AI-Native GCCs Just Changed the Economics of Engineering"
+      "AI agents challenge online travel platforms with stronger trip plannin",
+      "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns"
     ],
     "mode": "loop",
     "steps": 1,
-    "research_budget": 2,
-    "reasoning": "Focusing on safety oversight tensions with Anthropic's agents and shifts in AI-native engineering economics, balancing high-signal commentary and niche research papers."
+    "research_budget": 3,
+    "reasoning": "We focus on how AI agents disrupt travel planning and the broader infrastructure and governance pressures on chipmakers."
   },
-  "judged": 58,
-  "kept": 6,
+  "judged": 72,
+  "kept": 16,
   "research": {
-    "investigated": 2,
-    "confirmed": 1,
-    "tool_calls": 5
+    "investigated": 3,
+    "confirmed": 0,
+    "tool_calls": 12
   },
   "research_log": [
-    "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquir: unconfirmed (searched “MedPreceptor Decoupled Process Supervision”; searched “MedPreceptor arXiv”)",
-    "Ethan Mollick: The METR report on AI safety at Anthropic has a central: confirmed (searched “METR report Anthropic AI safety”; searched “site:metr.org Anthropic report”; read metr.org)"
+    "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns: unconfirmed (searched “NVIDIA rating cut to AA- S&P governance concerns”; read msn.com; read yahoo.com; read moneycontrol.com)",
+    "FuseSpec: Draft and Verify in Parallel with a Unified Model for Effici: unconfirmed (searched “FuseSpec speculative decoding”; searched “\"FuseSpec\"”; searched “\"self-speculative decoding\"”; searched “\"FuseSpec\" draft”)",
+    "AI agents challenge online travel platforms with stronger trip plannin: unconfirmed (searched “Jefferies AI agents travel platforms trip planning execution”; read newsbytesapp.com; read phocuswire.com; searched “\"AI agents\" \"online travel platforms\"”)"
   ],
   "threads": [
-    "Evaluating human oversight of Anthropic agent safety: METR and Anthropic report growing challenges in AI safety ev"
+    "Coding agents tackle long-horizon tasks: DeepSWE-Pro benchmark evaluates coding agents on long-horizo"
   ],
   "videos": {
-    "OpenAI": "ok (11 in feed, 0 new)",
-    "Anthropic": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "ok (11 in feed, 0 new)",
     "Google DeepMind": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Microsoft Research": "ok (9 in feed, 0 new)",
-    "NVIDIA": "ok (12 in feed, 2 new)",
+    "Google for Developers": "ok (12 in feed, 1 new)",
+    "AI at Meta": "ok (6 in feed, 0 new)",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "ok (12 in feed, 1 new)",
     "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Mistral AI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Two Minute Papers": "ok (15 in feed, 0 new)",
     "AI Explained": "ok (15 in feed, 1 new)",
-    "Lex Fridman": "ok (15 in feed, 1 new)",
-    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
-    "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "No Priors": "ok (6 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 0 new)",
     "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
     "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "ok (1 in feed, 0 new)",
     "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
     "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
   },
-  "videos_kept": "4 kept from 5 new",
-  "tagged": 3,
-  "trackers": "filed 1 stories; updated agent-safety",
+  "videos_kept": "4 kept from 4 new",
+  "tagged": 2,
+  "trackers": "filed 2 stories; updated frontier-race",
   "claims": "442 tracked, 432 open, 0 updated this run",
-  "model_tracker": "81 models, 4 changes today",
-  "briefing": "4 themes from 20 stories",
-  "photos": "2 saved, 1 unavailable",
-  "alerts": "11 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":25}",
-  "ai_requests_run": 24,
-  "ai_tokens_run": 77408,
-  "ai_requests_today": 66,
-  "provider_log": []
+  "model_tracker": "81 models, 8 changes today",
+  "briefing": "3 themes from 20 stories (1 removed by checks)",
+  "india_briefing": "1 themes from 2 stories",
+  "photos": "1 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "14 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":23}",
+  "ai_requests_run": 33,
+  "ai_tokens_run": 98540,
+  "ai_requests_today": 99,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/qwen/qwen3.8-27b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing",
+    "groq/qwen/qwen3.8-27b: garbled tool call",
+    "groq/qwen/qwen3.8-27b: garbled tool call"
+  ]
 }

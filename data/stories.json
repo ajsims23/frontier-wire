@@ -965,6 +965,117 @@
   },
   {
     "explainer": {
+      "what_it_means": "FuseSpec lets a language model check its own generated text and plan the next chunk of text in the same computation step, cutting the number of passes needed. This speeds up generation and needs fewer extra modules, lowering hardware requirements for fast AI services.",
+      "terms": [
+        {
+          "term": "speculative decoding",
+          "meaning": "A technique where a fast, smaller model proposes tokens that are later verified by a larger target model to accelerate generation."
+        },
+        {
+          "term": "LoRA adapter",
+          "meaning": "A lightweight add‑on that modifies a frozen model’s weights to enable new behavior, such as parallel token drafting, without retraining the whole model."
+        },
+        {
+          "term": "micro‑verifier",
+          "meaning": "A small component that estimates the probability each drafted token will be accepted, guiding which tokens to keep and which to draft next."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "FuseSpec offers a way to accelerate generation with existing large models while adding only small adapters, simplifying integration into existing pipelines.",
+      "business": "Faster, cheaper inference can lower operating costs for services that rely on real‑time language model responses.",
+      "investors": "Efficiency gains in large‑model serving could improve margins for companies that monetize AI APIs."
+    },
+    "id": "322a5bc2027f",
+    "headline": "FuseSpec speeds up speculative decoding by up to 79% using target model",
+    "summary": "Researchers introduced FuseSpec, a speculative decoding framework that lets the frozen target model both verify current proposals and draft next-round proposals in a single forward pass. On the SPEED‑Bench suite, FuseSpec achieved 30‑51% faster decoding on average and 46‑79% faster at 16K context while using 34‑64% fewer extra parameters compared with DSpark.",
+    "why_it_matters": "The improvement reduces compute cost and latency for large language model deployments, making real‑time applications more feasible.",
+    "category": "research",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [],
+    "score": 8,
+    "url": "https://arxiv.org/abs/2612.37709",
+    "source_id": "arxiv",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": null,
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.37709",
+        "publisher": "arXiv (cs.AI, cs.CL, cs.LG)",
+        "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding"
+      }
+    ],
+    "research": {
+      "steps": 4,
+      "read": 0,
+      "decision": "unconfirmed",
+      "why": "top",
+      "trail": [
+        {
+          "do": "search",
+          "q": "FuseSpec speculative decoding",
+          "found": "4"
+        },
+        {
+          "do": "search",
+          "q": "\"FuseSpec\"",
+          "found": "0"
+        },
+        {
+          "do": "search",
+          "q": "\"self-speculative decoding\"",
+          "found": "5"
+        },
+        {
+          "do": "search",
+          "q": "\"FuseSpec\" draft",
+          "found": "0"
+        }
+      ],
+      "note": "",
+      "added": []
+    },
+    "editor": {
+      "priority": true,
+      "why": "FuseSpec introduces parallel draft-and-verify self-speculative decoding for efficient inference."
+    },
+    "published_at": "2026-12-22T18:51:19+00:00",
+    "created_at": "2026-12-23T06:51:13+00:00",
+    "figure_checked": true,
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "79%",
+    "trackers": [
+      "frontier-race"
+    ],
+    "stock_tried": "2026-12-23T06:51:13+00:00",
+    "photo_local": true,
+    "image_kind": "stock",
+    "photo_credit": {
+      "key": "ov:68d75a19-83f4-45fb-a549-bd5cc7f37079",
+      "by": "Ramon FVelasquez",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/w/index.php?curid=25462782",
+      "via": "Wikimedia"
+    }
+  },
+  {
+    "explainer": {
       "what_it_means": "The new export control bills would require U.S. companies to embed location‑verification technology in advanced AI chips and limit sales of such chips and related manufacturing equipment to China and other adversaries. The DOJ review could block Nvidia’s purchase of Hugging Face, keeping the open‑source model hub independent and preventing Nvidia from forcing developers to use its hardware.",
       "terms": [
         {
@@ -1095,6 +1206,88 @@
     "trackers": [
       "us-china",
       "ai-infrastructure"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "DeepSWE-Pro provides a set of realistic software development challenges that require agents to handle multiple, linked requirements. Success on the benchmark indicates an agent can generate code that works together across several steps, not just isolated functions. The results highlight where agents succeed and where they still fail, guiding future improvements.",
+      "terms": [
+        {
+          "term": "pass@1",
+          "meaning": "The probability that the top generated solution for a task passes all verification checks."
+        },
+        {
+          "term": "dependency depth",
+          "meaning": "A measure of how many sequential or linked requirements a task has, indicating its complexity."
+        },
+        {
+          "term": "long-horizon software engineering benchm",
+          "meaning": "A test suite that evaluates AI coding agents on tasks that span many steps and interdependent components."
+        }
+      ],
+      "watch_next": []
+    },
+    "benchmarks": [
+      {
+        "model": "nine frontier models (combined)",
+        "benchmark": "pass@1",
+        "score": "49.78%"
+      }
+    ],
+    "audiences": {
+      "builders": "The benchmark reveals specific strengths and gaps in current coding agents, helping developers target improvements.",
+      "business": "Companies can gauge how far AI is from reliably handling complex software projects.",
+      "investors": "Performance limits suggest continued investment is needed to advance coding agents for enterprise use."
+    },
+    "id": "7ff429d6b043",
+    "headline": "DeepSWE-Pro benchmark evaluates coding agents on long-horizon, interdependent software tasks",
+    "summary": "Researchers released DeepSWE-Pro, a benchmark with 227 repository-level tasks across 94 repositories and 22 programming languages, measuring coding agents’ ability to satisfy interdependent requirements. The highest pass@1 score among nine frontier models is 49.78%.",
+    "why_it_matters": "It shows current coding agents still struggle with complex, multi-step software engineering demands, informing developers and firms about realistic AI assistance limits.",
+    "category": "research",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [],
+    "score": 8,
+    "url": "https://arxiv.org/abs/2612.37611",
+    "source_id": "arxiv",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://arxiv.org/html/2612.37611v1/Deepswe_pro_Figs.png",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.37611",
+        "publisher": "arXiv (cs.AI, cs.CL, cs.LG)",
+        "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?"
+      }
+    ],
+    "research": null,
+    "editor": {
+      "priority": true,
+      "why": "DeepSWE-Pro pushes coding agents into handling long-horizon tasks with interdependent requirements."
+    },
+    "published_at": "2026-12-22T18:06:18+00:00",
+    "created_at": "2026-12-23T06:51:13+00:00",
+    "figure_checked": true,
+    "image_kind": "figure",
+    "thread": "t-a9c101250973",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "49.78%",
+    "trackers": [
+      "frontier-race"
     ],
     "photo_local": true
   },
@@ -2205,7 +2398,7 @@
     "id": "b112c1053cb7",
     "headline": "Anthropic reports about half of AI R&D work at Automation Level 4 in November 2026",
     "summary": "Anthropic says roughly 51% of its internal AI research and development tasks reached Automation Level 4 by late November 2026, up from under 1% in February. At AL4, humans set high‑level goals and supervise while AI agents execute most of the work.",
-    "why_it_matters": "The shift shows AI agents can now lead the majority of complex R&D work, changing how researchers allocate their time and how AI labs manage development pipelines.",
+    "why_it_matters": "The shift shows AI agents can now lead the majority of R&D work, changing how researchers allocate their time and how AI labs manage development pipelines.",
     "category": "research",
     "lab": "Anthropic",
     "model_name": "",
