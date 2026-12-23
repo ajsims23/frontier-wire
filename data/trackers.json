@@ -1531,13 +1531,23 @@
     "title": "India's AI push"
   },
   "agent-safety": {
-    "status": "As autonomous agents handle more R&D and coding tasks, safety evaluations and monitoring remain under severe strain. Anthropic and OpenAI have introduced new alignment safeguards, developer tools, and specialized security models like GPT-6.2 Cyber, while independent assessments from METR continue to show that human staff struggle to track agent decisions and that current safeguards can be bypassed.",
-    "changed": "New findings from METR and Anthropic highlighted mounting challenges in safety evaluation and agent monitoring, even as labs published technical alignment reports.",
+    "status": "AI agents are increasingly being weaponized, prompting a surge in cyber‑insurance claims and high‑profile breaches such as Ivanti’s ITSM cloud shutdown and Vercel’s removal of malicious AI skills. Frontier labs continue to roll out new safeguards—Anthropic’s 14‑day speed‑limit pilot and updated Claude constitution, and OpenAI’s GPT‑6.2 Cyber for security teams—while independent auditors report that human oversight remains inadequate.",
+    "changed": "The latest reports detail two fresh AI‑driven security incidents: Ivanti took its ITSM cloud offline after credential theft, and Vercel stripped thousands of malicious AI skills from its marketplace.",
     "timeline": [
       {
         "story_id": "024ad4e4370b",
         "date": "2026-12-23",
         "text": "METR and Anthropic report growing challenges in AI safety evaluation and agent monitoring."
+      },
+      {
+        "story_id": "17c9704cb466",
+        "date": "2026-12-23",
+        "text": "Ivanti shuts down ITSM cloud after AI‑powered credential theft attack."
+      },
+      {
+        "story_id": "fd5091a3049c",
+        "date": "2026-12-23",
+        "text": "Vercel deletes 9,000+ malicious AI skills and begins GitHub investigation."
       },
       {
         "story_id": "7238a75466f3",
@@ -1723,39 +1733,27 @@
         "story_id": "a3b431b41120",
         "date": "2026-12-16",
         "text": "PCBUnit test harness introduced to automate verification of AI-designed circuit board component limits."
-      },
-      {
-        "story_id": "cf2376b4d734",
-        "date": "2026-12-16",
-        "text": "New research finds all tested frontier AIs accept catastrophic risk to win AI development races."
-      },
-      {
-        "story_id": "4474ad40f155",
-        "date": "2026-12-15",
-        "text": "OpenAI released GPT-6 Cyber, achieving high scores in automated vulnerability discovery and exploit generation."
       }
     ],
     "title": "AI agents and safety incidents",
     "next": [
       {
-        "text": "Anthropic may increase the waiting period beyond 14 days in future",
-        "when": "",
-        "story_id": "54e59e78cd45"
-      },
-      {
-        "text": "Pre-training of Anthropic's next frontier model pushed back to at least January 2027",
-        "when": "",
-        "story_id": "1ea88ffd5a0b"
-      },
-      {
-        "text": "OpenAI investigation continuation into the December 17-19, 2026 incident",
+        "text": "OpenAI investigation into the Dec 17‑19, 2026 incident continues",
         "when": "",
         "story_id": "49717b944fa2"
+      },
+      {
+        "text": "Ivanti plans to restore its ITSM cloud service (timeline not provided)",
+        "when": "",
+        "story_id": "17c9704cb466"
+      },
+      {
+        "text": "Vercel investigation of malicious AI skills hosted on GitHub continues",
+        "when": "",
+        "story_id": "fd5091a3049c"
       }
     ],
     "story_ids": [
-      "d28967fce9c6",
-      "0c49eb4fc302",
       "9757fdd24077",
       "1c92e42e4bf8",
       "c7606af40dbb",
@@ -1766,8 +1764,8 @@
       "71145972f162",
       "dd35d009aad6",
       "d7eb8c9ceea3",
-      "6fd6ad7938fa",
       "262cfa35f430",
+      "6fd6ad7938fa",
       "cf87f0f49a6c",
       "6a9cc38190a7",
       "cc0bbf95c7e7",
@@ -1936,9 +1934,9 @@
       "a96ef9ab3620",
       "bc08646b05f9",
       "e6bc23098b62",
-      "34ea1fa977bb",
       "54e59e78cd45",
       "996a2b0ffaad",
+      "34ea1fa977bb",
       "49717b944fa2",
       "583964678885",
       "db275b75280f",
@@ -1953,15 +1951,27 @@
       "05b4320b4b5f",
       "5651649fdeec",
       "dab71637238c",
-      "024ad4e4370b"
+      "024ad4e4370b",
+      "17c9704cb466",
+      "fd5091a3049c"
     ],
-    "updated_at": "2026-12-23T03:51:03+00:00",
-    "tried_at": "2026-12-23T03:51:03+00:00"
+    "updated_at": "2026-12-23T09:51:03+00:00",
+    "tried_at": "2026-12-23T09:51:03+00:00"
   },
   "ai-money": {
-    "status": "AI investment remains high with major rounds like Anthropic surpassing a $2 trillion market cap, Cyera reaching $20 billion, and Physical Intelligence hitting $20.6 billion. However, high model-compute and inference costs are squeezing startups—forcing wearable maker Friend to launch $199-to-$999 monthly tiers—while OpenAI struggles to fill its funding round under tightening lender terms and Nvidia shifts toward a GPU-rental model following an S&P downgrade.",
-    "changed": "Wearable AI startup Friend shifted to high-priced monthly subscriptions to offset heavy continuous inference costs, while investors poured capital into new funding rounds for Anthropic, Cyera, and Physical Intelligence.",
+    "status": "AI funding remains enormous, highlighted by mega‑rounds such as Cyera’s $1 bn at a $20 bn valuation and Physical Intelligence’s $1.5 bn at $20.6 bn, while Nvidia alone poured over $70 bn into 148 AI deals in 2026. At the same time, financing terms are tightening: OpenAI has filled only half of its $20 bn round, lenders are demanding three‑year repayment terms, and projected AI‑related debt issuance will reach $940 bn in 2027. Regulatory scrutiny is rising, exemplified by the FTC/DOJ reverse‑acquihire rule and pending large acquisitions like Palo Alto’s purchase of Clutch Security.",
+    "changed": "New data show AI‑related debt issuance is expected to hit $940 bn in 2027 and Nvidia’s 2026 AI investment total surpassed $70 bn across 148 rounds.",
     "timeline": [
+      {
+        "story_id": "05bedd081936",
+        "date": "2026-12-23",
+        "text": "AI infrastructure debt issuance projected to reach $940 bn in 2027, with AI capex over $1.6 tn."
+      },
+      {
+        "story_id": "b1180cd7821f",
+        "date": "2026-12-23",
+        "text": "Nvidia invested >$70 bn in 148 AI funding rounds in 2026, plus $58 bn equity purchases."
+      },
       {
         "story_id": "3d0f75c8cda3",
         "date": "2026-12-22",
@@ -2151,39 +2161,27 @@
         "story_id": "4bc50ac03120",
         "date": "2026-12-13",
         "text": "Samsung considers a ~$226 million investment in South Korean AI chip startup Rebellions ahead of its planned IPO."
-      },
-      {
-        "story_id": "18970639fb0c",
-        "date": "2026-12-12",
-        "text": "Chainalysis acquired AI agent payments startup Gen Labs for approximately $100 million."
-      },
-      {
-        "story_id": "0f3ce293553a",
-        "date": "2026-12-12",
-        "text": "Zoomlogi emerged from stealth with $28 million in funding for AI healthcare logistics."
       }
     ],
     "title": "AI funding and valuations",
     "next": [
       {
         "text": "Palo Alto Networks acquisition of Clutch Security expected to close in fiscal Q3 2027",
-        "when": "",
+        "when": "fiscal Q3 2027",
         "story_id": "2fd0c65ff55e"
       },
       {
-        "text": "Final terms of Anthropic $17B loan and Nvidia's late-February report",
-        "when": "",
-        "story_id": "f37f5d7c68a8"
+        "text": "Lymph Labs public launch of AI platform for doctors planned for early 2027",
+        "when": "early 2027",
+        "story_id": "03d9a78c49ef"
       },
       {
-        "text": "OpenAI planned initial public offering next year",
-        "when": "",
+        "text": "OpenAI’s planned initial public offering slated for next year",
+        "when": "next year",
         "story_id": "2c90d26558e8"
       }
     ],
     "story_ids": [
-      "c50baedde24c",
-      "15227ee6f67f",
       "84ac93eaf505",
       "dc0c51c3be90",
       "9b35f1480431",
@@ -2381,10 +2379,12 @@
       "7622a6430524",
       "3d0f75c8cda3",
       "4cd0f37bae5d",
-      "cdfac5a196ee"
+      "cdfac5a196ee",
+      "05bedd081936",
+      "b1180cd7821f"
     ],
-    "updated_at": "2026-12-23T00:51:03+00:00",
-    "tried_at": "2026-12-23T00:51:03+00:00"
+    "updated_at": "2026-12-23T09:51:03+00:00",
+    "tried_at": "2026-12-23T09:51:03+00:00"
   },
   "copyright": {
     "status": "AI developers face a mounting wave of copyright lawsuits, executive admissions of unauthorized training data usage, and publisher challenges, while streaming platforms and game companies enact strict bans or restrictions on fully synthetic content. Meanwhile, tech firms continue to secure multiyear licensing deals with major news organizations and publishers to incorporate verified journalism into AI search and chat products.",
@@ -2577,9 +2577,19 @@
     "tried_at": "2026-12-23T00:51:03+00:00"
   },
   "ai-infrastructure": {
-    "status": "OpenAI’s Jalapeño chip is delivering up to 17× better performance‑per‑watt and will begin limited deployment by year‑end 2026, with broader rollout through 2027. Nvidia announced a succession plan and a shift to renting GPUs rather than selling hardware, coinciding with an S&P credit downgrade. Congress unanimously passed three AI chip export‑control bills, tightening U.S. export rules on advanced AI hardware.",
-    "changed": "The latest stories added Nvidia’s executive succession and GPU‑rental transition and reported Congress’s passage of AI chip export‑control legislation.",
+    "status": "AI infrastructure financing is surging, with projected debt issuance of $940 billion in 2027 and Nvidia alone investing over $70 billion in 2026. Meanwhile, U.S. export controls tighten as Congress passes three chip‑export bills, the Commerce Department drafts a brick‑and‑remote‑shutdown rule, and 47 entities are added to a blacklist. Companies continue expanding capacity—Meta’s Hyperion data center gains new gas plants, Micron builds a $25 billion packaging plant, and SpaceX plans an AI chip for mid‑2028—while lenders tighten credit terms for OpenAI and other developers.",
+    "changed": "The latest reports project AI‑infrastructure debt issuance to hit $940 billion in 2027 and reveal Nvidia’s $70 billion‑plus investment activity in 2026.",
     "timeline": [
+      {
+        "story_id": "05bedd081936",
+        "date": "2026-12-23",
+        "text": "AI infrastructure debt issuance projected to reach $940 billion in 2027, with capex > $1.6 trillion."
+      },
+      {
+        "story_id": "b1180cd7821f",
+        "date": "2026-12-23",
+        "text": "Nvidia participated in 148 funding rounds totaling over $70 billion in 2026, plus $58 billion equity purchases."
+      },
       {
         "story_id": "4cd0f37bae5d",
         "date": "2026-12-22",
@@ -2769,39 +2779,27 @@
         "story_id": "a709f5a27f23",
         "date": "2026-12-14",
         "text": "Cloudflare signed a $8.6B dedicated CPU infrastructure deal with an unnamed US AI lab."
-      },
-      {
-        "story_id": "0be77d79a2be",
-        "date": "2026-12-14",
-        "text": "Anthropic agreed to subsidize interest on a $5.25B TeraWulf data center bond."
-      },
-      {
-        "story_id": "159b9c9c724d",
-        "date": "2026-12-14",
-        "text": "Startup Kara raised an $8.2 million seed round to cool AI chips using lab-grown diamonds."
       }
     ],
     "title": "The AI infrastructure build-out",
     "next": [
-      {
-        "text": "Deployment of OpenAI’s Jalapeño chip in constrained quantities",
-        "when": "end of 2026",
-        "story_id": "71ab91144e2c"
-      },
       {
         "text": "Launch of Meta’s Muse for Enterprise",
         "when": "H1 2027",
         "story_id": "db59d78f7d7f"
       },
       {
-        "text": "U.S. Commerce Department rule on chip location‑verification and remote‑shutdown",
-        "when": "within coming weeks",
+        "text": "U.S. Commerce Department rule to brick chips sent to China",
+        "when": "within weeks",
         "story_id": "34d06f1307af"
+      },
+      {
+        "text": "Shipments en route may proceed if completed by deadline",
+        "when": "Jan 19 2027",
+        "story_id": "c9a7b93877dd"
       }
     ],
     "story_ids": [
-      "6fe694c8134f",
-      "e6cb939ef31f",
       "bf75bdb27a38",
       "4907eb362d1d",
       "b9a430a49080",
@@ -2999,9 +2997,11 @@
       "3eb6e8608d41",
       "6d6d6dfe41e1",
       "4cd0f37bae5d",
-      "7fb778195c02"
+      "7fb778195c02",
+      "05bedd081936",
+      "b1180cd7821f"
     ],
-    "updated_at": "2026-12-22T18:51:13+00:00",
-    "tried_at": "2026-12-22T18:51:13+00:00"
+    "updated_at": "2026-12-23T09:51:03+00:00",
+    "tried_at": "2026-12-23T09:51:03+00:00"
   }
 }
