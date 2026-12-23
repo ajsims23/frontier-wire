@@ -975,18 +975,29 @@
      "from": "",
      "to": "trial",
      "why": "Could significantly lower internal coding and inference costs via self-hosting on local GPUs. Worth a time-boxed trial for development teams."
+    },
+    {
+     "date": "2026-12-23",
+     "from": "trial",
+     "to": "assess",
+     "why": "Open-weight model with a 1-million-token context and looped architecture. Could offer local alternatives for processing extensive financial filings and long-form research reports; needs evaluation on DPA-style extraction tasks."
     }
    ],
    "evidence": [
+    "8d83c6f157ba",
     "2d3b8471f026"
    ],
-   "ring": "trial",
+   "ring": "assess",
    "proposed": "",
    "quadrant": "models",
-   "capability": "productivity",
-   "rationale": "Could significantly lower internal coding and inference costs via self-hosting on local GPUs. Worth a time-boxed trial for development teams.",
-   "updated": "2026-11-21",
-   "model": "gemini/gemini-flash-lite-latest"
+   "capability": "doc_extraction",
+   "rationale": "Open-weight model with a 1-million-token context and looped architecture. Could offer local alternatives for processing extensive financial filings and long-form research reports; needs evaluation on DPA-style extraction tasks.",
+   "updated": "2026-12-23",
+   "model": "gemini/gemini-3.5-flash-lite",
+   "aliases": [
+    "glm-5-4-loop-transformer"
+   ],
+   "moved": "2026-12-23"
   },
   "flashprove": {
    "key": "flashprove",
@@ -4205,6 +4216,7 @@
   "8c9d6e96813e",
   "8ccea7e89b70",
   "8ce253a3f85c",
+  "8d83c6f157ba",
   "9031262437a1",
   "9045dcda80bd",
   "90c8afd91dc0",
@@ -4298,7 +4310,7 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-23T20:21:04+00:00",
+ "updated_at": "2026-12-23T23:21:07+00:00",
  "takeaways": {
   "written_at": "2026-12-23T17:21:05+00:00",
   "sig": "ai-hulud:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|metr-assessment:hold|post-quantum-encryption-migration:assess|skills-sh:hold|skydive:trial",
