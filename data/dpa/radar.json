@@ -918,21 +918,29 @@
      "from": "",
      "to": "assess",
      "why": "Could boost engineering output, but requires strict access tiering and careful management of local credential files to prevent secret leakage into version control. Sits in assess."
+    },
+    {
+     "date": "2026-12-23",
+     "from": "assess",
+     "to": "trial",
+     "why": "DPA could test Claude Code to accelerate data pipeline development and internal automation dashboards, while enforcing strict monitoring to mitigate IP exfiltration risks."
     }
    ],
    "evidence": [
+    "159039f440af",
     "bedf120268d6",
     "b2561d377de6",
     "68ff5ed661ee",
     "5186d80b7eef"
    ],
-   "ring": "assess",
+   "ring": "trial",
    "proposed": "",
    "quadrant": "tools",
    "capability": "productivity",
-   "rationale": "Claude Code could help DPA's engineers rapidly prototype data pipeline visualisers from public data, but misuse risks require strict monitoring and access boundaries separating engineering staff from non-technical analysts.",
-   "updated": "2026-12-06",
-   "model": "gemini/gemini-3.5-flash-lite"
+   "rationale": "DPA could test Claude Code to accelerate data pipeline development and internal automation dashboards, while enforcing strict monitoring to mitigate IP exfiltration risks.",
+   "updated": "2026-12-23",
+   "model": "gemini/gemini-3.5-flash-lite",
+   "moved": "2026-12-23"
   },
   "cert-in-ai-security-auditing-guidelines": {
    "key": "cert-in-ai-security-auditing-guidelines",
@@ -3983,6 +3991,29 @@
    "rationale": "DPA must restrict developers from installing unverified community agent skills that could execute malicious infostealer scripts during coding workflows.",
    "updated": "2026-12-23",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "post-quantum-encryption-migration": {
+   "key": "post-quantum-encryption-migration",
+   "name": "post-quantum encryption migration",
+   "first_seen": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "from": "",
+     "to": "assess",
+     "why": "DPA must audit client-data encryption standards and prepare for accelerated post-quantum migration timelines to protect sensitive financial datasets."
+    }
+   ],
+   "evidence": [
+    "4935b46d764d"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "DPA must audit client-data encryption standards and prepare for accelerated post-quantum migration timelines to protect sensitive financial datasets.",
+   "updated": "2026-12-23",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3998,6 +4029,7 @@
   "1184d3a025fd",
   "13d224f6e640",
   "146a1428f803",
+  "159039f440af",
   "162a97a1c877",
   "17c9704cb466",
   "17dc0fc39ccf",
@@ -4050,6 +4082,7 @@
   "459fb45d2a37",
   "4600b918ad26",
   "48f1f10785df",
+  "4935b46d764d",
   "49717b944fa2",
   "4987472b3770",
   "4c2f3d837df9",
@@ -4217,7 +4250,7 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-23T11:21:01+00:00",
+ "updated_at": "2026-12-23T14:21:14+00:00",
  "takeaways": {
   "written_at": "2026-12-23T11:21:01+00:00",
   "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|metr-assessment:hold|muse-ai-agent:hold|skills-sh:hold|skydive:trial",
