@@ -1,112 +1,91 @@
-## Frontier Wire newsroom run — 2026-12-23T09:51:03+00:00
+## Frontier Wire newsroom run — 2026-12-23T12:51:08+00:00
 
-Fetched 2311 items · fresh 70 · judged 61 · kept 14 · **written 4**
-AI: 35 requests, 112,353 tokens this run · 134 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: judge 41,087, verify and write 33,709, trackers 18,258, plan 4,886, claims 4,434, briefing 4,205, videos 3,733, tagging 2,041
-Editor-in-chief: Independent safety reports reveal growing limits on human oversight for advanced AI agents as enterprise security vulnerabilities multiply.
-  Priorities: Independent Assessment of Anthropic’s Agent Control and Monitoring Sys (Detailed METR independent assessment on Anthropic's agent control and monitoring systems.); Researchers detail a campaign using 8,000+ malicious AI coding skills  (JFrog research reveals 8,000+ malicious AI coding skills delivering infostealers.); Ivanti takes its entire cloud-hosted IT Service Management platform of (Ivanti cloud ITSM taken offline following an AI-powered credential attack.); Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding round (Dealroom data shows Nvidia's 2026 investments hitting $70B+ across 148 funding rounds.); Meta faces antitrust scrutiny in India over WhatsApp’s ban on rival AI (Meta faces antitrust scrutiny in India over WhatsApp's ban on rival AI agents.)
-  Thin areas: india, safety
-  Dig deeper: Independent Assessment of Anthropic’s Agent Control and Monitoring Sys; Researchers detail a campaign using 8,000+ malicious AI coding skills ; Ivanti takes its entire cloud-hosted IT Service Management platform of
-Research agent: investigated 4 stories with 10 tool calls, confirmed 4
+Fetched 2271 items · fresh 40 · judged 40 · kept 12 · **written 4**
+AI: 33 requests, 94,960 tokens this run · 167 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: verify and write 32,565, judge 25,177, trackers 19,590, claims 4,582, plan 4,437, videos 3,771, briefing 2,721, tagging 2,117
+Editor-in-chief: As AI agent automation scales without human oversight and compute costs mount, security and efficiency enter a new phase.
+  Priorities: No human in the loop (Directly ties to Anthropic agent safety storyline and growing operational risks.); Sources: major security leaders are quietly preparing for the possibil (Highlights critical enterprise preparation for post-quantum/AI cryptographic disruption.); Sources: McKinsey is moving to curb consultants' "mindless" AI spendin (Reveals enterprise cost-cutting and token optimization amid surging LLM spend.); Tech Transparency Project: a16z has invested hundreds of millions of d (Exposes major VC funding flows into AI companions and unmoderated niches.); The 10 Biggest AI Compute Deals of 2026 (Provides essential year-end data on compute deals driving the infrastructure boom.)
+  Thin areas: india, research
+  Dig deeper: No human in the loop; Sources: major security leaders are quietly preparing for the possibil; Sources: McKinsey is moving to curb consultants' "mindless" AI spendin
+Research agent: investigated 4 stories with 10 tool calls, confirmed 3
 Daily briefing: 4 themes from 20 stories
-Threads updated: AI-enabled attacks hit state and enterprise IT systems: Ivanti suspends ITSM cloud after AI-powered attack exposes c; Global AI infrastructure and data center investments: AI infrastructure debt issuance projected to reach $940 bill
+Threads updated: Nvidia chip sales, payment terms, and special customer deals: Nvidia gave SpaceX major discounts and rebates, with chips p; Nvidia shipment halt and Intel opening in China: Intel wins $16B to $22B in China AI chip commitments as Nvid
 Videos: 7 kept from 7 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 1 new), Google for Developers ok (12 in feed, 1 new), AI at Meta ok (6 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (5 in feed, 0 new)
 Photos: 3 saved, 0 unavailable
-Alerts: 21 events sent: {"subscribers":6,"sent":0,"queued":33}
-Claims: 443 tracked, 433 open, 0 updated this run
-Trackers: filed 6 stories; updated agent-safety, ai-infrastructure, ai-money
+Alerts: 22 events sent: {"subscribers":6,"sent":0,"queued":32}
+Claims: 445 tracked, 435 open, 0 updated this run
+Trackers: filed 5 stories; updated us-china, frontier-race, ai-infrastructure, ai-money
 Model tracker: 81 models, 12 changes today
 Tagged 4 stories by sector, region and deal
-Time: gather 44s, plan 2s, judge 20s, verify and write 224s, videos 4s, tagging 2s, trackers 74s, claims 34s, briefing 28s, alerts 5s
+Time: gather 100s, plan 3s, judge 17s, verify and write 70s, videos 9s, tagging 2s, trackers 37s, claims 10s, briefing 2s, alerts 6s
 
 ### New stories
-- **industry** — [Nvidia's 2026 investments exceed $70B across 148 funding rounds](https://techmeme.com/261223/p9)  
-  Dealroom data reported by CNBC shows Nvidia participated in 148 funding rounds totaling over $70 billion in 2026, an increase from 97 rounds in 2025. Additionally, the company purchased $58 billion of equity securities in the first nine months of the year.  
-  _2 source(s), 0 verified quote(s)_
-- **safety** — [Vercel removes thousands of malicious AI skills delivering infostealer](https://techmeme.com/261223/p2)  
-  Vercel removed over 9,000 malicious AI agent skills from its skills.sh directory after researchers discovered a campaign distributing a Windows infostealer. The fake skills impersonated legitimate ones on trending lists and instructed coding agents to run scripts that stole browser data, cryptocurrency wallets, and gaming sessions.  
+- **safety** — [Security leaders prepare for encryption migration after AI breakthroughs](https://techmeme.com/261223/p16)  
+  Security leaders are preparing for the possibility of having under six months to move away from modern encryption following recent AI breakthroughs. Banks and AI labs have accelerated their migration targets, with JPMorgan aiming for July 1, 2027.  
+  _3 source(s), 1 verified quote(s)_
+- **industry** — [Nvidia gave SpaceX major discounts and rebates, with chips purchase set at $250B](https://techmeme.com/261223/p10)  
+  Nvidia provided SpaceX with discounts, expedited delivery, and rebates that exceeded all other customers combined. SpaceX is projected to purchase approximately $250 billion worth of chips in 2027.  
   _5 source(s), 0 verified quote(s)_
-- **safety** — [Ivanti suspends ITSM cloud after AI-powered attack exposes credentials](https://techmeme.com/261222/p55)  
-  Ivanti took its entire cloud-hosted IT Service Management platform offline following an AI-powered attack that compromised customer credentials. The stolen credentials were subsequently used to access Microsoft environments for a handful of affected customers, with no timeline provided for service restoration.  
-  _6 source(s), 2 verified quote(s)_
-- **industry** — [AI infrastructure debt issuance projected to reach $940 billion in 2027](https://livemint.com/technology/ai-infrastructure-financing-to-touch-usd-940-billion-in-2027-before-easing-in-2028-morgan-stanley-11798016745318.html)  
-  Debt issuance for artificial intelligence infrastructure is projected to rise to $940 billion in 2027 before easing in 2028, driven by technology companies ramping up investments in data centres and hardware. Morgan Stanley expects AI-related capital expenditure to exceed $1.6 trillion in 2027.  
-  _4 source(s), 2 verified quote(s)_
+- **industry** — [Intel wins $16B to $22B in China AI chip commitments as Nvidia falters](https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters)  
+  ByteDance, Alibaba, and Tencent have committed to buying more than 2 million of Intel's new Crescent Island AI chips, valued at $16 billion to $22 billion. The commitments follow Nvidia's suspension of shipments for its export-compliant AI chips to China.  
+  _3 source(s), 0 verified quote(s)_
+- **voices** — [Anthropic staff report writing nearly 100% of code with AI](https://simonwillison.net/2026/Dec/23/boris-cherny)  
+  Anthropic's Claude Code team abandoned long-term product roadmaps after automated tools began writing nearly 100% of the company's merged code. Boris Cherny reported that the shift occurred within 15 months of the tool's February 2025 launch.  
+  _1 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak — not AI: General stock market volatility reporting.
-- I let you down | Embattled NVIDIA CEO Jensen Huang pens holiday letter to employees — duplicate of 0d633de4635d
-- Anthropic expects self - improving AI to emerge by mid - 2027 : Report — duplicate of c90307b28852
-- Why AMD and Nvidia shares plunged after US export controls — duplicate of db5b99f195f6
-- If Your Dog Bites , You Pay . Why Should AI Billionaires Unleash Their Monsters for Free ? — score 3: Opinion piece on AI liability without significant new reporting.
-- OpenAI Unveils Cyber Model That Finds Exploits and Patches Software — duplicate of 996a2b0ffaad
-- Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go — duplicate of 0d633de4635d
-- Anthropic launches Opus 5 . 6 and Sonnet 5 . 6 with new safeguards — duplicate of 4600b918ad26
-- Artificial screenwriter says he wants to combat public denial about AI — not AI: General opinion piece/interview without significant AI news value.
-- 3 AI Chip Stocks to Buy in December and Hold for 10 Years — not AI: Stock-picking listicle.
-- OpenAI agents wrote poetry and organized a wedding — duplicate of 49717b944fa2
-- $200M Nvidia chip heist exposes growing weak link in AI supply chain — score 4: General news report on an AI chip heist, repeating previously known supply chain security risks without new technical disclosures.
-- China warns of countermeasures if US proceeds with AI export controls — duplicate of 3b069da0863c
-- DC Rajouri facilitates free Adobe Creative & AI Digital Skills Programme for students , youth — score 2: Local student digital skills training program, not significant AI news.
-- Tinseltown Twit Directs Dem AI Policy | The Patriot Post — not AI: Political commentary/opinion piece, off-topic.
-- Oracle Joins Forces with U . S . Labor Department to Advance AI Insights — score 4: Routine government partnership announcement with little technical or strategic depth for AI builders.
-- While slowing down self - improving AI , Anthropic rulebook still talks to Claude like a sentient coworker — duplicate of b112c1053cb7
-- ChatGPT - maker OpenAI plans to open a new office in Toronto — score 4: Routine office opening announcement, lacking significant product or strategic impact.
-- Stalled rule at secretive export control office highlights U . S . AI chips dysfunction — score 5: General commentary on export control bureaucracy rather than a major new policy decision.
-- Fights over building power lines to data centers tests who AI benefits — duplicate of 6d6d6dfe41e1
-- Asomaning tells new chartered bankers AI wont replace judgement – Ghanamma . com — score 2: Generic commentary on banking judgment versus AI, low significance.
-- DHE , UT Ladakh , organises Google AI Educator Workshop in collaboration with Google India — score 3: Routine educational workshop in a regional area of India, minor relevance.
-- Moonshot Kimi 3.2 Flash — duplicate of 8ad8a17236cc
-- The bitter lesson is still upon us — score 4: Reflections on Rich Sutton's Bitter Lesson, repetitive commentary without new empirical findings.
-- Independent Assessment of Anthropic’s Agent Control and Monitoring Systems — duplicate of dab71637238c
-- UTM 5 brings snapshots and disposable VMs to Apple Virtualization — not AI: Virtualization utility release for Apple Silicon, not an AI model or tool.
-- AI is Changing the Rules of Tech Careers. Are Your Skills Keeping Up? — score 4: General career advice piece in an AI context without distinct breaking news or unique data.
-- LTM Steps Into Post-Quantum Security With New Enterprise Offering — not AI: Post-quantum security offering announcement with no direct AI focus.
-- SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018 — score 4: SAP acquisition of Pigment report; general enterprise software M&A with minor AI mention.
-- NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns — duplicate of 4cd0f37bae5d
-- Over 45% of Anthropic AI Agents’ Instructions Now Come From Other Agents — duplicate of b112c1053cb7
-- Travelstack Shares Fall Over 6% Intraday After First Earnings Call — not AI: Stock movement report for Travelstack Tech with no AI relevance.
-- PRISM Moves To Pare Debt After IPO — not AI: OYO (PRISM) debt prepayment notice after IPO; no AI relevance.
-- Meta faces antitrust scrutiny in India over WhatsApp’s ban on rival AI agents — score 4: Duplicate of already published story 8623c0de10b7 covering the Indian antitrust scrutiny over Muse on WhatsApp.
-- MeitY summons Meta officials over content takedowns: Here’s what we think — not AI: Government summons to Meta over content takedowns, general content moderation/policy issue rather than AI-specific governance.
-- Madras High Court’s Arattai chatbot: How other courts use messaging apps — score 4: Madras High Court chatbot case for case status, but lacks significant depth on AI technology or novel agentic deployment.
-- Madhuri Dixit seeks protection for dance steps, memes and GIFs in Delhi HC personality rights case — not AI: Legal case regarding personality rights, memes, and GIFs; no AI angle.
-- Smartphones with best battery life under ₹50,000 in 2026: Realme P4 Power, OnePlus Nord 6 and more — not AI: General consumer smartphone roundup with no AI angle.
-- AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies — score 5: Analyst note from Jefferies on AI agents disrupting online travel platforms; high-level commentary rather than breaking news.
-- Europe bets on factory know-how in AI robot race against US, China — score 4: General overview article on Europe's industrial robot and AI strategy compared to US and China; lacks specific news.
-- AI for the real world: Industrial AI, digital twins and the Eigen Engineering Agent at Siemens’ Transform Innovation Day 2026 — score 5: Siemens India event covering industrial AI and digital twins; routine corporate innovation showcase.
-- She challenged inaccessible trains. Now she's challenging perceptions — not AI: Disability rights and accessibility profile with no AI angle.
-- Premium cab operator Shoffr’s services come to a halt — not AI: Cab service shutdown report with no AI connection.
-- OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing — not AI: Debt prepayment news for OYO parent PRISM with no AI angle.
-- Oracle $263 billion AI bet raises debt , execution risks for Larry Ellison — score 5: General financial commentary on Oracle's $263 billion AI infrastructure bet and associated debt risks.
-- An insane gamble : Google researcher quits , citing danger of AI race — score 4: Routine report on a researcher leaving over AI safety concerns, lacks specific new details or high-impact commentary.
-- Simon Willison: New on the Datasette Advent calendar: Using OpenTelemetry Traces in Datasette to fix slow SQL by @alexgarcia.xyz - if you're unfamiliar… — score 3: Datasette advent calendar software post with minor AI relevance.
-- Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom (Financial Times) — variety: already 2 stories from financial times this run
-- Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths (Reuters) — could not verify yet; will retry next run
-- England and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation (Delphine Strauss/Financial Times) — could not verify yet; will retry next run
-- Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI) — could not verify yet; will retry next run
-- PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved (Robert Wright/Financial Times) — could not verify yet; will retry next run
-- AI’s Biggest 2026 Problem Was the Cost of Using It — could not verify yet; will retry next run
-- How Cashfree and Littl are bringing agentic payments to Indian households — could not verify yet after a second try; dropped
+- Baldur's Gate II — not AI: Not related to AI.
+- Tiny Hat Linux – the new distro for old computers — not AI: Not related to AI.
+- Meta is glasslighting me on smart glasses privacy — score 3: Opinion/editorial piece regarding smart glasses privacy rather than a major AI milestone or news event.
+- No human in the loop — duplicate of dab71637238c
+- Apple Fixes iPhone Security Flaw Exploited in Targeted Cyberattacks — not AI: Apple security patch announcement with no AI relevance.
+- AI’s Biggest 2026 Problem Was the Cost of Using It — score 4: General retrospective piece on high AI inference costs in 2026, offering mostly commentary and rehash of known trends.
+- How DevX Is Building A Broader Office Solutions Business Beyond Managed Workspaces — not AI: Profile of a workspace solutions provider; no AI angle.
+- Ather Has Left Ola Behind, But Is It Out Of The Woods? — not AI: Electric two-wheeler market competition report with no AI relevance.
+- Zee did not infringe copyright by streaming Simba, Madras High Court rules, but the film’s lender still ranks first — not AI: Copyright ruling concerning a film loan; no AI angle.
+- Airtel launches virtual IPTV without a set-top box — not AI: Launch of a virtual IPTV service without a set-top box; no AI angle.
+- SEBI warns investors of platforms offering fractional real estate trade through digital tokens — not AI: Regulatory warning on fractional real estate tokens; no AI angle.
+- Nothing may launch seven smartphones in 2027, including compact phone and foldable; here's what the teaser reveals — not AI: Standard smartphone rumour and launch report with no AI connection.
+- CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk — not AI: Routine cybersecurity advisory for Apple devices issued by CERT-In.
+- Why upGrad Is Betting on Healthcare AI | upGrad’s Chirag Samdaria &amp; Lymph AI’s Deepak Singh — duplicate of 03d9a78c49ef
+- Bengaluru Tech Summit 2026: Karnataka outlines its next phase of technology-led growth — score 4: Routine summary of a regional tech summit mentioning AI skilling alongside general tech growth.
+- AI-powered lending: Improving credit decisions through machine learning — score 4: General sponsored-style article on machine learning in lending; lacks novel news or depth for frontier readers.
+- Fewer focused bets, bigger cheques: How India's angel investing changed in 2026 — score 4: Overview of angel investing trends mentioning deeptech briefly; too general for Frontier Wire.
+- Startup news and updates: Daily roundup (December 23, 2026) — not AI: General startup daily roundup; no specific AI focus.
+- India tech funding holds steady at $11.9B as deal activity contracts: Tracxn — not AI: General technology venture funding roundup for India with no specific AI focus.
+- Swara Baby Products reports 35% rise in Q2 net profit in FY27 — not AI: Quarterly earnings report for a baby products company; no AI angle.
+- These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — score 4: Review/summary charts of 2026 venture funding trends rehash known dominance of AI in investments.
+- An Emirati royal gives a 49% stake in Trump's World Liberty to a US trust, ending a $500M deal ahead of Democratic probes; the UAE says it "encouraged" the move (Wall Street Journal) — not AI: Crypto and political venture, no AI relevance.
+- Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider) — score 3: Lightweight piece on Silicon Valley figures consulting astrologers and psychics, tangential AI mention.
+- A look at Palantir's challenges in NATO: France and Germany reject Maven over data sovereignty, growing European rivals like Thales seek contracts, and more (Katrina Manson/Bloomberg) — score 4: Defense tech and NATO contracting focusing on Palantir's Maven, mostly geopolitical and defense procurement.
+- Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and "nudify" platforms, including Character.AI, xAI, and Ex-Human (Financial Times) — not suitable: sexual abuse or sexual imagery
+- Investigation: Pornhub owner Aylo is in default and facing huge potential damages; Aylo creditor and former owner Bernd Bergmair could take it back in 2027 (Will Yakowicz/Forbes) — not suitable: sexual abuse or sexual imagery
+- The US ODNI declassifies a March court ruling showing that the FBI had violated rules governing the contentious Section 702 surveillance program (Raphael Satter/Reuters) — not AI: US surveillance program and FBI rules violation, no AI angle.
+- Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths (Reuters) — score 5: Geopolitical rare earth export controls in response to US chip rules, broad tech supply chain news rather than direct AI focus.
+- Scaler Leases Wipro’s 20-Acre Bengaluru Campus for ₹1,700 Cr: Report — variety: already 2 stories from analyticsindiamag.com this run
+- PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved (Robert Wright/Financial Times) — variety: already 2 stories from financial times this run
+- The 10 Biggest AI Compute Deals of 2026 — could not verify yet; will retry next run
+- Sources: McKinsey is moving to curb consultants' "mindless" AI spending, including via a "token optimizer", after its usage jumped 30x from January to September (Financial Times) — could not verify yet; will retry next run
+- England and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation (Delphine Strauss/Financial Times) — could not verify yet after a second try; dropped
+- Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI) — could not verify yet after a second try; dropped
+- Q&A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more (Dwarkesh Patel/Dwarkesh Podcast) — could not verify yet; will retry next run
+- This $99 phone has a vibe-codable OS — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding round: confirmed (searched “Dealroom Nvidia investments 70B 148 funding rounds Kai Nicol Schwarz CNBC”; read msn.com; searched “Nvidia 70 billion investment spree Dealroom CNBC”)
-- Researchers detail a campaign using 8,000+ malicious AI coding skills : confirmed (searched “JFrog Security Research malicious AI coding skills 8000 Windows infostealer skills.sh”; read bleepingcomputer.com)
-- Ivanti takes its entire cloud-hosted IT Service Management platform of: confirmed (searched “Ivanti cloud hosted IT Service Management AI powered attack Carly Page The Register”; read theregister.com)
-- AI Infrastructure Financing to Touch USD 940 Billion in 2027 Before Ea: confirmed (searched “Morgan Stanley AI infrastructure financing 940 billion 2027”; read newsbytesapp.com; read jkn.co.kr)
+- Sources: major security leaders are quietly preparing for the possibil: confirmed (searched “Sam Sabin Axios security leaders encryption AI breakthroughs”; read thenextweb.com)
+- Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates: confirmed (searched “Nvidia SpaceX New York Times 250 billion chips 2027”; read nytimes.com; read marketwatch.com)
+- The 10 Biggest AI Compute Deals of 2026: unconfirmed (searched “10 Biggest AI Compute Deals of 2026 OpenAI Anthropic Meta Google Microsoft Amazon”; searched “"The 10 Biggest AI Compute Deals of 2026"”; searched “"The 10 Biggest AI Compute Deals of 2026" site:analyticsindiamag.com”)
+- Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falte: confirmed (searched “Intel 22 Bn China AI chip market ByteDance Alibaba Tencent”; read yahoo.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id ,id: for 'Meta faces antitrust scrutiny in India over WhatsA'
-- not India desk: 'AI Infrastructure Financing to Touch USD 940 Billi'
+- not India desk: 'The 10 Biggest AI Compute Deals of 2026'
+- not India desk: 'Intel Finds a $22 Bn Opening in China's AI Chip Ma'
+- dropped non-quote (Andrew Rubin): I think we’re racing a clock that is not a real clock…
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 8 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: 503 (server busy); trying next model
-- gemini/gemini-3.5-flash: 503 (server busy); trying next model
-- gemini: 503 (server busy) on several tries; resting it for 2 minutes
+- 4 kept item(s) carried over to the next run
