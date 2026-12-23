@@ -3764,6 +3764,7 @@
     }
    ],
    "evidence": [
+    "cebbe8f44e40",
     "817f3317d116",
     "4600b918ad26"
    ],
@@ -3771,8 +3772,8 @@
    "proposed": "",
    "quadrant": "models",
    "capability": "doc_extraction",
-   "rationale": "Mandatory default data retention restricts client work, placing it on hold until compliance and cloud agreements are reviewed.",
-   "updated": "2026-12-22",
+   "rationale": "Mandatory data retention policy creates compliance risks for client work, but enhanced document extraction and spatial analysis capabilities make it worth assessing under strict data governance rules.",
+   "updated": "2026-12-23",
    "model": "gemini/gemini-3.5-flash-lite",
    "moved": "2026-12-22"
   },
@@ -3912,6 +3913,29 @@
    "capability": "agents",
    "rationale": "Highlights risks in automated agent workflows and pipeline tasks, reminding DPA to maintain strict human oversight and independent checks on multi-step agents.",
    "updated": "2026-12-22",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "metr-evaluation": {
+   "key": "metr-evaluation",
+   "name": "METR evaluation",
+   "first_seen": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "from": "",
+     "to": "assess",
+     "why": "Highlights the infeasibility of human oversight for large AI agent volumes, prompting DPA to maintain cautious verification layers before deploying autonomous agentic workflows."
+    }
+   ],
+   "evidence": [
+    "dab71637238c"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "agents",
+   "rationale": "Highlights the infeasibility of human oversight for large AI agent volumes, prompting DPA to maintain cautious verification layers before deploying autonomous agentic workflows.",
+   "updated": "2026-12-23",
    "model": "gemini/gemini-3.5-flash-lite"
   }
  },
@@ -4107,6 +4131,7 @@
   "c7ca507a9ed8",
   "cc0bbf95c7e7",
   "cce714811b51",
+  "cebbe8f44e40",
   "cf2fed8b96e6",
   "cf4c73d79350",
   "d20ffddf55f2",
@@ -4115,6 +4140,7 @@
   "d78caeceab7a",
   "d8887a09bc5e",
   "d8f37751f6bb",
+  "dab71637238c",
   "dbb2285f26a4",
   "dc78a3e837b5",
   "de294af2c5fe",
@@ -4142,41 +4168,40 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-22T23:21:36+00:00",
+ "updated_at": "2026-12-23T02:21:08+00:00",
  "takeaways": {
-  "written_at": "2026-12-22T20:03:55+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:hold|claude-s-constitution:assess|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|model-risk-management-guidance:hold|muse-ai-agent:hold|skydive:trial",
-  "headline": "New frontier models and security rules reshape DPA's research, extraction, and compliance guardrails",
+  "written_at": "2026-12-23T02:21:08+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|metr-assessment:hold|muse-ai-agent:hold|skydive:trial|verified-zdr:assess",
+  "headline": "Evaluate new models and desktop agents while tightening repository security and data retention rules",
   "items": [
    {
-    "title": "Evaluating frontier models for research and extraction",
-    "meaning": "New models like GPT-6.3 Astra, GPT-6.2 Astra, and Gemini Decision 2 could improve research and document extraction workflows, while data retention rules pause Claude Opus 5.6.",
-    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts to compare cost, speed, and accuracy against current models.",
+    "title": "Model evaluations for research and extraction",
+    "meaning": "New language and probability models offer enhanced financial reasoning, lower costs, and better document extraction, changing how DPA approaches research, reporting, and data quality checks.",
+    "use": "Test Gemini Decision 2 on 100 financial document classification samples against current models to compare accuracy and token cost, using synthetic or public files only.",
     "items": [
-     "gpt-6-3-astra",
      "claude-opus-5-6",
+     "gpt-6-3-astra",
      "gpt-6-2-astra",
      "gemini-decision-2"
     ]
    },
    {
-    "title": "Managing automation tools and privacy rules",
-    "meaning": "Skydive could automate multi-step tasks in agentic process automation, while Muse AI agent highlights local privacy compliance risks for financial workflows.",
-    "use": "Run Skydive on 10 portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
+    "title": "Desktop agents for automated workflows",
+    "meaning": "Desktop control and computer-use tools could automate legacy UI workflows and multi-step data retrieval tasks across agentic process automation projects.",
+    "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
     "items": [
-     "skydive",
-     "muse-ai-agent"
+     "skydive"
     ]
    },
    {
-    "title": "Securing code repositories and model governance",
-    "meaning": "AI Hulud and Claude Code risks require strict security controls, while RBI rules and constitutional safety guide agent governance and compliance.",
-    "use": "Pause new automated pipeline deployments until teams review RBI risk rules to ensure strict kill switches and human oversight.",
+    "title": "Security, retention, and governance protocols",
+    "meaning": "Mandatory data retention policies, agentic risks, config file malware, and privacy laws require strict governance and secure repository practices.",
+    "use": "Review OpenRouter's Verified ZDR tier documentation and test API routing with sample financial datasets to verify security compliance.",
     "items": [
+     "claude-opus-5-6",
+     "metr-assessment",
      "ai-hulud",
-     "model-risk-management-guidance",
-     "claude-s-constitution",
-     "claude-code"
+     "muse-ai-agent"
     ]
    }
   ],

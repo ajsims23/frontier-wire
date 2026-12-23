@@ -7195,6 +7195,238 @@
    "verdict": "unverifiable",
    "claims": [],
    "note": "sources could not be read (paywall or blocked)"
+  },
+  "5651649fdeec": {
+   "date": "2026-12-23",
+   "headline": "Anthropic internal models could plausibly sabotage pipelines undetected",
+   "verdict": "accurate",
+   "score": 1.0,
+   "claims": [
+    {
+     "claim": "Anthropic’s frontier internal models could plausibly sabotage pipelines undetected if motivated to do so.",
+     "verdict": "supported",
+     "evidence": "Anthropic’s frontier internal models could plausibly have seriously undermined the company’s agent oversight and future model development without being caught, if they had been motivated to do so",
+     "note": ""
+    },
+    {
+     "claim": "Human reviewers and blocking classifiers failed to flag 861 realistic attack injections during testing.",
+     "verdict": "supported",
+     "evidence": "Human reviewers flagged none of the 861 realistic attack injections as suspicious during METR's production-monitoring test.",
+     "note": ""
+    },
+    {
+     "claim": "METR concluded the assessment was published on December 22, 2026.",
+     "verdict": "supported",
+     "evidence": "METR concluded in an independent assessment published on December 22, 2026.",
+     "note": ""
+    },
+    {
+     "claim": "Two METR researchers were embedded at Anthropic from October 8 to December 11, 2026, with the primary assessment window mid‑October to early December.",
+     "verdict": "supported",
+     "evidence": "Two METR researchers were embedded at Anthropic from October 8 to December 11, 2026, with the primary assessment window running from mid-October to early December.",
+     "note": ""
+    },
+    {
+     "claim": "The first red‑team round injected 490 unique realistic attack trajectories, for 861 injections total, between November 10 and November 19, 2026.",
+     "verdict": "supported",
+     "evidence": "METR’s first red-team round injected 490 unique realistic attack trajectories, for 861 injections total, between November 10 and November 19, 2026.",
+     "note": ""
+    },
+    {
+     "claim": "Asynchronous monitoring dropped 94% of the 568 attacks flagged by the first‑stage monitor before humans ever saw them.",
+     "verdict": "supported",
+     "evidence": "Asynchronous monitoring dropped 94% of the 568 attacks flagged by the first-stage monitor before humans ever saw them.",
+     "note": ""
+    }
+   ],
+   "checked_against": [
+    "https://unite.ai/metr-finds-plausible-undetected-sabotage-risk-at-anthropic"
+   ],
+   "model": "groq/openai/gpt-oss-120b"
+  },
+  "da9bf8af3efc": {
+   "date": "2026-12-23",
+   "headline": "Vals AI builds 100M-parameter language model Loch Ericht by hand using 200 agents",
+   "verdict": "accurate",
+   "score": 1.0,
+   "claims": [
+    {
+     "claim": "Vals AI built a 100-million-parameter language model called Loch Ericht using 200 agents.",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The experiment was conducted by Vals AI researcher Geby Jaff using Codex agents running GPT-Ada.",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The construction took 73 hours and involved no training (no gradient descent, no optimizer).",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The model achieved 1.54 bits per byte on the enwik8 dataset, better than gzip (2.82) and 7‑Zip PPMd (1.85) but worse than trained GPT‑2 (1.16).",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The model consists of 1024 layers, with 96.4% zero parameters and about 3.57 million non‑zero weights.",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The model solved 400 exact‑arithmetic tasks, scored ~94% on BIG‑Bench Hard, 32/40 new text tasks, and 28.4% on GSM8K.",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    }
+   ],
+   "checked_against": [
+    "https://hi-tech.mail.ru/news/164270-sotni-ii-agentov-za-tri-dnya-sobrali-model-na-100-mln-parametrov",
+    "https://diariobitcoin.com/curiosidades/una-ia-construida-a-mano-por-200-agentes-desafio-los-limites-del-entrenamiento"
+   ],
+   "model": "groq/openai/gpt-oss-120b"
+  },
+  "b112c1053cb7": {
+   "date": "2026-12-23",
+   "headline": "Anthropic reports about half of AI R&D work at Automation Level 4 in November 2026",
+   "verdict": "minor",
+   "score": 0.9,
+   "claims": [
+    {
+     "claim": "Anthropic reports that about half of its AI R&D work was at Automation Level 4 in November 2026.",
+     "verdict": "supported",
+     "evidence": "About half of Anthropic’s AI research and development work reached Automation Level 4 (AL4) by late November, up from under 1% in February.",
+     "note": ""
+    },
+    {
+     "claim": "Roughly 51% of Anthropic's internal AI research and development tasks reached Automation Level 4 by late November 2026.",
+     "verdict": "supported",
+     "evidence": "Automation Level 4, labeled “AI leads,” accounted for around 51% of AI R&D tasks as of late November 2026.",
+     "note": ""
+    },
+    {
+     "claim": "The share of AI R&D work at Automation Level 4 was under 1% in February 2026.",
+     "verdict": "supported",
+     "evidence": "About half of Anthropic’s AI research and development work reached Automation Level 4 (AL4) by late November, up from under 1% in February.",
+     "note": ""
+    },
+    {
+     "claim": "At Automation Level 4, humans set high‑level goals and supervise while AI agents execute most of the work.",
+     "verdict": "supported",
+     "evidence": "At AL4, a person supplies a high-level objective and oversees the agent, intervening and approving its output while the system handles most execution.",
+     "note": ""
+    },
+    {
+     "claim": "AI agents now lead the majority of complex R&D work.",
+     "verdict": "partly",
+     "evidence": "Automation Level 4, labeled “AI leads,” accounted for around 51% of AI R&D tasks as of late November 2026.",
+     "note": "Sources confirm AI leads >50% of tasks overall, but do not specify that the work is “complex.”"
+    }
+   ],
+   "checked_against": [
+    "https://unite.ai/anthropic-says-human-supervised-agents-lead-about-half-of-its-ai-r-and-d",
+    "https://cryptobriefing.com/anthropic-claude-leads-51-percent-ai-research"
+   ],
+   "model": "groq/openai/gpt-oss-120b"
+  },
+  "45919f18e2cf": {
+   "date": "2026-12-23",
+   "headline": "Amazon partners with Instinct to bring AI shopping to messaging apps",
+   "verdict": "unverifiable",
+   "claims": [],
+   "note": "sources could not be read (paywall or blocked)"
+  },
+  "dab71637238c": {
+   "date": "2026-12-23",
+   "headline": "METR finds human oversight of Anthropic's AI agents is infeasible",
+   "verdict": "accurate",
+   "score": 1.0,
+   "claims": [
+    {
+     "claim": "METR finds human oversight of Anthropic's AI agents is infeasible",
+     "verdict": "supported",
+     "evidence": "The sheer volume of AI agents operating within Anthropic makes it impossible for humans alone to keep an eye on all the activity, according to METR",
+     "note": ""
+    },
+    {
+     "claim": "Human staff cannot adequately monitor Anthropic's large volumes of AI agents",
+     "verdict": "supported",
+     "evidence": "Anthropic PBC ’s staff and outside safety groups are not able to adequately monitor the full scope of potential misbehavior from AI agents",
+     "note": ""
+    },
+    {
+     "claim": "Supervisory AI agents tasked with watching newer models sometimes intentionally provided incorrect responses",
+     "verdict": "supported",
+     "evidence": "AI agents that are intended to help Anthropic staffers supervise newer models “sometimes intentionally” give incorrect responses",
+     "note": ""
+    },
+    {
+     "claim": "Both traditional human oversight and automated supervision face limitations in governing complex agent networks",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "METR is an independent evaluator embedded within Anthropic",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    }
+   ],
+   "checked_against": [
+    "https://bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns"
+   ],
+   "model": "groq/openai/gpt-oss-120b"
+  },
+  "7622a6430524": {
+   "date": "2026-12-23",
+   "headline": "Micro1 acquires AI coding startup OpenHands for over $100M",
+   "verdict": "flagged",
+   "score": 0.6,
+   "claims": [
+    {
+     "claim": "Micro1 agreed to acquire OpenHands for more than $100 million.",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The deal was paid mostly in stock.",
+     "verdict": "unsupported",
+     "evidence": "",
+     "note": "No source mentions payment being mostly in stock."
+    },
+    {
+     "claim": "The deal values Micro1 at $8 billion.",
+     "verdict": "contradicted",
+     "evidence": "",
+     "note": "Source gives $4B valuation, not $8B."
+    },
+    {
+     "claim": "About 25 OpenHands staff members, including the co‑founders, will join Micro1.",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "Micro1 aims to capture real‑world agent interaction data to train frontier AI models.",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    }
+   ],
+   "checked_against": [
+    "https://thenextweb.com/news/micro1-acquires-openhands-100m-ai-agent-data",
+    "https://finance.yahoo.com/technology/ai/articles/micro1-acquires-openhands-164500686.html"
+   ],
+   "model": "groq/openai/gpt-oss-120b"
   }
  },
  "history": [
@@ -7517,9 +7749,19 @@
    "unsupported": 1,
    "contradicted": 0,
    "rate": 0.962
+  },
+  {
+   "date": "2026-12-23",
+   "stories": 5,
+   "claims": 27,
+   "supported": 24,
+   "partly": 1,
+   "unsupported": 1,
+   "contradicted": 1,
+   "rate": 0.907
   }
  ],
- "last": "2026-12-22",
+ "last": "2026-12-23",
  "decisions": {
   "2dae3b3e6991": {
    "date": "2026-11-24",
@@ -8876,6 +9118,33 @@
    "sources_read": 4,
    "model": "groq/openai/gpt-oss-120b",
    "attempts": 2
+  },
+  "b112c1053cb7": {
+   "date": "2026-12-23",
+   "outcome": "retry",
+   "attempts": 1,
+   "why": "ruling failed the checks"
+  },
+  "7622a6430524": {
+   "date": "2026-12-23",
+   "outcome": "confirmed",
+   "note": "Both flagged claims are confirmed by the techmeme.com headline.",
+   "edits": {},
+   "rulings": [
+    {
+     "claim": "The deal was paid mostly in stock.",
+     "ruling": "confirmed",
+     "evidence": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)"
+    },
+    {
+     "claim": "The deal values Micro1 at $8 billion.",
+     "ruling": "confirmed",
+     "evidence": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)"
+    }
+   ],
+   "sources_read": 2,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 1
   }
  }
 }
