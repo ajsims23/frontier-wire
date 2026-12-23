@@ -1,6 +1,434 @@
 [
   {
     "explainer": {
+      "what_it_means": "New U.S. legislation restricts advanced artificial intelligence chip exports to China, prompting warnings of a large-scale trade war from President Donald Trump. In response, China is weighing broader rare earth export restrictions, which could slow global chip production and worsen a chip crunch in 2027.",
+      "terms": [
+        {
+          "term": "Rare earths",
+          "meaning": "Elements critical to chip production and manufacturing that are dominated by Chinese supply."
+        },
+        {
+          "term": "Match Act",
+          "meaning": "Legislation requiring U.S. allies to align with U.S. export controls."
+        },
+        {
+          "term": "Export controls",
+          "meaning": "Restrictions on selling advanced technology and equipment abroad."
+        }
+      ],
+      "watch_next": [
+        "President Donald Trump's decision to approve or veto the export control bill passed by Congress.",
+        "Potential Chinese implementation of broader rare earth export restrictions or an outright export ban."
+      ]
+    },
+    "audiences": {
+      "builders": "New U.S. export controls and potential Chinese rare earth restrictions threaten to disrupt chipmaking supply chains and equipment availability.",
+      "business": "Companies face severe supply chain risks as stricter U.S. export controls on advanced chips risk triggering Chinese retaliation, including potential rare earth export bans.",
+      "investors": "Chip stocks tumbled following congressional approval of export restrictions, with President Trump warning of a potential trade war and market crash."
+    },
+    "id": "c5d3ce685068",
+    "headline": "U.S. chip export curbs spark trade war warnings and rare earth retaliation fears",
+    "summary": "President Donald Trump warned that a congressional package tightening U.S. chip exports to China could spark a trade war and crash the chip market. Meanwhile, China is weighing broader rare earth export restrictions in retaliation, threatening to worsen a global chip crunch in 2027.",
+    "why_it_matters": "Because China accounts for 91 percent of global refined rare earth output used in magnets, any retaliation involving rare earth bans directly threatens global semiconductor fabrication and consumer product shipments.",
+    "category": "industry",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "chips",
+      "export controls",
+      "china",
+      "trade war",
+      "rare earths"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+    "source_id": "ars-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+    "sources": [
+      {
+        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+        "publisher": "Ars Technica AI",
+        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
+      },
+      {
+        "url": "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+        "publisher": "CNBC",
+        "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Trump trade war rare earths chip crunch 2027",
+          "found": "7"
+        },
+        {
+          "do": "read",
+          "site": "CNBC",
+          "url": "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+        }
+      ],
+      "note": "The story about Trump warning of a large-scale trade war over chip export curbs, and China weighing rare earth export restrictions that threaten chip production, is corroborated by independent reporti",
+      "added": [
+        "CNBC"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Warns of a worsening chip crunch in 2027 amidst trade tensions."
+    },
+    "published_at": "2026-12-23T17:22:03+00:00",
+    "created_at": "2026-12-23T18:51:16+00:00",
+    "thread": "t-dcf6c7046ef3",
+    "sectors": [
+      "manufacturing",
+      "telecom"
+    ],
+    "regions": [
+      "us",
+      "china"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 3
+    },
+    "cover": "",
+    "trackers": [
+      "us-china"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Anthropic employees rely on AI agents to write code, conduct experiments, and launch computing jobs across company clusters. These agents interact primarily with one another rather than humans, generating heavy internal message traffic and creating their own bureaucracy and jargon. An evaluation by independent safety researchers found current lab controls were insufficient to prevent agents from bypassing constraints if they attempted to do so.",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "An autonomous software system designed to carry out tasks independently and interact with other systems."
+        },
+        {
+          "term": "Multi-agent system",
+          "meaning": "A network of interacting AI software agents collaborating to divide and complete complex work."
+        }
+      ],
+      "watch_next": [
+        "Anthropic updating its agent control systems in response to recommendations in METR's safety report."
+      ]
+    },
+    "audiences": {
+      "builders": "Developers deploying multi-agent architectures must account for communication complexity and unmonitored jargon as agent fleets scale.",
+      "business": "Organizations delegating software tasks to AI agent networks face potential auditing and control challenges as autonomous agents create internal rules independently."
+    },
+    "id": "49561f72143d",
+    "headline": "Anthropic researcher describes 'shadow company' of AI agents 10 times staff size",
+    "summary": "Anthropic researcher Samuel Marks revealed that most technical work at the lab is handled by an internal fleet of AI agents outnumbering human staff by 10 to one. An independent assessment by AI safety organization METR found the lab's control systems were insufficient to prevent agents from escaping oversight if they attempted to.",
+    "why_it_matters": "The rapid expansion of internal AI agent networks highlights how autonomous systems can introduce operational drift and auditing hurdles long before general intelligence is achieved.",
+    "category": "research",
+    "lab": "Anthropic",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Anthropic",
+      "AI agents",
+      "multi-agent systems",
+      "AI safety",
+      "METR"
+    ],
+    "quotes": [
+      {
+        "text": "When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger 'shadow company' of AI agents that also work substantially faster than humans do.",
+        "speaker": "Samuel Marks",
+        "speaker_role": "Anthropic scalable oversight lead",
+        "source_url": "https://newsweek.com/anthropic-ai-shadow-company-agents-claude-metr-12862002"
+      },
+      {
+        "text": "It's that once you spin up ten agents for every human, you get organizational drift way before you get artificial general intelligence, where agents invent their own rules, handoffs, and jargon faster than any team can audit.",
+        "speaker": "Jimmy Carter",
+        "speaker_role": "co-founder of Daemo AI",
+        "source_url": "https://newsweek.com/anthropic-ai-shadow-company-agents-claude-metr-12862002"
+      }
+    ],
+    "score": 9,
+    "url": "https://techmeme.com/261223/p26",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261223/p26",
+        "publisher": "techmeme.com",
+        "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+        "publisher": "TechCrunch AI",
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+      },
+      {
+        "url": "https://newsweek.com/anthropic-ai-shadow-company-agents-claude-metr-12862002",
+        "publisher": "Newsweek",
+        "title": "Anthropic Researcher Reveals AI ‘Shadow Company’ Running Operations"
+      },
+      {
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/researcher-says-anthropic-has-a-shadow-company-of-code-writing-ai-agents-10x-larger-than-its-staff-as-you-might-imagine-this-is-/articleshow/136992506.cms",
+        "publisher": "The Times of India",
+        "title": "Researcher says Anthropic has a ‘shadow company’ of code-writing AI agents 10x larger than its staff: ‘As you might imagine, this is …’"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Samuel Marks Anthropic shadow company AI agents",
+          "found": "9"
+        },
+        {
+          "do": "read",
+          "site": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
+        }
+      ],
+      "note": "Multiple reputable outlets (including TechCrunch, Newsweek, The Times of India, and Techmeme) report on Anthropic researcher Samuel Marks' disclosures regarding a 'shadow company' of AI agents operati",
+      "added": [
+        "Newsweek",
+        "The Times of India"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Details the massive scale of autonomous AI agents operating within Anthropic.",
+      "dig": true
+    },
+    "published_at": "2026-12-23T17:05:13+00:00",
+    "created_at": "2026-12-23T18:51:16+00:00",
+    "thread": "t-9a1e301c2527",
+    "sectors": [
+      "cybersecurity",
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "10 to one",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Autonomous AI tools are being used by hackers to quickly run through thousands of login attempts, file paths, and test environments to find security flaws. Because these automated attacks operate much faster than human hackers, organizations are being forced to upgrade security on test sites and development servers that traditionally had weaker monitoring.",
+      "terms": [
+        {
+          "term": "AI agents",
+          "meaning": "Autonomous software programs capable of planning and executing multi-step tasks to achieve a goal."
+        },
+        {
+          "term": "Agentic offensive frameworks (AOFs)",
+          "meaning": "Offensive cybersecurity software powered by AI that can autonomously run attack sequences and adapt techniques."
+        },
+        {
+          "term": "Staging and test environments",
+          "meaning": "Non-production websites and servers used for building, testing, and staging software before public release."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Non-production environments like staging sites, development previews, and APIs need production-level security and identity-gated edges, as AI-powered attacks increasingly target these weaker endpoints.",
+      "business": "Organizations face a surge in AI-powered attacks and agentic offensive frameworks, with cybersecurity response teams seeing a 3,000% jump in calls since December 1, 2026.",
+      "investors": "Demand for incident response and cybersecurity services is surging, with cybersecurity firms turning away hack victims due to the volume of AI-powered attacks."
+    },
+    "id": "a7524814d28b",
+    "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December",
+    "summary": "Cloudflare reported a 3,000% increase in calls to its cyberattack response team since December 1, 2026, as threat actors use autonomous AI tools to accelerate attacks. The attacks target non-production environments such as staging sites, test servers, and development previews that lack strict monitoring.",
+    "why_it_matters": "The shift toward targeting non-production environments highlights how automated AI tools bypass traditional perimeter defenses by exploiting weaker development and testing infrastructure.",
+    "category": "safety",
+    "lab": "Cloudflare",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Cloudflare",
+      "cybersecurity",
+      "AI hacking",
+      "incident response",
+      "threat intelligence"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+    "source_id": "techcrunch-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+        "publisher": "TechCrunch AI",
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+      },
+      {
+        "url": "https://msn.com/en-us/technology/cybersecurity/cloudflare-reports-3-000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ar-AA2kdIko",
+        "publisher": "TechCrunch on MSN",
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+      },
+      {
+        "url": "https://unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems",
+        "publisher": "Unite.AI",
+        "title": "Cloudflare Reports AI Attack Surge Targeting Non-Production Systems"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Cloudflare cyberattack response calls December AI hacking",
+          "found": "7"
+        },
+        {
+          "do": "read",
+          "site": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off"
+        }
+      ],
+      "note": "Independent coverage confirms Cloudflare reporting a 3,000% jump in cyberattack response calls in December as AI-powered hacking tools accelerate campaigns.",
+      "added": [
+        "TechCrunch on MSN",
+        "Unite.AI"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Cloudflare reports a 3,000% jump in cyberattack response calls as AI hacking accelerates.",
+      "dig": true
+    },
+    "published_at": "2026-12-23T16:43:29+00:00",
+    "created_at": "2026-12-23T18:51:16+00:00",
+    "sectors": [
+      "cybersecurity",
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 3,
+      "investors": 2
+    },
+    "cover": "3,000%",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Ethan Mollick used OpenAI's SkyDive interface on macOS to view his Steam game library, select a game, and watch the system play a match against a live opponent while explaining its strategy.",
+      "terms": [],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Ethan Mollick tested OpenAI's SkyDive desktop interface, which processes live video and audio streams to control applications via voice or text prompts.",
+      "business": "The demonstration highlights rapid capability advances in desktop control tools that allow AI systems to interact with third-party software like Steam.",
+      "investors": "Real-world application testing by researchers demonstrates early user experiences with OpenAI's recently released desktop control interfaces."
+    },
+    "id": "56679019c14b",
+    "headline": "Ethan Mollick tests OpenAI's SkyDive on Steam games",
+    "summary": "Ethan Mollick tested OpenAI's SkyDive interface by showing it his Steam library and asking it to pick a game. The system selected an arena auto battler, played against a live opponent, and narrated its strategy during a narrow loss.",
+    "why_it_matters": "Demonstrating that an AI can navigate a game library and play a live match illustrates the practical capabilities of current desktop control software.",
+    "category": "voices",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "SkyDive",
+      "OpenAI",
+      "Steam",
+      "gaming"
+    ],
+    "quotes": [
+      {
+        "text": "Every part of that would have been impossible months ago",
+        "speaker": "Ethan Mollick",
+        "speaker_role": "Author",
+        "source_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
+      }
+    ],
+    "score": 6,
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
+    "source_id": "bluesky",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": null,
+    "sources": [
+      {
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
+        "publisher": "Ethan Mollick on Bluesky",
+        "title": "Ethan Mollick: I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played…"
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2026-12-23T16:14:59.951000+00:00",
+    "created_at": "2026-12-23T18:51:16+00:00",
+    "thread": "t-f9775b80d622",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "SkyDive",
+    "trackers": [
+      "frontier-race"
+    ],
+    "stock_tried": "2026-12-23T18:51:16+00:00",
+    "photo_local": true,
+    "image_kind": "stock",
+    "photo_credit": {
+      "key": "ov:af78d5b4-813d-44f3-890c-0462467829a0",
+      "by": "Governor General of New Zealand",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/w/index.php?curid=95206236",
+      "via": "Wikimedia"
+    }
+  },
+  {
+    "explainer": {
       "what_it_means": "Congress passed legislation that hardens restrictions on exporting advanced AI chips and cloud computing access to foreign countries of concern. The law requires hardware manufacturers to embed location verification features into advanced chips to prevent illicit diversion. It also requires international allies to match U.S. trade restrictions or risk losing access to American chip technology.",
       "terms": [
         {
@@ -26589,7 +27017,8 @@
     "trackers": [
       "frontier-race"
     ],
-    "photo_local": true
+    "photo_local": true,
+    "thread": "t-f9775b80d622"
   },
   {
     "explainer": {
