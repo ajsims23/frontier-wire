@@ -1,35 +1,36 @@
-## Newsroom self-review, 2026-12-22
+## Newsroom self-review, 2026-12-23
 
-Looked at 30 runs over the last 3 days (66 stories written).
+Looked at 33 runs over the last 3 days (77 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **remove source** · `gdelt-india`: Remove the gdelt‑india source from the source list.  
-  _Why:_ gdelt‑india returned no data in 21 of 30 runs, wasting cycles.
-- [ ] **coverage gap** · `DeepSeek`: Add a dedicated news source for DeepSeek (e.g., DeepSeek press releases) and ensure the existing xAI source is active.  
-  _Why:_ The labs xAI and DeepSeek produced no stories this week, indicating under‑coverage of emerging AI labs.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4 to capture more viable stories.  
-  _Why:_ Most dropped stories are due to low scores (score 3 and 4), yet the threshold is 5.
-- [ ] **tune** · `max_stories_per_run`: Raise max_stories_per_run from 10 to 15 to allow more stories when the score threshold is lowered.  
-  _Why:_ Average stories per run (~2) are far below the max of 10, limiting throughput after lowering the score threshold.
+- [ ] **remove source** · `gdelt-india`: Remove gdelt-india source due to persistent unreliability.  
+  _Why:_ Returning nothing in 23 out of 33 runs, causing high failure rates.
+- [ ] **remove source** · `gdelt`: Remove gdelt source due to frequent empty responses.  
+  _Why:_ Returning nothing in 16 out of 33 runs.
+- [ ] **coverage gap** · `xAI, DeepSeek`: Add focused search queries or RSS feeds for xAI and DeepSeek to capture missing lab updates.  
+  _Why:_ Tracked labs xAI and DeepSeek generated zero stories this week.
+- [ ] **tune** · `groq`: Adjust model fallback priority or decrease request frequency on Groq providers to avoid rate limits.  
+  _Why:_ Frequent per-minute rate limits and tool call errors encountered on Groq models.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 30,
- "stories_written": 66,
+ "runs": 33,
+ "stories_written": 77,
  "source_failures": {},
  "sources_returning_nothing": {
-  "gdelt-india": "21/30 runs"
+  "gdelt-india": "23/33 runs",
+  "gdelt": "16/33 runs"
  },
  "drop_reasons": {
-  "not AI": 107,
-  "could not verify yet": 54,
-  "score 4": 47,
-  "score 3": 27,
-  "could not verify yet after a second try": 26,
-  "score 5": 24,
-  "duplicate of 64dacc568130": 9,
+  "not AI": 153,
+  "score 4": 86,
+  "could not verify yet": 70,
+  "score 3": 67,
+  "score 5": 33,
+  "could not verify yet after a second try": 31,
+  "score 2": 9,
   "duplicate of 49717b944fa2": 7
  },
  "tracked_labs_without_stories_this_week": [
@@ -37,13 +38,13 @@ Tick the suggestions you want applied; nothing changes until a person approves i
   "DeepSeek"
  ],
  "provider_notes": [
-  "gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run",
   "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
-  "groq/openai/gpt-oss-120b: answer cut off; retrying with more room",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run",
+  "groq/openai/gpt-oss-120b: garbled tool call",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+  "groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing",
+  "groq/qwen/qwen3.8-27b: garbled tool call",
+  "groq/qwen/qwen3.8-27b: garbled tool call",
+  "groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing",
   "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
  ],
  "current_settings": {
