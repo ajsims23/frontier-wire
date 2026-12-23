@@ -3960,6 +3960,29 @@
    "rationale": "METR's findings on agent oversight highlight the challenges DPA faces when deploying multi-step autonomous agents for complex financial workflows and warrant evaluation.",
    "updated": "2026-12-23",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "skills-sh": {
+   "key": "skills-sh",
+   "name": "skills.sh",
+   "first_seen": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "from": "",
+     "to": "hold",
+     "why": "DPA must restrict developers from installing unverified community agent skills that could execute malicious infostealer scripts during coding workflows."
+    }
+   ],
+   "evidence": [
+    "fd5091a3049c"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "productivity",
+   "rationale": "DPA must restrict developers from installing unverified community agent skills that could execute malicious infostealer scripts during coding workflows.",
+   "updated": "2026-12-23",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -3976,6 +3999,7 @@
   "13d224f6e640",
   "146a1428f803",
   "162a97a1c877",
+  "17c9704cb466",
   "17dc0fc39ccf",
   "18c6a384615a",
   "1c9692f31592",
@@ -4189,19 +4213,20 @@
   "fa0e89bac09a",
   "fa5252ed6842",
   "faf76bba69e5",
+  "fd5091a3049c",
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-23T05:21:22+00:00",
+ "updated_at": "2026-12-23T11:21:01+00:00",
  "takeaways": {
-  "written_at": "2026-12-23T02:21:08+00:00",
-  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|metr-assessment:hold|muse-ai-agent:hold|skydive:trial|verified-zdr:assess",
-  "headline": "Evaluate new models and desktop agents while tightening repository security and data retention rules",
+  "written_at": "2026-12-23T11:21:01+00:00",
+  "sig": "ai-hulud:hold|claude-code:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|metr-assessment:hold|muse-ai-agent:hold|skills-sh:hold|skydive:trial",
+  "headline": "New models and tools offer efficiency gains while security risks demand strict controls",
   "items": [
    {
-    "title": "Model evaluations for research and extraction",
-    "meaning": "New language and probability models offer enhanced financial reasoning, lower costs, and better document extraction, changing how DPA approaches research, reporting, and data quality checks.",
-    "use": "Test Gemini Decision 2 on 100 financial document classification samples against current models to compare accuracy and token cost, using synthetic or public files only.",
+    "title": "Frontier models for extraction and research",
+    "meaning": "Latest frontier models offer stronger financial reasoning, spatial analysis, and probability scoring that could improve DPA's document and PDF extraction, research and analysis, and data quality and checks workflows.",
+    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and compare cost, speed, and reasoning accuracy against DPA's current models, using public research files first.",
     "items": [
      "claude-opus-5-6",
      "gpt-6-3-astra",
@@ -4210,22 +4235,22 @@
     ]
    },
    {
-    "title": "Desktop agents for automated workflows",
-    "meaning": "Desktop control and computer-use tools could automate legacy UI workflows and multi-step data retrieval tasks across agentic process automation projects.",
+    "title": "Desktop automation trials",
+    "meaning": "Computer control interfaces could automate legacy portal interactions and multi-step data retrieval tasks across DPA's agentic process automation projects.",
     "use": "Run Skydive on 10 public portal login and statement export tasks to evaluate execution speed, reliability, and error handling.",
     "items": [
      "skydive"
     ]
    },
    {
-    "title": "Security, retention, and governance protocols",
-    "meaning": "Mandatory data retention policies, agentic risks, config file malware, and privacy laws require strict governance and secure repository practices.",
-    "use": "Review OpenRouter's Verified ZDR tier documentation and test API routing with sample financial datasets to verify security compliance.",
+    "title": "Security controls and compliance policies",
+    "meaning": "Default data retention policies, malicious coding skills, repository viruses, and data privacy laws create significant security and compliance risks for DPA's agentic process automation and team productivity initiatives.",
+    "use": "Review cloud provider agreements and cloud data retention settings to ensure client data is never exposed on third-party provider platforms.",
     "items": [
      "claude-opus-5-6",
      "metr-assessment",
-     "ai-hulud",
-     "muse-ai-agent"
+     "skills-sh",
+     "ai-hulud"
     ]
    }
   ],
