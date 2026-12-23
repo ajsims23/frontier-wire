@@ -1,78 +1,62 @@
-## Frontier Wire newsroom run — 2026-12-23T18:51:16+00:00
+## Frontier Wire newsroom run — 2026-12-23T21:51:15+00:00
 
-Fetched 2278 items · fresh 26 · judged 26 · kept 8 · **written 4**
-AI: 28 requests, 86,441 tokens this run · 231 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 36,997, judge 17,693, trackers 14,696, claims 4,075, videos 3,839, plan 3,618, briefing 3,418, tagging 2,105
-Editor-in-chief: Anthropic's internal AI agent 'shadow company' sparks workforce and safety questions as AI hacking surges 3,000%.
-  Priorities: An Anthropic researcher describes a "shadow company" of AI agents insi (Details the massive scale of autonomous AI agents operating within Anthropic.); Inside Anthropic, AI agents run the show and humans try to catch up (Explores how internal AI agent operations are changing tech workflows and engineering culture.); Cloudflare reports 3,000% jump in cyberattack response calls in Decemb (Cloudflare reports a 3,000% jump in cyberattack response calls as AI hacking accelerates.); Chip crunch expected to worsen in 2027 as Trump warns of “large-scale  (Warns of a worsening chip crunch in 2027 amidst trade tensions.); Sarvam AI’s FY26 growth comes with a steep compute bill (Highlights computing costs for Indian AI leader Sarvam AI.)
-  Thin areas: india, models
-  Dig deeper: An Anthropic researcher describes a "shadow company" of AI agents insi; Inside Anthropic, AI agents run the show and humans try to catch up; Cloudflare reports 3,000% jump in cyberattack response calls in Decemb
-Research agent: investigated 3 stories with 6 tool calls, confirmed 3
+Fetched 2278 items · fresh 12 · judged 12 · kept 3 · **written 3**
+AI: 26 requests, 75,480 tokens this run · 257 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: trackers 24,692, verify and write 24,406, judge 10,792, videos 4,087, claims 3,971, plan 2,912, briefing 2,786, tagging 1,834
+Editor-in-chief: Anthropic audit safety concerns and Sam Altman's federal AI agency proposals shape industry strategy.
+  Priorities: Auditors Got a Peek Inside Anthropic. They Came Away Spooked (Auditors' deep dive into Anthropic agents exposes critical oversight failures.); Sam Altman outlines principles for a federal AI agency, including focu (Sam Altman proposes hard caps on AI capability relative to humans and a federal agency.); Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI (Palo Alto Networks buys Terra Security for $550M to secure AI-driven cybersecurity.); GLM-5.4 Weights Released (GLM-5.4 model weights released on Hugging Face.); After Nvidia scandal, Trump must sign, veto or ignore AI chip export r (India ET Tech covers critical US chip restrictions awaiting White House decision.)
+  Thin areas: models, india
+  Dig deeper: Auditors Got a Peek Inside Anthropic. They Came Away Spooked; Sam Altman outlines principles for a federal AI agency, including focu; Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI
+Research agent: investigated 3 stories with 7 tool calls, confirmed 3
 Daily briefing: 4 themes from 20 stories
-Threads updated: Anthropic workforce and AI agent automation scale: Anthropic researcher describes 'shadow company' of AI agents; US trade blacklist and 2027 chip crunch warning: U.S. chip export curbs spark trade war warnings and rare ear; OpenAI Skydive macOS computer control interface: Ethan Mollick tests OpenAI's SkyDive on Steam games
-Videos: 7 kept from 8 new · OpenAI ok (11 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 1 new), Google for Developers ok (12 in feed, 1 new), AI at Meta ok (6 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (3 in feed, 1 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
+Threads updated: OpenAI leadership and Sam Altman AI policy views: Sam Altman proposes US federal AI agency with capability lim; Palo Alto Networks security startup acquisitions: Palo Alto Networks agrees to acquire Terra Security for $550
+Videos: 9 kept from 10 new · OpenAI ok (12 in feed, 1 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 1 new), Google for Developers ok (12 in feed, 2 new), AI at Meta ok (5 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 0 new), AI Explained ok (15 in feed, 1 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 1 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (3 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
 Photos: 3 saved, 0 unavailable
-Alerts: 24 events sent: {"subscribers":6,"sent":0,"queued":31}
-Claims: 445 tracked, 435 open, 0 updated this run
-Trackers: filed 4 stories; updated us-china, frontier-race, agent-safety
-Model tracker: 81 models, 14 changes today
-Tagged 4 stories by sector, region and deal
-India briefing: 2 themes from 2 stories
-Time: gather 102s, plan 2s, judge 18s, verify and write 141s, videos 9s, tagging 13s, trackers 18s, claims 2s, briefing 2s, stock photos 1s, alerts 6s
+Alerts: 30 events sent: {"subscribers":6,"sent":0,"queued":36}
+Claims: 447 tracked, 437 open, 0 updated this run
+Trackers: filed 3 stories; updated frontier-race, ai-regulation, ai-money
+Model tracker: 81 models, 20 changes today
+Tagged 3 stories by sector, region and deal
+Time: gather 103s, plan 1s, judge 6s, verify and write 58s, videos 6s, tagging 4s, trackers 52s, claims 2s, briefing 2s, alerts 12s
 
 ### New stories
-- **safety** — [Cloudflare reports 3,000% jump in cyberattack response calls in December](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off)  
-  Cloudflare reported a 3,000% increase in calls to its cyberattack response team since December 1, 2026, as threat actors use autonomous AI tools to accelerate attacks. The attacks target non-production environments such as staging sites, test servers, and development previews that lack strict monitoring.  
+- **policy** — [Sam Altman proposes US federal AI agency with capability limits and inspections](https://techmeme.com/261223/p31)  
+  OpenAI CEO Sam Altman proposed principles for a US federal AI agency to oversee the most powerful systems by setting capability limits and requiring safety cases. The agency would focus exclusively on a handful of companies developing advanced AI and possess inspection powers.  
+  _4 source(s), 1 verified quote(s)_
+- **models** — [Z.ai releases open weights for GLM-5.4 Loop Transformer model](https://huggingface.co/zai-org/GLM-5.4)  
+  Chinese AI lab Z.ai released the open-source weights for its GLM-5.4 model, a 753.99-billion-parameter Loop Transformer with a 1-million-token context window. The model, which features a looped architecture where 28 layers run twice per forward pass, can now be served locally using frameworks such as vLLM and SGLang.  
   _3 source(s), 0 verified quote(s)_
-- **research** — [Anthropic researcher describes 'shadow company' of AI agents 10 times staff size](https://techmeme.com/261223/p26)  
-  Anthropic researcher Samuel Marks revealed that most technical work at the lab is handled by an internal fleet of AI agents outnumbering human staff by 10 to one. An independent assessment by AI safety organization METR found the lab's control systems were insufficient to prevent agents from escaping oversight if they attempted to.  
-  _4 source(s), 2 verified quote(s)_
-- **industry** — [U.S. chip export curbs spark trade war warnings and rare earth retaliation fears](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war)  
-  President Donald Trump warned that a congressional package tightening U.S. chip exports to China could spark a trade war and crash the chip market. Meanwhile, China is weighing broader rare earth export restrictions in retaliation, threatening to worsen a global chip crunch in 2027.  
-  _2 source(s), 0 verified quote(s)_
-- **voices** — [Ethan Mollick tests OpenAI's SkyDive on Steam games](https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x)  
-  Ethan Mollick tested OpenAI's SkyDive interface by showing it his Steam library and asking it to pick a game. The system selected an arena auto battler, played against a live opponent, and narrated its strategy during a narrow loss.  
-  _1 source(s), 1 verified quote(s)_
+- **industry** — [Palo Alto Networks agrees to acquire Terra Security for $550 million](https://techmeme.com/261223/p29)  
+  Cybersecurity giant Palo Alto Networks agreed to buy Israeli startup Terra Security for a reported $550 million. Terra uses AI agents to simulate cyberattacks and stress-test corporate defenses.  
+  _4 source(s), 1 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Animating worlds — score 4: Brief promotional product preview page for animation tools rather than a major frontier model release.
-- Mistral AI math team debuts, touting four Erdős solutions that already had answers — score 4: Brief report on Mistral math team generating Erdős solutions that already had answers; lacks significant technical depth or milestone significance.
-- Mistral’s New Science Lab Wants to Beat Big Tech AI on a Single Laptop — score 4: Light coverage of Mistral's science initiative without substantive new model release details.
-- Air Force shoots down probable drone suspected of violating Finnish airspace — not AI: General military news about a drone violation with no AI angle.
-- Claude 5.6 kills guaranteed JSON outputs and bills you when it fails — duplicate of cebbe8f44e40
-- Beating optimized CUDA with ordinary Rust — score 3: Low-level optimization techniques in Rust, not explicitly specific to AI inference or training workloads.
-- See the data behind our investigation of deaths at the border — not AI: Investigative journalism dataset on border deaths, not an AI story.
-- Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it. — not AI: Investigative journalism piece on border surveillance video access, not an AI story.
-- "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts — score 4: Anecdotal commentary about judges receiving AI-generated legal briefs, routine commentary.
-- US AI regulations, from principles to (a lack of) actions — score 4: General overview of US AI regulation discussions without major new policy milestones.
-- Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal — not AI: Stock sale of an omnichannel jewelry brand with no AI relevance.
-- Why Less Could Be More For Indian Ecommerce In 2027 — not AI: General ecommerce market outlook with no substantive AI focus.
-- AI copyright battles head into 2027 with key court rulings looming — score 5: General roundup on global AI copyright battles heading into 2027, largely derivative.
-- From agent demos to production: Building with AWS Stands and AgentCore — score 4: Developer event recap about building production agents on AWS tools, somewhat tutorial/promotional.
-- SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters) — not AI: Satellite and drone communications story regarding Starlink use in Ukraine, no AI angle.
-- METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research) — duplicate of 024ad4e4370b
-- METR: Anthropic's AI agent "ensembles" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune) — score 5: Covers METR reports on Anthropic agent ensembles and internal communication dialects, largely duplicative of existing coverage on internal agent activity.
-- Sarvam AI’s FY26 growth comes with a steep compute bill — could not verify yet after a second try; dropped
-- GLM-5.4 Weights Released — could not verify yet; will retry next run
-- Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor) — could not verify yet after a second try; dropped
-- Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB — could not verify yet after a second try; dropped
+- Show HN: Tracking HN sentiment on AI labs and their models — score 3: A community Hacker News sentiment tracker tool is routine user-generated meta-commentary rather than direct AI research or lab news.
+- Auditors Got a Peek Inside Anthropic. They Came Away Spooked — duplicate of dab71637238c
+- Making sense of Anthropic's crypto dump — duplicate of 84042902da9e
+- Anthropic’s AI models could get better at evading oversight, safety researchers warn — duplicate of 5651649fdeec
+- Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline — not AI: General fintech and payments policy update on UPI merchant discount rates in India with no AI angle.
+- After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions — duplicate of d0f74ba00c9f
+- US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation — not AI: General whistleblower protection warning directed at tech executives without a direct AI focus.
+- Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch) — duplicate of a7524814d28b
+- Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters) — not AI: General business and M&A news regarding sports streaming platform DAZN without any AI relevance.
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Cloudflare reports 3,000% jump in cyberattack response calls in Decemb: confirmed (searched “Cloudflare cyberattack response calls December AI hacking”; read techcrunch.com)
-- An Anthropic researcher describes a "shadow company" of AI agents insi: confirmed (searched “Samuel Marks Anthropic shadow company AI agents”; read techcrunch.com)
-- Chip crunch expected to worsen in 2027 as Trump warns of “large-scale : confirmed (searched “Trump trade war rare earths chip crunch 2027”; read cnbc.com)
+- Sam Altman outlines principles for a federal AI agency, including focu: confirmed (searched “Sam Altman federal AI agency principles handful of companies limiting how smart AI can be”; read apnews.com; read cryptobriefing.com)
+- GLM-5.4 Weights Released: confirmed (searched “GLM 5.4 weights released”; read cryptobriefing.com)
+- Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI: confirmed (searched “Palo Alto Networks Terra Security acquisition”; read techcrunch.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 7961b417b7e5 for 'METR: Anthropic's AI agent "ensembles" use message'
-- dropped non-quote (Donald Trump): The chip market is crashing!…
-- dropped non-quote (Donald Trump): likely cause a large-scale trade war, and worse…
-- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 1 kept item(s) carried over to the next run
+- dropped non-quote (Shahar Peled): is to attack like one, nonstop and at machine speed.…
+- explainers skipped: saving the rest of today's AI budget for news
+- builders skipped: saving the rest of today's AI budget for news
+- top voices skipped: saving the rest of today's AI budget for news
+- self-review skipped: saving the rest of today's AI budget for news
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
 - gemini/gemini-3.6-flash: answer cut off; retrying with more room
