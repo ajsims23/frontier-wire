@@ -9121,9 +9121,24 @@
   },
   "b112c1053cb7": {
    "date": "2026-12-23",
-   "outcome": "retry",
-   "attempts": 1,
-   "why": "ruling failed the checks"
+   "outcome": "corrected",
+   "note": "Reworded the why_it_matters to remove 'complex' because sources only say AI leads majority of R&D tasks, not specifically complex work.",
+   "edits": {
+    "why_it_matters": {
+     "from": "The shift shows AI agents can now lead the majority of complex R&D work, changing how researchers allocate their time and how AI labs manage development pipelines.",
+     "to": "The shift shows AI agents can now lead the majority of R&D work, changing how researchers allocate their time and how AI labs manage development pipelines."
+    }
+   },
+   "rulings": [
+    {
+     "claim": "AI agents now lead the majority of complex R&D work.",
+     "ruling": "reword",
+     "evidence": "Automation Level 4, labeled “AI leads,” accounted for around 51% of AI R&D tasks as of late November 2026."
+    }
+   ],
+   "sources_read": 3,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 2
   },
   "7622a6430524": {
    "date": "2026-12-23",
