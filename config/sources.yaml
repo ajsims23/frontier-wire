@@ -202,12 +202,36 @@ tracked_labs:
   - Microsoft
 
 # ---- Builders desk: what people are making with AI (all free, no keys) ----------------------------
-# Checked once a day; the agent picks the 5–8 most interesting builds. Failures show in the run report.
+# Checked once a day; the agent picks the 6–10 most interesting builds. Failures show in the run report.
 #   show_hn   – Show HN posts matching the queries, above a points threshold
 #   github    – new repositories on these topics, by stars (uses the workflow's built-in token)
 #   hf_spaces – trending Hugging Face Spaces (demos and apps)
-#   feed      – any RSS/Atom feed of launches; ai_only keeps only AI-related entries
+#   feed      – any RSS/Atom feed of launches
+#   news      – news search for articles where someone describes what they built with AI
+# ai_only keeps only AI-related entries. area (finance, operations, sports, life) marks sources outside software:
+# they come first in what the agent reads, and have lower star/point bars because those audiences are smaller.
 builders:
+  - {id: finance-news, kind: news, area: finance, queries: ["I built finance app with Claude", "I built budget AI tool", "finance team built AI agent", "built dashboard with AI spreadsheet"], hours: 336, per_query: 4}
+  - {id: finance-hn, kind: show_hn, area: finance, queries: ["finance", "investing", "portfolio"], min_points: 3, hours: 240, ai_only: true}
+  - {id: finance-github, kind: github, area: finance, topics: ["personal-finance", "fintech", "accounting", "stock-analysis", "data-analysis"], min_stars: 5, days: 30, ai_only: true}
+  - {id: finance-dev-finance, kind: feed, area: finance, name: DEV, url: "https://dev.to/feed/tag/finance", signal: "posted on DEV", hours: 168, ai_only: true}
+  - {id: finance-dev-analytics, kind: feed, area: finance, name: DEV, url: "https://dev.to/feed/tag/analytics", signal: "posted on DEV", hours: 168, ai_only: true}
+  - {id: operations-news, kind: news, area: operations, queries: ["small business owner built AI tool", "I automated my business with AI", "operations team built AI agent", "built app without coding AI"], hours: 336, per_query: 4}
+  - {id: operations-hn, kind: show_hn, area: operations, queries: ["invoice", "spreadsheet", "small business"], min_points: 3, hours: 240, ai_only: true}
+  - {id: operations-github, kind: github, area: operations, topics: ["crm", "erp", "supply-chain", "workflow-automation", "invoice"], min_stars: 5, days: 30, ai_only: true}
+  - {id: operations-dev-automation, kind: feed, area: operations, name: DEV, url: "https://dev.to/feed/tag/automation", signal: "posted on DEV", hours: 168, ai_only: true}
+  - {id: operations-dev-nocode, kind: feed, area: operations, name: DEV, url: "https://dev.to/feed/tag/nocode", signal: "posted on DEV", hours: 168, ai_only: true}
+  - {id: sports-news, kind: news, area: sports, queries: ["I built AI running coach", "I built fitness app with Claude", "coach built AI sports analytics", "built AI fantasy football tool"], hours: 336, per_query: 4}
+  - {id: sports-hn, kind: show_hn, area: sports, queries: ["running", "fitness", "football"], min_points: 3, hours: 240, ai_only: true}
+  - {id: sports-github, kind: github, area: sports, topics: ["fitness", "sports-analytics", "running", "football", "workout"], min_stars: 5, days: 30, ai_only: true}
+  - {id: sports-dev-sports, kind: feed, area: sports, name: DEV, url: "https://dev.to/feed/tag/sports", signal: "posted on DEV", hours: 168, ai_only: true}
+  - {id: sports-dev-fitness, kind: feed, area: sports, name: DEV, url: "https://dev.to/feed/tag/fitness", signal: "posted on DEV", hours: 168, ai_only: true}
+  - {id: life-news, kind: news, area: life, queries: ["I built app with Claude for myself", "I built AI habit tracker", "I built AI tutor to learn", "vibe coded app for my family"], hours: 336, per_query: 4}
+  - {id: life-hn, kind: show_hn, area: life, queries: ["habit", "learning", "journal"], min_points: 3, hours: 240, ai_only: true}
+  - {id: life-github, kind: github, area: life, topics: ["habit-tracker", "planner", "second-brain", "language-learning", "health"], min_stars: 5, days: 30, ai_only: true}
+  - {id: life-dev-selfimprovement, kind: feed, area: life, name: DEV, url: "https://dev.to/feed/tag/selfimprovement", signal: "posted on DEV", hours: 168, ai_only: true}
+  - {id: life-dev-learning, kind: feed, area: life, name: DEV, url: "https://dev.to/feed/tag/learning", signal: "posted on DEV", hours: 168, ai_only: true}
+  # General sources (mostly developer tools)
   - {id: show-hn, kind: show_hn, queries: ["AI", "LLM", "agent", "Claude", "GPT", "MCP"], min_points: 15, hours: 48}
   - {id: github-new, kind: github, topics: [llm, ai-agents, mcp, generative-ai, rag], min_stars: 50, days: 10}
   - {id: hf-spaces, kind: hf_spaces, limit: 25, details: 10}

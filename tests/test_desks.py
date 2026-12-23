@@ -258,6 +258,39 @@ def test_top_voices_waits_for_enough_people(tmp_path):
     assert room.report["top_voices"].startswith("waiting") and not room.llm.prompts
 
 
+def test_builders_desk_puts_other_areas_before_developer_tools(tmp_path):
+    def item(title, url, hours):
+        return f"<item><title>{title}</title><link>{url}</link><pubDate>{(NOW - timedelta(hours=hours)).strftime('%a, %d %b %Y %H:%M:%S GMT')}</pubDate></item>"
+    rss = ('<?xml version="1.0"?><rss version="2.0"><channel><title>Bing</title>'
+           + item("I built an AI running coach with Claude", "https://a.example/coach", 20)
+           + item("I built an AI running coach with Claude", "https://copy.example/coach", 19)   # syndicated copy
+           + item("Five AI fitness trends to watch", "https://a.example/trends", 5)               # nothing was built
+           + item("I built an AI budget app", "https://a.example/old", 900) + "</channel></rss>")  # too old
+    fetcher = Fetcher({"https://www.bing.com/news": rss,
+                       "https://a.example/coach": "<body><p>It reads my watch data and plans 4 runs a week.</p></body>",
+                       "https://api.github.com/search": json.dumps({"items": [
+                           {"name": f"devtool{n}", "full_name": f"x/devtool{n}", "html_url": f"https://github.com/x/devtool{n}", "description": "AI agent tool",
+                            "stargazers_count": 900 - n, "created_at": iso(30), "topics": ["llm"], "owner": {"login": "x"}} for n in range(80)]})})
+    coach = cid("https://a.example/coach")
+    dev = [cid(f"https://github.com/x/devtool{n}") for n in range(5)]
+    llm = LLM({"intro": "", "picks": [{"id": d, "name": "Dev", "what": "A tool.", "why": "Handy.", "area": "developer"} for d in dev]
+               + [{"id": coach, "name": "Running coach", "what": "Plans 4 runs a week.", "why": "Made by a runner.", "area": "sports", "kind": "personal build"}]})
+    store = SimpleNamespace(builders={"written_at": NOW.isoformat()}, dir=tmp_path)  # written today under the old rules
+    room = SimpleNamespace(store=store, llm=llm, now=NOW, report={}, fetcher=fetcher, photo_http=image_http([]), cfg=SimpleNamespace(extra={"builders": [
+        {"id": "github-new", "kind": "github", "topics": ["llm"]},
+        {"id": "sports-news", "kind": "news", "area": "sports", "queries": ["I built AI running coach"]}]}))
+    builders.update_builders(room)
+    assert room.report["builders_sources"]["sports-news"] == "ok (1)"
+    prompt = llm.prompts[0]
+    assert 'found_under="sports"' in prompt and "plans 4 runs a week" in prompt and "trends" not in prompt
+    assert prompt.count("<build ") == 64
+    picks = store.builders["picks"]
+    assert [p["area"] for p in picks] == ["sports", "developer", "developer"]
+    assert builders.site_builders(store.builders)["picks"][0]["area"] == "Sports & fitness"
+    builders.update_builders(room)
+    assert len(llm.prompts) == 1  # rewritten once for the new rules, then daily again
+
+
 def test_builders_and_voices_pages_build(tmp_path):
     from agent.build import build
     from .test_newsroom import make
@@ -267,7 +300,8 @@ def test_builders_and_voices_pages_build(tmp_path):
     pick = {"id": "b1", "name": f"Evil {evil}", "what": "Does a thing.", "why": "Neat.", "kind": "tool", "for": "builders",
             "url": "javascript:alert(1)", "discussion": "", "source": "Show HN", "signal": "40 points", "maker": "ana"}
     (tmp_path / "data" / "builders.json").write_text(json.dumps({
-        "written_at": NOW.isoformat(), "intro": "Today's builds.", "picks": [pick], "from_candidates": 30,
+        "written_at": NOW.isoformat(), "intro": "Today's builds.",
+        "picks": [dict(pick, area="finance"), dict(pick, area="sports"), pick], "from_candidates": 30,
         "featured": {"x": NOW.isoformat()}, "history": {"2026-10-20": [dict(pick, name="Older pick", url="https://old.example")],
                                                          NOW.date().isoformat(): [pick]}}))
     (tmp_path / "data" / "top_voices.json").write_text(json.dumps({"digest": {
@@ -281,6 +315,7 @@ def test_builders_and_voices_pages_build(tmp_path):
     bp = (out / "builders" / "index.html").read_text()
     assert "Today&#39;s picks" in bp or "Today's picks" in bp
     assert "<script>alert(1)" not in bp and "Older pick" in bp and "Show HN" in bp
+    assert "build-filter" in bp and 'data-area="finance"' in bp and "Finance &amp; analytics" in bp
     vp = (out / "voices" / "index.html").read_text()
     assert 'class="face initials"' in vp and ">SA<" in vp  # no portrait saved: initials instead
     assert "Is compute the moat?" in vp and "Reported by outlet.example.com" in vp and "<script>alert(1)" not in vp

@@ -356,7 +356,7 @@
         ? `<div class="bc-media"><button class="bc-play" type="button" data-video="${vid}" data-title="${esc(p.name)}" aria-label="Play demo video: ${esc(p.name)}"><img src="${esc(src)}" alt="" loading="lazy" decoding="async">${play}</button></div>`
         : `<div class="bc-media"><a href="${safeUrl(p.url)}" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(src)}" alt="" loading="lazy" decoding="async"></a></div>`;
       return `<li class="build-card">${mediaHtml}
-        <p class="bc-meta"><span class="pill">${esc(p.kind)}</span><span>${esc(p.source)}</span></p>
+        <p class="bc-meta"><span class="pill">${esc(p.area || p.kind)}</span><span>${esc(p.source)}</span></p>
         <h3><a href="${safeUrl(p.url)}" rel="noopener">${esc(p.name)}</a></h3>
         <p class="bc-what">${esc(p.what)}</p>
         <p class="bc-why">${esc(p.why)}</p>

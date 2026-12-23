@@ -16,6 +16,7 @@ from typing import Any
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from .builders import AREAS as BUILD_AREAS
 from .cards import home_card, story_card
 from .config import ROOT, load_config
 from .tagging import SECTORS
@@ -502,8 +503,8 @@ def build(out: Path, data_dir: Path | None = None, now: datetime | None = None) 
         for pos in d.get("positions", []):
             pos["posts"] = [x for x in pos.get("posts", []) if web(x.get("url"))]
     page("builders", "builders.html", title="What people are building with AI | Frontier Wire",
-         description="New AI tools, open-source projects, demos and launches, picked daily from Show HN, GitHub, Hugging Face, Product Hunt and Reddit.",
-         canonical=f"{base}builders/", og_image=f"{base}og/home.png", picks=builders_state.get("picks") or [],
+         description="What people are making with AI in finance, operations, sport, everyday life and software, picked daily.",
+         canonical=f"{base}builders/", og_image=f"{base}og/home.png", picks=builders_state.get("picks") or [], areas=BUILD_AREAS,
          intro=builders_state.get("intro", ""), from_candidates=builders_state.get("from_candidates"),
          written=human_date(builders_state["written_at"]) if builders_state.get("written_at") else "",
          featured30=len(builders_state.get("featured") or {}), past=past)

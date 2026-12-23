@@ -4,7 +4,7 @@
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ root }}">Frontier Wire</a><span aria-hidden="true">/</span><span>What people are building</span></nav>
   <header class="lab-head">
     <h1>What people are building</h1>
-    <p class="desk-intro">New tools, open-source projects, demos and launches built with AI. Once a day our agent reads Show HN, new GitHub repositories, trending Hugging Face Spaces, Product Hunt and Reddit's builder communities, and picks the most interesting ones.</p>
+    <p class="desk-intro">What people are making with AI in finance, operations, sport, everyday life and software. Once a day our agent reads first-person write-ups in the news, Show HN, GitHub, Product Hunt, DEV and Hugging Face, and picks the most interesting ones.</p>
     <dl class="lab-stats">
       <div><dt>Picked today</dt><dd>{{ picks|length }}</dd></div>
       <div><dt>From candidates</dt><dd>{{ from_candidates or "—" }}</dd></div>
@@ -15,9 +15,17 @@
   {% if picks %}
   <section class="block" aria-labelledby="today-h">
     <div class="block-head"><h2 id="today-h">Today's picks</h2><p>{% if intro %}{{ intro }} {% endif %}Picked {{ written }}.</p></div>
-    <ol class="build-grid">
+    {% set used = picks|map(attribute='area')|select|list %}
+    {% if used|unique|list|length > 1 %}
+    <div class="chips build-filter" id="build-filter" role="group" aria-label="Show builds for" hidden>
+      <button class="chip" type="button" data-area="" aria-pressed="true">All</button>
+      {% for key, label in areas.items() if key in used %}<button class="chip" type="button" data-area="{{ key }}" aria-pressed="false">{{ label }} <span class="n">{{ used|select('equalto', key)|list|length }}</span></button>
+      {% endfor %}
+    </div>
+    {% endif %}
+    <ol class="build-grid" id="build-today">
       {% for p in picks %}
-      <li class="build-card">
+      <li class="build-card" data-area="{{ p.area or '' }}">
         {% if p.image or p.video %}
         <div class="bc-media">
           {% if p.video %}<button class="bc-play" type="button" data-video="{{ p.video }}" data-title="{{ p.name }}" aria-label="Play demo video: {{ p.name }}">
@@ -28,7 +36,7 @@
         {% else %}
         <div class="bc-media bc-tile" aria-hidden="true"><span class="bc-tile-n">{{ p.name or (p.url.split('/')[2]|replace('www.', '') if '://' in p.url else '') }}</span><span class="bc-tile-k">{{ p.kind|capitalize }} on {{ p.source }}</span></div>
         {% endif %}
-        <p class="bc-meta"><span class="pill">{{ p.kind }}</span><span>{{ p.source }}</span>{% if p.maker %}<span>by {{ p.maker }}</span>{% endif %}</p>
+        <p class="bc-meta"><span class="pill">{{ areas.get(p.area) or p.kind }}</span>{% if p.area %}<span class="bc-kind">{{ p.kind|capitalize }}</span>{% endif %}<span>{{ p.source }}</span>{% if p.maker %}<span>by {{ p.maker }}</span>{% endif %}</p>
         <h3><a href="{{ p.url }}" rel="noopener">{{ p.name }}</a></h3>
         <p class="bc-what">{{ p.what }}</p>
         <p class="bc-why"><span class="bc-for">For {{ p.for }}.</span> {{ p.why }}</p>
@@ -52,4 +60,17 @@
   {% endif %}
   <p class="ex-note">Write-ups are by our agent and use only what each project's own listing says. A pick is not an endorsement; check a project before you install or pay for it.</p>
 </section>
+<script>
+(() => {  // filter today's picks by area; without JavaScript every pick shows and the buttons stay hidden
+  const bar = document.getElementById("build-filter");
+  if (!bar) return;
+  bar.hidden = false;
+  bar.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-area]");
+    if (!b) return;
+    bar.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    document.querySelectorAll("#build-today > li").forEach((li) => { li.hidden = !!b.dataset.area && li.dataset.area !== b.dataset.area; });
+  });
+})();
+</script>
 {% endblock %}
