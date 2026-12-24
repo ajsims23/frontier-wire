@@ -501,6 +501,108 @@
     "date": "2026-12-18",
     "tasks_version": "2026-12-18-hard"
    }
+  },
+  {
+   "id": "2026-12-24-gemini-gemini-4-carbon",
+   "date": "2026-12-24",
+   "at": "2026-12-24T12:38:35+00:00",
+   "provider": "gemini",
+   "model": "gemini-4-carbon",
+   "trigger": {
+    "kind": "radar",
+    "key": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 0,
+   "stopped": "too slow on the free tier this run",
+   "task_scores": {
+    "fund-report-metrics": 0.0,
+    "income-statement": 0.0
+   },
+   "detail": "per-minute limit hit; trying next model",
+   "best_in_bench": {
+    "model": "openai/gpt-oss-120b",
+    "score": 99.2,
+    "date": "2026-12-20",
+    "tasks_version": "2026-12-18-hard"
+   }
+  },
+  {
+   "id": "2026-12-24-gemini-gemini-4-hydrogen",
+   "date": "2026-12-24",
+   "at": "2026-12-24T12:38:35+00:00",
+   "provider": "gemini",
+   "model": "gemini-4-hydrogen",
+   "trigger": {
+    "kind": "radar",
+    "key": "gemini-4-hydrogen",
+    "name": "Gemini 4 Hydrogen"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 6702,
+   "stopped": "too slow on the free tier this run",
+   "task_scores": {
+    "fund-report-metrics": 1.0,
+    "income-statement": 1.0,
+    "capital-call": 1.0,
+    "rent-roll": 1.0,
+    "holdings-total": 1.0,
+    "narrative-vs-table": 1.0,
+    "clean-distribution": 1.0,
+    "report-checklist": 0.0
+   },
+   "detail": "503 (server busy); trying next model",
+   "best_in_bench": {
+    "model": "openai/gpt-oss-120b",
+    "score": 99.2,
+    "date": "2026-12-20",
+    "tasks_version": "2026-12-18-hard"
+   }
+  },
+  {
+   "id": "2026-12-24-gemini-gemini-4-neon",
+   "date": "2026-12-24",
+   "at": "2026-12-24T12:38:35+00:00",
+   "provider": "gemini",
+   "model": "gemini-4-neon",
+   "trigger": {
+    "kind": "radar",
+    "key": "gemini-4-neon",
+    "name": "Gemini 4 Neon"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 0,
+   "stopped": "too slow on the free tier this run",
+   "task_scores": {
+    "fund-report-metrics": 0.0,
+    "income-statement": 0.0
+   },
+   "detail": "per-minute limit hit; trying next model",
+   "best_in_bench": {
+    "model": "openai/gpt-oss-120b",
+    "score": 99.2,
+    "date": "2026-12-20",
+    "tasks_version": "2026-12-18-hard"
+   }
   }
  ]
 }
