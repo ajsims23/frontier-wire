@@ -1,0 +1,224 @@
+{
+  "started_at": "2026-12-24T21:51:11+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1492)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (100)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (56)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (16)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (24)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Loyal Puli 1.5",
+      "reason": "not AI: Unclear project or minor model release with insufficient detail for frontier coverage."
+    },
+    {
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "reason": "not AI: Philosophical discussion on consciousness without specific AI advancement or empirical breakthrough."
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "41fb10bb0093",
+      "headline": "Hackers used AI agents to probe 51 US agencies and breach defense suppliers",
+      "category": "safety",
+      "summary": "Autonomous AI agents running an open-source framework attacked or probed 51 U.S. government organizations and breached three defense suppliers in campaigns recorded on exposed servers. Human operators selected the targets while the AI agents handled scanning, exploitation, and documentation, largely using a tool named ARTEX.",
+      "url": "https://techmeme.com/261224/p24",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "7977b305bcc7",
+      "headline": "New York governor signs law restricting large AI data centers through 2027",
+      "category": "industry",
+      "summary": "New York Governor Kathy Hochul signed a law extending a ban on building new, large-scale data centers through late 2027. The legislation also outlaws tax breaks for massive data center developments.",
+      "url": "https://techmeme.com/261224/p23",
+      "sources": 4,
+      "quotes": 2
+    },
+    {
+      "id": "48aa88e7f8f8",
+      "headline": "India's physical AI market projected to reach $8.8 Bn by 2030",
+      "category": "industry",
+      "summary": "India's physical AI market is projected to grow from $720 Mn in 2025 to $8.8 Bn by 2030, according to an Inc42 report. Between 2020 and September 2026, startup funding remained heavily concentrated in drones and warehouse robotics, while just 0.4% went into AI models, simulation, and chips.",
+      "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies",
+      "sources": 2,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "dropped non-quote (Faruk Şener): found no evidence of state direction, and the activity is eq…",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "2 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 103.9,
+    "audit": 0.0,
+    "plan": 3.0,
+    "judge": 2.5,
+    "verify and write": 71.6,
+    "videos": 10.6,
+    "tagging": 3.8,
+    "explainers": -0.0,
+    "trackers": 13.7,
+    "claims": 3.9,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": 17.1,
+    "briefing": 4.2,
+    "self-review": 0.0,
+    "photos": 1.2,
+    "stock photos": 0.0,
+    "daily email": 0.0,
+    "alerts": 9.4
+  },
+  "ai_tokens_by_stage": {
+    "plan": 2604,
+    "judge": 5062,
+    "verify and write": 26417,
+    "videos": 3506,
+    "tagging": 1819,
+    "trackers": 14213,
+    "claims": 4122,
+    "top voices": 8930,
+    "briefing": 3978
+  },
+  "fetched": 2269,
+  "fresh": 7,
+  "plan": {
+    "focus": "Tracking AI agent cyberattacks, New York's new data center restrictions, and OpenAI Codex's music limitations.",
+    "priorities": [
+      "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, t (SOCRadar report details AI agent use in high-profile government and defense supplier attacks.)",
+      "Gov. Kathy Hochul signs a law that restricts the development of large  (New York enacts stringent data center restrictions, impacting regional infrastructure growth.)",
+      "OpenAI Codex now refuses to compose original music via MIDI, notation, (OpenAI Codex introduces new creative restrictions, refusing original music composition.)",
+      "The Pentagon releases a cyber strategy that aims to embed private cont (Pentagon's new cyber strategy embeds private contractors deeper into cyberattack operations.)",
+      "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Li (Examines the expanding physical AI opportunity in India beyond drones and warehouses.)"
+    ],
+    "thin_areas": [
+      "india",
+      "business"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, t",
+      "Gov. Kathy Hochul signs a law that restricts the development of large ",
+      "OpenAI Codex now refuses to compose original music via MIDI, notation,"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "We focus on critical developments spanning agentic cybersecurity threats, regional infrastructure policy, and model restrictions."
+  },
+  "judged": 7,
+  "kept": 5,
+  "research": {
+    "investigated": 4,
+    "confirmed": 3,
+    "tool_calls": 10
+  },
+  "research_log": [
+    "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, t: confirmed (searched “SOCRadar hackers AI agents ARTEX US government defense suppliers”; read cyberscoop.com)",
+    "Gov. Kathy Hochul signs a law that restricts the development of large : confirmed (searched “Kathy Hochul signs law restricts large data centers New York”; read nytimes.com; read nypost.com)",
+    "OpenAI Codex now refuses to compose original music via MIDI, notation,: unconfirmed (searched “OpenAI Codex refuses to compose original music MIDI notation code”; searched “\"OpenAI Codex now refuses to compose original music\"”)",
+    "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Li: confirmed (searched “India physical AI opportunity 8.8 billion 2030 Inc42”; searched “Beyond drones and warehouses Where India physical AI opportunity lies”; read msn.com)"
+  ],
+  "threads": [
+    "Open-source AI pentesting tool Artex adopted by hackers: Hackers used AI agents to probe 51 US agencies and breach de",
+    "Data center expansion and power infrastructure challenges: New York governor signs law restricting large AI data center"
+  ],
+  "videos": {
+    "OpenAI": "ok (12 in feed, 0 new)",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "Google for Developers": "ok (12 in feed, 0 new)",
+    "AI at Meta": "ok (5 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "NVIDIA": "ok (12 in feed, 1 new)",
+    "Hugging Face": "ok (13 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (13 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
+    "No Priors": "ok (6 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (2 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "5 kept from 5 new",
+  "tagged": 3,
+  "trackers": "filed 3 stories; updated ai-regulation, agent-safety, ai-infrastructure",
+  "claims": "452 tracked, 442 open, 0 updated this run",
+  "model_tracker": "81 models, 15 changes today",
+  "top_voices_sources": {
+    "tv-mollick": "ok (1)",
+    "tv-lambert": "ok (1)",
+    "tv-swyx": "ok (8)",
+    "tv-dwarkesh": "ok (1)",
+    "tv-raschka": "ok (3)",
+    "tv-karpathy": "ok (0)",
+    "tv-evans": "ok (0)",
+    "x-coverage": "ok (5 of 12 articles, bing)",
+    "hn": "ok (1)"
+  },
+  "top_voices": "3 debates from 50 posts by 7 people (4 removed by checks); 3 portraits, 4 pictures",
+  "briefing": "4 themes from 19 stories",
+  "india_briefing": "3 themes from 6 stories",
+  "photos": "3 saved, 0 unavailable",
+  "alerts": "24 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":24}",
+  "ai_requests_run": 30,
+  "ai_tokens_run": 70651,
+  "ai_requests_today": 250,
+  "provider_log": []
+}
