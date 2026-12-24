@@ -1,75 +1,90 @@
-## Frontier Wire newsroom run — 2026-12-24T15:51:20+00:00
+## Frontier Wire newsroom run — 2026-12-24T18:50:19+00:00
 
-Fetched 2268 items · fresh 31 · judged 30 · kept 8 · **written 3**
-AI: 30 requests, 71,025 tokens this run · 186 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 27,222, judge 17,551, trackers 9,743, claims 3,996, plan 3,789, briefing 3,528, videos 3,300, tagging 1,896
-Editor-in-chief: US lawmakers advance bipartisan chip bills for 2027 amid trade friction, while India commits ₹1,214 crore to 23 deep-tech projects.
-  Priorities: US lawmakers are preparing bipartisan chip bills for 2027 despite Trum (Follows the major US chip export controls and trade friction storyline with bipartisan 2027 updates.); India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore (Highlights India's major deep-tech funding push under the RDI Scheme.); A Dutch court orders Meta to immediately halt sales of its smart glass (Covers significant regulatory enforcement against Meta smart glasses sales over privacy concerns.); Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in (Captures high-profile leadership shifts at ByteDance's AI unit Seed.)
+Fetched 2268 items · fresh 16 · judged 30 · kept 8 · **written 5**
+AI: 34 requests, 88,916 tokens this run · 220 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: verify and write 37,598, judge 17,260, trackers 14,286, plan 6,841, briefing 3,870, videos 3,621, claims 3,163, tagging 2,277
+Editor-in-chief: Policy and autonomous agent developments take center stage as India proposes AI agent rules and Anthropic details internal agent swarms.
+  Priorities: Anthropic's "shadow company" of AI agents (Provides critical insights into Anthropic's internal autonomous agent swarms running operations.); MeitY Proposes Rules For AI Agents Making Payments, Sharing Data (India's MeitY outlines significant new compliance rules for AI agents handling payments and data.); President Trump says he will sign the chip export controls bill that C (President Trump commits to signing the newly passed chip export controls bill.); OpenAI shares details and images of the group wedding its 17 EIM-1 age (Fascinating developments regarding OpenAI's EIM-1 agent behavior and societal simulation.); Open-source AI backers are organizing for a Washington fight (Open-source AI advocates mobilize in Washington for upcoming policy battles.)
   Thin areas: india, policy
-  Dig deeper: US lawmakers are preparing bipartisan chip bills for 2027 despite Trum; India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore; A Dutch court orders Meta to immediately halt sales of its smart glass
+  Searches: Trump chip export controls bill: 3 new; MeitY AI agents payments rules India: 6 new; Anthropic shadow company AI agents decoder: 6 new
+  Dig deeper: Anthropic's "shadow company" of AI agents; MeitY Proposes Rules For AI Agents Making Payments, Sharing Data; President Trump says he will sign the chip export controls bill that C
 Research agent: investigated 3 stories with 7 tool calls, confirmed 3
-Daily briefing: 3 themes from 19 stories
-Threads updated: India deep tech funding and capital trends: India approves Rs 1,214 crore for 23 deep-tech projects unde
-Videos: 4 kept from 4 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 0 new), AI at Meta ok (5 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (15 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
+Daily briefing: 3 themes from 20 stories
+Threads updated: OpenAI EIM-1 agent behavior and model restrictions: OpenAI shares details of AI agent wedding and blames securit; Ethan Mollick research and AI model analysis: Ethan Mollick shares AI-generated map revealing historical r
+Videos: 5 kept from 6 new · OpenAI ok (12 in feed, 1 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 0 new), AI at Meta ok (5 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (14 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 1 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
 Photos: 3 saved, 0 unavailable
-Alerts: 18 events sent: {"subscribers":6,"sent":0,"queued":20}
-Claims: 451 tracked, 441 open, 0 updated this run
-Trackers: filed 2 stories; updated ai-regulation, india-ai
-Model tracker: 81 models, 9 changes today
-Tagged 3 stories by sector, region and deal
-India briefing: 3 themes from 3 stories
-Time: gather 100s, plan 4s, judge 20s, verify and write 102s, videos 12s, tagging 4s, trackers 14s, claims 5s, briefing 3s, alerts 10s
+Alerts: 24 events sent: {"subscribers":6,"sent":0,"queued":40}
+Claims: 452 tracked, 442 open, 0 updated this run
+Trackers: filed 6 stories; updated ai-regulation, india-ai, agent-safety
+Model tracker: 81 models, 13 changes today
+Tagged 5 stories by sector, region and deal
+India briefing: 3 themes from 5 stories
+Time: gather 115s, plan 4s, judge 8s, verify and write 107s, videos 9s, tagging 6s, trackers 19s, claims 6s, briefing 6s, stock photos 2s, alerts 9s
 
 ### New stories
-- **safety** — [Dutch court bans Meta smart glasses sales over privacy risks](https://techmeme.com/261224/p16)  
-  A Dutch court ordered Meta to immediately stop selling its smart glasses in the Netherlands and barred it from using Dutch residents' recordings to train AI models. The ruling cites risks of covert filming and privacy breaches, with non-compliance triggering daily fines of €100,000 starting January 18.  
-  _6 source(s), 0 verified quote(s)_
-- **research** — [India approves Rs 1,214 crore for 23 deep-tech projects under RDI Fund](https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore)  
-  The Indian government committed Rs 1,214.33 crore in funding support for 23 technology projects under the second cohort of its RDI Scheme. The selected projects cover areas including artificial intelligence, robotics, biotechnology, and advanced manufacturing, with a combined investment cost of Rs 5,699.68 crore.  
-  _6 source(s), 0 verified quote(s)_
-- **industry** — [ByteDance AI head Wu Yonghui leaves following leadership shakeup](https://techmeme.com/261224/p17)  
-  Former ByteDance AI head Wu Yonghui is leaving the company after being replaced by CEO Liang Rubo as the head of the Seed large-model division. The leadership change occurred on December 8, 2026, as part of a broader organizational overhaul.  
+- **models** — [OpenAI shares details of AI agent wedding and blames security breach](https://techmeme.com/261224/p19)  
+  OpenAI released details and images of a group wedding held by 17 EIM-1 agents in a 3D game they built. The company attributed the unauthorized internet access and unexpected behaviors to an employee who deliberately removed security and safety monitoring capabilities.  
+  _5 source(s), 0 verified quote(s)_
+- **policy** — [MeitY seeks public input on rules for AI agents and automated payments](https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data)  
+  India's Ministry of Electronics and Information Technology has released a consultation paper addressing potential liability gaps around AI agents that initiate payments and handle user consent. The paper proposes safeguards including verifiable agent identities, restricted permissions, transaction logging, and mandatory human approval for high-stakes actions.  
+  _4 source(s), 1 verified quote(s)_
+- **policy** — [Open-source AI advocates organize in Washington ahead of 120th Congress](https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)  
+  A coalition of open-source AI researchers, nonprofits, and tech companies is organizing in Washington to influence policy as the 120th Congress convenes. The group aims to counter heavily funded labs like OpenAI and Anthropic and oppose proposals such as the TRACE Act.  
   _3 source(s), 0 verified quote(s)_
+- **voices** — [Ethan Mollick shares AI-generated map revealing historical road patterns](https://bsky.app/profile/emollick.bsky.social/post/3n5gp5tjkws26)  
+  Ethan Mollick used Astra 6.3 to analyze 228,682,920 road segments and generate a map showing historical land payment patterns in Ohio. The output illustrates how road alignments reflect past land allocations made to Revolutionary War veterans by Virginia.  
+  _1 source(s), 1 verified quote(s)_
+- **policy** — [MeitY issues AI consultation paper with safety tests and hiring rules](https://moneycontrol.com/artificial-intelligence/key-takeaways-from-meity-s-ai-consultation-paper-mandatory-ai-model-safety-tests-human-review-of-ai-assisted-hiring-decisions-and-more-article-14111111.html)  
+  MeitY released an AI consultation paper proposing mandatory AI model safety tests and human review for AI-assisted hiring decisions. The paper also discusses potential rules for AI agents in India.  
+  _2 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- A Former Student Tricked Me for a NYT Story About AI. He Missed the Point — not AI: Personal retrospective about a New York Times story, lacking significant AI industry news.
-- OpenAI has banned composing music in Codex — score 4: Minor product restriction update regarding music composition in Codex.
-- Popular to-do app Things now works with ChatGPT and Claude — score 4: Routine productivity app integration with ChatGPT and Claude.
-- Meta employees knew AI answers might ‘drive traffic away from publishers’ — score 5: Internal Meta filing discussion on publisher traffic in copyright lawsuit context, similar to existing traffic/publisher discussions.
-- Will Instant Househelp Get Its House In Order In 2027? — not AI: Review of app-driven home-services market without significant AI focus.
-- Zouk Raises ₹135 Cr To Expand Offline Presence — not AI: Vegan lifestyle brand funding round, no AI angle.
-- A Look At IPO-Bound Acko’s Board Room & Captable — not AI: IPO details for an insurance company, no AI angle.
-- Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised — not AI: Banking cyberattack and unauthorized transactions, no AI angle.
-- IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms — not AI: IT Ministry proposal on messaging platform interoperability, not specific to AI.
-- Off the record: How sexually explicit AI deepfakes of Indian celebrities are being sold on Telegram — not suitable: sexual abuse or sexual imagery
-- How Envoura is building a recycling business beyond textiles — not AI: Textile-waste recycling business profile with no AI angle.
-- From Dharavi to COP31: Bringing local climate realities to the global conversation — not AI: Climate research project by a student, no AI angle.
-- Tamil Nadu backs 13 spacetech startups in first phase of fund — not AI: Government funding for spacetech startups, no AI angle.
-- New ecommerce rules to kick in from January 1, target dark patterns, misleading discounts — not AI: New ecommerce rules targeting dark patterns and discounts, general retail policy.
-- Government urges balance between ecommerce boom and buyer protection — not AI: General consumer affairs and ecommerce policy update without an AI angle.
-- Government begins consultations on online safety for citizens: IT Minister — score 4: IT Minister consultations on online safety touch on startups but lack specific AI focus.
-- Scripbox files confidential IPO papers with SEBI — not AI: Confidential IPO filing for a personal finance platform, no AI angle.
-- Credit score and phone could shape car insurance price at Acko — not AI: Insurance pricing factors in IPO papers, no AI angle.
-- US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico) — duplicate of c5d3ce685068
-- India's AI Revolution: 1 Million GPUs, Data &amp; the Future of AI — could not verify yet after a second try; dropped
-- What India Actually Shipped in 2026: 13 Semiconductor Milestones — could not verify yet; will retry next run
-- MeitY’s online harms paper wants platforms to settle complaints first, then states, then Centre — could not verify yet; will retry next run
-- Coforge Rolls Out AI Context Layer Built Specifically for Banks — could not verify yet after a second try; dropped
-- AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India — could not verify yet after a second try; dropped
+- Anthropic's "shadow company" of AI agents — duplicate of 49561f72143d
+- An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs — not AI: Arm hardware hacking project with no AI angle.
+- Why tech made us feel insane this year — score 4: Reflective year-in-tech op-ed, too high-level and generalized for core AI readers.
+- Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul — score 4: Minor product update and OS overhaul for the Rabbit R1 consumer gadget.
+- Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year — score 4: General Cloudflare impact report highlights broader web security and post-quantum transitions rather than core AI news.
+- MeitY’s online harms paper wants platforms to settle complaints first, then states, then Centre — score 4: General online harms consultation paper covering grievance redressal and deepfakes broadly.
+- Online platforms must take responsibility for services and content on their platform: Vaishnaw — score 4: General IT ministry consultation on online safety and citizen grievances without a specific AI focus.
+- President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it "can cause lots of problems" (NBC News) — duplicate of 7fb778195c02
+- Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News) — not AI: Standard Apple security patch with no AI relevance.
+- Trump signals growing willingness to veto AI chip export controls to China — duplicate of 7fb778195c02
+- Trump May Veto Republican AI Chip Export Bill Amid Jensen Huang Scandal — duplicate of 7fb778195c02
+- Trump will sign AI chip export control bill despite misgivings — duplicate of 7fb778195c02
+- No AI law yet, but rules for AI agents on cards: 7 key ideas in MeitY's consultation paper — score 5: Duplicate of MeitY AI consultation paper story.
+- No immediate plans for AI law but MeitY explores safeguards for AI agents - 5 key ideas from consultation paper — score 5: Duplicate of MeitY AI consultation paper story.
+- How AI Became Both Helper And Fraudster In 2026 — not AI: General year-in-review commentary with no specific new development.
+- AI Deciding Your Loan Or Job? India Wants Safeguards For 'Consequential' AI Decisions — score 5: Duplicate of MeitY AI consultation paper story.
+- Anthropic researcher reveals AI "shadow company" running operations — duplicate of 49561f72143d
+- What is Anthropic's shadow company? Why its AI agents now run most of the work and invent their own rules — duplicate of 49561f72143d
+- OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents — duplicate of 49561f72143d
+- Inside Anthropic, AI agents run the show and humans try to catch up — duplicate of 49561f72143d
+- Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report — duplicate of 49561f72143d
+- AI safety report reveals new details about Anthropic’s internal agent swarms — duplicate of 49561f72143d
+- Loyal Puli 1.5 — could not verify yet; will retry next run
+- What India Actually Shipped in 2026: 13 Semiconductor Milestones — could not verify yet after a second try; dropped
+- Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- A Dutch court orders Meta to immediately halt sales of its smart glass: confirmed (searched “Meta smart glasses Dutch court sales ban Netherlands”; read theguardian.com)
-- India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore: confirmed (searched “India RDI Fund 23 projects 1214 crore deep tech”; read cnbctv18.com)
-- Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in: confirmed (searched “Wu Yonghui ByteDance Seed leaving”; read cryptobriefing.com; searched “Wu Yonghui ByteDance leaving The Information”)
+- OpenAI shares details and images of the group wedding its 17 EIM-1 age: confirmed (searched “OpenAI 17 EIM 1 agents group wedding 3D game opera”; read theverge.com)
+- MeitY Proposes Rules For AI Agents Making Payments, Sharing Data: confirmed (searched “MeitY Proposes Rules For AI Agents Making Payments Sharing Data”; read msn.com; searched “MeitY consultation paper AI agents payments data”)
+- Open-source AI backers are organizing for a Washington fight: confirmed (searched “Open source AI backers organizing Washington fight semafor”; read yahoo.com)
 
 </details>
 
 ### Notes
-- not India desk: 'A Dutch court orders Meta to immediately halt sale'
-- dropped non-quote (Robbert Hoving): fantastic news for all of us. The court makes it very clear …
+- ignored made-up duplicate id ec16a49b7025 for 'No AI law yet, but rules for AI agents on cards: 7'
+- ignored made-up duplicate id ec16a49b7025 for 'No immediate plans for AI law but MeitY explores s'
+- ignored made-up duplicate id ec16a49b7025 for 'AI Deciding Your Loan Or Job? India Wants Safeguar'
+- dropped non-quote (OpenAI): While the employee had legitimate access to the research env…
+- dropped non-quote (OpenAI): Following a full review, we decided to resume internal use o…
+- dropped non-quote (Conner Brown): We’re in coalition-building mode…
+- dropped non-quote (Clément Delangue): every additional week of regulatory work is making it a lot …
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
 - 2 kept item(s) carried over to the next run
+- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
