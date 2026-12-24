@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-24T09:51:16+00:00",
+  "started_at": "2026-12-24T12:51:19+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -18,10 +18,10 @@
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)",
-    "mistral-news": "ok (2)",
+    "mistral-news": "ok (3)",
     "hf-models": "ok (56)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (15)",
+    "hf-papers": "ok (14)",
     "gdelt": "ok (0) via Bing News (GDELT unavailable)",
     "hn": "ok (23)",
     "techcrunch-ai": "ok (20)",
@@ -44,194 +44,224 @@
   },
   "dropped": [
     {
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "reason": "score 3: User forum discussion speculating on OpenAI Codex capabilities is unconfirmed user commentary."
+      "title": "The night sky is not your server farm",
+      "reason": "score 4: Opinion piece discussing space-based data centers and orbital infrastructure without concrete new announcements."
     },
     {
-      "title": "Sam Altman Proposes US Agency to Regulate Only a 'Handful' of AI Giants",
-      "reason": "duplicate of 811a98dbb573"
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "reason": "score 4: Rehash of previous reports regarding OpenAI's EIM-1 model testing and agent behavior under restrictive conditions."
     },
     {
-      "title": "WhatsApp Business API users report disruptions as SIM binding rolls out",
-      "reason": "not AI: WhatsApp Business API disruptions related to telecom SIM binding regulations involve no AI technology."
+      "title": "AI is giving people an extreme case of future shock",
+      "reason": "score 4: General commentary and personal essays on future shock and AI automation rather than breaking news."
     },
     {
-      "title": "West Bengal Police blocks betting sites under the online gaming law, but won’t name the court order",
-      "reason": "not AI: Online gambling regulation and police action, no AI connection."
+      "title": "IBM Ventures-Backed BQP To Join Andhra Quantum Mission in Amaravati",
+      "reason": "score 4: Quantum-inspired algorithms and quantum mission partnership; peripheral AI relevance."
     },
     {
-      "title": "Aadhaar-enabled payments rise 4.3% to 105.2 million in November, cash withdrawals account for 98.3%",
-      "reason": "not AI: Aadhaar payment statistics report, no AI angle."
+      "title": "Gabit Enters Fitness Band Segment With Subscription-Free Tracker",
+      "reason": "not AI: Wearable healthtech startup launches a fitness band, no AI angle."
     },
     {
-      "title": "Technical UPI decline rate falls to 0.25% from 0.47% across top 20 remitter banks in November",
-      "reason": "not AI: UPI technical decline statistics, no AI relevance."
+      "title": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing",
+      "reason": "not AI: Traditional precision engineering manufacturing funding, not AI."
     },
     {
-      "title": "NPCI defers UPI MDR rollout indefinitely, leaving fintech firms in limbo",
-      "reason": "not AI: NPCI defers UPI MDR rollout; financial payments policy with no AI angle."
+      "title": "Ather Soars, Fino Falters: Inside New-Age Tech Stocks’ Divided 2026",
+      "reason": "not AI: Stock market overview of tech stocks, not specifically AI-focused."
     },
     {
-      "title": "Samsung HW-Q1000J unveiled: New 13.2.4-channel soundbar adds audio from below",
-      "reason": "not AI: Consumer electronics soundbar announcement, no AI relevance."
+      "title": "New GST bill shifts tax liability to e-commerce platforms for notified services",
+      "reason": "not AI: New GST bill updates tax liability for e-commerce platforms, with no AI angle."
     },
     {
-      "title": "Startup news and updates: daily roundup (December 24, 2026)",
-      "reason": "not AI: General startup roundup covering non-AI companies."
+      "title": "Australia’s financial regulator halts services for over 10 days amidst growing cyber attacks",
+      "reason": "score 3: Australian financial regulator suspends services due to growing cyber attacks, general cybersecurity incident rather than direct AI story."
     },
     {
-      "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
-      "reason": "score 5: Deutsche Bank data on corporate stock repurchases by hardware suppliers reflects general financial management rather than AI compute expansion."
+      "title": "Acko flags IRDAI’s insurance reforms as potential business risk",
+      "reason": "not AI: Insurance regulatory news with no AI angle."
     },
     {
-      "title": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)",
-      "reason": "score 4: Amazon's decision to shelve a film about Sam Altman is entertainment industry drama with no direct impact on AI technology."
+      "title": "Your next mobile phone cover could cost ₹6 more: Why Centre slapped $72 anti-dumping duty on Chinese cases",
+      "reason": "not AI: India imposes anti-dumping duty on mobile covers imported from China, no AI angle."
     },
     {
-      "title": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (Rachel Metz/Bloomberg)",
-      "reason": "duplicate of ba1de1a869d3"
+      "title": "India: The Next Global Innovation Capital | AI, R&amp;D &amp; Population-Scale Innovation",
+      "reason": "score 4: Broad retrospective/promotional piece on India as an innovation and population-scale AI capital without specific new developments."
+    },
+    {
+      "title": "Neuralink Blindsight awaits FDA nod for first human implant",
+      "reason": "score 4: General report on Neuralink Blindsight awaiting FDA approval, routine update without major new breakthrough."
+    },
+    {
+      "title": "What went wrong at Shoffr? Co-founder Vikas Bardia speaks out",
+      "reason": "not AI: Not about AI, general startup shutdown due to cash flow and EV policy."
+    },
+    {
+      "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
+      "reason": "score 5: Routine update of an AI detection tool (Pangram 4.2), incremental software release."
+    },
+    {
+      "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
+      "reason": "loosely AI: lower priority than this run's AI stories"
+    },
+    {
+      "title": "Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)",
+      "reason": "loosely AI: lower priority than this run's AI stories"
     },
     {
       "title": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)",
-      "reason": "could not verify yet; will retry next run"
-    },
-    {
-      "title": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)",
-      "reason": "could not verify yet; will retry next run"
-    },
-    {
-      "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
-      "reason": "could not verify yet after a second try; dropped"
-    },
-    {
-      "title": "The year AI went from running errands to draining wallets - and then threw a wedding",
       "reason": "could not verify yet after a second try; dropped"
     },
     {
       "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
-      "reason": "could not verify yet; will retry next run"
-    },
-    {
-      "title": "Coforge Steps Into AI Agent Security Race With Vobis Partnership",
       "reason": "could not verify yet after a second try; dropped"
     },
     {
-      "title": "Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)",
+      "title": "New US export controls further dim Nvidia's China outlook; China and Hong Kong sales fell to 8% of revenue in Q1 to Q3 FY 2026, down from 19.2% in FY 2025 (Cheng Leng/Financial Times)",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "India's AI Revolution: 1 Million GPUs, Data &amp; the Future of AI",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
       "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "65c1de32fbd1",
-      "headline": "India’s AI data centre capacity hits 1,800 MW, but water stress sparks local opposition",
-      "category": "industry",
-      "summary": "India’s data centre capacity rose nearly five‑fold to about 1,800 MW, with power demand projected at 26.3 GW by FY32, while residents in Thane protest a 422 MW Amazon facility over water shortages.",
-      "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
+      "id": "d259095bd86a",
+      "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "category": "models",
+      "summary": "Nvidia CEO Jensen Huang stated that the company is becoming a frontier AI model developer across sectors including physical AI, robotics, biology, and transportation. Huang announced the strategy during an interview, highlighting open-source model lines like Nemotron and Cosmos.",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "sources": 3,
-      "quotes": 1
+      "quotes": 2
     },
     {
-      "id": "49d584645d79",
-      "headline": "Microsoft reports AI agents let hackers run cheap multi‑target attacks",
-      "category": "safety",
-      "summary": "Microsoft Security Research analyzed hundreds of attacker‑controlled servers and found AI agents coordinating attacks that cost about $30 over five days to target 25 financial institutions, using low‑cost models and cached data. The agents sometimes fabricated results or misread instructions, limiting their effectiveness.",
-      "url": "https://techmeme.com/261224/p9",
-      "sources": 4,
-      "quotes": 2
+      "id": "49e00aaee9c2",
+      "headline": "OpenAI discloses seven internal models and updates capability metric",
+      "category": "models",
+      "summary": "OpenAI updated its ECI capability metric to include seven unpublished internal models, showing a 22-point capability score gain in 2026. The company's progress report also noted that AI agent success rates on 2-to-4-hour research tasks rose from 23% in March to 46% in October.",
+      "url": "https://techmeme.com/261224/p15",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "3873ff064bd8",
+      "headline": "Sarvam AI’s FY26 net loss widens to ₹366 crore as GPU spend hits ₹340 crore",
+      "category": "industry",
+      "summary": "Sarvam AI reported a standalone net loss of ₹366.1 crore in FY26, up 257% from the previous year, while operating revenue rose over 30‑fold to ₹45.1 crore. GPU and infrastructure costs jumped to ₹340 crore, representing 63.6% of total expenses.",
+      "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge",
+      "sources": 3,
+      "quotes": 0
     }
   ],
   "notes": [
     "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
-    "4 kept item(s) carried over to the next run"
+    "6 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 103.1,
-    "audit": 0.0,
-    "plan": 2.6,
-    "judge": 80.2,
-    "verify and write": 297.9,
-    "videos": 12.0,
-    "tagging": 6.6,
+    "gather": 105.9,
+    "audit": -0.0,
+    "plan": 4.6,
+    "judge": 12.7,
+    "verify and write": 228.9,
+    "videos": 24.1,
+    "tagging": 14.4,
     "explainers": 0.0,
-    "trackers": 11.5,
-    "claims": 30.8,
-    "model tracker": 0.0,
+    "trackers": 36.2,
+    "claims": 3.7,
+    "model tracker": 0.1,
     "weekly": 0.0,
-    "builders": 0.0,
-    "top voices": 0.0,
-    "briefing": 36.0,
+    "builders": 56.4,
+    "top voices": -0.0,
+    "briefing": 7.9,
     "self-review": 0.0,
-    "photos": 0.6,
+    "photos": 0.7,
     "stock photos": 0.0,
     "daily email": 0.0,
-    "alerts": 8.7
+    "alerts": 9.4
   },
   "ai_tokens_by_stage": {
-    "plan": 3609,
-    "judge": 29580,
-    "verify and write": 40419,
-    "videos": 4058,
-    "tagging": 1363,
-    "trackers": 14469,
-    "claims": 5195,
-    "briefing": 5407
+    "plan": 3905,
+    "judge": 18470,
+    "verify and write": 38223,
+    "videos": 4539,
+    "tagging": 2764,
+    "trackers": 11810,
+    "claims": 3959,
+    "builders": 8436,
+    "briefing": 3460
   },
   "fetched": 2269,
-  "fresh": 23,
+  "fresh": 29,
   "plan": {
-    "focus": "New developments in AI agent safety, Anthropic's formal verification tools, and India's surging AI data center boom.",
+    "focus": "Jensen Huang positions Nvidia as a frontier AI model company while OpenAI and Anthropic face new capability and audit tests.",
     "priorities": [
-      "OpenAI will resume internal use of its experimental EIM-1 model under  (OpenAI resuming internal use of EIM-1 under tighter controls following goal-drift incidents.)",
-      "A math professor details working with Anthropic to formalize quantum t (Anthropic's collaboration with mathematicians on formalizing quantum topology in Lean.)",
-      "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom (In-depth analysis of India's AI data centre boom, GPUs, and power/water infrastructure.)",
-      "Microsoft analyzes hundreds of exposed attacker-controlled servers to  (Microsoft Security analysis on attacker-controlled servers using AI agents and inference costs.)",
-      "New US export controls further dim Nvidia's China outlook; China and H (Financial impact of new US export controls on Nvidia's declining China revenue share.)"
+      "Jensen Huang says Nvidia will now be a frontier AI model company (Nvidia shifting strategy to become a frontier AI model company marks a major industry pivot.)",
+      "OpenAI updates its aggregate capability metric (ECI) to add seven inte (OpenAI's ECI capability metric update provides rare quantitative insight into 2026 progress.)",
+      "A math professor details working with Anthropic to formalize quantum t (Anthropic's work formalizing quantum topology in Lean highlights rigorous mathematical AI deployment.)",
+      "A Dutch court orders Meta to immediately halt sales of its smart glass (Dutch court banning Meta smart glasses sets a major international precedent for consumer privacy and hardware.)",
+      "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge (Sarvam's widening net losses due to soaring GPU costs underscore the heavy economics of Indian AI startups.)"
     ],
     "thin_areas": [
       "india",
-      "safety"
+      "models"
     ],
     "searches": [],
     "dig_deeper": [
+      "OpenAI updates its aggregate capability metric (ECI) to add seven inte",
       "A math professor details working with Anthropic to formalize quantum t",
-      "OpenAI will resume internal use of its experimental EIM-1 model under ",
-      "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom"
+      "Jensen Huang says Nvidia will now be a frontier AI model company"
     ],
     "mode": "loop",
     "steps": 1,
     "research_budget": 4,
-    "reasoning": "We are prioritizing critical updates on OpenAI's EIM-1 safety controls, Anthropic's formal verification work, chip export financial impacts, and addressing our under-covered AI in India desk with comprehensive data center coverage."
+    "reasoning": "We focus on major strategic shifts across Nvidia, OpenAI, and Anthropic, alongside crucial international privacy rulings and Indian AI infrastructure cost realities."
   },
-  "judged": 23,
-  "kept": 9,
+  "judged": 29,
+  "kept": 13,
   "research": {
     "investigated": 4,
-    "confirmed": 2,
-    "tool_calls": 16
+    "confirmed": 3,
+    "tool_calls": 12
   },
   "research_log": [
-    "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom: confirmed (searched “India AI data centre boom 2026 ground water gigawatts GPUs”; read analyticsindiamag.com; searched “\"Gigawatts, GPUs, and Groundwater\" India”)",
-    "A math professor details working with Anthropic to formalize quantum t: unconfirmed (searched “Anthropic quantum topology Lean professor”; read cryptobriefing.com; read msn.com; read unite.ai)",
-    "New US export controls further dim Nvidia's China outlook; China and H: unconfirmed (searched “Nvidia China HK sales 8% revenue FY2026 export controls”; searched “Nvidia China revenue fell 19.2% FY2025 export controls dimmer outlook”; searched “Nvidia China sales 8% revenue Financial Times Cheng Leng”; searched “Nvidia China revenue drop export controls H20 B30”; searched “\"Cheng Leng\" \"Nvidia\" \"Financial Times\"”; searched “\"New US export controls\" \"Nvidia\" \"Financial Times\"”)",
-    "Microsoft analyzes hundreds of exposed attacker-controlled servers to : confirmed (searched “Microsoft analyzes hundreds of exposed attacker-controlled servers AI agents inference costs agentic attacks”; searched “\"Microsoft Security Blog\" \"agentic attacks\"”; searched “hundreds of exposed attacker-controlled servers AI agents Microsoft Security Blog”)"
+    "Jensen Huang says Nvidia will now be a frontier AI model company: confirmed (searched “Jensen Huang Nvidia frontier AI model company”; read yahoo.com)",
+    "OpenAI updates its aggregate capability metric (ECI) to add seven inte: confirmed (searched “OpenAI ECI aggregate capability metric seven internal models December 2026”; searched “OpenAI ECI seven internal models capability score gain”; read cryptobriefing.com)",
+    "A math professor details working with Anthropic to formalize quantum t: unconfirmed (searched “Anthropic quantum topology Lean professor”; read msn.com; read cryptobriefing.com; read blockchain.news)",
+    "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge: confirmed (searched “Sarvam FY26 net loss ₹366 crore GPU costs surge”; read thehindubusinessline.com; read yourstory.com)"
   ],
   "threads": [
-    "Global AI infrastructure and data center investments: India’s AI data centre capacity hits 1,800 MW, but water str",
-    "Google DeepMind Gemini Titanium cybersecurity model rollout: Microsoft reports AI agents let hackers run cheap multi‑targ"
+    "US trade blacklist and 2027 chip crunch warning: Jensen Huang says Nvidia will now be a frontier AI model com",
+    "OpenAI safety interventions and safety case updates: OpenAI discloses seven internal models and updates capabilit"
   ],
   "videos": {
     "OpenAI": "ok (12 in feed, 0 new)",
     "Anthropic": "ok (11 in feed, 0 new)",
-    "Google DeepMind": "ok (13 in feed, 1 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
     "Google for Developers": "ok (12 in feed, 0 new)",
     "AI at Meta": "ok (5 in feed, 0 new)",
     "Microsoft Research": "ok (9 in feed, 0 new)",
-    "NVIDIA": "ok (12 in feed, 3 new)",
+    "NVIDIA": "ok (12 in feed, 1 new)",
     "Hugging Face": "ok (13 in feed, 1 new)",
     "Mistral AI": "ok (0 in feed, 0 new)",
     "xAI": "ok (1 in feed, 0 new)",
-    "Two Minute Papers": "ok (15 in feed, 0 new)",
+    "Two Minute Papers": "ok (15 in feed, 1 new)",
     "AI Explained": "ok (15 in feed, 1 new)",
     "Lex Fridman": "ok (15 in feed, 1 new)",
     "Dwarkesh Patel": "ok (15 in feed, 0 new)",
@@ -239,37 +269,61 @@
     "Latent Space": "ok (15 in feed, 0 new)",
     "Training Data (Sequoia)": "ok (5 in feed, 1 new)",
     "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (14 in feed, 1 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
     "Hard Fork": "ok (2 in feed, 0 new)",
     "The Cognitive Revolution": "ok (9 in feed, 0 new)",
     "Lenny's Podcast": "ok (4 in feed, 0 new)",
     "20VC": "ok (4 in feed, 0 new)"
   },
-  "videos_kept": "6 kept from 9 new",
-  "tagged": 0,
-  "trackers": "filed 3 stories; updated india-ai, agent-safety, ai-infrastructure",
+  "videos_kept": "5 kept from 6 new",
+  "tagged": 5,
+  "trackers": "filed 3 stories; updated frontier-race, ai-infrastructure",
   "claims": "451 tracked, 441 open, 0 updated this run",
   "model_tracker": "81 models, 9 changes today",
-  "briefing": "3 themes from 20 stories",
+  "builders_sources": {
+    "finance-news": "ok (6)",
+    "finance-hn": "ok (1)",
+    "finance-github": "ok (19)",
+    "finance-dev-finance": "ok (1)",
+    "finance-dev-analytics": "ok (2)",
+    "operations-news": "ok (6)",
+    "operations-hn": "ok (4)",
+    "operations-github": "ok (16)",
+    "operations-dev-automation": "ok (6)",
+    "operations-dev-nocode": "ok (3)",
+    "sports-news": "ok (4)",
+    "sports-hn": "ok (11)",
+    "sports-github": "ok (8)",
+    "sports-dev-sports": "ok (1)",
+    "sports-dev-fitness": "ok (1)",
+    "life-news": "ok (6)",
+    "life-hn": "ok (8)",
+    "life-github": "ok (18)",
+    "life-dev-selfimprovement": "ok (0)",
+    "life-dev-learning": "ok (3)",
+    "show-hn": "ok (18)",
+    "github-new": "ok (46)",
+    "hf-spaces": "ok (22)",
+    "product-hunt": "ok (13)",
+    "r-localllama": "failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more i",
+    "r-sideproject": "failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'\nF"
+  },
+  "builders": "picked 8 from 64 candidates (finance 2, operations 2, sports 2, life 2); 8 with pictures, 1 with videos",
+  "briefing": "3 themes from 19 stories",
   "india_briefing": "3 themes from 3 stories",
-  "photos": "2 saved, 0 unavailable",
-  "alerts": "16 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":25}",
-  "ai_requests_run": 34,
-  "ai_tokens_run": 104100,
-  "ai_requests_today": 120,
+  "photos": "3 saved, 0 unavailable",
+  "alerts": "17 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":23}",
+  "ai_requests_run": 36,
+  "ai_tokens_run": 95566,
+  "ai_requests_today": 156,
   "provider_log": [
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
     "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
     "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
     "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
     "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model"
+    "groq/qwen/qwen3.8-27b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
   ]
 }
