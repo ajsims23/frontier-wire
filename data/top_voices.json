@@ -1,41 +1,5 @@
 {
   "posts": {
-    "341950624c6c": {
-      "id": "341950624c6c",
-      "url": "https://bsky.app/profile/melaniemitchell.bsky.social/post/3n4svy2yphk2s",
-      "person": "Melanie Mitchell",
-      "text": "So embarrassing. Will this NSF sycophantic terminology persist after the Trump administration?",
-      "published": "2026-12-16T21:30:32.172Z",
-      "via": "Bluesky",
-      "kind": "post"
-    },
-    "4355db63ce5c": {
-      "id": "4355db63ce5c",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "person": "Simon Willison",
-      "text": "Datasette Enrichments (Datasette Advent Day 16). Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
-      "published": "2026-12-16T23:54:15+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "a4d92262a4cb": {
-      "id": "a4d92262a4cb",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "person": "Simon Willison",
-      "text": "xkcd 3338: Internet Friends. xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-      "published": "2026-12-16T22:17:40+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "d1e767f30334": {
-      "id": "d1e767f30334",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t",
-      "person": "Ethan Mollick",
-      "text": "It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, but LLMs can sort through it to find meaning. That includes voice, but also video (GPT-6.3 does lip reading) & finding online traces Not what anyone wanted, what is a path forward?",
-      "published": "2026-12-17T00:19:19.975Z",
-      "via": "Bluesky",
-      "kind": "post"
-    },
     "5ccc2d1eb929": {
       "id": "5ccc2d1eb929",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4th73waqk2h",
@@ -96,15 +60,6 @@
       "person": "Simon Willison",
       "text": "datasette-enrichments-re2 0.2a0. Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite . Tags: regular-expressions , enrichments , pyodide , datasette , datasette-lite",
       "published": "2026-12-17T01:02:01+00:00",
-      "via": "Simon Willison",
-      "kind": "post"
-    },
-    "67b002383a05": {
-      "id": "67b002383a05",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
-      "person": "Simon Willison",
-      "text": "re2-pyodide v1.1.20261208. Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped my own wheel to PyPI under the name re2-pyodide to close that gap. I'm hoping re2 ships one itself soon, so I can retire this one. For the moment though, you can get a package to install my version fo",
-      "published": "2026-12-17T00:42:42+00:00",
       "via": "Simon Willison",
       "kind": "post"
     },
@@ -719,24 +674,96 @@
       "published": "2026-12-23T16:14:59.951Z",
       "via": "Bluesky",
       "kind": "post"
+    },
+    "0ab801a7b36f": {
+      "id": "0ab801a7b36f",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "person": "Simon Willison",
+      "text": "Datasette Edit (Datasette Advent Day 23). Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , yout",
+      "published": "2026-12-23T23:55:15+00:00",
+      "via": "Simon Willison",
+      "kind": "post"
+    },
+    "0421ea39a5d6": {
+      "id": "0421ea39a5d6",
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "person": "swyx",
+      "text": "OpenAI Best Practices for Persistent Mode, Skydive and Dots. It’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive , and the global spread of dots (its personal agents). In all these products, OpenAI has provided more ways for developers to change their workflows. So we thought who better to talk to than Vaibhav “VB” Srivastav , OpenAI’s Developer Experience and Community Lead for EMEA . We discuss best practices for long-running agentic workloads in GPT-6.3, how Skydive might change how developers create apps in 2027, and how VB uses his dot every day. Sponsored…",
+      "published": "2026-12-23T15:00:00+00:00",
+      "via": "Latent Space",
+      "kind": "post"
+    },
+    "12b229bd6784": {
+      "id": "12b229bd6784",
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "person": "swyx",
+      "text": "[AINews] The $100M market for your company's data. During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open . However the GTM never quite matched up to Devin/Factory/other agent labs , and so an acquisition was always on the radar as a possible outcome. Yesterday, micro1 CEO Ali Ansari announced that they acquired OpenHands for over $100M, including retention packages . By our back-of-the-envelope math , that’s over $1,000 per GitHub star and ~$4M per engineer ( 28 people including the founders).…",
+      "published": "2026-12-23T07:44:11+00:00",
+      "via": "Latent Space",
+      "kind": "post"
+    },
+    "1345f14a9706": {
+      "id": "1345f14a9706",
+      "url": "https://officechai.com/ai/nous-researchs-teknium-tells-andrej-karpathy-that-working-at-anthropic-is-beyond-hypocritical-to-what-he-stood-for-in-the-past",
+      "person": "Dario Amodei",
+      "text": "After the company was left out of an industry letter backing open-weight models, CEO Dario Amodei wrote that “Anthropic has never advocated for a ban on open-weights models,” and said he doesn’t consider such bans a useful measure .",
+      "published": "2026-12-23T06:06:00+00:00",
+      "via": "OfficeChai",
+      "kind": "reported",
+      "headline": "Nous Research’s Teknium Tells Andrej Karpathy That Working At Anthropic Is “Beyond Hypocritical” To What He Stood For In The Past"
     }
   },
   "digest": {
-    "written_at": "2026-12-23T00:51:03+00:00",
-    "range": "16 Dec – 23 Dec 2026",
-    "headline": "AI experts discuss new model releases, capability leaps, and growing controversy over research restrictions.",
+    "written_at": "2026-12-24T00:51:29+00:00",
+    "range": "17 Dec – 24 Dec 2026",
+    "headline": "AI agents spark fierce debates over coding relevance, corporate guardrails, and open‑source market value",
     "debates": [
       {
-        "title": "Is Opus 5.6 a major capability leap?",
-        "summary": "The release of new frontier models has sparked discussion about major capability jumps and price drops. This matters because it shifts the economics and performance standards across the entire AI landscape.",
+        "title": "Is learning to code still worthwhile?",
+        "summary": "AI coding assistants now write most production code, prompting a split between developers who see agents as transformative and scholars who view them as overhyped. The question matters as education, hiring, and startup productivity hinge on whether human coding skills remain a core competency.",
         "positions": [
           {
-            "person": "Ethan Mollick",
-            "stance": "Argues that the takeoff in AI capability is now obvious after trying Opus 5.6 before its release.",
+            "person": "Sebastian Raschka",
+            "stance": "argues that learning to code remains valuable because agents are tools and reading others’ code still matters",
             "posts": [
               {
-                "id": "9ec8250a3e38",
-                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57c6jhk4c2r",
+                "id": "2bc4f3e01458",
+                "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+                "via": "Ahead of AI",
+                "kind": "post",
+                "date": "2026-12-21"
+              }
+            ]
+          },
+          {
+            "person": "swyx",
+            "stance": "highlights how coding agents let YC startups and even YC itself generate millions of lines of code, suggesting a new baseline for startup development",
+            "posts": [
+              {
+                "id": "4d6465fcf69d",
+                "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+                "via": "Latent Space",
+                "kind": "post",
+                "date": "2026-12-21"
+              }
+            ]
+          }
+        ],
+        "image": "img/voices/2bc4f3e01458.jpg",
+        "image_credit": "Ahead of AI",
+        "video": "Jb9useQG_TE"
+      },
+      {
+        "title": "Anthropic’s guardrails: safety or stifling?",
+        "summary": "Anthropic released powerful Claude Opus and Sonnet models while simultaneously tightening research restrictions, sparking a backlash among developers. The tension raises questions about whether tighter guardrails protect against misuse or hinder open innovation and risk diffusion.",
+        "positions": [
+          {
+            "person": "Simon Willison",
+            "stance": "notes that the new models are technically impressive but are eclipsed by Anthropic’s new usage limits and policy changes",
+            "posts": [
+              {
+                "id": "a267ba98c6b0",
+                "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
                 "via": "Bluesky",
                 "kind": "post",
                 "date": "2026-12-21"
@@ -745,7 +772,7 @@
           },
           {
             "person": "swyx",
-            "stance": "Points out that Claude Opus 5.6 and Sonnet 5.6 deliver state-of-the-art intelligence along with a tenfold drop in cost.",
+            "stance": "frames the release as part of a #DeClaude controversy, emphasizing the 10x cost drop but also the restrictive pretraining ban",
             "posts": [
               {
                 "id": "47ee5c7a801b",
@@ -757,30 +784,8 @@
             ]
           },
           {
-            "person": "Simon Willison",
-            "stance": "Notes that Opus 5.6 has taken the top spot on the Artificial Analysis Intelligence Index at a much lower cost per task.",
-            "posts": [
-              {
-                "id": "cc61d6e21455",
-                "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
-                "via": "Simon Willison",
-                "kind": "post",
-                "date": "2026-12-21"
-              }
-            ]
-          }
-        ],
-        "image": "img/voices/47ee5c7a801b.jpg",
-        "image_credit": "Latent Space",
-        "video": "35ZWesLrv5A"
-      },
-      {
-        "title": "Are Anthropic's new research guardrails dangerous?",
-        "summary": "Anthropic's new usage restrictions and blocks on LLM pretraining research have drawn heavy criticism from industry observers. This debate highlights a growing tension between centralized safety controls and open scientific progress.",
-        "positions": [
-          {
             "person": "Nathan Lambert",
-            "stance": "Argues that Anthropic's new guardrails and restrictions on open science will rapidly increase AI risk by enforcing a narrow notion of safety.",
+            "stance": "argues that Anthropic’s expanding guardrails represent a dangerous concentration of control that could increase overall AI risk",
             "posts": [
               {
                 "id": "947910fc3df9",
@@ -792,60 +797,106 @@
             ]
           },
           {
-            "person": "swyx",
-            "stance": "Frames the model releases as arriving amid a broader controversy surrounding Anthropic's research policy changes.",
+            "person": "Ethan Mollick",
+            "stance": "points out that Anthropic’s internal safety report shows falling incidents but rising anxiety about detecting misalignment, underscoring the policy dilemma",
             "posts": [
               {
-                "id": "47ee5c7a801b",
-                "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+                "id": "024ad4e4370b",
+                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
+                "via": "Bluesky",
+                "kind": "post",
+                "date": "2026-12-23"
+              }
+            ]
+          }
+        ],
+        "image": "img/voices/47ee5c7a801b.jpg",
+        "image_credit": "Latent Space",
+        "video": "35ZWesLrv5A"
+      },
+      {
+        "title": "Open‑source AI agents: market or myth?",
+        "summary": "Open‑source coding agents like OpenDevin gained traction, yet their commercial path remains uncertain, culminating in a $100 M acquisition. The outcome will signal whether community‑driven agents can compete with proprietary labs or become absorbed into larger firms.",
+        "positions": [
+          {
+            "person": "swyx",
+            "stance": "reports that OpenHands was bought for over $100 M, interpreting the price as high relative to stars and engineers, suggesting market validation but also consolidation",
+            "posts": [
+              {
+                "id": "12b229bd6784",
+                "url": "https://latent.space/p/ainews-openhands-micro1",
                 "via": "Latent Space",
                 "kind": "post",
-                "date": "2026-12-22"
+                "date": "2026-12-23"
+              }
+            ]
+          },
+          {
+            "person": "Ethan Mollick",
+            "stance": "demonstrates a novel use of OpenAI’s Skydive to play a game, illustrating how agent capabilities are rapidly expanding beyond research demos",
+            "posts": [
+              {
+                "id": "56679019c14b",
+                "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
+                "via": "Bluesky",
+                "kind": "post",
+                "date": "2026-12-23"
               }
             ]
           },
           {
             "person": "Simon Willison",
-            "stance": "Notes that the technical achievements of the new Claude models are overshadowed by Anthropic's controversial usage policies.",
+            "stance": "introduces Datasette Edit with optional AI‑powered cleaning, showing how browser‑based tools are integrating agents for data work",
             "posts": [
               {
-                "id": "a267ba98c6b0",
-                "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
-                "via": "Bluesky",
+                "id": "0ab801a7b36f",
+                "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+                "via": "Simon Willison",
                 "kind": "post",
-                "date": "2026-12-21"
+                "date": "2026-12-23"
               }
             ]
           }
         ],
-        "image": "img/voices/947910fc3df9.jpg",
-        "image_credit": "Interconnects"
+        "video": "lCtMq8jegvo"
       }
     ],
     "standouts": [
       {
-        "id": "4f6bc478807e",
-        "person": "Simon Willison",
-        "why": "Highlights the stark perceptual divide between people who use AI coding assistants and those who only interact with text.",
-        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-        "via": "Simon Willison",
+        "id": "56679019c14b",
+        "person": "Ethan Mollick",
+        "why": "Shows AI agents now can play a game and narrate strategy, a capability that was impossible months ago",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
+        "via": "Bluesky",
         "kind": "post",
-        "title": "Quoting Maciej Cegłowski. There was a sharp divide between participants who used AI coding assistants in their work,…"
+        "title": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low…"
       },
       {
-        "id": "8555768d3c68",
-        "person": "Simon Willison",
-        "why": "Offers a sharp observation on how AI design tools turn designers into de-constructors rather than builders.",
-        "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
-        "via": "Simon Willison",
+        "id": "947910fc3df9",
+        "person": "Nathan Lambert",
+        "why": "Provides a deep critique of Anthropic’s restrictive policies and their impact on AI risk",
+        "url": "https://interconnects.ai/p/anthropics-guardrails-against-open",
+        "via": "Interconnects",
         "kind": "post",
-        "title": "Quoting Hang Xu. Unlike previous methods of building products from simple MVPs to big and complex products, Al design…",
-        "image": "img/voices/8555768d3c68.jpg"
+        "title": "Anthropic’s guardrails against open science will rapidly increase AI risk. Yesterday, Anthropic Co-Founder and…",
+        "image": "img/voices/947910fc3df9.jpg"
+      },
+      {
+        "id": "12b229bd6784",
+        "person": "swyx",
+        "why": "Reveals a major $100 M deal that quantifies the market value of open‑source AI agents",
+        "url": "https://latent.space/p/ainews-openhands-micro1",
+        "via": "Latent Space",
+        "kind": "post",
+        "title": "[AINews] The $100M market for your company's data. During Devin’s controversial launch (disclosure: swyx is an advisor…",
+        "image": "img/voices/12b229bd6784.jpg",
+        "video": "lCtMq8jegvo"
       }
     ],
     "people": [
       "Ethan Mollick",
       "Nathan Lambert",
+      "Sebastian Raschka",
       "Simon Willison",
       "swyx"
     ],
@@ -853,8 +904,8 @@
     "reported": 0,
     "portraits": {
       "Simon Willison": "img/people/simon-willison.jpg",
-      "swyx": "img/people/swyx.jpg",
-      "Ethan Mollick": "img/people/ethan-mollick.jpg"
+      "Ethan Mollick": "img/people/ethan-mollick.jpg",
+      "swyx": "img/people/swyx.jpg"
     },
     "portrait_credits": [
       "Bluesky"
