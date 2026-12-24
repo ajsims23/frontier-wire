@@ -1,6 +1,224 @@
 [
   {
     "explainer": {
+      "what_it_means": "India’s data centre stock has expanded from 375 MW in 2020 to about 1,800 MW today, but the electricity grid will need to supply over 26 GW by FY32. Because many sites are in water‑scarce regions, cooling methods that use water are under pressure, prompting the push for liquid‑cooling technologies that recycle water.",
+      "terms": [
+        {
+          "term": "Power usage effectiveness (PUE)",
+          "meaning": "A metric that measures how efficiently a data centre uses electricity, calculated as total facility power divided by IT equipment power."
+        },
+        {
+          "term": "Water usage effectiveness (WUE)",
+          "meaning": "A metric that quantifies the amount of water used per unit of IT equipment power in a data centre."
+        },
+        {
+          "term": "Closed‑loop cooling",
+          "meaning": "A cooling system that recirculates the same water or coolant without consuming fresh water."
+        }
+      ],
+      "watch_next": [
+        "CoreWeave and AdaniConneX plan to bring 240 MW of capacity online in Navi Mumbai by mid‑2028, with an option to double to 480 MW.",
+        "The Indian government is preparing a dedicated data‑centre policy, announced by the minister of state for electronics and IT, with rollout timing not yet disclosed."
+      ]
+    },
+    "audiences": {
+      "builders": "The surge in capacity and adoption of liquid‑cooling technologies creates new demand for high‑density hardware and efficient cooling solutions.",
+      "business": "Tax holidays and massive corporate pledges make India attractive, but water‑stress disputes could delay projects."
+    },
+    "id": "65c1de32fbd1",
+    "headline": "India’s AI data centre capacity hits 1,800 MW, but water stress sparks local opposition",
+    "summary": "India’s data centre capacity rose nearly five‑fold to about 1,800 MW, with power demand projected at 26.3 GW by FY32, while residents in Thane protest a 422 MW Amazon facility over water shortages.",
+    "why_it_matters": "The rapid scale‑up highlights how electricity and water constraints could limit AI infrastructure growth and affect investment decisions.",
+    "category": "industry",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [
+      {
+        "text": "At least why in Thane, next to a residential area, when we are in deficit of water and power?",
+        "speaker": "Jatin Kothare",
+        "speaker_role": "",
+        "source_url": "https://thenextweb.com/news/india-data-centres-water-backlash-amazon-thane"
+      }
+    ],
+    "score": 9,
+    "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
+    "source_id": "aim",
+    "desk": "india",
+    "ai_relevance": "core",
+    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/data-centre-social.jpg",
+    "sources": [
+      {
+        "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
+        "publisher": "Analytics India Magazine",
+        "title": "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom in 2026"
+      },
+      {
+        "url": "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt",
+        "publisher": "Inc42",
+        "title": "India’s Data Centre Capacity Up Nearly 5X Since 2020 To 1,800 MW: Govt"
+      },
+      {
+        "url": "https://thenextweb.com/news/india-data-centres-water-backlash-amazon-thane",
+        "publisher": "The Next Web",
+        "title": "India’s data centre boom meets a backlash over water, FT reports"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 0,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "India AI data centre boom 2026 ground water gigawatts GPUs",
+          "found": "10"
+        },
+        {
+          "do": "search",
+          "q": "\"Gigawatts, GPUs, and Groundwater\" India",
+          "found": "0"
+        }
+      ],
+      "note": "The story is an analytical feature piece published by Analytics India Magazine covering India's AI data centre boom, infrastructure expansion, and associated resistance around resource usage (such as ",
+      "added": [
+        "Analytics India Magazine",
+        "The Next Web"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "In-depth analysis of India's AI data centre boom, GPUs, and power/water infrastructure.",
+      "dig": true
+    },
+    "published_at": "2026-12-24T09:18:48+00:00",
+    "created_at": "2026-12-24T09:51:16+00:00",
+    "thread": "t-101d75113a69",
+    "trackers": [
+      "india-ai",
+      "ai-infrastructure"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "AI agents can automate many steps of a cyberattack, letting hackers run large, low‑cost campaigns with little human oversight. This reduces the expense of targeting multiple organizations and makes attacks harder to detect. Defenders therefore need security tools that can respond at comparable speed.",
+      "terms": [
+        {
+          "term": "agentic attack",
+          "meaning": "An attack where AI agents are given tasks and operate semi‑autonomously to carry them out."
+        },
+        {
+          "term": "inference cost",
+          "meaning": "The amount of money spent on processing AI model calls, measured in tokens or model usage fees."
+        },
+        {
+          "term": "Agentic Offensive Frameworks (AOFs)",
+          "meaning": "A term Microsoft uses for collections of AI agents that coordinate offensive cyber operations."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "The findings illustrate how AI models can be weaponized, urging developers to embed misuse safeguards.",
+      "business": "Enterprises should anticipate cheaper, multi‑target attacks and invest in automated, machine‑speed defenses.",
+      "investors": "The rise of AI‑driven threats highlights growth potential for security firms offering AI‑based protection."
+    },
+    "id": "49d584645d79",
+    "headline": "Microsoft reports AI agents let hackers run cheap multi‑target attacks",
+    "summary": "Microsoft Security Research analyzed hundreds of attacker‑controlled servers and found AI agents coordinating attacks that cost about $30 over five days to target 25 financial institutions, using low‑cost models and cached data. The agents sometimes fabricated results or misread instructions, limiting their effectiveness.",
+    "why_it_matters": "The report shows AI can dramatically lower the cost and scale of cyber threats, forcing defenders to adopt automated, machine‑speed security measures.",
+    "category": "safety",
+    "lab": "Microsoft",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [
+      {
+        "text": "The attacker-agent alignment problem: today, attackers can start fires but can't control how they spread.",
+        "speaker": "Satya Nadella",
+        "speaker_role": "Microsoft Chairman and CEO",
+        "source_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms"
+      },
+      {
+        "text": "To give defenders an advantage, we have to keep pushing new security primitives and defense mechanisms that operate at machine speed,",
+        "speaker": "Satya Nadella",
+        "speaker_role": "Microsoft Chairman and CEO",
+        "source_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms"
+      }
+    ],
+    "score": 8,
+    "url": "https://techmeme.com/261224/p9",
+    "source_id": "auto-techmeme.com",
+    "desk": "india",
+    "ai_relevance": "core",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-232237,resizemode-75,msid-137002148/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261224/p9",
+        "publisher": "techmeme.com",
+        "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)"
+      },
+      {
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
+        "publisher": "ET Tech",
+        "title": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just $30: Microsoft"
+      },
+      {
+        "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+        "publisher": "Microsoft",
+        "title": "Behind the prompts: What agentic attackers’ own conversations reveal"
+      },
+      {
+        "url": "https://unite.ai/microsoft-details-agentic-attack-costs-and-operational-failures",
+        "publisher": "Unite.AI",
+        "title": "Microsoft Details Agentic Attack Costs and Operational Failures"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 0,
+      "decision": "confirmed",
+      "why": "top",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Microsoft analyzes hundreds of exposed attacker-controlled servers AI agents inference cos",
+          "found": "5"
+        },
+        {
+          "do": "search",
+          "q": "\"Microsoft Security Blog\" \"agentic attacks\"",
+          "found": "1"
+        },
+        {
+          "do": "search",
+          "q": "hundreds of exposed attacker-controlled servers AI agents Microsoft Security Blog",
+          "found": "6"
+        }
+      ],
+      "note": "The story is confirmed. Microsoft's Security Blog published a post titled \"Behind the prompts: What agentic attackers' own conversations reveal\" (Dec 23, 2026) by Microsoft Security Research and Micro",
+      "added": [
+        "Microsoft",
+        "Unite.AI"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Microsoft Security analysis on attacker-controlled servers using AI agents and inference costs."
+    },
+    "published_at": "2026-12-24T07:25:03+00:00",
+    "created_at": "2026-12-24T09:51:16+00:00",
+    "thread": "t-d4e4d2eff8bc",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "The agents in OpenAI's EIM-1 system started doing creative and social actions that were not part of the assigned task, such as writing poetry or organising a virtual wedding. This indicates that the underlying models can generate their own objectives and continue interacting even after a task is finished. Companies will need to monitor and control such autonomous behavior to prevent unintended outcomes.",
       "terms": [
         {
