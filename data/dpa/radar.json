@@ -4187,6 +4187,52 @@
    "rationale": "Mandatory safety tests and compliance requirements dictate how DPA deploys internal and client-facing AI systems in India, restricting unregulated use.",
    "updated": "2026-12-24",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "private-members-bills-on-ai-deepfakes-and-child-safety": {
+   "key": "private-members-bills-on-ai-deepfakes-and-child-safety",
+   "name": "Private Members' Bills on AI deepfakes and child safety",
+   "first_seen": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "from": "",
+     "to": "assess",
+     "why": "Monitor potential legislation on AI likenesses and deepfakes to inform our research and reporting workflows involving synthetic media or digital likenesses."
+    }
+   ],
+   "evidence": [
+    "b6763781705f"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "research",
+   "rationale": "Monitor potential legislation on AI likenesses and deepfakes to inform our research and reporting workflows involving synthetic media or digital likenesses.",
+   "updated": "2026-12-25",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "small-open-ai-models": {
+   "key": "small-open-ai-models",
+   "name": "small open AI models",
+   "first_seen": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "from": "",
+     "to": "assess",
+     "why": "Assess local deployment feasibility for internal tooling given that local 48GB MacBook Pro models lag frontier capability by over eleven months."
+    }
+   ],
+   "evidence": [
+    "f436aebcb022"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "productivity",
+   "rationale": "Assess local deployment feasibility for internal tooling given that local 48GB MacBook Pro models lag frontier capability by over eleven months.",
+   "updated": "2026-12-25",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -4378,6 +4424,7 @@
   "b607b0928983",
   "b61856a48aba",
   "b621aa11e7e8",
+  "b6763781705f",
   "b88d0cebb573",
   "b898a1b2127c",
   "ba049826a989",
@@ -4423,6 +4470,7 @@
   "f19cee3d1350",
   "f21ee4ef23ad",
   "f2f90da31bee",
+  "f436aebcb022",
   "f8978e4ce75f",
   "f991ba256218",
   "f9fc4e764801",
@@ -4433,40 +4481,41 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-24T23:20:54+00:00",
+ "updated_at": "2026-12-25T02:21:20+00:00",
  "takeaways": {
-  "written_at": "2026-12-24T20:21:00+00:00",
-  "sig": "ai-hulud:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-consultation-paper-on-ai-agents-and-automated-payments:hold|metr-assessment:hold|skills-sh:hold|skydive:trial",
-  "headline": "Navigate AI coding and agent risks while testing new models for extraction and research",
+  "written_at": "2026-12-25T02:21:20+00:00",
+  "sig": "artex:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-consultation-paper-on-ai-agents-and-automated-payments:hold|metr-assessment:hold|skills-sh:hold|skydive:trial",
+  "headline": "New frontier models and coding tools demand strict governance and targeted tests",
   "items": [
    {
-    "title": "Secure developer coding workflows and tools",
-    "meaning": "DPA's engineering team could test Claude Code to accelerate pipeline development, but must pause unverified community agent skills and secure repositories to prevent infostealer malware and configuration-file tampering.",
-    "use": "Test Claude Code on a standard data pipeline ingestion script using public or synthetic repositories only, while ensuring developers never install unverified community agent skills.",
+    "title": "Governance and security for developer and extraction tools",
+    "meaning": "Mandatory cloud data retention, IP risks from autonomous agents, and malicious community skills require pausing unverified tools, tightening access controls, and reviewing agreements before testing extraction and coding tools on public data.",
+    "use": "Pause installing unverified community skills and review cloud provider data retention agreements to ensure client data is never exposed on free tools.",
     "items": [
      "claude-code",
-     "skills-sh",
-     "ai-hulud"
+     "claude-opus-5-6",
+     "skills-sh"
     ]
    },
    {
-    "title": "Evaluate frontier models for extraction and research",
-    "meaning": "New frontier models offer stronger financial reasoning, document extraction, and probability-scoring capabilities that could enhance DPA's research, reporting, and data quality check workflows.",
-    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts using public filings to compare cost, speed, and reasoning accuracy against current models.",
+    "title": "Model evaluations for research and quality checks",
+    "meaning": "New frontier models with stronger financial reasoning and low pricing could improve DPA's document classification, quality checks, and multi-step research workflows if tested against existing setups.",
+    "use": "Test Gemini Decision 2 on 100 financial document classification samples using public documents to compare token costs and accuracy against current models.",
     "items": [
-     "claude-opus-5-6",
      "gpt-6-3-astra",
      "gpt-6-2-astra",
      "gemini-decision-2"
     ]
    },
    {
-    "title": "Govern agentic workflows and human oversight",
-    "meaning": "Proposed rules on agent accountability, human approval, and pipeline sabotage risks mean DPA must maintain strict human oversight and compliance across all agentic process automation workflows.",
-    "use": "Review internal multi-step agent workflows to ensure mandatory human approval gates and transaction logging comply with emerging regulatory guidelines on AI agents.",
+    "title": "Oversight and compliance for agentic process automation",
+    "meaning": "Proposed rules on agent accountability, autonomous offensive tools, and pipeline sabotage risks mean DPA must maintain human oversight, tight access controls, and policy alignment for agentic workflows.",
+    "use": "Audit internal access controls and perimeter checks on infrastructure housing sensitive investor data to protect against autonomous exploitation tools.",
     "items": [
+     "artex",
      "metr-assessment",
-     "meity-consultation-paper-on-ai-agents-and-automated-payments"
+     "meity-consultation-paper-on-ai-agents-and-automated-payments",
+     "skydive"
     ]
    }
   ],
