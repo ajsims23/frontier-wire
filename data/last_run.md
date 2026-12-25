@@ -1,77 +1,101 @@
-## Frontier Wire newsroom run — 2026-12-25T00:51:20+00:00
+## Frontier Wire newsroom run — 2026-12-25T03:51:09+00:00
 
-Fetched 2289 items · fresh 30 · judged 26 · kept 7 · **written 4**
-AI: 36 requests, 79,373 tokens this run · 36 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 30,931, judge 16,516, trackers 10,120, briefing 4,225, claims 3,988, plan 3,778, videos 3,390, audit 3,132, tagging 1,963, self-review 1,330
-Editor-in-chief: Assessing the escalating pace of AI risk, regulatory crackdowns on deepfakes, and infrastructure demands across global markets.
-  Priorities: METR's Ajeya Cotra, reflecting on writing its Anthropic alignment asse (METR's Ajeya Cotra highlights that the AI industry is producing risk faster than it can be assessed.); SEC Asked Anthropic to Use Trump Super Intelligence Term in IPO Filing (SEC IPO disclosure details regarding Anthropic's filings reveal intriguing regulatory pressures.); BJP MP BaijayantPanda introduces landmark Bills to curb AI deepfakes a (New landmark bills introduced in India to curb deepfakes and protect children online.); Canada attracts U . S . tech giants seeking new sites for AI data cent (Canada attracting US tech giants seeking new sites for AI data centers amid power/water constraints.); The Pentagon releases a cyber strategy that aims to embed private cont (Pentagon cyber strategy aims to embed private contractors deeper into cyberattack operations.)
-  Thin areas: voices, india
-  Dig deeper: METR's Ajeya Cotra, reflecting on writing its Anthropic alignment asse; SEC Asked Anthropic to Use Trump Super Intelligence Term in IPO Filing; BJP MP BaijayantPanda introduces landmark Bills to curb AI deepfakes a
-Research agent: investigated 4 stories with 12 tool calls, confirmed 3
+Fetched 2264 items · fresh 54 · judged 54 · kept 6 · **written 3**
+AI: 33 requests, 92,398 tokens this run · 69 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: judge 34,348, verify and write 20,682, trackers 19,430, plan 4,998, briefing 4,456, claims 4,027, videos 2,711, tagging 1,746
+Editor-in-chief: AI data center infrastructure strains mount as SoftBank pauses SB Energy's Ohio listing plans while US reviews GCC offshoring.
+  Priorities: Sources: SoftBank has paused its plans to list SB Energy; executives a (SoftBank pausing SB Energy plans and scrutinizing a $500B Ohio data center highlights major infrastructure cracks.); Trump orders review of offshoring of American jobs through GCCs (Trump ordering a review of American job offshoring through GCCs directly impacts India's tech ecosystem.); CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomwa (CloudSEK CEO alleging an AI-driven attack campaign underscores escalating agentic cyber threats for enterprise security.); Filing: Meta staff discussed how AI answers could hurt sites used for  (Meta internal files reveal builder tensions over training data and traffic cannibalization by AI answers.); Manushya-7B: Full-Duplex Spoken Dialogue in Hindi (Manushya-7B brings full-duplex spoken dialogue to Hindi, advancing multilingual foundational capabilities.)
+  Thin areas: india, business
+  Dig deeper: Sources: SoftBank has paused its plans to list SB Energy; executives a; Trump orders review of offshoring of American jobs through GCCs; CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomwa
+Research agent: investigated 3 stories with 8 tool calls, confirmed 1
 Daily briefing: 4 themes from 20 stories
-Threads updated: Global AI infrastructure and data center investments: Canada attracts U.S. tech giants seeking sites for AI data c; OpenAI safety interventions and safety case updates: OpenAI Codex restricts direct music composition via MIDI, no
-Videos: 5 kept from 5 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 0 new), AI at Meta ok (5 in feed, 0 new), Microsoft Research ok (9 in feed, 1 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (13 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (4 in feed, 0 new)
-Daily self-check: coverage 100% of 9 significant stories; 0 missed, 0 added to this run
-Photos: 4 saved, 0 unavailable
-Alerts: 8 events sent: {"subscribers":6,"sent":0,"queued":27}
+Videos: 1 kept from 1 new · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face ok (13 in feed, 1 new), Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
+Photos: 2 saved, 0 unavailable
+Alerts: 10 events sent: {"subscribers":6,"sent":0,"queued":28}
 Claims: 453 tracked, 443 open, 0 updated this run
-Trackers: filed 2 stories; updated ai-regulation, ai-infrastructure
+Trackers: filed 5 stories; updated india-ai, copyright, ai-infrastructure, ai-money
 Model tracker: 81 models, 2 changes today
-Tagged 4 stories by sector, region and deal
-India briefing: 3 themes from 7 stories
-Self-review written (see the newsroom issue)
-Time: gather 121s, audit 5s, plan 1s, judge 14s, verify and write 201s, videos 3s, tagging 2s, trackers 4s, claims 4s, briefing 10s, self-review 3s, alerts 6s
+Tagged 3 stories by sector, region and deal
+India briefing: 4 themes from 8 stories
+Time: gather 102s, plan 2s, judge 17s, verify and write 60s, videos 4s, tagging 2s, trackers 13s, claims 35s, briefing 5s, stock photos 1s, alerts 7s
 
 ### New stories
-- **industry** — [Canada attracts U.S. tech giants seeking sites for AI data centres](https://thepacket.ca/canada-attracts-u-s-tech-giants-seeking-new-sites-for-ai-data-centres)  
-  Anthropic, Meta, and Microsoft are among the American technology companies expanding their artificial intelligence infrastructure in Canada. The move is driven by challenges in the United States, including electricity connection delays, noise complaints, and public scepticism.  
-  _2 source(s), 0 verified quote(s)_
-- **policy** — [BJP MP introduces Bills to regulate AI deepfakes and child online safety](https://calcuttanews.net/news/279523030/bjp-mp-baijayantpanda-introduces-landmark-bills-to-curb-ai-deepfakes-and-protect-children-online)  
-  BJP MP Baijayant Jay Panda introduced two Private Members' Bills in the Lok Sabha targeting AI deepfakes and children's social media use. The proposed legislation includes mandates for consent on AI-generated likenesses and verified parental approval for children under 13 to open accounts.  
-  _5 source(s), 0 verified quote(s)_
-- **models** — [Small open AI models lag frontier by average of 11.2 months](https://tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts)  
-  An analysis by Epoch AI estimates that open-weight models small enough to run on a 48GB MacBook Pro trail frontier AI capability by an average of 11.2 months. The analysis found that while laptop-sized models lag by only five to seven months on coding and science, they trail by more than two years on factual recall.  
-  _2 source(s), 0 verified quote(s)_
-- **models** — [OpenAI Codex restricts direct music composition via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)  
-  OpenAI users report that Codex models now refuse to compose original music directly through MIDI, notation, or code following the introduction of a new Sound integration. The restriction persists even when users disable the Sound plugin via configuration settings.  
+- **models** — [Manushya-7B brings full-duplex spoken Hindi dialogue to 7B scale](https://arxiv.org/abs/2612.40799)  
+  Researchers introduced Manushya-7B, a 7.7 billion-parameter full-duplex spoken dialogue model for Hindi trained largely on speaker-separated web audio. The model outperformed the public Human-1 Hindi model in backchannel tests, pause handling, and reply quality during evaluations.  
+  _1 source(s), 0 verified quote(s)_
+- **industry** — [SoftBank pauses SB Energy IPO plans amid funding and valuation concerns](https://techmeme.com/261224/p27)  
+  SoftBank has paused its plans to list its subsidiary SB Energy, which is developing a $500 billion data center project in Ohio. Investors pushed back on the company's valuation of $50 billion to $60 billion given its modest revenue and lack of operational data centers.  
+  _4 source(s), 0 verified quote(s)_
+- **policy** — [Unredacted filing reveals Meta staff discussed risks AI poses to publishers](https://techmeme.com/261224/p26)  
+  An unredacted court filing from Entrepreneur magazine's copyright lawsuit against Meta reveals that employees discussed how AI answers could hurt websites used for training. Entrepreneur alleges Meta used 715,000 pages from its sites and pirated book libraries to train Llama 4 while driving traffic away from publishers.  
   _2 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- OpenAI set to relaunch AI model whose agents got married — duplicate of 628f71eeab1d
-- Understanding AI jargon , from alignment to hallucinations — not AI: Basic primer explaining AI jargon like alignment and hallucinations, unsuitable for frontier AI readers.
-- DeepSeek AI turned out to be a fast and very cheap hacker — score 4: Brief mention without substance on DeepSeek hacking capabilities; lacks depth for frontier readers.
-- Keith Gaskin : A Christmas Eve lesson for 1941 for the age of AI — score 3: Local opinion piece using AI as a historical analogy rather than covering substantive developments.
-- As some AI creators seek legitimacy , Canadian musicians fight for their livelihoods — score 4: General cultural and labor piece on musicians versus generative AI tools.
-- How an indie sci - fi game about AI sentience became an ultramodern ghost story of the times — not AI: Review of an indie video game with an AI theme, not AI research or industry news.
-- VOTE : Do you think humans are losing control of AI ? — not AI: Generic opinion poll on human control over AI.
-- Texas state Sen . Angela Paxton seeks to bar AI from marriage , leadership — score 4: Local legislative bill proposal restricting AI in specific civil roles, too minor for global frontier coverage.
-- Former Nvidia customer Megaspeed to face criminal charges in Singapore — duplicate of eea553690e72
-- Arab News | Human oversight should be the first feature of any AI health tool — score 4: General commentary on human oversight in healthcare AI tools.
-- SEC Asked Anthropic to Use Trump Super Intelligence Term in IPO Filing , and It Added the Phrase 27 Times — duplicate of 5d95ea4b92b9
-- Economic Watch : Chinese cities ease cost of startups going solo with AI — score 4: Economic policy supporting solo startup founders with AI is too incremental and tangential for our audience.
-- A full 0-click AirDrop chain from a TLS bug — not AI: General zero-click security vulnerability in AirDrop without an AI angle.
-- In defense of OpenAI’s anti-capitalist poet AI agents — duplicate of 628f71eeab1d
-- Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) — not AI: Developer tool post about SQLite databases and AT Protocol without an AI angle.
-- Simon Willison: Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including… — not AI: Developer tool post sharing SQLite databases via AT Protocol.
-- Simon Willison: Here's a video about edit.datasette.io - a new variant of my Datasette Lite (Datasette in Pyodide/WebAssembly) that is designed to provide… — not AI: Video release about Datasette Lite browser tool for SQLite.
-- METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra) — duplicate of dab71637238c
-- The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via "Cyber Effects as a Service" (Dustin Volz/New York Times) — score 4: Pentagon cyber strategy focused on embedding contractors for cyber operations has a loose adjacent angle but is primarily a defense policy piece.
-- Gas Demand After 2027 Depends on Whether Will AI Pay for Itself — could not verify yet; will retry next run
-- At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG — could not verify yet; will retry next run
-- Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026 — could not verify yet; will retry next run
+- Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs — score 4: Incremental research paper on metacognition and exploration-exploitation in LLMs.
+- ORIGIN-0: Embracing Action-Centric Physical AI Pretraining — score 4: Early-stage research preprint on physical AI pretraining.
+- Distribution-Aware Feature Response Explanations — score 3: Routine post-hoc feature explanation paper.
+- PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence — score 3: Niche agricultural disease diagnosis application paper.
+- All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation — score 6: Interesting empirical look at automated gates in multi-step LLM product innovation pipelines.
+- A Tropical Linear Approximation Framework and the Tropical Inversion Problem — not AI: Pure mathematics paper on tropical linear approximation and tropical mappings.
+- Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents — score 5: Broad discussion paper on data flows and protocols across digital public infrastructure and AI agents.
+- A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution — score 3: Standard routine academic paper on LLM agent self-improvement and tree-based action anticipation.
+- Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices — score 4: Daily arXiv preprint on hardware-aware test-time scaling for mobile devices; lacks landmark significance for frontier builders.
+- Calibrated Refusal Optimization for Multimodal Tool-Use Agents — score 4: Academic paper discussing refusal collapse in multimodal tool-use agents and introducing Rotus; incremental research preprint.
+- UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs — score 3: arXiv preprint proposing UniLatent for visual generative model VAE interoperability; standard research paper.
+- What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast — score 3: Theoretical research paper investigating On-Policy Self-Distillation mechanisms in language models.
+- Authorization-Preserving Context for AI Agents — score 4: Academic preprint addressing authorization-preserving context for long-horizon AI agents; interesting topic but standard research paper.
+- MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization — score 3: Quantization and hardware efficiency research paper on MXFP4; routine technical preprint.
+- Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To — score 4: Academic paper investigating how language models adopt political stances from context; interesting sociological study but routine preprint.
+- LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning — score 3: Research paper presenting LS-JEPA for long short-term dynamics in latent planning; standard preprint.
+- Does Sparse Attention Fail the Heads That Copy? — score 4: arXiv paper analyzing DeepSeek Sparse Attention and copy heads; interesting technical note but routine preprint.
+- How Visual Encoder Features Shape Interpretations of Ambiguous Figures — score 4: Incremental vision transformer interpretation paper, not a standout landmark.
+- Group Advantage-Invariance Policy Optimization — score 4: Routine RL fine-tuning paper on conversational naturalness.
+- A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem — score 4: Formal mathematics and autoformalisation comparison; too niche.
+- Beyond Ranking: How Score Spacing Shapes Visual Token Pruning — score 3: Niche token pruning study for vision models.
+- Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked — score 5: Interesting safety paper on unsafe goal-seeking in LLM agents under reward blocking, but standard arXiv pre-print.
+- BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests — score 4: BenchSage framework for executable agent benchmarks; incremental evaluation paper.
+- Which gates matter? An empirical study of post-detection alert filtering for low-count business metrics — not AI: Statistical alert filtering study with no AI angle.
+- DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation — score 4: Decoupling design reasoning for agentic RTL generation; standard architectural paper.
+- TorchSpec: A Framework for Disaggregated Speculative Decode Training — score 6: TorchSpec framework for disaggregated speculative decode training; useful inference efficiency paper.
+- Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory — score 4: Self-programming agent framework with procedural memory; incremental agent memory research.
+- Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs — score 4: Incremental cognitive probing paper on structural knowledge in LLMs; not a breakthrough result.
+- Experimental design and scoring shape model rankings across biological AI benchmarks — score 4: Methodological paper analyzing biological benchmark rankings; too niche for general frontier research coverage.
+- RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification — score 3: Application paper on rice variant identification using Grad-CAM; off-topic for core frontier AI.
+- Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS — score 4: Multi-agent bug finding system for DBMS; interesting engineering application but routine research preprint.
+- IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning — score 3: Robotics exploration paper using local coverage gain prediction; niche robotics/RL work.
+- QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models — score 4: Soft prompt defense method for vision-language models; incremental safety/security paper.
+- Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth — score 5: Comprehensive study on security threat models for mobile AI agents; timely given agent deployments, but standard academic security paper.
+- Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing — score 3: Graph-based reasoning for Text-to-SQL parsing; incremental NLP paper.
+- Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer — score 4: Mechanistic interpretation indicator for grokking and adversarial transfer; niche research preprint.
+- CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem — score 2: Routing algorithm for k-delivery traveling salesman problem; operations research, not core AI.
+- Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory — score 4: Routine academic paper on agent memory poisoning; does not meet the high threshold for daily arXiv papers.
+- Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records — score 4: Narrow healthcare LLM evaluation paper on errors of omission; too incremental for global readers.
+- Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf] — score 3: Customer billing and account locking complaint about Anthropic; routine support issue rather than frontier news.
+- Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026 — score 4: Retrospective year-end summary on enterprise data quality issues; lacks a distinct new product, model, policy, or breakthrough.
+- At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG — score 4: Conference session topic breakdown (agents taking 41% at MLDS 2026) is a routine retrospective overview rather than a standalone technical breakthrough or news event.
+- Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026 — score 4: Year-end round-up summarizing roundtable topics from closed-door industry meetings; lacks a specific new announcement or hard news hook.
+- Instant Help’s 2027 Chores, Scripbox Files DRHP & More — not AI: General Indian startup and chore economy roundup without an AI focus.
+- Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar — not AI: Law enforcement arrest report concerning a defunct e-commerce cofounder; completely unrelated to AI.
+- Trump orders review of offshoring of American jobs through GCCs — score 3: US policy memorandum on job offshoring and GCCs; lacks a direct AI angle in the source.
+- Taking Indian businesses global: From manufacturing strength to globally-recognised brands — not AI: General business strategy and export commentary for Indian brands; not about AI.
+- Flightradar24, but for Indian trains; Bringing men into the family planning conversation — not AI: Launch of a train tracking platform in India; no AI angle mentioned.
+- Mistral AI CEO Arthur Mensch says AI has barely moved global GDP — could not verify yet; will retry next run
+- Mistral CEO says company matched US rivals using 2-3% of their compute — could not verify yet; will retry next run
+- CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Canada attracts U . S . tech giants seeking new sites for AI data cent: confirmed (searched “Canada attracts US tech giants seeking new sites for AI data centres”; searched “Canada attracts US tech giants AI data centres”; searched “Canada AI data centres US tech giants”)
-- BJP MP BaijayantPanda introduces landmark Bills to curb AI deepfakes a: confirmed (searched “BJP MP Baijayant Panda AI deepfakes children online bills”; searched “Baijayant Panda deepfakes children online bills”; searched “Baijayant Panda AI bill”)
-- Frontier AI capabilities reach 48GB laptops in 11 . 2 months on averag: confirmed (searched “MacBook Pro Claude Fable 5 48GB laptops AI”; read unite.ai; read msn.com)
-- Gas Demand After 2027 Depends on Whether Will AI Pay for Itself: unconfirmed (searched “Gas Demand After 2027 Depends on Whether Will AI Pay for Itself”; searched “Gas Demand AI Pay for Itself oilprice”; searched “natural gas demand AI 2027”)
+- Manushya-7B: Full-Duplex Spoken Dialogue in Hindi: unconfirmed (searched “Manushya-7B Hindi Full-Duplex Spoken Dialogue”; searched “Manushya-7B”; searched “"Manushya-7B"”)
+- Sources: SoftBank has paused its plans to list SB Energy; executives a: confirmed (searched “SoftBank paused plans to list SB Energy Ohio data center Bloomberg”; read bloomberglaw.com)
+- Mistral AI CEO Arthur Mensch says AI has barely moved global GDP: unconfirmed (searched “Mistral AI CEO Arthur Mensch AI global GDP”; searched “"Arthur Mensch" "GDP" AI”; searched “"Mistral CEO Arthur Mensch" "GDP"”)
 
 </details>
 
 ### Notes
+- dropped unverifiable benchmark: Manushya-7B backchannel tests 95.0%
 - GDELT unavailable: GDELT paused for this run after repeated rate-limiting
+- dropped non-quote (Meta employee): we’re benefitting from their content without sharing the ben…
 - 3 kept item(s) carried over to the next run

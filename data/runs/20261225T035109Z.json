@@ -1,0 +1,396 @@
+{
+  "started_at": "2026-12-25T03:51:09+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1492)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (100)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (2)",
+    "hf-models": "ok (56)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (16)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (17)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+      "reason": "score 4: Incremental research paper on metacognition and exploration-exploitation in LLMs."
+    },
+    {
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "reason": "score 4: Early-stage research preprint on physical AI pretraining."
+    },
+    {
+      "title": "Distribution-Aware Feature Response Explanations",
+      "reason": "score 3: Routine post-hoc feature explanation paper."
+    },
+    {
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "reason": "score 3: Niche agricultural disease diagnosis application paper."
+    },
+    {
+      "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+      "reason": "score 6: Interesting empirical look at automated gates in multi-step LLM product innovation pipelines."
+    },
+    {
+      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
+      "reason": "not AI: Pure mathematics paper on tropical linear approximation and tropical mappings."
+    },
+    {
+      "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+      "reason": "score 5: Broad discussion paper on data flows and protocols across digital public infrastructure and AI agents."
+    },
+    {
+      "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+      "reason": "score 3: Standard routine academic paper on LLM agent self-improvement and tree-based action anticipation."
+    },
+    {
+      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+      "reason": "score 4: Daily arXiv preprint on hardware-aware test-time scaling for mobile devices; lacks landmark significance for frontier builders."
+    },
+    {
+      "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+      "reason": "score 4: Academic paper discussing refusal collapse in multimodal tool-use agents and introducing Rotus; incremental research preprint."
+    },
+    {
+      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+      "reason": "score 3: arXiv preprint proposing UniLatent for visual generative model VAE interoperability; standard research paper."
+    },
+    {
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "reason": "score 3: Theoretical research paper investigating On-Policy Self-Distillation mechanisms in language models."
+    },
+    {
+      "title": "Authorization-Preserving Context for AI Agents",
+      "reason": "score 4: Academic preprint addressing authorization-preserving context for long-horizon AI agents; interesting topic but standard research paper."
+    },
+    {
+      "title": "MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization",
+      "reason": "score 3: Quantization and hardware efficiency research paper on MXFP4; routine technical preprint."
+    },
+    {
+      "title": "Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To",
+      "reason": "score 4: Academic paper investigating how language models adopt political stances from context; interesting sociological study but routine preprint."
+    },
+    {
+      "title": "LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning",
+      "reason": "score 3: Research paper presenting LS-JEPA for long short-term dynamics in latent planning; standard preprint."
+    },
+    {
+      "title": "Does Sparse Attention Fail the Heads That Copy?",
+      "reason": "score 4: arXiv paper analyzing DeepSeek Sparse Attention and copy heads; interesting technical note but routine preprint."
+    },
+    {
+      "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+      "reason": "score 4: Incremental vision transformer interpretation paper, not a standout landmark."
+    },
+    {
+      "title": "Group Advantage-Invariance Policy Optimization",
+      "reason": "score 4: Routine RL fine-tuning paper on conversational naturalness."
+    },
+    {
+      "title": "A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem",
+      "reason": "score 4: Formal mathematics and autoformalisation comparison; too niche."
+    },
+    {
+      "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+      "reason": "score 3: Niche token pruning study for vision models."
+    },
+    {
+      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+      "reason": "score 5: Interesting safety paper on unsafe goal-seeking in LLM agents under reward blocking, but standard arXiv pre-print."
+    },
+    {
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "reason": "score 4: BenchSage framework for executable agent benchmarks; incremental evaluation paper."
+    },
+    {
+      "title": "Which gates matter? An empirical study of post-detection alert filtering for low-count business metrics",
+      "reason": "not AI: Statistical alert filtering study with no AI angle."
+    },
+    {
+      "title": "DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation",
+      "reason": "score 4: Decoupling design reasoning for agentic RTL generation; standard architectural paper."
+    },
+    {
+      "title": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+      "reason": "score 6: TorchSpec framework for disaggregated speculative decode training; useful inference efficiency paper."
+    },
+    {
+      "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+      "reason": "score 4: Self-programming agent framework with procedural memory; incremental agent memory research."
+    },
+    {
+      "title": "Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs",
+      "reason": "score 4: Incremental cognitive probing paper on structural knowledge in LLMs; not a breakthrough result."
+    },
+    {
+      "title": "Experimental design and scoring shape model rankings across biological AI benchmarks",
+      "reason": "score 4: Methodological paper analyzing biological benchmark rankings; too niche for general frontier research coverage."
+    },
+    {
+      "title": "RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification",
+      "reason": "score 3: Application paper on rice variant identification using Grad-CAM; off-topic for core frontier AI."
+    },
+    {
+      "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+      "reason": "score 4: Multi-agent bug finding system for DBMS; interesting engineering application but routine research preprint."
+    },
+    {
+      "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+      "reason": "score 3: Robotics exploration paper using local coverage gain prediction; niche robotics/RL work."
+    },
+    {
+      "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+      "reason": "score 4: Soft prompt defense method for vision-language models; incremental safety/security paper."
+    },
+    {
+      "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+      "reason": "score 5: Comprehensive study on security threat models for mobile AI agents; timely given agent deployments, but standard academic security paper."
+    },
+    {
+      "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+      "reason": "score 3: Graph-based reasoning for Text-to-SQL parsing; incremental NLP paper."
+    },
+    {
+      "title": "Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer",
+      "reason": "score 4: Mechanistic interpretation indicator for grokking and adversarial transfer; niche research preprint."
+    },
+    {
+      "title": "CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem",
+      "reason": "score 2: Routing algorithm for k-delivery traveling salesman problem; operations research, not core AI."
+    },
+    {
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "reason": "score 4: Routine academic paper on agent memory poisoning; does not meet the high threshold for daily arXiv papers."
+    },
+    {
+      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "reason": "score 4: Narrow healthcare LLM evaluation paper on errors of omission; too incremental for global readers."
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "reason": "score 3: Customer billing and account locking complaint about Anthropic; routine support issue rather than frontier news."
+    },
+    {
+      "title": "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026",
+      "reason": "score 4: Retrospective year-end summary on enterprise data quality issues; lacks a distinct new product, model, policy, or breakthrough."
+    },
+    {
+      "title": "At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG",
+      "reason": "score 4: Conference session topic breakdown (agents taking 41% at MLDS 2026) is a routine retrospective overview rather than a standalone technical breakthrough or news event."
+    },
+    {
+      "title": "Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026",
+      "reason": "score 4: Year-end round-up summarizing roundtable topics from closed-door industry meetings; lacks a specific new announcement or hard news hook."
+    },
+    {
+      "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
+      "reason": "not AI: General Indian startup and chore economy roundup without an AI focus."
+    },
+    {
+      "title": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
+      "reason": "not AI: Law enforcement arrest report concerning a defunct e-commerce cofounder; completely unrelated to AI."
+    },
+    {
+      "title": "Trump orders review of offshoring of American jobs through GCCs",
+      "reason": "score 3: US policy memorandum on job offshoring and GCCs; lacks a direct AI angle in the source."
+    },
+    {
+      "title": "Taking Indian businesses global: From manufacturing strength to globally-recognised brands",
+      "reason": "not AI: General business strategy and export commentary for Indian brands; not about AI."
+    },
+    {
+      "title": "Flightradar24, but for Indian trains; Bringing men into the family planning conversation",
+      "reason": "not AI: Launch of a train tracking platform in India; no AI angle mentioned."
+    },
+    {
+      "title": "Mistral AI CEO Arthur Mensch says AI has barely moved global GDP",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Mistral CEO says company matched US rivals using 2-3% of their compute",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "633030080b24",
+      "headline": "Manushya-7B brings full-duplex spoken Hindi dialogue to 7B scale",
+      "category": "models",
+      "summary": "Researchers introduced Manushya-7B, a 7.7 billion-parameter full-duplex spoken dialogue model for Hindi trained largely on speaker-separated web audio. The model outperformed the public Human-1 Hindi model in backchannel tests, pause handling, and reply quality during evaluations.",
+      "url": "https://arxiv.org/abs/2612.40799",
+      "sources": 1,
+      "quotes": 0
+    },
+    {
+      "id": "ce0e99b6a2b0",
+      "headline": "SoftBank pauses SB Energy IPO plans amid funding and valuation concerns",
+      "category": "industry",
+      "summary": "SoftBank has paused its plans to list its subsidiary SB Energy, which is developing a $500 billion data center project in Ohio. Investors pushed back on the company's valuation of $50 billion to $60 billion given its modest revenue and lack of operational data centers.",
+      "url": "https://techmeme.com/261224/p27",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "49b51d6ca819",
+      "headline": "Unredacted filing reveals Meta staff discussed risks AI poses to publishers",
+      "category": "policy",
+      "summary": "An unredacted court filing from Entrepreneur magazine's copyright lawsuit against Meta reveals that employees discussed how AI answers could hurt websites used for training. Entrepreneur alleges Meta used 715,000 pages from its sites and pirated book libraries to train Llama 4 while driving traffic away from publishers.",
+      "url": "https://techmeme.com/261224/p26",
+      "sources": 2,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "dropped unverifiable benchmark: Manushya-7B backchannel tests 95.0%",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "dropped non-quote (Meta employee): we’re benefitting from their content without sharing the ben…",
+    "3 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 101.6,
+    "audit": 0.0,
+    "plan": 1.5,
+    "judge": 16.7,
+    "verify and write": 60.5,
+    "videos": 4.2,
+    "tagging": 1.7,
+    "explainers": -0.0,
+    "trackers": 13.1,
+    "claims": 34.8,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 5.2,
+    "self-review": -0.0,
+    "photos": 0.7,
+    "stock photos": 1.1,
+    "daily email": 0.0,
+    "alerts": 7.2
+  },
+  "ai_tokens_by_stage": {
+    "plan": 4998,
+    "judge": 34348,
+    "verify and write": 20682,
+    "videos": 2711,
+    "tagging": 1746,
+    "trackers": 19430,
+    "claims": 4027,
+    "briefing": 4456
+  },
+  "fetched": 2264,
+  "fresh": 54,
+  "plan": {
+    "focus": "AI data center infrastructure strains mount as SoftBank pauses SB Energy's Ohio listing plans while US reviews GCC offshoring.",
+    "priorities": [
+      "Sources: SoftBank has paused its plans to list SB Energy; executives a (SoftBank pausing SB Energy plans and scrutinizing a $500B Ohio data center highlights major infrastructure cracks.)",
+      "Trump orders review of offshoring of American jobs through GCCs (Trump ordering a review of American job offshoring through GCCs directly impacts India's tech ecosystem.)",
+      "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomwa (CloudSEK CEO alleging an AI-driven attack campaign underscores escalating agentic cyber threats for enterprise security.)",
+      "Filing: Meta staff discussed how AI answers could hurt sites used for  (Meta internal files reveal builder tensions over training data and traffic cannibalization by AI answers.)",
+      "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi (Manushya-7B brings full-duplex spoken dialogue to Hindi, advancing multilingual foundational capabilities.)"
+    ],
+    "thin_areas": [
+      "india",
+      "business"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Sources: SoftBank has paused its plans to list SB Energy; executives a",
+      "Trump orders review of offshoring of American jobs through GCCs",
+      "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomwa"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 3,
+    "reasoning": "Focusing on major data center infrastructure headwinds, US policy shifts on GCC offshoring affecting India, and escalating AI security threats."
+  },
+  "judged": 54,
+  "kept": 6,
+  "research": {
+    "investigated": 3,
+    "confirmed": 1,
+    "tool_calls": 8
+  },
+  "research_log": [
+    "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi: unconfirmed (searched “Manushya-7B Hindi Full-Duplex Spoken Dialogue”; searched “Manushya-7B”; searched “\"Manushya-7B\"”)",
+    "Sources: SoftBank has paused its plans to list SB Energy; executives a: confirmed (searched “SoftBank paused plans to list SB Energy Ohio data center Bloomberg”; read bloomberglaw.com)",
+    "Mistral AI CEO Arthur Mensch says AI has barely moved global GDP: unconfirmed (searched “Mistral AI CEO Arthur Mensch AI global GDP”; searched “\"Arthur Mensch\" \"GDP\" AI”; searched “\"Mistral CEO Arthur Mensch\" \"GDP\"”)"
+  ],
+  "videos": {
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google DeepMind": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hugging Face": "ok (13 in feed, 1 new)",
+    "Mistral AI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Two Minute Papers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
+  },
+  "videos_kept": "1 kept from 1 new",
+  "tagged": 3,
+  "trackers": "filed 5 stories; updated india-ai, copyright, ai-infrastructure, ai-money",
+  "claims": "453 tracked, 443 open, 0 updated this run",
+  "model_tracker": "81 models, 2 changes today",
+  "briefing": "4 themes from 20 stories",
+  "india_briefing": "4 themes from 8 stories",
+  "photos": "2 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "10 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":28}",
+  "ai_requests_run": 33,
+  "ai_tokens_run": 92398,
+  "ai_requests_today": 69,
+  "provider_log": []
+}
