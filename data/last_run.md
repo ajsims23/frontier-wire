@@ -1,67 +1,50 @@
-## Frontier Wire newsroom run — 2026-12-25T15:51:13+00:00
+## Frontier Wire newsroom run — 2026-12-25T18:46:19+00:00
 
-Fetched 2273 items · fresh 31 · judged 28 · kept 2 · **written 2**
-AI: 21 requests, 55,988 tokens this run · 188 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 19,026, judge 16,728, trackers 4,890, plan 3,838, claims 3,784, videos 3,526, briefing 2,691, tagging 1,505
-Editor-in-chief: Big tech agent talks, chip export tensions, and Frontier Model Forum safety compliance shape holiday developments.
-  Priorities: Sources: Amazon is in talks to connect with OpenAI's and Meta's AI age (Amazon in talks to connect with OpenAI and Meta AI agents points to major agent interoperability shifts.); China threatens "resolute countermeasures" if Trump signs the chip con (China threatens countermeasures over US chip controls bill as Trump confirms signing plans.); Sources: the Frontier Model Forum is coordinating AI firms' compliance (Frontier Model Forum coordinates AI firm compliance with Trump's voluntary safety accord.); Coinbase says attackers exploited a bug to steal a "small amount" of c (Coinbase reports corporate cash theft following bug exploitation flagged by analyst.); Hackers using AI target weakest systems , Cloudflare warns (Cloudflare warns hackers are using AI to target weaker systems, driving cyberattack surges.)
-  Thin areas: models, india
-  Dig deeper: Sources: Amazon is in talks to connect with OpenAI's and Meta's AI age; China threatens "resolute countermeasures" if Trump signs the chip con; Sources: the Frontier Model Forum is coordinating AI firms' compliance
-Research agent: investigated 2 stories with 6 tool calls, confirmed 2
+Fetched 2250 items · fresh 6 · judged 6 · kept 2 · **written 2**
+AI: 23 requests, 70,154 tokens this run · 211 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: trackers 20,511, verify and write 19,310, top voices 8,255, plan 5,390, judge 4,985, briefing 3,819, videos 3,310, claims 3,054, tagging 1,520
+Editor-in-chief: China's humanoid robot sector faces a potential bubble as dozens of startups close, while India pushes for cross-app messaging interoperability.
+  Priorities: China's humanoid robot industry, expected to ship 50K+ robots in 2026, (Important industry reality check on China's massive humanoid robot boom and subsequent startup shakeout heading into 2026.); Govt wants users to message across apps like WhatsApp and Zoho's Aratt (Key Indian policy development proposing messaging app interoperability and account verification rules across platforms like WhatsApp.); Ethan Mollick: The same project of making a walkable version of the en (Ethan Mollick's ongoing creative AI history and simulation project insights.); Inference Cooperative is AI under users' control (Inference Cooperative explores user-controlled decentralized AI infrastructure.)
+  Thin areas: india, industry
+  Searches: China humanoid robot bubble FT: 0 new
+  Dig deeper: China's humanoid robot industry, expected to ship 50K+ robots in 2026,; Govt wants users to message across apps like WhatsApp and Zoho's Aratt
+Research agent: investigated 2 stories with 5 tool calls, confirmed 2
 Daily briefing: 3 themes from 20 stories
-Threads updated: Meta Muse Network and agent communication rollout: Amazon in talks with Meta and OpenAI over AI shopping agents; White House AI task force and safety standards institute: Frontier Model Forum coordinates AI firms' compliance with T
-Videos: 4 kept from 6 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 0 new), AI at Meta ok (5 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (13 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 1 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (5 in feed, 1 new)
+Threads updated: India summons Meta over WhatsApp restrictions and interopera: India proposes cross-platform messaging and user verificatio
+Videos: 4 kept from 4 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 0 new), AI at Meta ok (5 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (13 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (5 in feed, 0 new)
+Top Voices: 2 debates from 50 posts by 6 people; 3 portraits, 2 pictures
 Photos: 2 saved, 0 unavailable
-Alerts: 15 events sent: {"subscribers":6,"sent":0,"queued":13}
-Claims: 455 tracked, 445 open, 0 updated this run
-Trackers: filed 1 stories; updated ai-regulation
-Model tracker: 81 models, 5 changes today
-Explainers: 0 added to earlier stories
+Alerts: 21 events sent: {"subscribers":6,"sent":0,"queued":27}
+Claims: 457 tracked, 447 open, 1 updated this run
+Trackers: filed 2 stories; updated india-ai, ai-money
+Model tracker: 81 models, 11 changes today
 Tagged 2 stories by sector, region and deal
-Time: gather 139s, plan 1s, judge 6s, verify and write 13s, videos 3s, tagging 5s, trackers 2s, claims 3s, briefing 56s, alerts 3s
+India briefing: 2 themes from 6 stories
+Time: gather 115s, plan 2s, judge 2s, verify and write 20s, videos 3s, tagging 2s, trackers 66s, claims 4s, top voices 15s, briefing 5s, photos 1s, alerts 10s
 
 ### New stories
-- **industry** — [Amazon in talks with Meta and OpenAI over AI shopping agents](https://techmeme.com/261225/p10)  
-  Amazon is in talks with Meta and OpenAI to open its store to their AI shopping assistants. Execs are reportedly wary of Meta over data sharing and potential commissions.  
-  _4 source(s), 0 verified quote(s)_
-- **policy** — [Frontier Model Forum coordinates AI firms' compliance with Trump safety accord](https://techmeme.com/261225/p7)  
-  The Frontier Model Forum is coordinating compliance with President Donald Trump's voluntary AI safety accord, retaining outside counsel Simpson Thacher & Bartlett to formalize its work. The eight member companies have confirmed they will have internal teams and outside firms check their safety controls by 31 December.  
-  _4 source(s), 1 verified quote(s)_
+- **policy** — [India proposes cross-platform messaging and user verification for apps](https://livemint.com/technology/govt-wants-users-to-message-across-apps-like-whatsapp-and-zohos-arattai-what-it-minister-ashwini-vaishnaw-has-proposed-11798219358043.html)  
+  India's Ministry of Electronics and Information Technology published an online safety consultation paper proposing that messaging platforms like WhatsApp and Zoho's Arattai support interoperability and user verification. Union IT Minister Ashwini Vaishnaw stated that the framework aims to reduce digital fraud, spam, and fake accounts by enabling cross-app communication and stricter platform accountability.  
+  _5 source(s), 2 verified quote(s)_
+- **industry** — [China humanoid robot industry shows bubble signs as nearly 30 companies close](https://techmeme.com/261225/p11)  
+  China's humanoid robot industry is projected to ship over 50,000 units in 2026, though nearly 30 companies have closed in the past two years amid signs of a bubble. Fewer than one in five of these machines are expected to be deployed in factories or warehouses, with the rest directed to entertainment and education.  
+  _3 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Hackers using AI target weakest systems , Cloudflare warns — duplicate of a7524814d28b
-- Models are now smarter than people : Sam Altman sounds alarm as fears grow AI will spiral out of control — score 3: Rehash of Sam Altman quotes and alarmist commentary.
-- Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity — duplicate of 6379234452a7
-- AI hacking tools fuel surge in cyberattack calls , Cloudflare says — duplicate of a7524814d28b
-- India digital governance offers lessons for Global South , AI next frontier : Gates Foundation — duplicate of 5bb51e574cf6
-- OpenAI releases bizarre images created by AI bots that got married and had a daughter — duplicate of 628f71eeab1d
-- Former Nvidia customer Megaspeed to face criminal charges — not AI: General criminal charges against former customer without specific AI angle
-- Pope Leo Warns Of AI Risks In Christmas Sermon , Decries pursuit Of Power Over Human Life — duplicate of 6379234452a7
-- Economic Survey 2026 - 27 To Feature Dedicated Chapter On AI Safety , Regulation : CEA V Anantha Nageswaran — duplicate of 106c6fabeebe
-- 1 Analyst Says Cybersecurity Is an AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . — score 3: Stock picker listicle on cybersecurity and AI winners for 2027
-- Trump says he will sign the bill tightening advanced AI chips exports — duplicate of 7fb778195c02
-- Upcoming Economic Survey to include chapter on AI safety and human oversight : CEA Nageswaran — duplicate of 106c6fabeebe
-- Pope Leo sounds alarm about AI in Christmas sermon — duplicate of 6379234452a7
-- Meet the Artificial Intelligence ( AI ) Stock That Could Double in 2027 , According to Wall Street — score 3: Stock market promotional listicle for 2027
-- Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty : Fitch — not AI: General credit risk commentary mentioning AI as one of many background factors; no specific AI news or data.
-- Santa Claude Is Coming to Town : This Year Biggest Gift to America Is AI — score 3: Holiday opinion and commentary piece on AI trends rather than substantive new model or industry news.
-- 3 Winning AI Stocks to Double Up On for 2027 — score 2: Stock-picker listicle ('Winning AI Stocks to Double Up On'); off-topic for frontier AI news.
-- Skyroot Expands Into Andhra with New ₹400 Cr Rocket Manufacturing Campus in Tirupati — not AI: Aerospace manufacturing facility expansion (Skyroot); no AI angle.
-- Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists — not AI: Consumer brand funding announcement for a fragrance startup; no AI angle.
-- Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026 — not AI: Review of tech startup IPO market performance in 2026; general tech/business roundup with no specific AI focus.
-- iPhone 17 Pro at ₹49,990? Reliance Digital Christmas sale offers bank discounts and exchange bonuses; check conditions — not AI: Retail smartphone sale promotion; no AI angle.
-- Samsung Galaxy S25 Ultra gets ₹41,452 price cut on Flipkart: Check the latest deal, bank offers and phone features — not AI: Retail e-commerce discount deal for a smartphone; no AI relevance.
-- Pelican brass band Christmas carols — score 3: Holiday project using Claude; minor social commentary/showcase.
-- Simon Willison: Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of… — score 3: Holiday project using Claude; minor social post duplicate.
-- Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph) — not AI: Coinbase bug and cash theft is a security/crypto incident without an AI angle.
-- China threatens "resolute countermeasures" if Trump signs the chip controls bill; Trump earlier played down risks, saying "China and I have a good relationship" (Reuters) — duplicate of d0f74ba00c9f
+- Inference Cooperative is AI under users' control — score 4: Brief mention of decentralized inference infrastructure with no major substantive announcement or launch details.
+- Simon Willison: For the last video in this year's Datasette advent calendar, here's my process for building and releasing new plugins for Datasette… — not AI: Datasette advent calendar plugin release video is standard developer tooling content, not core AI news.
+- Ethan Mollick: The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated… — score 4: Ethan Mollick's informal update on an experimental recreation project is too niche and incremental.
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Sources: Amazon is in talks to connect with OpenAI's and Meta's AI age: confirmed (searched “Amazon talks OpenAI Meta AI agents Financial Times”; read ft.com; read thenews.com.pk)
-- Sources: the Frontier Model Forum is coordinating AI firms' compliance: confirmed (searched “Frontier Model Forum Trump voluntary safety accord outside counsel”; read yahoo.com; read thenextweb.com)
+- Govt wants users to message across apps like WhatsApp and Zoho's Aratt: confirmed (searched “Ashwini Vaishnaw messaging apps interoperability consultation paper online safety”; read inc42.com)
+- China's humanoid robot industry, expected to ship 50K+ robots in 2026,: confirmed (searched “China humanoid robot industry bubble Financial Times”; read ft.com; read cryptobriefing.com)
 
 </details>
+
+### Notes
+- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
