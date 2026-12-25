@@ -1,101 +1,96 @@
-## Frontier Wire newsroom run — 2026-12-25T03:51:09+00:00
+## Frontier Wire newsroom run — 2026-12-25T06:51:06+00:00
 
-Fetched 2264 items · fresh 54 · judged 54 · kept 6 · **written 3**
-AI: 33 requests, 92,398 tokens this run · 69 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: judge 34,348, verify and write 20,682, trackers 19,430, plan 4,998, briefing 4,456, claims 4,027, videos 2,711, tagging 1,746
-Editor-in-chief: AI data center infrastructure strains mount as SoftBank pauses SB Energy's Ohio listing plans while US reviews GCC offshoring.
-  Priorities: Sources: SoftBank has paused its plans to list SB Energy; executives a (SoftBank pausing SB Energy plans and scrutinizing a $500B Ohio data center highlights major infrastructure cracks.); Trump orders review of offshoring of American jobs through GCCs (Trump ordering a review of American job offshoring through GCCs directly impacts India's tech ecosystem.); CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomwa (CloudSEK CEO alleging an AI-driven attack campaign underscores escalating agentic cyber threats for enterprise security.); Filing: Meta staff discussed how AI answers could hurt sites used for  (Meta internal files reveal builder tensions over training data and traffic cannibalization by AI answers.); Manushya-7B: Full-Duplex Spoken Dialogue in Hindi (Manushya-7B brings full-duplex spoken dialogue to Hindi, advancing multilingual foundational capabilities.)
+Fetched 2259 items · fresh 48 · judged 48 · kept 5 · **written 5**
+AI: 30 requests, 87,836 tokens this run · 99 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: verify and write 31,845, judge 29,936, trackers 9,841, plan 4,848, briefing 4,746, claims 4,234, tagging 2,386
+Editor-in-chief: Navigating shifting AI leadership, regulatory bans on smart glasses, and Supermicro liability concerns in global infrastructure.
+  Priorities: Meta faces €10 million penalty as Dutch court bans smart glasses after (Dutch court bans Meta smart glasses over privacy violations, highlighting rising physical safety and surveillance risks.); How Supermicro, one of Nvidia's oldest and largest customers, became o (Examines Supermicro's liability crisis amid US accusations of facilitating China chip smuggling.); Out, Back, Gone: The AI Leadership Shocks of 2026 (Comprehensive look at the major AI leadership shakeups and executive exits across the tech sector in 2026.); CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomwa (CloudSEK CEO alleges targeted AI-driven attack campaign following ransomware group exposure.); India's retail sector eyes 10% growth in 2027 as smaller cities, AI an (Explores how AI and quick commerce are driving retail growth and expansion in smaller Indian cities.)
   Thin areas: india, business
-  Dig deeper: Sources: SoftBank has paused its plans to list SB Energy; executives a; Trump orders review of offshoring of American jobs through GCCs; CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomwa
-Research agent: investigated 3 stories with 8 tool calls, confirmed 1
+  Dig deeper: Meta faces €10 million penalty as Dutch court bans smart glasses after; How Supermicro, one of Nvidia's oldest and largest customers, became o; Out, Back, Gone: The AI Leadership Shocks of 2026
+Research agent: investigated 3 stories with 8 tool calls, confirmed 3
 Daily briefing: 4 themes from 20 stories
-Videos: 1 kept from 1 new · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face ok (13 in feed, 1 new), Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
-Photos: 2 saved, 0 unavailable
-Alerts: 10 events sent: {"subscribers":6,"sent":0,"queued":28}
+Threads updated: US trade blacklist and 2027 chip crunch warning: Supermicro faced export control warnings and US scrutiny ove
+Videos: no new videos · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic ok (11 in feed, 0 new), Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI ok (0 in feed, 0 new), xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
+Photos: 3 saved, 0 unavailable
+Alerts: 16 events sent: {"subscribers":6,"sent":0,"queued":39}
 Claims: 453 tracked, 443 open, 0 updated this run
-Trackers: filed 5 stories; updated india-ai, copyright, ai-infrastructure, ai-money
-Model tracker: 81 models, 2 changes today
-Tagged 3 stories by sector, region and deal
-India briefing: 4 themes from 8 stories
-Time: gather 102s, plan 2s, judge 17s, verify and write 60s, videos 4s, tagging 2s, trackers 13s, claims 35s, briefing 5s, stock photos 1s, alerts 7s
+Trackers: filed 4 stories; updated frontier-race, agent-safety
+Model tracker: 81 models, 4 changes today
+Tagged 5 stories by sector, region and deal
+India briefing: 3 themes from 11 stories
+Time: gather 103s, plan 1s, judge 11s, verify and write 72s, videos 3s, tagging 3s, trackers 3s, claims 2s, briefing 3s, stock photos 2s, alerts 10s
 
 ### New stories
-- **models** — [Manushya-7B brings full-duplex spoken Hindi dialogue to 7B scale](https://arxiv.org/abs/2612.40799)  
-  Researchers introduced Manushya-7B, a 7.7 billion-parameter full-duplex spoken dialogue model for Hindi trained largely on speaker-separated web audio. The model outperformed the public Human-1 Hindi model in backchannel tests, pause handling, and reply quality during evaluations.  
-  _1 source(s), 0 verified quote(s)_
-- **industry** — [SoftBank pauses SB Energy IPO plans amid funding and valuation concerns](https://techmeme.com/261224/p27)  
-  SoftBank has paused its plans to list its subsidiary SB Energy, which is developing a $500 billion data center project in Ohio. Investors pushed back on the company's valuation of $50 billion to $60 billion given its modest revenue and lack of operational data centers.  
-  _4 source(s), 0 verified quote(s)_
-- **policy** — [Unredacted filing reveals Meta staff discussed risks AI poses to publishers](https://techmeme.com/261224/p26)  
-  An unredacted court filing from Entrepreneur magazine's copyright lawsuit against Meta reveals that employees discussed how AI answers could hurt websites used for training. Entrepreneur alleges Meta used 715,000 pages from its sites and pirated book libraries to train Llama 4 while driving traffic away from publishers.  
+- **industry** — [Supermicro faced export control warnings and US scrutiny over chip sales](https://techmeme.com/261225/p1)  
+  Supermicro's board received warnings from as early as 2024 that overseas sales might violate US export controls, and US prosecutors later charged three men over server sales. Court records indicate the server maker would have missed financial targets without revenue from suspected smuggling.  
+  _3 source(s), 0 verified quote(s)_
+- **voices** — [Big Tech leadership shakeups include Jensen Huang's return and xAI departures](https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026)  
+  In 2026, Nvidia experienced Jensen Huang's resignation and subsequent reinstatement as CEO, while three founding members of xAI departed to launch a new startup called Epochal. These events marked a period of major Big Tech leadership changes across the artificial intelligence sector.  
+  _5 source(s), 0 verified quote(s)_
+- **safety** — [CloudSEK CEO alleges AI-driven attack campaign after exposing ransomware group](https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group)  
+  Cybersecurity platform CloudSEK faced an AI-driven attack campaign from the ransomware group WhiteArmor after publishing an investigation exposing the group's operations. While WhiteArmor claimed to have stolen 18 GB of internal data, sources close to CloudSEK denied that the systems were breached.  
+  _3 source(s), 1 verified quote(s)_
+- **research** — [New benchmarks test recursive self-improvement for AI agent harnesses](https://arxiv.org/abs/2612.41450)  
+  Researchers have introduced RSIBench and RSI-Galaxy, two new benchmarks and frameworks designed to test whether AI agents can improve their own execution harnesses through recursive self-improvement. On RSIBench, Claude Opus 5 achieved an RSI lift of +8.33 percentage points on held-out tasks, while GPT-5.5 gained +0.55 percentage points overall.  
   _2 source(s), 0 verified quote(s)_
+- **research** — [Ramulus multi-agent system solves four-decade-old geometry problem](https://arxiv.org/abs/2612.41435)  
+  Guanlin Mo and other authors presented Ramulus, a multi-agent system for sustained research that maintains a tree of claims across sessions. Ramulus determined the exact worst-case stretch factor of planar Delaunay triangulations at 1.5934986..., resolving a problem open for nearly four decades.  
+  _1 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs — score 4: Incremental research paper on metacognition and exploration-exploitation in LLMs.
-- ORIGIN-0: Embracing Action-Centric Physical AI Pretraining — score 4: Early-stage research preprint on physical AI pretraining.
-- Distribution-Aware Feature Response Explanations — score 3: Routine post-hoc feature explanation paper.
-- PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence — score 3: Niche agricultural disease diagnosis application paper.
-- All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation — score 6: Interesting empirical look at automated gates in multi-step LLM product innovation pipelines.
-- A Tropical Linear Approximation Framework and the Tropical Inversion Problem — not AI: Pure mathematics paper on tropical linear approximation and tropical mappings.
-- Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents — score 5: Broad discussion paper on data flows and protocols across digital public infrastructure and AI agents.
-- A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution — score 3: Standard routine academic paper on LLM agent self-improvement and tree-based action anticipation.
-- Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices — score 4: Daily arXiv preprint on hardware-aware test-time scaling for mobile devices; lacks landmark significance for frontier builders.
-- Calibrated Refusal Optimization for Multimodal Tool-Use Agents — score 4: Academic paper discussing refusal collapse in multimodal tool-use agents and introducing Rotus; incremental research preprint.
-- UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs — score 3: arXiv preprint proposing UniLatent for visual generative model VAE interoperability; standard research paper.
-- What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast — score 3: Theoretical research paper investigating On-Policy Self-Distillation mechanisms in language models.
-- Authorization-Preserving Context for AI Agents — score 4: Academic preprint addressing authorization-preserving context for long-horizon AI agents; interesting topic but standard research paper.
-- MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization — score 3: Quantization and hardware efficiency research paper on MXFP4; routine technical preprint.
-- Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To — score 4: Academic paper investigating how language models adopt political stances from context; interesting sociological study but routine preprint.
-- LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning — score 3: Research paper presenting LS-JEPA for long short-term dynamics in latent planning; standard preprint.
-- Does Sparse Attention Fail the Heads That Copy? — score 4: arXiv paper analyzing DeepSeek Sparse Attention and copy heads; interesting technical note but routine preprint.
-- How Visual Encoder Features Shape Interpretations of Ambiguous Figures — score 4: Incremental vision transformer interpretation paper, not a standout landmark.
-- Group Advantage-Invariance Policy Optimization — score 4: Routine RL fine-tuning paper on conversational naturalness.
-- A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem — score 4: Formal mathematics and autoformalisation comparison; too niche.
-- Beyond Ranking: How Score Spacing Shapes Visual Token Pruning — score 3: Niche token pruning study for vision models.
-- Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked — score 5: Interesting safety paper on unsafe goal-seeking in LLM agents under reward blocking, but standard arXiv pre-print.
-- BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests — score 4: BenchSage framework for executable agent benchmarks; incremental evaluation paper.
-- Which gates matter? An empirical study of post-detection alert filtering for low-count business metrics — not AI: Statistical alert filtering study with no AI angle.
-- DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation — score 4: Decoupling design reasoning for agentic RTL generation; standard architectural paper.
-- TorchSpec: A Framework for Disaggregated Speculative Decode Training — score 6: TorchSpec framework for disaggregated speculative decode training; useful inference efficiency paper.
-- Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory — score 4: Self-programming agent framework with procedural memory; incremental agent memory research.
-- Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs — score 4: Incremental cognitive probing paper on structural knowledge in LLMs; not a breakthrough result.
-- Experimental design and scoring shape model rankings across biological AI benchmarks — score 4: Methodological paper analyzing biological benchmark rankings; too niche for general frontier research coverage.
-- RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification — score 3: Application paper on rice variant identification using Grad-CAM; off-topic for core frontier AI.
-- Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS — score 4: Multi-agent bug finding system for DBMS; interesting engineering application but routine research preprint.
-- IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning — score 3: Robotics exploration paper using local coverage gain prediction; niche robotics/RL work.
-- QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models — score 4: Soft prompt defense method for vision-language models; incremental safety/security paper.
-- Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth — score 5: Comprehensive study on security threat models for mobile AI agents; timely given agent deployments, but standard academic security paper.
-- Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing — score 3: Graph-based reasoning for Text-to-SQL parsing; incremental NLP paper.
-- Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer — score 4: Mechanistic interpretation indicator for grokking and adversarial transfer; niche research preprint.
-- CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem — score 2: Routing algorithm for k-delivery traveling salesman problem; operations research, not core AI.
-- Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory — score 4: Routine academic paper on agent memory poisoning; does not meet the high threshold for daily arXiv papers.
-- Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records — score 4: Narrow healthcare LLM evaluation paper on errors of omission; too incremental for global readers.
-- Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf] — score 3: Customer billing and account locking complaint about Anthropic; routine support issue rather than frontier news.
-- Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026 — score 4: Retrospective year-end summary on enterprise data quality issues; lacks a distinct new product, model, policy, or breakthrough.
-- At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG — score 4: Conference session topic breakdown (agents taking 41% at MLDS 2026) is a routine retrospective overview rather than a standalone technical breakthrough or news event.
-- Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026 — score 4: Year-end round-up summarizing roundtable topics from closed-door industry meetings; lacks a specific new announcement or hard news hook.
-- Instant Help’s 2027 Chores, Scripbox Files DRHP & More — not AI: General Indian startup and chore economy roundup without an AI focus.
-- Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar — not AI: Law enforcement arrest report concerning a defunct e-commerce cofounder; completely unrelated to AI.
-- Trump orders review of offshoring of American jobs through GCCs — score 3: US policy memorandum on job offshoring and GCCs; lacks a direct AI angle in the source.
-- Taking Indian businesses global: From manufacturing strength to globally-recognised brands — not AI: General business strategy and export commentary for Indian brands; not about AI.
-- Flightradar24, but for Indian trains; Bringing men into the family planning conversation — not AI: Launch of a train tracking platform in India; no AI angle mentioned.
-- Mistral AI CEO Arthur Mensch says AI has barely moved global GDP — could not verify yet; will retry next run
-- Mistral CEO says company matched US rivals using 2-3% of their compute — could not verify yet; will retry next run
-- CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group — could not verify yet; will retry next run
+- WorldShop: Training-Free Scene Editing for Interactive World Models — score 4: Routine arXiv paper on world models; not a landmark advance.
+- WAM Beats VLA on Most Tasks in a Controlled Comparison — score 4: Routine comparative paper on vision-language-action and world models.
+- Strongly Language-Centric Causal World Models — score 4: Incremental paper on language-centric causal world models.
+- RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents — score 4: Incremental paper on scaling reinforcement learning for robot-use agents across simulators.
+- Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning — score 4: Routine research paper on looped transformers and algorithmic reasoning.
+- Auditing LLM-as-a-Judge Biases in Decision Models — score 4: Routine auditing paper on LLM-as-a-judge biases.
+- MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution — score 4: Routine paper on multi-objective search in reflective text evolution.
+- At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases — not AI: Routine medical AI benchmark paper; not a major breakthrough.
+- Learning to Trade Efficiently with Financial World Models — score 5: Financial world models paper; interesting but incremental research.
+- Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent — not AI: Pure optimization math paper with no direct AI angle.
+- Finite Groups have no Nontrivial Periodic Automorphism Towers — not AI: Pure group theory math paper.
+- Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss — score 4: Coding agent memory paper; minor incremental contribution.
+- Distance based feature selection for microRNA-cancer classification — not AI: Bioinformatics feature selection paper; no specific AI focus.
+- Improved Analysis of Stein Variational Gradient Descent — not AI: Optimization and statistics math paper.
+- Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses — score 5: Interesting security paper on cross-carrier composition attacks in LLM agent harnesses, but falls short of a landmark result.
+- Waterproof River: An AI Tutor for Waterproof — score 3: Niche educational LLM tutor tool; minor relevance.
+- CoreCalc: A Core Sequent Calculus Tool — not AI: Logic teaching tool in Isabelle; not AI.
+- DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support — score 4: Incremental healthcare NLP evaluation paper; not a major breakthrough.
+- CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps — score 4: Diffusion language model inference speedup paper; incremental research.
+- NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale — score 3: GPU and NPU numerical discrepancy mitigation paper; too niche.
+- CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows — score 4: CAD workflow multimodal agent evaluation paper; incremental benchmark.
+- eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals — score 3: Clinical notes dataset release; standard medical NLP paper.
+- Patch-Conditioned Regression Recovery from Partial Success in Coding Agents — score 4: Coding agent partial success and patch-conditioned recovery paper; incremental.
+- A Progressively Compensated Linear Indexer for Sparse Attention — score 4: Sparse attention indexing paper; incremental transformer architecture work.
+- When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State — score 3: Agent authorization and policy leases paper; niche theoretical work.
+- Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers — score 4: Pharmacovigilance safety signals agent paper; specialized domain application.
+- cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning — not AI: Standard Python configuration library paper, routine utility tool without frontier AI significance.
+- Fisher-Informed Neural Operators for PDE-Constrained Inversion — score 4: Specialized neural operators for PDE-constrained inversion in scientific computing; incremental academic work.
+- MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions — score 5: MurdokuBench introduces a logic puzzle benchmark for multimodal agents, but falls below the threshold for landmark research.
+- Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning — score 4: Distributionally robust offline reinforcement learning paper; standard incremental theoretical ML research.
+- A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints — not AI: Computational social choice and ranking rules paper, not core AI or ML.
+- Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents — score 5: Recursive self-improvement and safety gating for clinical AI agents; interesting safety topic but remains an academic paper.
+- 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements — score 4: 3DGameAgentBench evaluates coding agents on changing game requirements; niche evaluation benchmark.
+- HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models — score 4: Modality-aware hybrid attention mechanism for vision-language models; incremental efficiency improvement.
+- RL4BEM: a Reinforcement Learning Framework for Building Energy Management — score 3: Reinforcement learning framework for building energy management; application-specific paper.
+- Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It — score 5: Examines audit starvation and budget-constrained oversight of LLM agents; relevant safety/governance study but routine academic pre-print.
+- Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections — score 4: Incremental paper on driving VLA agent verification; not a major breakthrough.
+- PixRenderer: VAE-Free Streaming Generative Reference Rendering — score 4: Niche rendering paper without standout benchmark significance.
+- Organizational AGI: From Autonomous Agents to Self-Evolving Organizations — score 5: Speculative position paper on organizational AGI without landmark empirical results.
+- Govt says AI creating new job opportunities; no data maintained on AI-related job losses — score 4: Government statement on AI employment impact with no new data or policy changes.
+- Meta faces €10 million penalty as Dutch court bans smart glasses after women secretly filmed — duplicate of 108421673cfa
+- India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion — score 4: General retail growth projection mentioning quick commerce and AI as background drivers.
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Manushya-7B: Full-Duplex Spoken Dialogue in Hindi: unconfirmed (searched “Manushya-7B Hindi Full-Duplex Spoken Dialogue”; searched “Manushya-7B”; searched “"Manushya-7B"”)
-- Sources: SoftBank has paused its plans to list SB Energy; executives a: confirmed (searched “SoftBank paused plans to list SB Energy Ohio data center Bloomberg”; read bloomberglaw.com)
-- Mistral AI CEO Arthur Mensch says AI has barely moved global GDP: unconfirmed (searched “Mistral AI CEO Arthur Mensch AI global GDP”; searched “"Arthur Mensch" "GDP" AI”; searched “"Mistral CEO Arthur Mensch" "GDP"”)
+- How Supermicro, one of Nvidia's oldest and largest customers, became o: confirmed (searched “Supermicro Nvidia China chip smuggling New York Times”; read nytimes.com; read thenextweb.com)
+- Out, Back, Gone: The AI Leadership Shocks of 2026: confirmed (searched “Jensen Huang resignation 2026”; searched “xAI founding team leaving 2026”; read apnews.com)
+- CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomwa: confirmed (searched “CloudSEK CEO AI driven attack campaign WhiteArmor”; read indiatimes.com)
 
 </details>
 
 ### Notes
-- dropped unverifiable benchmark: Manushya-7B backchannel tests 95.0%
-- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- dropped non-quote (Meta employee): we’re benefitting from their content without sharing the ben…
-- 3 kept item(s) carried over to the next run
+- dropped unverifiable benchmark: Qwen3.6-27B SkillsBench 62.92 (vs. 49.26)
