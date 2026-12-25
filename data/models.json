@@ -1,6 +1,20 @@
 {
   "models": [
     {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "lab": "Moonshot AI",
+      "released": "2026-12-25",
+      "context": 1048576,
+      "price_in": 0.3,
+      "price_out": 1.2,
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
       "id": "anthropic/claude-opus-5.6",
       "name": "Claude Opus 5.6",
       "lab": "Anthropic",
@@ -770,19 +784,6 @@
       ]
     },
     {
-      "id": "moonshotai/kimi-k2.6",
-      "name": "Kimi K2.6",
-      "lab": "Moonshot AI",
-      "released": "2026-04-20",
-      "context": 262144,
-      "price_in": 0.65,
-      "price_out": 3.41,
-      "inputs": [
-        "text",
-        "image"
-      ]
-    },
-    {
       "id": "x-ai/grok-4.20-multi-agent",
       "name": "Grok 4.20 Multi-Agent",
       "lab": "xAI",
@@ -1088,13 +1089,6 @@
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-20",
-      "model": "Kimi K2.5",
-      "lab": "Moonshot AI",
-      "kind": "price_cut",
-      "text": "Kimi K2.5 output price cut: $3 → $2.5 per 1M tokens"
-    },
     {
       "date": "2026-12-21",
       "model": "Nemotron 3.5 Lightning",
@@ -1507,7 +1501,14 @@
       "lab": "DeepSeek",
       "kind": "price_rise",
       "text": "DeepSeek V4.1 Flash 1214 output price raised: $0.12 → $0.21 per 1M tokens"
+    },
+    {
+      "date": "2026-12-25",
+      "model": "Kimi K3.2 Flash",
+      "lab": "Moonshot AI",
+      "kind": "new",
+      "text": "Now available: Kimi K3.2 Flash ($0.3 in / $1.2 out per 1M tokens)"
     }
   ],
-  "updated_at": "2026-12-25T12:51:18+00:00"
+  "updated_at": "2026-12-25T15:51:13+00:00"
 }
