@@ -603,6 +603,70 @@
     "date": "2026-12-20",
     "tasks_version": "2026-12-18-hard"
    }
+  },
+  {
+   "id": "2026-12-25-gemini-gemini-decision-2",
+   "date": "2026-12-25",
+   "at": "2026-12-25T12:24:40+00:00",
+   "provider": "gemini",
+   "model": "gemini-decision-2",
+   "trigger": {
+    "kind": "radar",
+    "key": "gemini-decision-2",
+    "name": "Gemini Decision 2"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 0,
+   "stopped": "too slow on the free tier this run",
+   "task_scores": {
+    "fund-report-metrics": 0.0,
+    "income-statement": 0.0
+   },
+   "detail": "503 (server busy); trying next model",
+   "best_in_bench": {
+    "model": "openai/gpt-oss-120b",
+    "score": 99.2,
+    "date": "2026-12-20",
+    "tasks_version": "2026-12-18-hard"
+   }
+  },
+  {
+   "id": "2026-12-25-nvidia-nvidia-nemotron-3-5-decision-8b",
+   "date": "2026-12-25",
+   "at": "2026-12-25T12:24:40+00:00",
+   "provider": "nvidia",
+   "model": "nvidia/nemotron-3.5-decision-8b",
+   "trigger": {
+    "kind": "radar",
+    "key": "nemotron-3-5-decision",
+    "name": "Nemotron 3.5 Decision"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 1310,
+   "stopped": "model unavailable on the free tier",
+   "task_scores": {
+    "fund-report-metrics": 1.0,
+    "income-statement": 0.0
+   },
+   "detail": "model unavailable (404: {\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7ce6-4d65-b5d6-62); trying next model",
+   "best_in_bench": {
+    "model": "openai/gpt-oss-120b",
+    "score": 99.2,
+    "date": "2026-12-20",
+    "tasks_version": "2026-12-18-hard"
+   }
   }
  ]
 }
