@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-26T09:51:09+00:00",
+  "started_at": "2026-12-26T12:51:15+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -22,8 +22,8 @@
     "hf-models": "ok (56)",
     "arxiv": "ok (40)",
     "hf-papers": "ok (14)",
-    "gdelt": "ok (28)",
-    "hn": "ok (8)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (7)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -44,99 +44,109 @@
   },
   "dropped": [
     {
-      "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
-      "reason": "not AI: Fintech acquisition news without an AI angle."
+      "title": "D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr",
+      "reason": "score 3: General startup and D2C founder event report with only incidental context."
     },
     {
-      "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
-      "reason": "not AI: MapmyIndia executive complaint about WhatsApp location sharing excludes an AI angle."
+      "title": "2026: The Year Travel Tech Went Off The Beaten Track",
+      "reason": "not AI: Review of the travel tech sector in 2026 without any meaningful AI angle."
     },
     {
-      "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
-      "reason": "not AI: Spacetech manufacturing campus update without an AI angle."
+      "title": "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
+      "reason": "score 4: Data security and DLP product coverage featuring cloud and AI tools among many others; not primarily an AI story."
     },
     {
-      "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-      "reason": "score 5: Regional breakdown of AI funding in India is a general ecosystem overview rather than significant hard news."
+      "title": "Buying a laptop above ₹1 lakh? Here’s why Snapdragon deserves your attention",
+      "reason": "score 3: Consumer laptop buying guide comparing ARM and Intel NPU specs; product buying guide rather than news."
     },
     {
-      "title": "AI shopping agents set to reshape consumer buying, forcing brands to rethink digital visibility: McKinsey",
-      "reason": "score 5: General McKinsey report on AI shopping agents reshaping commerce, lacks specific new product or major market breakthrough."
-    },
-    {
-      "title": "A Hardware Blitz Would Power Apple’s Next Leap",
-      "reason": "not AI: General hardware rumor piece about Apple."
-    },
-    {
-      "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
-      "reason": "not AI: Government website downtime with suspected ransomware, lacks a specific AI angle."
-    },
-    {
-      "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
-      "reason": "not AI: General report on cyber scam industries without a specific AI focus."
-    },
-    {
-      "title": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
-      "reason": "not AI: Cyberattacks on yachts lack an AI angle."
+      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "written": [],
-  "notes": [],
+  "written": [
+    {
+      "id": "3c97f6a3afad",
+      "headline": "Banks face pressure to build conversational AI as customers consider third-party agents",
+      "category": "industry",
+      "summary": "A McKinsey report warns that retail banks risk losing direct customer connections because 57 per cent of customers would consider using third-party generative AI financial agents if their banks fail to provide them. Lenders may need to transform their mobile apps into conversational AI platforms to provide personalized advice and execute requests.",
+      "url": "https://livemint.com/technology/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey-11798278940484.html",
+      "sources": 2,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "1 kept item(s) carried over to the next run"
+  ],
   "mode": "full",
   "timings": {
-    "gather": 114.7,
-    "audit": -0.0,
-    "plan": 1.6,
-    "judge": 2.2,
-    "verify and write": 0.0,
-    "videos": 3.5,
-    "tagging": -0.0,
+    "gather": 103.0,
+    "audit": 0.0,
+    "plan": 1.1,
+    "judge": 4.6,
+    "verify and write": 22.4,
+    "videos": 2.9,
+    "tagging": 18.2,
     "explainers": -0.0,
-    "trackers": 1.9,
-    "claims": -0.0,
+    "trackers": 0.5,
+    "claims": 5.2,
     "model tracker": 0.1,
     "weekly": -0.0,
     "builders": -0.0,
     "top voices": -0.0,
-    "briefing": -0.0,
-    "self-review": -0.0,
-    "photos": -0.0,
+    "briefing": 12.3,
+    "self-review": 0.0,
+    "photos": 0.2,
     "stock photos": -0.0,
     "daily email": -0.0,
-    "alerts": 3.7
+    "alerts": 2.8
   },
   "ai_tokens_by_stage": {
-    "plan": 2580,
-    "judge": 5444,
-    "videos": 3258,
-    "trackers": 5100
+    "plan": 2448,
+    "judge": 4707,
+    "verify and write": 10763,
+    "videos": 3282,
+    "tagging": 2641,
+    "trackers": 606,
+    "claims": 3923,
+    "briefing": 1926
   },
-  "fetched": 2280,
-  "fresh": 9,
+  "fetched": 2251,
+  "fresh": 6,
   "plan": {
-    "focus": "Exploring India's AI startup funding concentration in Bengaluru and MapmyIndia's WhatsApp dispute.",
+    "focus": "AI sentience debates, financial agent interfaces in India, and publisher licensing shape industry growth.",
     "priorities": [
-      "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Excl (Connects directly to our ongoing storyline on Meta/WhatsApp interoperability and Indian regulatory push.)",
-      "Why Bengaluru Draws Half Of India’s AI Startup Funding (Provides key insights into India's AI startup funding geography and ecosystem dynamics.)",
-      "AI shopping agents set to reshape consumer buying, forcing brands to r (Addresses the strategic implications of AI shopping agents for brands and commerce.)"
+      "An interview with LSE philosopher Jonathan Birch, whose review led the (Insightful interview with LSE philosopher Jonathan Birch on AI sentience and industry secrecy.)",
+      "Banks face race to build AI-powered interfaces as 57% of customers ope (McKinsey data showing 57% of customers open to third-party financial agents in India highlights major banking shifts.)"
     ],
     "thin_areas": [
       "models",
-      "business"
+      "voices"
     ],
     "searches": [],
     "dig_deeper": [
-      "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Excl",
-      "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-      "AI shopping agents set to reshape consumer buying, forcing brands to r"
+      "An interview with LSE philosopher Jonathan Birch, whose review led the",
+      "Banks face race to build AI-powered interfaces as 57% of customers ope"
     ],
     "mode": "loop",
     "steps": 1,
-    "research_budget": 3,
-    "reasoning": "Focusing on India's evolving AI policy and startup funding landscape, as well as AI shopping agents reshaping retail visibility."
+    "research_budget": 4,
+    "reasoning": "Focusing on the philosophical and commercial realities of AI agents and sentience discussions while tracking core tech updates."
   },
-  "judged": 9,
-  "kept": 0,
+  "judged": 6,
+  "kept": 2,
+  "research": {
+    "investigated": 2,
+    "confirmed": 1,
+    "tool_calls": 5
+  },
+  "research_log": [
+    "An interview with LSE philosopher Jonathan Birch, whose review led the: unconfirmed (searched “Jonathan Birch Parmy Olson Bloomberg AI sentience lobsters”; searched “Jonathan Birch Parmy Olson Bloomberg lobsters AI sentience”; searched “Parmy Olson Jonathan Birch Bloomberg”)",
+    "Banks face race to build AI-powered interfaces as 57% of customers ope: confirmed (searched “banks face race to build ai powered interfaces mckinsey 57 percent”; read thehindubusinessline.com)"
+  ],
+  "threads": [
+    "US banks and third-party AI financial agents: Banks face pressure to build conversational AI as customers "
+  ],
   "videos": {
     "OpenAI": "ok (12 in feed, 0 new)",
     "Anthropic": "ok (11 in feed, 0 new)",
@@ -163,13 +173,17 @@
     "20VC": "ok (5 in feed, 0 new)"
   },
   "videos_kept": "4 kept from 4 new",
-  "trackers": "filed 1 stories; updated frontier-race",
-  "claims": "459 tracked, 449 open",
+  "tagged": 1,
+  "trackers": "filed 0 stories; no tracker changed",
+  "claims": "459 tracked, 449 open, 0 updated this run",
   "model_tracker": "81 models, 10 changes today",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "15 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":3}",
-  "ai_requests_run": 5,
-  "ai_tokens_run": 16382,
-  "ai_requests_today": 90,
-  "provider_log": []
+  "briefing": "3 themes from 14 stories",
+  "photos": "1 saved, 0 unavailable",
+  "alerts": "16 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":6}",
+  "ai_requests_run": 16,
+  "ai_tokens_run": 30296,
+  "ai_requests_today": 106,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model"
+  ]
 }
