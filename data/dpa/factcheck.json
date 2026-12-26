@@ -9998,9 +9998,24 @@
   },
   "9162e5b0ded4": {
    "date": "2026-12-26",
-   "outcome": "retry",
-   "attempts": 1,
-   "why": "ruling failed the checks"
+   "outcome": "confirmed",
+   "note": "Both flagged claims are confirmed; sources note execs’ wariness over data sharing and commissions.",
+   "edits": {},
+   "rulings": [
+    {
+     "claim": "Amazon executives are wary of Meta over data sharing.",
+     "ruling": "confirmed",
+     "evidence": "execs are wary of Meta over data sharing and the prospect of it charging commissions"
+    },
+    {
+     "claim": "Amazon executives are wary of Meta over potential commissions.",
+     "ruling": "confirmed",
+     "evidence": "partly because of concerns over data-sharing requirements and potential commission arrangements"
+    }
+   ],
+   "sources_read": 2,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 2
   }
  }
 }
