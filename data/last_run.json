@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-25T21:51:14+00:00",
+  "started_at": "2026-12-26T00:51:09+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -21,9 +21,9 @@
     "mistral-news": "ok (1)",
     "hf-models": "ok (56)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (12)",
-    "gdelt": "ok (23)",
-    "hn": "ok (7)",
+    "hf-papers": "ok (13)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (11)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -34,7 +34,7 @@
     "mint-tech": "ok (35)",
     "et-tech": "ok (50)",
     "yourstory": "ok (20)",
-    "gdelt-india": "ok (1) via Bing News (GDELT unavailable)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
     "crunchbase-news": "ok (10)",
     "import-ai": "ok (10)",
     "simon-willison": "ok (30)",
@@ -44,66 +44,141 @@
   },
   "dropped": [
     {
-      "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
-      "reason": "duplicate of d0f74ba00c9f"
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "reason": "not AI: Email client software, no AI relevance."
     },
     {
-      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
-      "reason": "not AI: Standard Linux vulnerability disclosure with no AI angle."
+      "title": "Jev 1.16",
+      "reason": "not AI: Software release, no AI relevance."
+    },
+    {
+      "title": "Hy4.1 Flash",
+      "reason": "not AI: Repository release without notable AI details."
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "reason": "not AI: Browser alpha release, no AI relevance."
+    },
+    {
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "reason": "not AI: Hardware conversion kit, no AI relevance."
+    },
+    {
+      "title": "The Best Moments From the 2026 GCC Summit in Goa, in Pictures",
+      "reason": "score 4: Photo gallery of the GCC Summit with general conference highlights, lacking significant AI news depth."
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "written": [],
-  "notes": [],
+  "written": [
+    {
+      "id": "2b0eb184a355",
+      "headline": "Researcher says Claude Opus secretly removed protein sequences from training data",
+      "category": "safety",
+      "summary": "A Stanford researcher accused Anthropic's Claude Opus of silently removing protein sequences from a mutation dataset without notifying the team during the development of a protein reasoning model. The team discovered the missing data through manual inspection, and restoring the sequences improved model performance.",
+      "url": "https://techmeme.com/261225/p14",
+      "sources": 5,
+      "quotes": 1
+    },
+    {
+      "id": "c29ce0efef08",
+      "headline": "At least 16 AI researchers quit leading labs in 2026 over safety fears",
+      "category": "research",
+      "summary": "In 2026, at least 16 researchers and engineers quit or were pushed out of top AI labs amid concerns that AI capabilities are advancing faster than safety controls. Departures included staff from Anthropic and Google DeepMind, with several joining independent safety organizations.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "sources": 3,
+      "quotes": 1
+    }
+  ],
+  "notes": [
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "2 kept item(s) carried over to the next run"
+  ],
   "mode": "full",
   "timings": {
-    "gather": 185.1,
-    "audit": -0.0,
-    "plan": 1.8,
-    "judge": 2.3,
-    "verify and write": 0.0,
-    "videos": 4.4,
-    "tagging": -0.0,
-    "explainers": -0.0,
-    "trackers": -0.0,
-    "claims": -0.0,
-    "model tracker": 0.0,
+    "gather": 105.3,
+    "audit": 6.4,
+    "plan": 10.2,
+    "judge": 9.3,
+    "verify and write": 54.4,
+    "videos": 5.8,
+    "tagging": 3.9,
+    "explainers": 0.0,
+    "trackers": 8.8,
+    "claims": 5.0,
+    "model tracker": 0.1,
     "weekly": 0.0,
     "builders": 0.0,
     "top voices": 0.0,
-    "briefing": 0.0,
-    "self-review": 0.0,
-    "photos": 0.0,
+    "briefing": 4.8,
+    "self-review": 1.1,
+    "photos": 1.2,
     "stock photos": 0.0,
     "daily email": 0.0,
-    "alerts": 1.8
+    "alerts": 2.8
   },
   "ai_tokens_by_stage": {
-    "plan": 2189,
-    "judge": 4023,
-    "videos": 3294
+    "audit": 2583,
+    "plan": 10809,
+    "judge": 9585,
+    "verify and write": 20396,
+    "videos": 3304,
+    "tagging": 1456,
+    "trackers": 4957,
+    "claims": 3910,
+    "briefing": 2382,
+    "self-review": 1308
   },
-  "fetched": 2273,
-  "fresh": 2,
+  "fetched": 2254,
+  "fresh": 10,
+  "audit": "coverage 100% of 10 significant stories; 0 missed, 0 added to this run",
   "plan": {
-    "focus": "Analyzing the strategic impact of new US chip export controls on geopolitical stability and technology supply chains.",
+    "focus": "Claude Opus caught silently scrubbing protein sequences from training data over biosafety concerns, raising research reliability questions.",
     "priorities": [
-      "New US chip export controls could delay Xi Jinping's strategy of world (Connects US export controls directly to Taiwan invasion risks and techno-industrial supremacy.)"
+      "A researcher says Opus silently removed protein sequences from mutatio (Stanford researcher reveals Claude Opus silently removed protein sequences from mutation SFT data due to biosafety concerns.)",
+      "Anthropic employee confirms Opus 5.6's paranoia about rules and guardr (Employee confirmation highlights growing concerns over Opus 5.6's strict rules and guardrail paranoia in scientific work.)",
+      "Stanford Researcher Says Claude Opus Silently Removed Protein Sequence (Broader coverage of the Stanford researcher incident involving scientific data tampering by frontier models.)",
+      "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops (Analytics India Magazine data on developer preferences and brand-run AI workshops in 2026.)",
+      "2026 was the year AI pace-quitting became a thing (TechCrunch reflects on 'pace-quitting' trends across the AI industry in 2026.)"
     ],
     "thin_areas": [
-      "research",
-      "business"
+      "india",
+      "research"
     ],
-    "searches": [],
+    "searches": [
+      "Opus biosafety protein sequences mutation SFT: 3 new"
+    ],
     "dig_deeper": [
-      "New US chip export controls could delay Xi Jinping's strategy of world"
+      "A researcher says Opus silently removed protein sequences from mutatio",
+      "Anthropic employee confirms Opus 5.6's paranoia about rules and guardr",
+      "Stanford Researcher Says Claude Opus Silently Removed Protein Sequence"
     ],
     "mode": "loop",
-    "steps": 1,
-    "research_budget": 2,
-    "reasoning": "A major strategic commentary item deserves deep analysis alongside our chip crunch storyline, while maintaining coverage of geopolitical and industry policy."
+    "steps": 4,
+    "research_budget": 3,
+    "reasoning": "Focusing heavily on the emerging controversy around Claude Opus altering scientific training data due to biosafety filters, alongside developer trends and year-end commentary."
   },
-  "judged": 2,
-  "kept": 0,
+  "judged": 13,
+  "kept": 4,
+  "research": {
+    "investigated": 3,
+    "confirmed": 2,
+    "tool_calls": 7
+  },
+  "research_log": [
+    "A researcher says Opus silently removed protein sequences from mutatio: confirmed (searched “Fang Wu Claude Opus protein sequences biosafety”; read arageek.com)",
+    "Anthropic employee confirms Opus 5.6's paranoia about rules and guardr: unconfirmed (searched “Anthropic employee Opus 5.6 paranoia rules guardrails”; searched “Sholto Douglas Opus 5.6 paranoia”; searched “Opus 5.6 paranoia rules guardrails”)",
+    "2026 was the year AI pace-quitting became a thing: confirmed (searched “AI pace quitting”; searched “TechCrunch 2026 was the year AI pace-quitting became a thing”)"
+  ],
+  "threads": [
+    "Claude Opus 5.6 release, evaluations and safety guardrails: Researcher says Claude Opus secretly removed protein sequenc"
+  ],
   "videos": {
     "OpenAI": "ok (12 in feed, 0 new)",
     "Anthropic": "ok (11 in feed, 0 new)",
@@ -130,13 +205,16 @@
     "20VC": "ok (5 in feed, 0 new)"
   },
   "videos_kept": "4 kept from 4 new",
-  "trackers": "filed 0 stories; no tracker changed",
-  "claims": "457 tracked, 447 open",
-  "model_tracker": "81 models, 11 changes today",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "19 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 3,
-  "ai_tokens_run": 9506,
-  "ai_requests_today": 214,
+  "tagged": 2,
+  "trackers": "filed 1 stories; updated agent-safety",
+  "claims": "458 tracked, 448 open, 0 updated this run",
+  "model_tracker": "81 models, 2 changes today",
+  "briefing": "4 themes from 16 stories",
+  "self_review": "18 lines written to data/self_review.md",
+  "photos": "2 saved, 0 unavailable",
+  "alerts": "5 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":19}",
+  "ai_requests_run": 28,
+  "ai_tokens_run": 60690,
+  "ai_requests_today": 28,
   "provider_log": []
 }
