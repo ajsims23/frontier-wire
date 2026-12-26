@@ -667,6 +667,76 @@
     "date": "2026-12-20",
     "tasks_version": "2026-12-18-hard"
    }
+  },
+  {
+   "id": "2026-12-26-gemini-gemini-4-helium",
+   "date": "2026-12-26",
+   "at": "2026-12-26T11:47:47+00:00",
+   "provider": "gemini",
+   "model": "gemini-4-helium",
+   "trigger": {
+    "kind": "new",
+    "name": "New on the provider's model list"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 1225,
+   "stopped": "too slow on the free tier this run",
+   "task_scores": {
+    "fund-report-metrics": 1.0
+   },
+   "detail": "",
+   "best_in_bench": {
+    "model": "openai/gpt-oss-120b",
+    "score": 99.2,
+    "date": "2026-12-20",
+    "tasks_version": "2026-12-18-hard"
+   }
+  },
+  {
+   "id": "2026-12-26-gemini-gemini-helium",
+   "date": "2026-12-26",
+   "at": "2026-12-26T11:47:47+00:00",
+   "provider": "gemini",
+   "model": "gemini-helium",
+   "trigger": {
+    "kind": "new",
+    "name": "New on the provider's model list"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 15146,
+   "stopped": "too slow on the free tier this run",
+   "task_scores": {
+    "fund-report-metrics": 1.0,
+    "income-statement": 1.0,
+    "capital-call": 1.0,
+    "rent-roll": 1.0,
+    "holdings-total": 1.0,
+    "narrative-vs-table": 1.0,
+    "clean-distribution": 1.0,
+    "report-checklist": 1.0,
+    "trade-file-rules": 1.0,
+    "ownership-chain": 1.0,
+    "credit-metrics": 1.0
+   },
+   "detail": "",
+   "best_in_bench": {
+    "model": "openai/gpt-oss-120b",
+    "score": 99.2,
+    "date": "2026-12-20",
+    "tasks_version": "2026-12-18-hard"
+   }
   }
  ]
 }
