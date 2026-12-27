@@ -1,0 +1,210 @@
+{
+  "started_at": "2026-12-27T03:51:15+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1492)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (100)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (56)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (14)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (13)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Ola’s Financial Troubles Are Coming Full Circle",
+      "reason": "not AI: General financial and loan default troubles at Ola without an AI angle."
+    },
+    {
+      "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+      "reason": "not AI: Jio Payments Bank cyber fraud report is standard fintech crime news without a specific AI angle."
+    },
+    {
+      "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "6b145269f384",
+      "headline": "US bill would require identity checks to download certain AI models",
+      "category": "policy",
+      "summary": "A bipartisan House bill introduced by Representatives Josh Gottheimer and John Moolenaar would require platforms like Hugging Face and GitHub to verify the identities of users uploading or download certain AI models. Non-compliant platforms could face fines of up to $50,000, while individual users could face penalties up to $10,000.",
+      "url": "https://biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "sources": 4,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "2 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 100.4,
+    "audit": -0.0,
+    "plan": 2.4,
+    "judge": 1.3,
+    "verify and write": 15.6,
+    "videos": 1.9,
+    "tagging": 0.8,
+    "explainers": 0.0,
+    "trackers": 43.8,
+    "claims": 1.9,
+    "model tracker": 0.2,
+    "weekly": -0.0,
+    "builders": 46.3,
+    "top voices": 0.0,
+    "briefing": 1.2,
+    "self-review": 0.0,
+    "photos": 0.2,
+    "stock photos": -0.0,
+    "daily email": -0.0,
+    "alerts": 2.1
+  },
+  "ai_tokens_by_stage": {
+    "plan": 4882,
+    "judge": 4066,
+    "verify and write": 14747,
+    "tagging": 1253,
+    "trackers": 4795,
+    "claims": 3944,
+    "builders": 9305,
+    "briefing": 1704
+  },
+  "fetched": 2256,
+  "fresh": 5,
+  "plan": {
+    "focus": "New US legislation targets AI model downloads with identity checks, while Indian developer metrics reveal core AI architecture trends.",
+    "priorities": [
+      "US bill would require identity checks to download certain AI models (Bipartisan US bill proposing KYC and ID verification for downloading certain AI models impacts developers and platforms.)",
+      "What 1,214 Approach Notes Reveal About How Indian Developers Build AI  (Deep look at 1,214 approach notes shows how Indian developers build production AI apps.)",
+      "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report (Jio Payments Bank cyber fraud report highlights ongoing financial tech security challenges in India.)"
+    ],
+    "thin_areas": [
+      "india",
+      "policy"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "What 1,214 Approach Notes Reveal About How Indian Developers Build AI ",
+      "US bill would require identity checks to download certain AI models"
+    ],
+    "mode": "loop",
+    "steps": 2,
+    "research_budget": 4,
+    "reasoning": "The incoming items feature critical policy developments around AI model access and fascinating local developer trends in India, complemented by security and financial news."
+  },
+  "judged": 5,
+  "kept": 3,
+  "research": {
+    "investigated": 3,
+    "confirmed": 1,
+    "tool_calls": 8
+  },
+  "research_log": [
+    "US bill would require identity checks to download certain AI models: confirmed (searched “US bill identity checks download AI models”; read cryptobriefing.com)",
+    "What 1,214 Approach Notes Reveal About How Indian Developers Build AI : unconfirmed (searched “Code Kitchen 2026 approach notes Indian developers Firestore”; searched “Code Kitchen 2026 1214 Approach Notes Firestore”; searched “Code Kitchen 2026 Analytics India Magazine”)",
+    "A look at a cluster of chip design and testing operations in western M: unconfirmed (searched “Christine Murray Financial Times Mexican server related hardware exports surge past vehicle exports”; searched “Christine Murray Financial Times Mexico chip design testing server exports”; searched “Financial Times Mexico server exports vehicle exports Christine Murray”)"
+  ],
+  "videos": {
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google DeepMind": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Mistral AI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Two Minute Papers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
+  },
+  "tagged": 1,
+  "trackers": "filed 1 stories; updated ai-regulation",
+  "claims": "459 tracked, 449 open, 0 updated this run",
+  "model_tracker": "81 models, 2 changes today",
+  "builders_sources": {
+    "finance-news": "ok (8)",
+    "finance-hn": "ok (0)",
+    "finance-github": "ok (17)",
+    "finance-dev-finance": "ok (3)",
+    "finance-dev-analytics": "ok (1)",
+    "operations-news": "ok (7)",
+    "operations-hn": "ok (2)",
+    "operations-github": "ok (14)",
+    "operations-dev-automation": "ok (5)",
+    "operations-dev-nocode": "ok (1)",
+    "sports-news": "ok (3)",
+    "sports-hn": "ok (14)",
+    "sports-github": "ok (5)",
+    "sports-dev-sports": "ok (0)",
+    "sports-dev-fitness": "ok (0)",
+    "life-news": "ok (5)",
+    "life-hn": "ok (5)",
+    "life-github": "ok (20)",
+    "life-dev-selfimprovement": "ok (0)",
+    "life-dev-learning": "ok (3)",
+    "show-hn": "ok (13)",
+    "github-new": "ok (43)",
+    "hf-spaces": "ok (22)",
+    "product-hunt": "ok (1)",
+    "r-localllama": "failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more i",
+    "r-sideproject": "failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'\nF"
+  },
+  "builders": "picked 10 from 64 candidates (finance 2, operations 2, sports 2, life 2, developer 2); 10 with pictures, 0 with videos",
+  "briefing": "3 themes from 12 stories",
+  "photos": "1 saved, 0 unavailable",
+  "alerts": "4 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":11}",
+  "ai_requests_run": 21,
+  "ai_tokens_run": 44696,
+  "ai_requests_today": 31,
+  "provider_log": []
+}

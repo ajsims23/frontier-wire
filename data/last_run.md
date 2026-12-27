@@ -1,44 +1,51 @@
-## Frontier Wire newsroom run — 2026-12-27T00:51:09+00:00
+## Frontier Wire newsroom run — 2026-12-27T03:51:15+00:00
 
-Fetched 2256 items · fresh 5 · judged 5 · kept 1 · **written 0**
-AI: 10 requests, 23,741 tokens this run · 10 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: weekly 7,830, judge 4,119, videos 3,402, verify and write 2,899, plan 2,296, audit 1,862, self-review 1,333
-Editor-in-chief: Examining the structural shifts in software development and industry practices as AI transforms traditional moats.
-  Priorities: AI brought the end of an era: software moats, old IDEs, middleware lik (Steven Troughton-Smith's commentary on the end of traditional software moats and old IDEs is vital for industry builders and strategists.)
-  Thin areas: models, business
-  Dig deeper: AI brought the end of an era: software moats, old IDEs, middleware lik
-Research agent: investigated 1 stories with 3 tool calls, confirmed 0
-Videos: 5 kept from 5 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 0 new), AI at Meta ok (5 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (12 in feed, 1 new), Hugging Face ok (13 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (11 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (3 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (4 in feed, 0 new), 20VC ok (5 in feed, 0 new)
-Daily self-check: coverage 100% of 6 significant stories; 0 missed, 0 added to this run
-Photos: 0 saved, 0 unavailable
-Alerts: no events
-Claims: 459 tracked, 449 open
-Trackers: filed 0 stories; no tracker changed
-Weekly deep dive: wrote 2026-W52 with 4 shifts
-Model tracker: 81 models, 0 changes today
-Self-review written (see the newsroom issue)
-Time: gather 102s, audit 8s, plan 1s, judge 10s, verify and write 14s, videos 48s, weekly 3s, self-review 2s
+Fetched 2256 items · fresh 5 · judged 5 · kept 3 · **written 1**
+AI: 21 requests, 44,696 tokens this run · 31 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: verify and write 14,747, builders 9,305, plan 4,882, trackers 4,795, judge 4,066, claims 3,944, briefing 1,704, tagging 1,253
+Editor-in-chief: New US legislation targets AI model downloads with identity checks, while Indian developer metrics reveal core AI architecture trends.
+  Priorities: US bill would require identity checks to download certain AI models (Bipartisan US bill proposing KYC and ID verification for downloading certain AI models impacts developers and platforms.); What 1,214 Approach Notes Reveal About How Indian Developers Build AI  (Deep look at 1,214 approach notes shows how Indian developers build production AI apps.); Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report (Jio Payments Bank cyber fraud report highlights ongoing financial tech security challenges in India.)
+  Thin areas: india, policy
+  Dig deeper: What 1,214 Approach Notes Reveal About How Indian Developers Build AI ; US bill would require identity checks to download certain AI models
+Research agent: investigated 3 stories with 8 tool calls, confirmed 1
+Daily briefing: 3 themes from 12 stories
+Videos: no new videos · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
+Builders desk: picked 10 from 64 candidates (finance 2, operations 2, sports 2, life 2, developer 2); 10 with pictures, 0 with videos
+Photos: 1 saved, 0 unavailable
+Alerts: 4 events sent: {"subscribers":6,"sent":0,"queued":11}
+Claims: 459 tracked, 449 open, 0 updated this run
+Trackers: filed 1 stories; updated ai-regulation
+Model tracker: 81 models, 2 changes today
+Tagged 1 stories by sector, region and deal
+Time: gather 100s, plan 2s, judge 1s, verify and write 16s, videos 2s, trackers 44s, claims 2s, builders 46s, briefing 1s, alerts 2s
 
 ### New stories
-- none
+- **policy** — [US bill would require identity checks to download certain AI models](https://biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)  
+  A bipartisan House bill introduced by Representatives Josh Gottheimer and John Moolenaar would require platforms like Hugging Face and GitHub to verify the identities of users uploading or download certain AI models. Non-compliant platforms could face fines of up to $50,000, while individual users could face penalties up to $10,000.  
+  _4 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Project Skymetal: Incrementally Porting Bazel from Java to Rust — not AI: Project Skymetal porting Bazel from Java to Rust has no AI angle.
-- IT Company Rivalries to Watch in AIM Chess League 2027 — score 3: Chess league for IT companies; too minor and adjacent for AI readers.
-- Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026 — score 4: Survey on data science workplace learning and career paths at Indian firms; routine industry survey content.
-- Ethan Mollick: Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Historians… — score 4: Ethan Mollick demonstrates an AI historical experiment (similar to already published map experiments); too minor for a standalone news item.
-- AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine… — could not verify yet after a second try; dropped
+- Ola’s Financial Troubles Are Coming Full Circle — not AI: General financial and loan default troubles at Ola without an AI angle.
+- Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report — not AI: Jio Payments Bank cyber fraud report is standard fintech crime news without a specific AI angle.
+- What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps — could not verify yet; will retry next run
+- A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times) — could not verify yet; will retry next run
 
 </details>
 
+### Sources with problems
+- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
+For more i
+- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
+F
+
 <details><summary>Research agent's work</summary>
 
-- AI brought the end of an era: software moats, old IDEs, middleware lik: unconfirmed (searched “Steven Troughton Smith AI software moats SwiftUI open source”; searched “Steven Troughton-Smith AI end of an era software moats”; searched “High Caffeine Content Steven Troughton Smith AI software industry”)
+- US bill would require identity checks to download certain AI models: confirmed (searched “US bill identity checks download AI models”; read cryptobriefing.com)
+- What 1,214 Approach Notes Reveal About How Indian Developers Build AI : unconfirmed (searched “Code Kitchen 2026 approach notes Indian developers Firestore”; searched “Code Kitchen 2026 1214 Approach Notes Firestore”; searched “Code Kitchen 2026 Analytics India Magazine”)
+- A look at a cluster of chip design and testing operations in western M: unconfirmed (searched “Christine Murray Financial Times Mexican server related hardware exports surge past vehicle exports”; searched “Christine Murray Financial Times Mexico chip design testing server exports”; searched “Financial Times Mexico server exports vehicle exports Christine Murray”)
 
 </details>
 
 ### Notes
-- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: 503 (server busy); trying next model
-- gemini/gemini-3.5-flash: 503 (server busy); trying next model
+- 2 kept item(s) carried over to the next run
