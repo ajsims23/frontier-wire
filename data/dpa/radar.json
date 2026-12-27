@@ -955,15 +955,19 @@
     }
    ],
    "evidence": [
+    "fb952fa776ce",
     "b5d702d24285"
    ],
    "ring": "hold",
    "proposed": "",
    "quadrant": "policy",
    "capability": "governance",
-   "rationale": "Restricts multi-step agents in India; DPA must ensure compliance with tool-use checks and emergency-stop mandates for autonomous systems. Sits in hold as a policy constraint.",
-   "updated": "2026-11-21",
-   "model": "gemini/gemini-flash-lite-latest"
+   "rationale": "Rising AI cyber threats in India demand strict client-data protection and security reviews across DPA pipelines, reinforcing our governance stance.",
+   "updated": "2026-12-27",
+   "model": "gemini/gemini-3.5-flash-lite",
+   "aliases": [
+    "cert-in-cybersecurity-framework"
+   ]
   },
   "glm": {
    "key": "glm",
@@ -4622,45 +4626,46 @@
   "fa0e89bac09a",
   "fa5252ed6842",
   "faf76bba69e5",
+  "fb952fa776ce",
   "fd5091a3049c",
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-26T23:20:57+00:00",
+ "updated_at": "2026-12-27T11:21:05+00:00",
  "takeaways": {
-  "written_at": "2026-12-25T02:21:20+00:00",
-  "sig": "artex:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-consultation-paper-on-ai-agents-and-automated-payments:hold|metr-assessment:hold|skills-sh:hold|skydive:trial",
-  "headline": "New frontier models and coding tools demand strict governance and targeted tests",
+  "written_at": "2026-12-27T11:21:05+00:00",
+  "sig": "artex:hold|cert-in-ai-security-auditing-guidelines:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-consultation-paper-on-ai-agents-and-automated-payments:hold|metr-assessment:hold|skydive:trial",
+  "headline": "Navigating advanced agentic tools, regulatory guardrails, and new frontier models for financial workflows",
   "items": [
    {
-    "title": "Governance and security for developer and extraction tools",
-    "meaning": "Mandatory cloud data retention, IP risks from autonomous agents, and malicious community skills require pausing unverified tools, tightening access controls, and reviewing agreements before testing extraction and coding tools on public data.",
-    "use": "Pause installing unverified community skills and review cloud provider data retention agreements to ensure client data is never exposed on free tools.",
+    "title": "Testing new coding and extraction tools safely",
+    "meaning": "New developer tools, extraction models, and desktop control agents could speed up data pipeline creation, document extraction, and classification, but mandatory data retention requires reviewing cloud agreements.",
+    "use": "Test Claude Code on a standard data pipeline ingestion script using public or synthetic repository data to measure code writing, testing, and merging speed.",
     "items": [
      "claude-code",
      "claude-opus-5-6",
-     "skills-sh"
+     "gemini-decision-2",
+     "skydive"
     ]
    },
    {
-    "title": "Model evaluations for research and quality checks",
-    "meaning": "New frontier models with stronger financial reasoning and low pricing could improve DPA's document classification, quality checks, and multi-step research workflows if tested against existing setups.",
-    "use": "Test Gemini Decision 2 on 100 financial document classification samples using public documents to compare token costs and accuracy against current models.",
+    "title": "Assessing frontier models for financial research",
+    "meaning": "Advanced frontier models with lower costs and stronger financial reasoning could improve multi-step company research, credit analysis, and financial reporting workflows.",
+    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts using public filings to compare cost, speed, and reasoning accuracy against current models.",
     "items": [
      "gpt-6-3-astra",
-     "gpt-6-2-astra",
-     "gemini-decision-2"
+     "gpt-6-2-astra"
     ]
    },
    {
-    "title": "Oversight and compliance for agentic process automation",
-    "meaning": "Proposed rules on agent accountability, autonomous offensive tools, and pipeline sabotage risks mean DPA must maintain human oversight, tight access controls, and policy alignment for agentic workflows.",
-    "use": "Audit internal access controls and perimeter checks on infrastructure housing sensitive investor data to protect against autonomous exploitation tools.",
+    "title": "Hardening security and compliance for agents",
+    "meaning": "Rising offensive AI tools, autonomous agent risks, and new Indian security and agent regulations require strict human oversight, access controls, and compliance reviews.",
+    "use": "Pause unmonitored agent deployments and review internal infrastructure access controls, tool-use checks, and emergency-stop mechanisms to align with CERT-In and MeitY expectations.",
     "items": [
      "artex",
      "metr-assessment",
-     "meity-consultation-paper-on-ai-agents-and-automated-payments",
-     "skydive"
+     "cert-in-ai-security-auditing-guidelines",
+     "meity-consultation-paper-on-ai-agents-and-automated-payments"
     ]
    }
   ],
