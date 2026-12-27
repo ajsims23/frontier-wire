@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-26T21:51:04+00:00",
+  "started_at": "2026-12-27T00:51:09+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -18,7 +18,7 @@
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)",
-    "mistral-news": "ok (1)",
+    "mistral-news": "ok (0)",
     "hf-models": "ok (56)",
     "arxiv": "ok (40)",
     "hf-papers": "ok (14)",
@@ -44,103 +44,90 @@
   },
   "dropped": [
     {
-      "title": "Is Mistral AI (Le Chat) Down? Company Status Page Reports Degraded Performance",
-      "reason": "not AI: Service status report for Mistral AI, not a news story."
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "reason": "not AI: Project Skymetal porting Bazel from Java to Rust has no AI angle."
+    },
+    {
+      "title": "IT Company Rivalries to Watch in AIM Chess League 2027",
+      "reason": "score 3: Chess league for IT companies; too minor and adjacent for AI readers."
+    },
+    {
+      "title": "Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026",
+      "reason": "score 4: Survey on data science workplace learning and career paths at Indian firms; routine industry survey content."
+    },
+    {
+      "title": "Ethan Mollick: Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Historians…",
+      "reason": "score 4: Ethan Mollick demonstrates an AI historical experiment (similar to already published map experiments); too minor for a standalone news item."
     },
     {
       "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine…",
-      "reason": "could not verify yet; will retry next run"
-    },
-    {
-      "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
       "reason": "could not verify yet after a second try; dropped"
     }
   ],
-  "written": [
-    {
-      "id": "2dd5cb59a388",
-      "headline": "Superintelligence 1 releases 72.9M reasoning language model",
-      "category": "models",
-      "summary": "Superintelligence 1 released a 72.9-million-parameter language model trained on 20 billion tokens. The model achieves state-of-the-art performance for sub-100M models on math and science reasoning benchmarks.",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "sources": 2,
-      "quotes": 0
-    }
-  ],
-  "notes": [
-    "1 kept item(s) carried over to the next run"
-  ],
+  "written": [],
+  "notes": [],
   "mode": "full",
   "timings": {
-    "gather": 110.2,
-    "audit": 0.0,
-    "plan": 4.0,
-    "judge": 1.5,
-    "verify and write": 61.1,
-    "videos": 5.5,
-    "tagging": 1.1,
+    "gather": 102.5,
+    "audit": 8.5,
+    "plan": 1.0,
+    "judge": 10.4,
+    "verify and write": 14.1,
+    "videos": 48.1,
+    "tagging": 0.0,
     "explainers": 0.0,
-    "trackers": 1.8,
-    "claims": 4.2,
-    "model tracker": 0.1,
-    "weekly": -0.0,
+    "trackers": 0.0,
+    "claims": 0.0,
+    "model tracker": 0.2,
+    "weekly": 3.1,
     "builders": -0.0,
     "top voices": -0.0,
-    "briefing": 2.8,
-    "self-review": -0.0,
-    "photos": 0.1,
+    "briefing": -0.0,
+    "self-review": 1.8,
+    "photos": 0.0,
     "stock photos": 0.0,
     "daily email": 0.0,
-    "alerts": 4.6
+    "alerts": 0.0
   },
   "ai_tokens_by_stage": {
-    "plan": 8537,
-    "judge": 4203,
-    "verify and write": 15741,
-    "videos": 3243,
-    "tagging": 1222,
-    "trackers": 4969,
-    "claims": 3912,
-    "briefing": 3348
+    "audit": 1862,
+    "plan": 2296,
+    "judge": 4119,
+    "verify and write": 2899,
+    "videos": 3402,
+    "weekly": 7830,
+    "self-review": 1333
   },
-  "fetched": 2257,
+  "fetched": 2256,
   "fresh": 5,
+  "audit": "coverage 100% of 6 significant stories; 0 missed, 0 added to this run",
   "plan": {
-    "focus": "New frontier reasoning models under 100M parameters challenge legacy software paradigms as India's enterprise AI market expands rapidly.",
+    "focus": "Examining the structural shifts in software development and industry practices as AI transforms traditional moats.",
     "priorities": [
-      "Superintelligence 1: 72.9M SOTA frontier reasoning language model (Superintelligence 1 claims SOTA reasoning in a 72.9M parameter model outperforming much larger legacy models.)",
-      "AI brought the end of an era: software moats, old IDEs, middleware lik (Steven Troughton-Smith argues AI marks the end of traditional software moats, IDEs, and middleware.)",
-      "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030 (India's enterprise AI market is projected to grow 6.5x to $71B by 2030, showing massive structural adoption.)",
-      "North Korean crypto hacks are reportedly powered by AI and social engi (North Korean crypto operations continue leveraging AI and social engineering at scale.)"
+      "AI brought the end of an era: software moats, old IDEs, middleware lik (Steven Troughton-Smith's commentary on the end of traditional software moats and old IDEs is vital for industry builders and strategists.)"
     ],
     "thin_areas": [
       "models",
-      "india"
+      "business"
     ],
-    "searches": [
-      "Superintelligence 1 model 72.9M: 0 new"
-    ],
+    "searches": [],
     "dig_deeper": [
-      "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "AI brought the end of an era: software moats, old IDEs, middleware lik",
-      "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030"
+      "AI brought the end of an era: software moats, old IDEs, middleware lik"
     ],
     "mode": "loop",
-    "steps": 3,
-    "research_budget": 3,
-    "reasoning": "Today's incoming items bring a compelling mix of breakthrough small-model releases, software industry commentary on the end of traditional moats, and massive enterprise adoption projections in India."
+    "steps": 1,
+    "research_budget": 2,
+    "reasoning": "Today's incoming items bring key industry commentary on software development shifts, complementing our active coverage without needing further searches."
   },
   "judged": 5,
-  "kept": 3,
+  "kept": 1,
   "research": {
-    "investigated": 3,
-    "confirmed": 1,
-    "tool_calls": 9
+    "investigated": 1,
+    "confirmed": 0,
+    "tool_calls": 3
   },
   "research_log": [
-    "Superintelligence 1: 72.9M SOTA frontier reasoning language model: confirmed (searched “Superintelligence 1 72.9M”; searched “Superintelligence 1 model 72.9M”; read huggingface.co)",
-    "AI brought the end of an era: software moats, old IDEs, middleware lik: unconfirmed (searched “Steven Troughton Smith AI brought the end of an era software moats”; searched “Steven Troughton Smith AI end of an era software moats SwiftUI”; searched “Steven Troughton Smith High Caffeine Content AI”)",
-    "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030: unconfirmed (searched “India Enterprise AI Market 71 Bn 2030”; searched “\"Indias enterprise AI market set to grow 6.5x\"”; read msn.com)"
+    "AI brought the end of an era: software moats, old IDEs, middleware lik: unconfirmed (searched “Steven Troughton Smith AI software moats SwiftUI open source”; searched “Steven Troughton-Smith AI end of an era software moats”; searched “High Caffeine Content Steven Troughton Smith AI software industry”)"
   ],
   "videos": {
     "OpenAI": "ok (12 in feed, 0 new)",
@@ -158,7 +145,7 @@
     "Lex Fridman": "ok (15 in feed, 1 new)",
     "Dwarkesh Patel": "ok (15 in feed, 0 new)",
     "No Priors": "ok (6 in feed, 0 new)",
-    "Latent Space": "ok (15 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
     "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
     "a16z": "ok (15 in feed, 0 new)",
     "Big Technology Podcast": "ok (14 in feed, 0 new)",
@@ -167,17 +154,20 @@
     "Lenny's Podcast": "ok (4 in feed, 0 new)",
     "20VC": "ok (5 in feed, 0 new)"
   },
-  "videos_kept": "4 kept from 4 new",
-  "tagged": 1,
-  "trackers": "filed 1 stories; updated frontier-race",
-  "claims": "459 tracked, 449 open, 0 updated this run",
-  "model_tracker": "81 models, 16 changes today",
-  "briefing": "4 themes from 14 stories",
-  "india_briefing": "4 themes from 7 stories",
-  "photos": "1 saved, 0 unavailable",
-  "alerts": "22 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":12}",
-  "ai_requests_run": 25,
-  "ai_tokens_run": 45175,
-  "ai_requests_today": 176,
-  "provider_log": []
+  "videos_kept": "5 kept from 5 new",
+  "trackers": "filed 0 stories; no tracker changed",
+  "claims": "459 tracked, 449 open",
+  "model_tracker": "81 models, 0 changes today",
+  "weekly": "wrote 2026-W52 with 4 shifts",
+  "self_review": "18 lines written to data/self_review.md",
+  "photos": "0 saved, 0 unavailable",
+  "alerts": "no events",
+  "ai_requests_run": 10,
+  "ai_tokens_run": 23741,
+  "ai_requests_today": 10,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash: 503 (server busy); trying next model"
+  ]
 }
