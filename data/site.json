@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:51:13+00:00",
+  "updated_at": "2026-12-27T14:50:47+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "ARC-AGI-3 is a set of puzzle games created by researcher François Chollet to test the problem-solving skills of AI agents. High scores on this benchmark rose from 0.5% in March to 100% with the release of GPT-6 Astra.",
@@ -99,6 +99,86 @@
     }
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Google DeepMind is updating its policies to explicitly ban using Gemini to undermine widely used cryptography. The lab is also deploying technical safeguards on its Carbon and Neon models to block requests aimed at weakening cryptographic security.",
+        "terms": [
+          {
+            "term": "Cryptanalysis",
+            "meaning": "The study of analyzing information systems to study the hidden aspects of cryptographic systems, including breaking ciphers."
+          },
+          {
+            "term": "Post-quantum encryption",
+            "meaning": "Encryption methods designed to be secure against a cryptanalytically capable quantum computer."
+          },
+          {
+            "term": "AlphaProof Code",
+            "meaning": "A formal verification system used by Google DeepMind."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers can still use Gemini to port code to post-quantum cryptography and perform defensive security work.",
+        "business": "Google DeepMind is updating its Prohibited Use Policy and rolling out new safeguards to prevent Gemini from being used to break widely used cryptographic schemes.",
+        "investors": "Google DeepMind is aligning its security practices with government advisories by restricting model use for cryptanalysis and accelerating the transition to post-quantum encryption."
+      },
+      "id": "0f1ee0be9447",
+      "headline": "Google DeepMind adds Gemini safeguards to block cryptanalysis misuse",
+      "summary": "Google DeepMind updated its Generative AI Prohibited Use Policy and rolled out safeguards on its Gemini models to prevent them from being used to break widespread cryptographic schemes. The measures follow a December advisory from U.S. agencies urging an accelerated migration to post-quantum encryption.",
+      "why_it_matters": "The policy update and model guardrails represent an effort by AI labs to address the accelerated risk of AI-assisted cryptanalysis following government warnings about quantum and AI threats to internet security.",
+      "category": "safety",
+      "lab": "Google DeepMind",
+      "model_name": "Carbon and Neon",
+      "model_type": "Language",
+      "tags": [
+        "Gemini",
+        "cryptography",
+        "security",
+        "safeguards",
+        "Google DeepMind"
+      ],
+      "quotes": [],
+      "score": 7,
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source_id": "deepmind",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "publisher": "Google DeepMind",
+          "title": "Dedicated cryptanalysis safeguards for Gemini"
+        }
+      ],
+      "research": null,
+      "editor": null,
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "created_at": "2026-12-27T14:50:47+00:00",
+      "breaking": true,
+      "thread": "t-d4e4d2eff8bc",
+      "sectors": [
+        "cybersecurity",
+        "software"
+      ],
+      "regions": [
+        "us",
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "December",
+      "trackers": [
+        "frontier-race",
+        "agent-safety"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Developer Simon Willison shared Armin Ronacher's year-end review discussing agentic engineering and the current state of AI. The commentary notes that while open source communities fought for freely available software, large language models are now trained on open information before companies restrict access behind them.",
@@ -6465,118 +6545,6 @@
         "ai-infrastructure"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "India’s data centre stock has expanded from 375 MW in 2020 to about 1,800 MW today, but the electricity grid will need to supply over 26 GW by FY32. Because many sites are in water‑scarce regions, cooling methods that use water are under pressure, prompting the push for liquid‑cooling technologies that recycle water.",
-        "terms": [
-          {
-            "term": "Power usage effectiveness (PUE)",
-            "meaning": "A metric that measures how efficiently a data centre uses electricity, calculated as total facility power divided by IT equipment power."
-          },
-          {
-            "term": "Water usage effectiveness (WUE)",
-            "meaning": "A metric that quantifies the amount of water used per unit of IT equipment power in a data centre."
-          },
-          {
-            "term": "Closed‑loop cooling",
-            "meaning": "A cooling system that recirculates the same water or coolant without consuming fresh water."
-          }
-        ],
-        "watch_next": [
-          "CoreWeave and AdaniConneX plan to bring 240 MW of capacity online in Navi Mumbai by mid‑2028, with an option to double to 480 MW.",
-          "The Indian government is preparing a dedicated data‑centre policy, announced by the minister of state for electronics and IT, with rollout timing not yet disclosed."
-        ]
-      },
-      "audiences": {
-        "builders": "The surge in capacity and adoption of liquid‑cooling technologies creates new demand for high‑density hardware and efficient cooling solutions.",
-        "business": "Tax holidays and massive corporate pledges make India attractive, but water‑stress disputes could delay projects."
-      },
-      "id": "65c1de32fbd1",
-      "headline": "India’s AI data centre capacity hits 1,800 MW, but water stress sparks local opposition",
-      "summary": "India’s data centre capacity rose nearly five‑fold to about 1,800 MW, with power demand projected at 26.3 GW by FY32, while residents in Thane protest a 422 MW Amazon facility over water shortages.",
-      "why_it_matters": "The rapid scale‑up highlights how electricity and water constraints could limit AI infrastructure growth and affect investment decisions.",
-      "category": "industry",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [],
-      "quotes": [
-        {
-          "text": "At least why in Thane, next to a residential area, when we are in deficit of water and power?",
-          "speaker": "Jatin Kothare",
-          "speaker_role": "",
-          "source_url": "https://thenextweb.com/news/india-data-centres-water-backlash-amazon-thane"
-        }
-      ],
-      "score": 9,
-      "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
-      "source_id": "aim",
-      "desk": "india",
-      "ai_relevance": "core",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/data-centre-social.jpg",
-      "sources": [
-        {
-          "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
-          "publisher": "Analytics India Magazine",
-          "title": "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom in 2026"
-        },
-        {
-          "url": "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt",
-          "publisher": "Inc42",
-          "title": "India’s Data Centre Capacity Up Nearly 5X Since 2020 To 1,800 MW: Govt"
-        },
-        {
-          "url": "https://thenextweb.com/news/india-data-centres-water-backlash-amazon-thane",
-          "publisher": "The Next Web",
-          "title": "India’s data centre boom meets a backlash over water, FT reports"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "India AI data centre boom 2026 ground water gigawatts GPUs",
-            "found": "10"
-          },
-          {
-            "do": "search",
-            "q": "\"Gigawatts, GPUs, and Groundwater\" India",
-            "found": "0"
-          }
-        ],
-        "note": "The story is an analytical feature piece published by Analytics India Magazine covering India's AI data centre boom, infrastructure expansion, and associated resistance around resource usage (such as ",
-        "added": [
-          "Analytics India Magazine",
-          "The Next Web"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "In-depth analysis of India's AI data centre boom, GPUs, and power/water infrastructure.",
-        "dig": true
-      },
-      "published_at": "2026-12-24T09:18:48+00:00",
-      "created_at": "2026-12-24T09:51:16+00:00",
-      "thread": "t-101d75113a69",
-      "trackers": [
-        "india-ai",
-        "ai-infrastructure"
-      ],
-      "photo_local": true,
-      "sectors": [
-        "energy"
-      ],
-      "regions": [
-        "india"
-      ],
-      "deal": null,
-      "relevance": {},
-      "cover": "1,800 MW"
     }
   ],
   "voices": [
@@ -7017,6 +6985,41 @@
   },
   "threads": [
     {
+      "id": "t-d4e4d2eff8bc",
+      "title": "Google DeepMind Gemini Titanium cybersecurity model rollout",
+      "updated_at": "2026-12-27T14:50:31+00:00",
+      "stories": [
+        {
+          "id": "0f1ee0be9447",
+          "headline": "Google DeepMind adds Gemini safeguards to block cryptanalysis misuse",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "published_at": "2026-12-27T14:50:31+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "49d584645d79",
+          "headline": "Microsoft reports AI agents let hackers run cheap multi‑target attacks",
+          "url": "https://techmeme.com/261224/p9",
+          "published_at": "2026-12-24T07:25:03+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "05b4320b4b5f",
+          "headline": "Google DeepMind publishes blog post on securing the future of AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "published_at": "2026-12-22T14:02:46+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "23695ecd0b83",
+          "headline": "Google DeepMind launches Gemini Titanium cybersecurity model for vetted partners",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "published_at": "2026-12-16T16:00:35+00:00",
+          "category": "models"
+        }
+      ]
+    },
+    {
       "id": "t-6184d311615c",
       "title": "US banks and third-party AI financial agents",
       "updated_at": "2026-12-26T09:55:40+00:00",
@@ -7076,146 +7079,6 @@
           "url": "https://arxiv.org/abs/2612.36143",
           "published_at": "2026-12-22T02:29:01+00:00",
           "category": "research"
-        }
-      ]
-    },
-    {
-      "id": "t-c4b96abe3e96",
-      "title": "Ethan Mollick research and AI model analysis",
-      "updated_at": "2026-12-26T06:02:04.852000+00:00",
-      "stories": [
-        {
-          "id": "679f90de32f7",
-          "headline": "Ethan Mollick shares Josh Gans insights on AI-written papers",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
-          "published_at": "2026-12-26T06:02:04.852000+00:00",
-          "category": "research"
-        },
-        {
-          "id": "3c7ab4da99d9",
-          "headline": "Ethan Mollick shares AI-generated map revealing historical road patterns",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5gp5tjkws26",
-          "published_at": "2026-12-24T18:21:44.237000+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "faf10e45c482",
-          "headline": "Mollick: AI demos that grab attention are 3D models and games",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
-          "published_at": "2026-12-22T05:59:40.978000+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "64078678f935",
-          "headline": "Ethan Mollick highlights persistent theory-of-mind limits in AI writing",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
-          "published_at": "2026-12-21T22:22:50.468000+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "a4e1dcf22e4a",
-          "headline": "Users post viral clips turning GPT-6.3 Astra into surveillance tool",
-          "url": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-          "published_at": "2026-12-17T18:53:08+00:00",
-          "category": "models"
-        },
-        {
-          "id": "a20cf8416d84",
-          "headline": "Tsinghua researcher uses GPT-6.3 Astra to target encryption math",
-          "url": "https://techmeme.com/261217/p20",
-          "published_at": "2026-12-17T11:15:04+00:00",
-          "category": "research"
-        },
-        {
-          "id": "f9fc4e764801",
-          "headline": "OpenAI launches GPT-6.3 Astra with direct motion and audio perception",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n",
-          "published_at": "2026-12-14T03:50:51.661000+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "28e5a38e86b9",
-          "headline": "Ethan Mollick uses GPT-6.3 Astra to map AI industry transformations",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f",
-          "published_at": "2026-12-13T21:07:11.516000+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "8176e92ea46f",
-          "headline": "OpenAI releases GPT-6.3 Astra model",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "published_at": "2026-12-11T21:12:51+00:00",
-          "category": "models"
-        },
-        {
-          "id": "1e0e00092e48",
-          "headline": "OpenAI releases GPT-6.3 Astra with native audio-video perception",
-          "url": "https://techmeme.com/261211/p29",
-          "published_at": "2026-12-11T20:55:02+00:00",
-          "category": "models"
-        },
-        {
-          "id": "a7a948e138df",
-          "headline": "OpenAI discusses data center lease with SB Energy for Jalapeno chips",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-eyes-sb-energy-data-center-for-jalapeno-ai-chips/articleshow/136356210.cms",
-          "published_at": "2026-12-02T03:01:54+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "9bd2ef8866d4",
-          "headline": "OpenAI's GPT-6 Astra and GPT-6.2 Astra solve AISI Zero Energy cyber range",
-          "url": "https://techmeme.com/261201/p37",
-          "published_at": "2026-12-01T18:00:44+00:00",
-          "category": "safety"
-        },
-        {
-          "id": "244a3e8cb4f1",
-          "headline": "OpenAI fixes billing error, usage limits hit 40% faster on Astra, 25% faster on Sol",
-          "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-          "published_at": "2026-11-26T03:36:58+00:00",
-          "category": "models"
-        },
-        {
-          "id": "7f000726c1b3",
-          "headline": "OpenAI begins rolling out merged ChatGPT Chat and Work tabs with shared usage meter",
-          "url": "https://techmeme.com/261125/p46",
-          "published_at": "2026-11-26T02:55:02+00:00",
-          "category": "models"
-        },
-        {
-          "id": "f3aa9260f109",
-          "headline": "Amateur astronomers use Codex and Astra to search public telescope data for exoplanets",
-          "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-          "published_at": "2026-11-24T11:00:00+00:00",
-          "category": "models"
-        },
-        {
-          "id": "53f2a14376dd",
-          "headline": "OpenAI details Codex sandbox security and execution controls",
-          "url": "https://openai.com/index/inside-the-codex-sandbox",
-          "published_at": "2026-11-18T08:00:00+00:00",
-          "category": "models"
-        },
-        {
-          "id": "25f8ab73ccc5",
-          "headline": "OpenAI releases GPT-6.2 Astra and Sol models with benchmark gains",
-          "url": "https://techmeme.com/261117/p57",
-          "published_at": "2026-11-17T21:45:02+00:00",
-          "category": "models"
-        },
-        {
-          "id": "5b059524c340",
-          "headline": "Ethan Mollick shares pre-launch experience with GPT-6.2 Astra",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n2joens5t22x",
-          "published_at": "2026-11-17T18:30:03.697000+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "549a77347d5e",
-          "headline": "OpenAI releases GPT-6.2 Astra and Sol for ChatGPT Work and Codex",
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-          "published_at": "2026-11-17T17:45:00+00:00",
-          "category": "models"
         }
       ]
     }
@@ -7789,7 +7652,7 @@
     }
   ],
   "stats": {
-    "stories_this_month": 788,
+    "stories_this_month": 789,
     "model_releases_this_month": 114,
     "labs_tracked": 71
   }
