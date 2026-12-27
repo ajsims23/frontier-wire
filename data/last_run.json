@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-27T14:50:47+00:00",
+  "started_at": "2026-12-27T15:51:16+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,51 +17,272 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (56)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (15)",
+    "gdelt": "ok (16)",
+    "hn": "ok (9)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (4) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
   },
-  "dropped": [],
-  "written": [
+  "dropped": [
     {
-      "id": "0f1ee0be9447",
-      "headline": "Google DeepMind adds Gemini safeguards to block cryptanalysis misuse",
-      "category": "safety",
-      "summary": "Google DeepMind updated its Generative AI Prohibited Use Policy and rolled out safeguards on its Gemini models to prevent them from being used to break widespread cryptographic schemes. The measures follow a December advisory from U.S. agencies urging an accelerated migration to post-quantum encryption.",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "sources": 1,
-      "quotes": 0
+      "title": "When AI joins the toy box , how safe is it for children ?",
+      "reason": "score 4: General safety discussion around AI toys without specific technical or industry news."
+    },
+    {
+      "title": "2026 was the year AI finally became a PR disaster for brands",
+      "reason": "duplicate of a5e188dec13e"
+    },
+    {
+      "title": "Arbitration Law Reform : When Artificial Intelligence Fabricates Justice - By Fransiscus Nanga Roka",
+      "reason": "score 3: Opinion piece on arbitration law and AI hallucination risks."
+    },
+    {
+      "title": "OPINION | On being human as AI takes over : A reading list – news24",
+      "reason": "score 3: General reading list and opinion on human identity in the era of AI."
+    },
+    {
+      "title": "The Revenue Rocket Stalls : Anthropic $2 . 1 Trillion Bet Faces a Year - End Reality Check – The Cherry Creek News",
+      "reason": "score 4: Speculative commentary on Anthropic valuation and revenue milestones."
+    },
+    {
+      "title": "AI art theft : the digital robbery putting artists at risk",
+      "reason": "score 3: General commentary on copyright and art theft, lacking fresh news or significant depth for technical readers."
+    },
+    {
+      "title": "What Ghana AI plans can learn from computing pioneers – Ghanamma . com",
+      "reason": "score 3: Generic opinion piece on national AI strategy without significant new announcements."
+    },
+    {
+      "title": "Egypt Deploys Artificial Intelligence to Protect Nile River",
+      "reason": "score 4: Application of sensors and environmental monitoring, marginally AI-relevant."
+    },
+    {
+      "title": "1 Artificial Intelligence ( AI ) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
+      "reason": "score 4: Stock picking listicle and financial commentary."
+    },
+    {
+      "title": "How AI helps identify canola - killing clubroot strains in days instead of months",
+      "reason": "score 5: Interesting applied science use case, but too incremental and localized for frontier AI readers."
+    },
+    {
+      "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+      "reason": "not AI: General startup IPO outlook for the coming year, not specifically focused on AI."
+    },
+    {
+      "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+      "reason": "score 5: General feature overview of video search startups without specific groundbreaking news."
+    },
+    {
+      "title": "WhatsApp quantum safe messaging: Could future hackers break into your private chats? Here’s Meta’s plan",
+      "reason": "score 4: Quantum encryption update for WhatsApp, security-focused rather than core AI."
+    },
+    {
+      "title": "Multimodal AI is emerging as an important technology, says expert",
+      "reason": "score 3: Vague commentary on multimodal AI without substantial news or data."
+    },
+    {
+      "title": "AI-driven Cyber Attacks Cut Across Sectors in 2026",
+      "reason": "duplicate of fb952fa776ce"
+    },
+    {
+      "title": "Foreign investments, NBFC consolidation and AI to reshape India's financial sector in 2027: Equirus",
+      "reason": "score 4: Broad financial sector forecast mentioning AI alongside NBFCs and foreign investments."
+    },
+    {
+      "title": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Four US States Use Elon Musk and Mark Zuckerberg Own AI Warnings in Lawsuit Against Nine Tech Companies",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "OpenAI Gives ChatGPT the Ability to Build Interactive Answers",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "b6d3dcb7b0d9",
+      "headline": "Elon Musk reveals Grok 4.8 1.8T looped model and 3.6T AI training plan",
+      "category": "models",
+      "summary": "Elon Musk announced that the upcoming Grok 4.8 chatbot release will use a 1.8-trillion-parameter looped model, which achieved a 56.8 score on the Artificial Analysis Intelligence Index in internal tests. Additionally, xAI has begun training a larger 3.6-trillion-parameter looped model on Nvidia GB300 chips.",
+      "url": "https://livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html",
+      "sources": 3,
+      "quotes": 2
+    },
+    {
+      "id": "1ac3745ea724",
+      "headline": "OpenAI publishes preprints and Lean files claiming proof for strong Birch and Swinnerton-Dyer conjecture",
+      "category": "research",
+      "summary": "OpenAI published eight preprints and approximately 23,600 Lean files on GitHub claiming a proof for the stronger form of the Birch and Swinnerton-Dyer conjecture. Independent verification by external mathematicians remains pending.",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "81bd6d82fd4a",
+      "headline": "India's $315-bn IT industry faces AI disruption and slow growth in 2027",
+      "category": "industry",
+      "summary": "India's $315-billion technology sector enters 2027 facing AI-driven automation of traditional software tasks alongside cautious client spending and restrictive US immigration policies. Major firms reported low single-digit quarterly revenue growth and adjusted their financial guidance accordingly.",
+      "url": "https://tribuneindia.com/news/business/indias-usd-315-bn-it-industry-faces-ai-led-disruption-in-2027-as-growth-slows-visa-curbs-raise-costs",
+      "sources": 4,
+      "quotes": 0
+    },
+    {
+      "id": "f99921269efe",
+      "headline": "Gulf nations face tighter US chip controls and security threats",
+      "category": "policy",
+      "summary": "Gulf nations face tighter U.S. chip controls and security concerns following Iranian strikes. The developments threaten artificial intelligence ambitions in the United Arab Emirates and other countries in the region.",
+      "url": "https://techmeme.com/261227/p8",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "71b339a1b106",
+      "headline": "Fed bet on AI company Cohere raises red flags among some critics",
+      "category": "industry",
+      "summary": "The Canadian government is investing up to $1.6 billion in artificial intelligence company Cohere to boost digital sovereignty. Critics, including former BlackBerry chief executive Jim Balsillie, have raised concerns over the lack of transparency regarding the deal's valuation and terms.",
+      "url": "https://globalnews.ca/news/12207628/canada-cohere-investment-concerns",
+      "sources": 2,
+      "quotes": 2
+    }
+  ],
+  "notes": [
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "3 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 12.5,
-    "judge": 0.8,
-    "verify and write": 6.3,
-    "tagging": 3.9,
-    "trackers": 6.7,
-    "photos": 0.1,
-    "stock photos": 0.0,
-    "alerts": 4.8
+    "gather": 155.5,
+    "audit": -0.0,
+    "plan": 1.3,
+    "judge": 16.8,
+    "verify and write": 84.8,
+    "videos": 7.2,
+    "tagging": 6.3,
+    "explainers": 0.0,
+    "trackers": 11.7,
+    "claims": 4.3,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 5.5,
+    "self-review": 0.0,
+    "photos": 0.4,
+    "stock photos": 1.2,
+    "daily email": -0.0,
+    "alerts": 9.6
   },
   "ai_tokens_by_stage": {
-    "judge": 3214,
-    "verify and write": 3172,
-    "tagging": 1225,
-    "trackers": 9129
+    "plan": 3498,
+    "judge": 14022,
+    "verify and write": 37963,
+    "videos": 3421,
+    "tagging": 2366,
+    "trackers": 14533,
+    "claims": 4194,
+    "briefing": 3241
   },
-  "fetched": 1764,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 1,
-  "threads": [
-    "Google DeepMind Gemini Titanium cybersecurity model rollout: Google DeepMind adds Gemini safeguards to block cryptanalysi"
+  "fetched": 2273,
+  "fresh": 25,
+  "plan": {
+    "focus": "Global chip controls, enterprise AI adoption in Indian IT, and Elon Musk's Grok 4.8 shape the strategy landscape.",
+    "priorities": [
+      "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says trainin (Elon Musk reveals Grok 4.8 upgrade and a massive 3.6T AI model training plan.)",
+      "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of (Indian IT sector adapts to OpenAI and Anthropic eating into core business models.)",
+      "Gulf nations, weighing underground data centers and anti-drone tech af (Gulf nations face tighter US chip controls and infrastructure security threats.)",
+      "math / preprints / The - strong - Birch - and - Swinnerton - Dyer - co (OpenAI math preprint tackles the Birch and Swinnerton-Dyer conjecture for elliptic curves.)",
+      "India USD 315 - bn IT industry faces AI - led disruption in 2027 as gr (India's $315bn IT industry faces AI disruption and visa curbs in 2027.)"
+    ],
+    "thin_areas": [
+      "india",
+      "business"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says trainin",
+      "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of",
+      "Gulf nations, weighing underground data centers and anti-drone tech af"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "We focus on foundational model updates, major geopolitical chip control developments affecting AI infrastructure, and significant structural shifts in the Indian IT sector."
+  },
+  "judged": 24,
+  "kept": 8,
+  "research": {
+    "investigated": 4,
+    "confirmed": 4,
+    "tool_calls": 9
+  },
+  "research_log": [
+    "Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says trainin: confirmed (searched “Elon Musk Grok 4.8 3.6T AI model”; read cryptobriefing.com; read thenews.com.pk)",
+    "math / preprints / The - strong - Birch - and - Swinnerton - Dyer - co: confirmed (searched “openai math preprints Birch and Swinnerton Dyer conjecture”; read cryptobriefing.com)",
+    "India USD 315 - bn IT industry faces AI - led disruption in 2027 as gr: confirmed (searched “India IT industry AI disruption 2027 growth slows visa curbs”; read indiatimes.com)",
+    "Gulf nations, weighing underground data centers and anti-drone tech af: confirmed (searched “Gulf nations underground data centers US chip controls NYT Humza Jilani”; read nytimes.com)"
   ],
-  "tagged": 1,
-  "trackers": "filed 2 stories; updated frontier-race, agent-safety",
-  "photos": "1 saved, 0 unavailable",
-  "alerts": "14 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":12}",
-  "ai_requests_run": 7,
-  "ai_tokens_run": 16740,
-  "ai_requests_today": 122,
+  "threads": [
+    "OpenAI claims proofs for Birch and Swinnerton-Dyer conjectur: OpenAI publishes preprints and Lean files claiming proof for"
+  ],
+  "videos": {
+    "OpenAI": "ok (12 in feed, 0 new)",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "Google for Developers": "ok (12 in feed, 0 new)",
+    "AI at Meta": "ok (4 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "NVIDIA": "ok (12 in feed, 2 new)",
+    "Hugging Face": "ok (13 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (11 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
+    "No Priors": "ok (6 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 0 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (14 in feed, 0 new)",
+    "Hard Fork": "ok (3 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "5 kept from 5 new",
+  "tagged": 5,
+  "trackers": "filed 4 stories; updated frontier-race, india-ai, ai-money",
+  "claims": "460 tracked, 450 open, 0 updated this run",
+  "model_tracker": "81 models, 10 changes today",
+  "briefing": "3 themes from 17 stories",
+  "india_briefing": "3 themes from 4 stories",
+  "photos": "4 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "21 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":35}",
+  "ai_requests_run": 33,
+  "ai_tokens_run": 83238,
+  "ai_requests_today": 155,
   "provider_log": []
 }
