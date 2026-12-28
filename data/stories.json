@@ -1,6 +1,359 @@
 [
   {
     "explainer": {
+      "what_it_means": "Perplexity measures how surprised an AI model is by the next word in a text, serving as an indicator of underlying intelligence during its initial training phase. OpenAI has proposed using this metric as a shared speed limit for AI labs to pause development until safety and interpretability tools improve. However, researchers have found that models with very different reasoning skills can finish pretraining with identical perplexity scores.",
+      "terms": [
+        {
+          "term": "Perplexity",
+          "meaning": "A metric tracking how well an AI model predicts what comes next in a passage of text, where lower scores mean better predictions."
+        },
+        {
+          "term": "Pretraining",
+          "meaning": "The initial training phase where a model absorbs massive amounts of text to learn language patterns."
+        },
+        {
+          "term": "Post-training",
+          "meaning": "Subsequent refinement phases where models are tuned for reasoning, coding, and math tasks."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Frontier labs are discussing using perplexity scores as a shared pretraining boundary, while current evaluations show models with different reasoning capacities can share the same score.",
+      "business": "OpenAI and Anthropic published internal pretraining data and are looking for ways to establish collective limits on the pace of AI research.",
+      "investors": "Leading AI labs are exploring coordinated industry standards to pace frontier model development before safety and monitoring tools catch up."
+    },
+    "id": "0b23b08d87a7",
+    "headline": "OpenAI proposes perplexity as a shared safety limit for AI research",
+    "summary": "OpenAI Chief Scientist Jakub Pachocki proposed using perplexity scores as a universal standard to pace frontier AI development and set shared safety limits. An analysis by evaluation group METR found that GPT-4o and o1 finished pretraining with the same log-perplexity score despite differing reasoning skills.",
+    "why_it_matters": "The proposal highlights a growing tension among leading labs trying to coordinate industry-wide speed limits while relying on a metric that currently fails to capture post-training reasoning gains.",
+    "category": "research",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "OpenAI",
+      "Perplexity",
+      "AI Safety",
+      "Pretraining",
+      "METR"
+    ],
+    "quotes": [
+      {
+        "text": "We decided to provide more transparency into pretraining progress at OpenAI for the sake of moving toward shared safety bars. In “Perplexity and Intelligence” I argue for common limits based on perplexity and other measurements, with progress beyond them gated on our ability to understand AI behavior.",
+        "speaker": "Jakub Pachocki",
+        "speaker_role": "Chief Scientist",
+        "source_url": "https://betanews.com/article/openai-perplexity-limits-frontier-ai"
+      }
+    ],
+    "score": 8,
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+    "source_id": "techcrunch-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+        "publisher": "TechCrunch AI",
+        "title": "Can a word-guessing game keep AI under control?"
+      },
+      {
+        "url": "https://cryptobriefing.com/openai-perplexity-ai-speed-limit-blind-spots",
+        "publisher": "Crypto Briefing",
+        "title": "OpenAI wants perplexity to pace AI development, but researchers see blind spots"
+      },
+      {
+        "url": "https://betanews.com/article/openai-perplexity-limits-frontier-ai",
+        "publisher": "BetaNews",
+        "title": "OpenAI wants rival labs to agree on shared perplexity limits for AI"
+      },
+      {
+        "url": "https://pymnts.com/news/artificial-intelligence/2026/openai-pitches-perplexity-score-to-set-ai-safety-limits",
+        "publisher": "pymnts",
+        "title": "OpenAI Pitches Perplexity Score to Set AI Safety Limits"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 2,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "OpenAI Perplexity word guessing game AI speed limit",
+          "found": "7"
+        },
+        {
+          "do": "read",
+          "site": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+        },
+        {
+          "do": "read",
+          "site": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/openai-perplexity-ai-speed-limit-blind-spots"
+        }
+      ],
+      "note": "Multiple reputable outlets (TechCrunch, Crypto Briefing, BetaNews, PYMNTS) report on OpenAI's proposal to use perplexity scores as a speed limit for frontier AI development, and discuss the blind spot",
+      "added": [
+        "Crypto Briefing",
+        "BetaNews",
+        "pymnts"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Examines the growing debate around perplexity as a potential governance metric for frontier AI model scaling and safety.",
+      "dig": true
+    },
+    "published_at": "2026-12-28T21:27:00+00:00",
+    "created_at": "2026-12-28T21:51:14+00:00",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 2
+    },
+    "cover": "GPT-4o",
+    "trackers": [
+      "frontier-race",
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "AI startup founders often worry that major labs like OpenAI and Anthropic will build competing products and destroy their businesses. However, industry leaders note that startups can still succeed by focusing narrowly on specific user needs and executing better than larger incumbents.",
+      "terms": [
+        {
+          "term": "Blast radius",
+          "meaning": "The physical or strategic range within which a major competitor's actions can destroy smaller businesses."
+        },
+        {
+          "term": "Niche",
+          "meaning": "A market segment focusing on a specific, specialized group of customers or needs rather than a broad audience."
+        },
+        {
+          "term": "Differentiated product",
+          "meaning": "A product or feature that has unique qualities distinguishing it from competitors."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Startups can succeed against AI labs by maintaining a singular focus, building differentiated products for niche users, and assembling top-tier teams, rather than avoiding lab territory entirely.",
+      "business": "AI startup founders must assess whether they have a genuine competitive advantage when operating in markets targeted by major labs like OpenAI and Anthropic.",
+      "investors": "Venture capital firms note that markets are rarely winner-take-all, and startups with strong execution and go-to-market strategies can become major players even in categories prioritized by AI labs."
+    },
+    "id": "85c63f7564c7",
+    "headline": "Lessons for AI founders on competing with major labs",
+    "summary": "Industry leaders shared strategies at TechCrunch Disrupt for AI startups to survive and thrive even when major labs enter their markets. Despite fears of larger companies wiping out smaller competitors, focused startups with strong execution can succeed.",
+    "why_it_matters": "Understanding how startups can survive the expansion of AI labs helps investors and founders identify defensible business models in a rapidly shifting market.",
+    "category": "industry",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "AI startups",
+      "OpenAI",
+      "Anthropic",
+      "TechCrunch Disrupt",
+      "Radical Ventures"
+    ],
+    "quotes": [
+      {
+        "text": "I think if you have the right team and the right strategy, it’s absolutely possible to build successful startups in any category, even if the labs are also doing it",
+        "speaker": "Rob Toews",
+        "speaker_role": "partner at Radical Ventures",
+        "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"
+      },
+      {
+        "text": "It has never been the case that a big incumbent trying to do a million different things is better positioned than a startup that is super focused on one thing",
+        "speaker": "Rob Toews",
+        "speaker_role": "partner at Radical Ventures",
+        "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"
+      }
+    ],
+    "score": 8,
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+    "source_id": "techcrunch-ai",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+        "publisher": "TechCrunch AI",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+      },
+      {
+        "url": "https://msn.com/en-us/technology/tech-companies/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/ar-AA2kv2Ij",
+        "publisher": "TechCrunch on MSN",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 2,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "When OpenAI ships your roadmap 5 lessons for AI founders in 2027",
+          "found": "3"
+        },
+        {
+          "do": "read",
+          "site": "TechCrunch on MSN",
+          "url": "https://msn.com/en-us/technology/tech-companies/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/ar-AA2kv2Ij"
+        },
+        {
+          "do": "read",
+          "site": "TechCrunch",
+          "url": "https://techcrunch.com/2026/09/14/only-at-techcrunch-disrupt-2026-what-happens-when-openai-ships-your-roadmap"
+        }
+      ],
+      "note": "The TechCrunch article covers lessons for AI founders navigating foundation model providers expanding into their markets, originally featured at TechCrunch Disrupt 2026.",
+      "added": [
+        "TechCrunch on MSN",
+        "TechCrunch"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Offers strategic takeaways for AI founders navigating roadmap duplication by frontier lab releases."
+    },
+    "published_at": "2026-12-28T20:33:01+00:00",
+    "created_at": "2026-12-28T21:51:14+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 3
+    },
+    "cover": "TechCrunch",
+    "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Users can describe an app in ChatGPT and view a live, interactive preview in a browser or on mobile without needing to configure Xcode locally. However, actually installing the finished app onto a physical iPhone still requires a Mac running Xcode.",
+      "terms": [
+        {
+          "term": "Codex Cloud",
+          "meaning": "A cloud-based development environment used by OpenAI's coding tool."
+        },
+        {
+          "term": "Xcode",
+          "meaning": "Apple's integrated development environment used for building software for iOS and other Apple platforms."
+        },
+        {
+          "term": "GitHub",
+          "meaning": "A repository hosting service used for software development and version control."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers can prototype iOS apps in ChatGPT and preview them in a browser without setting up Xcode, though installing them still requires a Mac.",
+      "business": "OpenAI expands its cloud coding capabilities to let ChatGPT Plus, Pro, and Business users build and preview iPhone and iPad apps on mobile devices.",
+      "investors": "OpenAI is competing with companies like Google by moving more developer workflows into the cloud."
+    },
+    "id": "e1d9f610b13d",
+    "headline": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+    "summary": "OpenAI has added live iPhone and iPad app previews to Codex Cloud, allowing users to prototype apps in ChatGPT without initial Xcode setup. The feature is available to ChatGPT Plus, Pro, and Business users with Codex Cloud access.",
+    "why_it_matters": "This update lowers the barrier for prototyping mobile apps by shifting the development environment to the cloud, putting OpenAI in closer competition with other mobile-accessible coding tools.",
+    "category": "models",
+    "lab": "OpenAI",
+    "model_name": "Codex",
+    "model_type": "Language",
+    "tags": [
+      "OpenAI",
+      "Codex Cloud",
+      "Xcode",
+      "ChatGPT",
+      "iOS apps"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techmeme.com/261228/p20",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://cdn.iphoneincanada.ca/wp-content/uploads/2026/04/chatgpt-2026.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261228/p20",
+        "publisher": "techmeme.com",
+        "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)"
+      },
+      {
+        "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+        "publisher": "The Next Web",
+        "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed"
+      },
+      {
+        "url": "https://iphoneincanada.ca/2026/12/28/chatgpt-codex-cloud-iphone-app-preview",
+        "publisher": "iPhone in Canada",
+        "title": "ChatGPT Can Now Build and Preview iPhone Apps Without Xcode. Here’s the Catch"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 0,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "OpenAI Codex Cloud iPhone iPad app previews ChatGPT Xcode",
+          "found": "8"
+        }
+      ],
+      "note": "Multiple reputable tech publications, including 9to5Mac, The Next Web, and iPhone in Canada, have confirmed that OpenAI has added live iPhone and iPad app previews to Codex Cloud, allowing users to pr",
+      "added": [
+        "The Next Web",
+        "iPhone in Canada"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Details OpenAI's Codex Cloud update enabling live iOS and iPad app previews directly within ChatGPT.",
+      "dig": true
+    },
+    "published_at": "2026-12-28T19:05:20+00:00",
+    "created_at": "2026-12-28T21:51:14+00:00",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "Codex Cloud",
+    "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "The United States removed Chinese memory chipmaker CXMT from the Pentagon's list of Chinese military companies following an August appeals court ruling and a lawsuit filed earlier in the year. The 1260H list impacts US federal procurement and supply-chain due diligence, but does not dictate export controls, which are handled separately by the Commerce Department.",
       "terms": [
         {
@@ -559,6 +912,101 @@
       "license": "CC0",
       "page": "https://stocksnap.io/photo/computer-chip-UXPJM6WZA7",
       "via": "Stocksnap"
+    }
+  },
+  {
+    "explainer": {
+      "what_it_means": "Anthropic included a hidden scanner named Umber Finch in the Claude Desktop app for Windows and Mac to detect account resellers and account farms. The scanner checked items such as antivirus protection, disk encryption, administrator privileges, and short-term keystrokes and mouse actions, but was removed by Anthropic after users and developers criticized it.",
+      "terms": [
+        {
+          "term": "Hidden scanner",
+          "meaning": "A hidden system check or monitoring tool bundled inside software without explicit user notice."
+        },
+        {
+          "term": "Account farms",
+          "meaning": "Operations that run large numbers of user accounts simultaneously, often to resell access."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers monitoring Claude Desktop found a hidden profiling module called Umber Finch that ran checks and sent an encrypted report to Anthropic servers.",
+      "business": "Anthropic removed the Umber Finch scanner from Claude Desktop following criticism and user pushback over its data collection methods.",
+      "investors": "Anthropic faced criticism after users discovered a hidden scanner in Claude Desktop used to detect resellers and account farms."
+    },
+    "id": "e973a400d1c7",
+    "headline": "Anthropic pulls hidden scanner from Claude Desktop after user outcry",
+    "summary": "Anthropic removed a hidden scanning tool called Umber Finch from its Claude Desktop app following criticism from developers and users who labeled the software spyware. The scanner checked system settings and device identifiers to detect account farms and resellers before being turned off by the company.",
+    "why_it_matters": "The incident highlights the tension between AI providers implementing aggressive anti-fraud measures and user privacy expectations regarding desktop application monitoring.",
+    "category": "safety",
+    "lab": "Anthropic",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Anthropic",
+      "Claude Desktop",
+      "Umber Finch",
+      "Privacy",
+      "Security"
+    ],
+    "quotes": [
+      {
+        "text": "It didn't read your chats and we've turned off the test",
+        "speaker": "Addy Osmani",
+        "speaker_role": "Engineer on Anthropic's Claude Code team",
+        "source_url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html"
+      }
+    ],
+    "score": 8,
+    "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
+    "source_id": "chief",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": null,
+    "sources": [
+      {
+        "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
+        "publisher": "Yahoo Finance Canada",
+        "title": "Anthropic pulls hidden scanner from Claude Desktop after critics call it ’spyware’"
+      },
+      {
+        "url": "https://msn.com/en-in/news/other/anthropic-spying-on-you-claude-desktops-umber-finch-scanner-explained/ar-AA2kswW1",
+        "publisher": "Digit on MSN",
+        "title": "Anthropic spying on you? Claude Desktop's 'Umber Finch' scanner explained"
+      }
+    ],
+    "research": null,
+    "editor": {
+      "search": "Anthropic Umber Finch Claude Desktop"
+    },
+    "published_at": "2026-12-28T13:20:00+00:00",
+    "created_at": "2026-12-28T21:51:14+00:00",
+    "thread": "t-7910161ec388",
+    "sectors": [
+      "software"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "Umber Finch",
+    "trackers": [
+      "agent-safety"
+    ],
+    "stock_tried": "2026-12-28T21:51:14+00:00",
+    "photo_local": true,
+    "image_kind": "stock",
+    "photo_credit": {
+      "key": "ov:0be89455-eb54-4b0c-84aa-c602b3fdbb2a",
+      "by": "Wing-Chi Poon",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/w/index.php?curid=2549662",
+      "via": "Wikimedia"
     }
   },
   {
