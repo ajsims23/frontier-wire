@@ -4183,15 +4183,20 @@
     }
    ],
    "evidence": [
-    "ec16a49b7025"
+    "c2556b318413",
+    "ec16a49b7025",
+    "167091ef96fa"
    ],
    "ring": "hold",
    "proposed": "",
    "quadrant": "policy",
    "capability": "governance",
-   "rationale": "Mandatory safety tests and compliance requirements dictate how DPA deploys internal and client-facing AI systems in India, restricting unregulated use.",
-   "updated": "2026-12-24",
-   "model": "gemini/gemini-3.5-flash-lite"
+   "rationale": "Signals upcoming compliance requirements for synthetic content, data, and copyright in India, restricting how DPA deploys internal and client-facing AI systems.",
+   "updated": "2026-12-28",
+   "model": "gemini/gemini-3.5-flash-lite",
+   "aliases": [
+    "meity-ai-legislation-consultation"
+   ]
   },
   "private-members-bills-on-ai-deepfakes-and-child-safety": {
    "key": "private-members-bills-on-ai-deepfakes-and-child-safety",
@@ -4422,6 +4427,29 @@
    "rationale": "India's classification of generative AI developers as service providers rather than intermediaries restricts how DPA can deploy AI tools due to liability implications under Section 79.",
    "updated": "2026-12-28",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "mreview": {
+   "key": "mreview",
+   "name": "mReview",
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "from": "",
+     "to": "assess",
+     "why": "Automated pull-request review system shows potential for DPA to evaluate similar agentic review patterns for internal development pods."
+    }
+   ],
+   "evidence": [
+    "7e6ede063183"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "agents",
+   "rationale": "Automated pull-request review system shows potential for DPA to evaluate similar agentic review patterns for internal development pods.",
+   "updated": "2026-12-28",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -4440,6 +4468,7 @@
   "146a1428f803",
   "159039f440af",
   "162a97a1c877",
+  "167091ef96fa",
   "17c9704cb466",
   "17dc0fc39ccf",
   "18c6a384615a",
@@ -4559,6 +4588,7 @@
   "7a3f1296623a",
   "7c216e897ed3",
   "7d9b2122caf5",
+  "7e6ede063183",
   "7f37f170fafc",
   "7f620094f3e0",
   "800ebf42a2d1",
@@ -4629,6 +4659,7 @@
   "be8d227365bc",
   "bedf120268d6",
   "bfc58985ffa3",
+  "c2556b318413",
   "c397a7d16b54",
   "c3e82675d569",
   "c60558e98558",
@@ -4681,7 +4712,7 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-28T08:21:07+00:00",
+ "updated_at": "2026-12-28T11:21:03+00:00",
  "takeaways": {
   "written_at": "2026-12-28T08:21:07+00:00",
   "sig": "artex:hold|cert-in-ai-security-auditing-guidelines:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|information-technology-act:hold|metr-assessment:hold|skydive:trial",
