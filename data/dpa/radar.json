@@ -4399,6 +4399,29 @@
    "rationale": "Could help DPA developers continuously reduce technical debt across internal codebases and data pipelines through rapid refactoring and test updates. Needs evaluation on DPA tasks.",
    "updated": "2026-12-27",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "information-technology-act": {
+   "key": "information-technology-act",
+   "name": "Information Technology Act",
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "from": "",
+     "to": "hold",
+     "why": "India's classification of generative AI developers as service providers rather than intermediaries restricts how DPA can deploy AI tools due to liability implications under Section 79."
+    }
+   ],
+   "evidence": [
+    "ecf1f586fa5e"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "India's classification of generative AI developers as service providers rather than intermediaries restricts how DPA can deploy AI tools due to liability implications under Section 79.",
+   "updated": "2026-12-28",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -4637,6 +4660,7 @@
   "e9e709dd7903",
   "ea45337e78bf",
   "ec16a49b7025",
+  "ecf1f586fa5e",
   "ef2f279289bc",
   "ef3910f6a7af",
   "efe9a79229db",
@@ -4657,41 +4681,40 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-27T20:21:10+00:00",
+ "updated_at": "2026-12-28T08:21:07+00:00",
  "takeaways": {
-  "written_at": "2026-12-27T11:21:05+00:00",
-  "sig": "artex:hold|cert-in-ai-security-auditing-guidelines:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-consultation-paper-on-ai-agents-and-automated-payments:hold|metr-assessment:hold|skydive:trial",
-  "headline": "Navigating advanced agentic tools, regulatory guardrails, and new frontier models for financial workflows",
+  "written_at": "2026-12-28T08:21:07+00:00",
+  "sig": "artex:hold|cert-in-ai-security-auditing-guidelines:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|information-technology-act:hold|metr-assessment:hold|skydive:trial",
+  "headline": "AI model updates and coding tools offer efficiency gains while stricter security and compliance rules demand rigorous oversight",
   "items": [
    {
-    "title": "Testing new coding and extraction tools safely",
-    "meaning": "New developer tools, extraction models, and desktop control agents could speed up data pipeline creation, document extraction, and classification, but mandatory data retention requires reviewing cloud agreements.",
-    "use": "Test Claude Code on a standard data pipeline ingestion script using public or synthetic repository data to measure code writing, testing, and merging speed.",
+    "title": "Accelerating pipeline development with coding tools",
+    "meaning": "Testing coding tools in team productivity and AI skills can accelerate pipeline development and internal workflows, provided strict monitoring prevents insider risks and intellectual property exfiltration.",
+    "use": "Test Claude Code on a standard data pipeline ingestion script using synthetic or public code repositories to measure time taken to write, test, and merge code.",
     "items": [
-     "claude-code",
+     "claude-code"
+    ]
+   },
+   {
+    "title": "Evaluating new models for research and extraction",
+    "meaning": "New frontier models enhance document extraction, financial research, and data quality checks, but require careful evaluation of cost, accuracy, and compliance with data retention policies.",
+    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and compare cost, speed, and reasoning accuracy against current models using publicly available financial data.",
+    "items": [
      "claude-opus-5-6",
-     "gemini-decision-2",
-     "skydive"
-    ]
-   },
-   {
-    "title": "Assessing frontier models for financial research",
-    "meaning": "Advanced frontier models with lower costs and stronger financial reasoning could improve multi-step company research, credit analysis, and financial reporting workflows.",
-    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts using public filings to compare cost, speed, and reasoning accuracy against current models.",
-    "items": [
      "gpt-6-3-astra",
-     "gpt-6-2-astra"
+     "gpt-6-2-astra",
+     "gemini-decision-2"
     ]
    },
    {
-    "title": "Hardening security and compliance for agents",
-    "meaning": "Rising offensive AI tools, autonomous agent risks, and new Indian security and agent regulations require strict human oversight, access controls, and compliance reviews.",
-    "use": "Pause unmonitored agent deployments and review internal infrastructure access controls, tool-use checks, and emergency-stop mechanisms to align with CERT-In and MeitY expectations.",
+    "title": "Managing security risks and regulatory compliance",
+    "meaning": "Evolving cybersecurity threats, new liability rules for generative AI developers, and safety regulations require stringent perimeter checks, compliance reviews, and human oversight for autonomous agents.",
+    "use": "Review internal cloud provider agreements and AI deployment endpoints to ensure client data is protected and compliance standards are met under new guidelines.",
     "items": [
      "artex",
+     "information-technology-act",
      "metr-assessment",
-     "cert-in-ai-security-auditing-guidelines",
-     "meity-consultation-paper-on-ai-agents-and-automated-payments"
+     "cert-in-ai-security-auditing-guidelines"
     ]
    }
   ],
