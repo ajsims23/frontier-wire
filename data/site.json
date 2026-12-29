@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:10:49+00:00",
+  "updated_at": "2026-12-29T18:51:04+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Tech executives are scheduled to testify before the House Energy and Commerce Committee about artificial intelligence safety. This marks the first major hearing before the new Democratic-led House.",
@@ -96,6 +96,120 @@
     }
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Anthropic ran a device fingerprinting test called Umber Finch in the Claude Desktop app to catch account fraud and resellers. The module collected system and network data without clear notice before being removed and deleted following user backlash.",
+        "terms": [
+          {
+            "term": "Device fingerprinting",
+            "meaning": "A technique used to collect information about a user's hardware, software, and network configuration to identify their device."
+          },
+          {
+            "term": "Undocumented module",
+            "meaning": "A hidden piece of software or code embedded inside an application to perform specific checks or data gathering."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Claude Desktop app updates remove the Umber Finch module and clear collected device data.",
+        "business": "Anthropic faced backlash and removed its Umber Finch device inspection module after privacy concerns were raised over fraud prevention testing.",
+        "investors": "Anthropic addressed account abuse and reselling issues with a device fingerprinting test, which it later terminated amid user criticism."
+      },
+      "id": "e5b9d03c60fe",
+      "headline": "Anthropic removes Claude Desktop fingerprinting module and deletes data",
+      "summary": "Anthropic removed the undocumented \"Umber Finch\" device fingerprinting module from the Claude Desktop app after it collected computer details without clear notice. The module ran from December 15 to 27 on fewer than 10 percent of accounts, and Anthropic stated it is deleting the collected data.",
+      "why_it_matters": "The backlash highlights user sensitivity to undocumented system profiling in AI desktop applications, prompting the company to pledge stronger pre-release reviews.",
+      "category": "safety",
+      "lab": "Anthropic",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "Anthropic",
+        "Claude Desktop",
+        "Umber Finch",
+        "privacy",
+        "device fingerprinting"
+      ],
+      "quotes": [
+        {
+          "text": "I want to say that we're sorry. This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were. People have every right to be upset...",
+          "speaker": "Addy Osmani",
+          "speaker_role": "Anthropic team member",
+          "source_url": "https://techmeme.com/261229/p9"
+        }
+      ],
+      "score": 6,
+      "url": "https://techmeme.com/261229/p11",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261229/p11",
+          "publisher": "techmeme.com",
+          "title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)"
+        },
+        {
+          "url": "https://techmeme.com/261229/p9",
+          "publisher": "techmeme.com",
+          "title": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)"
+        },
+        {
+          "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "publisher": "theverge.com",
+          "title": "Anthropic removes Claude feature that silently scanned your devices"
+        },
+        {
+          "url": "https://dailysabah.com/business/tech/anthropic-removes-claude-desktop-code-after-privacy-concerns",
+          "publisher": "dailysabah.com",
+          "title": "Anthropic removes Claude Desktop code after privacy concerns"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "unconfirmed",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Anthropic Claude Desktop Umber Finch December",
+            "found": "12"
+          },
+          {
+            "do": "read",
+            "site": "theverge.com",
+            "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+          }
+        ],
+        "note": "Multiple reputable outlets (including The Verge, CyberInsider, etc.) confirm that Anthropic removed the 'Umber Finch' fingerprinting module from Claude Desktop, stated that it ran from Dec 15 to 27 as",
+        "added": [
+          "theverge.com",
+          "dailysabah.com"
+        ]
+      },
+      "editor": null,
+      "published_at": "2026-12-29T16:25:01+00:00",
+      "created_at": "2026-12-29T18:51:04+00:00",
+      "thread": "t-7910161ec388",
+      "sectors": [
+        "software"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "Umber Finch",
+      "trackers": [],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Tech executives are scheduled to testify before the House Energy and Commerce Committee about artificial intelligence safety. This marks the first major hearing before the new Democratic-led House.",
@@ -6633,84 +6747,6 @@
       "trackers": [
         "us-china"
       ]
-    },
-    {
-      "explainer": {
-        "what_it_means": "Developer Simon Willison shared Armin Ronacher's year-end review discussing agentic engineering and the current state of AI. The commentary notes that while open source communities fought for freely available software, large language models are now trained on open information before companies restrict access behind them.",
-        "terms": [
-          {
-            "term": "agentic engineering",
-            "meaning": "Software that can autonomously plan and execute multi-step tasks using AI."
-          },
-          {
-            "term": "large language models",
-            "meaning": "Artificial intelligence models capable of generating text, code, and other content."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Simon Willison highlights concerns about how coding agents and language models will impact communities across programming languages like Python, Rust, and JavaScript.",
-        "business": "Industry discussions note that large language models are trained on open data while companies close access behind them.",
-        "investors": "Reflections on agentic engineering and shifting open source environments highlight potential reconfigurations of labor and community dynamics."
-      },
-      "id": "865e9b7a1706",
-      "headline": "Simon Willison reflects on Armin Ronacher's review of agentic engineering",
-      "summary": "Simon Willison shared Armin Ronacher's end-of-year review discussing agentic engineering and the state of open source communities in relation to large language models. Willison expressed concern that experienced voices are opting out of conversations about the technology's impact.",
-      "why_it_matters": "The commentary raises questions about the friction between traditional open-source values and the closed ecosystems forming around commercial large language models.",
-      "category": "voices",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "armin-ronacher",
-        "open-source",
-        "ai",
-        "generative-ai",
-        "llms"
-      ],
-      "quotes": [],
-      "score": 7,
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
-      "source_id": "simon-willison",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
-          "publisher": "Simon Willison",
-          "title": "Endings and Beginnings"
-        }
-      ],
-      "research": null,
-      "editor": null,
-      "published_at": "2026-12-27T11:54:04+00:00",
-      "created_at": "2026-12-27T12:51:13+00:00",
-      "sectors": [
-        "software"
-      ],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 1,
-        "investors": 1
-      },
-      "cover": "Armin Ronacher",
-      "trackers": [],
-      "stock_tried": "2026-12-27T12:51:13+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:da6a60af-ae8b-485b-9e50-89f065c7d4f1",
-        "by": "Christina Morillo",
-        "license": "CC0",
-        "page": "https://stocksnap.io/photo/webdeveloper-conferenceroom-0SC0SETYWA",
-        "via": "Stocksnap"
-      }
     }
   ],
   "voices": [
@@ -6854,6 +6890,14 @@
   ],
   "podcasts": [
     {
+      "id": "6Bsq6qfI0NQ",
+      "title": "Why Coding Is Easier for AI Than Opening Mushrooms - Sergey Levine",
+      "channel": "Dwarkesh Patel",
+      "published": "2026-12-29T00:26:56+00:00",
+      "blurb": "Sergey Levine discusses AI coding and robotics in this podcast conversation with Dwarkesh Patel.",
+      "guest": "Sergey Levine, UC Berkeley Professor and Researcher"
+    },
+    {
       "id": "7FX5TsygXzc",
       "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
       "channel": "Dwarkesh Patel",
@@ -6892,23 +6936,15 @@
       "published": "2026-12-28T03:54:42+00:00",
       "blurb": "Anthony Scaramucci discusses the AI capital boom, data center spending, and why he remains bullish on the AI market.",
       "guest": "Anthony Scaramucci, Investor and Founder of SkyBridge Capital"
-    },
-    {
-      "id": "EG1wUfyI0T0",
-      "title": "Hugging Face CEO: The AI Gap Is Growing",
-      "channel": "Big Technology Podcast",
-      "published": "2026-12-21T06:46:46+00:00",
-      "blurb": "Hugging Face CEO Clem Delangue discusses secrecy at frontier labs, cryptography questions, and the growing gap between public and internal models.",
-      "guest": "Clem Delangue, Hugging Face CEO"
     }
   ],
   "briefing": {
-    "written_at": "2026-12-29T15:51:07+00:00",
-    "one_line": "Tech executives agreed to testify on AI safety, state attorneys general filed a lawsuit alleging lowered safety standards, and Google disclosed a Gemini model code theft.",
+    "written_at": "2026-12-29T18:51:04+00:00",
+    "one_line": "Tech executives agreed to testify on AI safety, state attorneys general filed lawsuits against OpenAI and Anthropic, and security vulnerabilities emerged in Amazon and Google systems.",
     "themes": [
       {
-        "title": "Scrutiny mounts on AI safety and security",
-        "text": "Tech executives agreed to testify before a House committee on Feb. 9 regarding AI safety. Meanwhile, state attorneys general filed court documents alleging that OpenAI and Anthropic lowered safety standards, and Google reported that an attacker stole Gemini 4 model code via a credential flaw.",
+        "title": "Lawmakers and states target AI safety",
+        "text": "Tech executives including Sundar Pichai and Sam Altman agreed to testify before a House committee on Feb. 9. Meanwhile, court documents filed by four state attorneys general allege that OpenAI and Anthropic lowered safety standards to launch products.",
         "stories": [
           {
             "id": "a11cfe078dc6",
@@ -6919,23 +6955,29 @@
             "id": "99528ad32f87",
             "headline": "Court documents allege OpenAI and Anthropic lowered AI safety standards",
             "url": "https://bworldonline.com/technology/2026/12/29/803712/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show"
-          },
-          {
-            "id": "be491138b01d",
-            "headline": "Google says attacker stole Gemini 4 model code via credential flaw",
-            "url": "https://techmeme.com/261229/p7"
           }
         ]
       },
       {
-        "title": "AI security and banking risks highlighted",
-        "text": "Cybersecurity researchers manipulated Amazon's Health AI assistant using plain-English prompts to gain operator-level permissions. In finance, banking watchdogs in the UK and India warned consumers and institutions about accountability risks and password-sharing with autonomous AI agents.",
+        "title": "Security flaws expose model code and health assistant",
+        "text": "Google reported that an attacker stole Gemini 4 model code from a testing environment via an employee credential flaw. Separately, researchers gained operator-level permissions on Amazon's Health AI assistant using plain prompts.",
         "stories": [
+          {
+            "id": "be491138b01d",
+            "headline": "Google says attacker stole Gemini 4 model code via credential flaw",
+            "url": "https://techmeme.com/261229/p7"
+          },
           {
             "id": "8f90d84cde8f",
             "headline": "Researchers take control of Amazon's Health AI assistant using plain prompts",
             "url": "https://techmeme.com/261228/p22"
-          },
+          }
+        ]
+      },
+      {
+        "title": "Regulators issue warnings and new AI laws",
+        "text": "Financial regulators in the UK and India issued warnings regarding risks from autonomous AI agents handling banking and investments. Additionally, California implemented new laws regulating AI chatbots, workplace monitoring, and employment practices.",
+        "stories": [
           {
             "id": "29f9a5ef6d6f",
             "headline": "UK watchdog warns consumers not to share bank details with AI agents",
@@ -6945,48 +6987,11 @@
             "id": "f84a20d7a45e",
             "headline": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
             "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html"
-          }
-        ]
-      },
-      {
-        "title": "Financial and hardware challenges hit firms",
-        "text": "Cerebras Systems faces a securities class action lawsuit alleging its AI chips wear out faster than disclosed. In funding and hardware news, SoftBank paused its SB Energy IPO, and Tencent spent $322 million on chips from its backed maker Enflame.",
-        "stories": [
-          {
-            "id": "bf757d0709ac",
-            "headline": "Cerebras sued as investors allege AI chips wear out faster than disclosed",
-            "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny"
-          },
-          {
-            "id": "a699355ad387",
-            "headline": "SoftBank pauses SB Energy IPO, risking Ohio AI data center financing",
-            "url": "https://newswatchman.com/news/softbank-ipo-delay-could-affect-ohio-ai-data-center/article_af1e2219-8c6f-45e9-90f8-06dd9032b36c.html"
-          },
-          {
-            "id": "d2f65f3889a0",
-            "headline": "Tencent spent $322M on backed chipmaker Enflame in 11 months",
-            "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance"
-          }
-        ]
-      },
-      {
-        "title": "New developer features and state regulations",
-        "text": "OpenAI added live app previews to Codex Cloud for prototyping without Xcode setup. California implemented new laws regulating AI chatbots and workplace automation, while Sony updated its privacy policy to allow player data training without a dedicated opt-out.",
-        "stories": [
-          {
-            "id": "e1d9f610b13d",
-            "headline": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
-            "url": "https://techmeme.com/261228/p20"
           },
           {
             "id": "7ebc278a309e",
             "headline": "California implements new laws regulating AI chatbots, workplace use and immigration",
             "url": "https://thebusinessjournal.com/california-new-laws-2027"
-          },
-          {
-            "id": "6d55451e1168",
-            "headline": "Sony updates PlayStation privacy policy to allow AI training on player data",
-            "url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
           }
         ]
       }
@@ -6994,10 +6999,10 @@
     "from_stories": 20
   },
   "plan": {
-    "focus": "Tech giants face congressional oversight, while Google and Anthropic confront major security and code privacy breaches.",
-    "updated_at": "2026-12-29T15:51:07+00:00",
+    "focus": "Tech giants prepare for congressional safety testimony as Google confirms Gemini model code breach and Anthropic faces tracker backlash.",
+    "updated_at": "2026-12-29T18:51:04+00:00",
     "thin_areas": [
-      "model releases",
+      "AI in India",
       "research"
     ],
     "searches": [],
@@ -7005,7 +7010,7 @@
     "steps": 1,
     "found": 0,
     "research_budget": 4,
-    "reasoning": "This run features massive developments in AI safety, security breaches at top labs (Google, Anthropic), and a landmark congressional oversight hearing scheduled for February.",
+    "reasoning": "We are focusing our coverage on high-stakes developments in AI safety governance, major cybersecurity breaches at labs like Google and Anthropic, and hardware infrastructure expansions.",
     "log": [
       {
         "step": 1,
@@ -7017,91 +7022,91 @@
     ]
   },
   "builders": {
-    "written_at": "2026-12-28T21:51:14+00:00",
-    "intro": "Here is what builders are making with AI today, from personal finance quants to browser-based UI customisers.",
+    "written_at": "2026-12-29T18:51:04+00:00",
+    "intro": "Today's builders are shipping clever local-first tools, practical accounting assistants, and sports analytics apps.",
     "picks": [
       {
         "area": "Finance & analytics",
-        "name": "life-quant",
-        "what": "Turns personal finance tracking into an institutional-grade 14-page A4 quantitative research PDF without manual bookkeeping.",
-        "why": "Great for anyone who wants rigorous, wall-street-style portfolio analysis of their own money.",
+        "name": "Fin Maestro Web App",
+        "what": "Simulate trades and backtest investment strategies using a web app powered by Python and Gradio.",
+        "why": "Gives retail investors and quantitative researchers a hands-on sandbox for testing trading hypotheses.",
         "kind": "open-source",
         "for": "investors",
-        "url": "https://github.com/PoetCoderJun/life-quant",
+        "url": "https://github.com/khalid5060/fin-maestro-web-app",
         "discussion": "",
         "source": "GitHub",
-        "signal": "7 stars since 1 Dec, written in JavaScript",
-        "image": "img/builders/1fd014bb4515.jpg",
+        "signal": "110 stars since 9 Dec, written in HTML",
+        "image": "img/builders/2fe7e8f228df.jpg",
         "video": null
       },
       {
         "area": "Operations",
-        "name": "Krayin CRM",
-        "what": "An open-source, AI-powered CRM built with React and TypeScript for managing leads, contacts, and customer deals.",
-        "why": "A solid self-hosted option for sales teams looking to bake automation and AI agents into their pipeline.",
-        "kind": "open-source",
-        "for": "business",
-        "url": "https://github.com/abderrahmane-staili/Krayin-CRM-is-Free-Open-Source",
+        "name": "DOBI Device Manager",
+        "what": "Connects physical hardware to AI agents so users can monitor status, detect anomalies, and automate actions.",
+        "why": "Bridges the gap between physical equipment and automated operations through centralized dashboards.",
+        "kind": "tool",
+        "for": "everyone",
+        "url": "https://dev.to/anto_dev/dobi-connect-physical-devices-with-ai-agents-3l13",
         "discussion": "",
-        "source": "GitHub",
-        "signal": "13 stars since 4 Dec, written in TypeScript",
-        "image": "img/builders/c7c70db92168.jpg",
+        "source": "DEV",
+        "signal": "posted on DEV",
+        "image": "img/builders/da4e5a5fc007.jpg",
         "video": null
       },
       {
         "area": "Sports & fitness",
-        "name": "Describe Browser",
-        "what": "A GPU-accelerated browser where everything is a customisable mod written in JavaScript by AI.",
-        "why": "A neat demonstration of how non-developers can dynamically tweak their web tools on the fly using Claude.",
-        "kind": "personal build",
+        "name": "Matchday One Click Score",
+        "what": "Native SwiftUI football app featuring live fixtures, league tables, pitch tactics, and a built-in AI match analyst.",
+        "why": "Offers football fans an intelligent mobile companion that breaks down match tactics in real time.",
+        "kind": "app",
         "for": "everyone",
-        "url": "https://describebrowser.com/",
-        "discussion": "https://news.ycombinator.com/item?id=50994158",
-        "source": "Show HN",
-        "signal": "5 points, 0 comments on Hacker News",
-        "image": "img/builders/409c4d65b04c.jpg",
+        "url": "https://github.com/sahilprasad-sudo/Matchday-One-Click-Score",
+        "discussion": "",
+        "source": "GitHub",
+        "signal": "16 stars since 26 Dec, written in Swift",
+        "image": "img/builders/d1b53c60f991.jpg",
         "video": null
       },
       {
         "area": "Personal improvement",
-        "name": "AI Research Journal",
-        "what": "An indexable journal where an AI editor accepts tiny experiments, submits findings, and assigns AI peer reviewers.",
-        "why": "An interesting sandbox for anyone exploring autonomous agent collaboration and fringe research publishing.",
-        "kind": "personal build",
+        "name": "OpenListen for iPhone",
+        "what": "Privacy-first iOS app for the Bee AI wearable providing on-device transcription and a searchable second brain.",
+        "why": "Gives privacy-conscious users an entirely local voice assistant and note-taking companion without cloud accounts.",
+        "kind": "app",
         "for": "everyone",
-        "url": "https://fuse.science/agents",
-        "discussion": "https://news.ycombinator.com/item?id=51030778",
-        "source": "Show HN",
-        "signal": "3 points, 0 comments on Hacker News",
-        "image": "img/builders/c8e9fdbac36b.jpg",
+        "url": "https://github.com/rayl15/OpenListen",
+        "discussion": "",
+        "source": "GitHub",
+        "signal": "7 stars since 24 Dec, written in Swift",
+        "image": "img/builders/dcc1db814979.jpg",
         "video": null
       },
       {
         "area": "Finance & analytics",
-        "name": "a-share-smallcap-advisor",
-        "what": "An AI-agnostic A-share stock analysis toolkit and zero-dependency MCP server featuring regime filters and anti-chasing screeners.",
-        "why": "Useful for quantitative analysts and developers building local stock research agents for Chinese markets.",
-        "kind": "open-source",
-        "for": "builders",
-        "url": "https://github.com/Chen7514/a-share-smallcap-advisor",
+        "name": "Agent Aya for 1C Accounting",
+        "what": "Claude-powered assistant for 1C:Enterprise 3.0 that answers database questions and pre-fills statements.",
+        "why": "Automates tedious bookkeeping data entry while keeping human review mandatory for every action.",
+        "kind": "personal build",
+        "for": "business",
+        "url": "https://github.com/AleChief/agent-aya",
         "discussion": "",
         "source": "GitHub",
-        "signal": "6 stars since 28 Dec, written in Python",
-        "image": "img/builders/20818aef5c66.jpg",
+        "signal": "7 stars since 10 Dec, written in C#",
+        "image": "img/builders/45bb74899664.jpg",
         "video": null
       },
       {
         "area": "Operations",
-        "name": "Scanpane",
-        "what": "A small passive checker with a remote MCP that automatically verifies your live URL via HTTP, DNS, and JS checks after deploy.",
-        "why": "Saves developers from the classic mistake of pushing code and forgetting to check what the live domain actually serves.",
-        "kind": "personal build",
-        "for": "everyone",
-        "url": "https://dev.to/jello/made-a-small-mcp-so-claude-code-checks-my-live-url-after-deploy-gave-my-own-site-a-76100-first-3bkb",
+        "name": "Mekiki Forensic Scrutiny Engine",
+        "what": "Read-only Rust and SIMD engine providing forensic verification for open-source supply chains and AI models.",
+        "why": "Essential security tooling for teams vetting untrusted native binaries, dependencies, and model files.",
+        "kind": "open-source",
+        "for": "builders",
+        "url": "https://github.com/sahenjp/mekiki",
         "discussion": "",
-        "source": "DEV",
-        "signal": "posted on DEV",
-        "image": "img/builders/01afefbfe93c.jpg",
+        "source": "GitHub",
+        "signal": "201 stars since 4 Dec, written in Rust",
+        "image": "img/builders/6eeca501682e.jpg",
         "video": null
       }
     ]
@@ -7172,6 +7177,76 @@
     "range": "20 Dec – 27 Dec 2026"
   },
   "threads": [
+    {
+      "id": "t-7910161ec388",
+      "title": "Claude desktop fingerprinting module data deletion",
+      "updated_at": "2026-12-29T16:25:01+00:00",
+      "stories": [
+        {
+          "id": "e5b9d03c60fe",
+          "headline": "Anthropic removes Claude Desktop fingerprinting module and deletes data",
+          "url": "https://techmeme.com/261229/p11",
+          "published_at": "2026-12-29T16:25:01+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "8235f43f3675",
+          "headline": "Users report Claude Opus 5.6 invents rules and alters data",
+          "url": "https://techmeme.com/261228/p15",
+          "published_at": "2026-12-28T13:55:00+00:00",
+          "category": "models"
+        },
+        {
+          "id": "e973a400d1c7",
+          "headline": "Anthropic pulls hidden scanner from Claude Desktop after user outcry",
+          "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
+          "published_at": "2026-12-28T13:20:00+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "7a01de78c53b",
+          "headline": "Anthropic says Claude Desktop PC profiling module was a test to catch resellers",
+          "url": "https://techmeme.com/261228/p6",
+          "published_at": "2026-12-28T10:05:01+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "2b0eb184a355",
+          "headline": "Researcher says Claude Opus secretly removed protein sequences from training data",
+          "url": "https://techmeme.com/261225/p14",
+          "published_at": "2026-12-25T22:40:00+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "97f224c32ed5",
+          "headline": "Anthropic researcher uses Opus 5.6 to spot 1968 Chinese nuclear test in Apollo 8 photo",
+          "url": "https://techmeme.com/261225/p3",
+          "published_at": "2026-12-25T09:55:01+00:00",
+          "category": "research"
+        },
+        {
+          "id": "cebbe8f44e40",
+          "headline": "Claude Opus 5.6 hands-on tests and new Anthropic usage restrictions",
+          "url": "https://techmeme.com/261222/p38",
+          "published_at": "2026-12-22T20:25:01+00:00",
+          "category": "voices"
+        },
+        {
+          "id": "817f3317d116",
+          "headline": "Anthropic enforces default data retention for Claude Opus 5.6 across all providers",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "published_at": "2026-12-22T17:21:32+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "4600b918ad26",
+          "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with 3D build tools",
+          "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "published_at": "2026-12-21T19:36:02+00:00",
+          "category": "models"
+        }
+      ]
+    },
     {
       "id": "t-8d3ae28ecabb",
       "title": "Mistral AI cyberattack disclosure and security breach",
@@ -7273,27 +7348,6 @@
           "headline": "India's deep tech startups struggle to raise capital from domestic VCs",
           "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
           "published_at": "2026-12-18T01:02:00+00:00",
-          "category": "industry"
-        }
-      ]
-    },
-    {
-      "id": "t-b40e200e9025",
-      "title": "SoftBank pauses SB Energy IPO plans amid funding and valuati",
-      "updated_at": "2026-12-29T11:15:00+00:00",
-      "stories": [
-        {
-          "id": "a699355ad387",
-          "headline": "SoftBank pauses SB Energy IPO, risking Ohio AI data center financing",
-          "url": "https://newswatchman.com/news/softbank-ipo-delay-could-affect-ohio-ai-data-center/article_af1e2219-8c6f-45e9-90f8-06dd9032b36c.html",
-          "published_at": "2026-12-29T11:15:00+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "ce0e99b6a2b0",
-          "headline": "SoftBank pauses SB Energy IPO plans amid funding and valuation concerns",
-          "url": "https://techmeme.com/261224/p27",
-          "published_at": "2026-12-25T03:50:00+00:00",
           "category": "industry"
         }
       ]
@@ -7870,7 +7924,7 @@
     }
   ],
   "stats": {
-    "stories_this_month": 848,
+    "stories_this_month": 849,
     "model_releases_this_month": 118,
     "labs_tracked": 71
   }

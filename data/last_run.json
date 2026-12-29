@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-29T18:10:49+00:00",
+  "started_at": "2026-12-29T18:51:04+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,43 +17,341 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (1)",
+    "hf-models": "ok (55)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (11)",
+    "gdelt": "ok (26)",
+    "hn": "ok (28)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "60 of our biggest announcements in 2026",
-      "reason": "score 3: Year-end summary roundup post; routine marketing/review content without specific new model releases."
+      "title": "Small , quirky , needy : building language models from scratch - media . ccc . de",
+      "reason": "score 3: Talk or tutorial on building small language models from scratch; not a major research breakthrough."
     },
     {
-      "title": "The latest AI news we announced in December 2026",
-      "reason": "score 3: Monthly recap roundup post; routine marketing content rather than a novel product launch."
+      "title": "Australian Company Says AI Is Helping It Not Replace Departing CEO",
+      "reason": "score 4: HR anecdote about an Australian company using AI instead of replacing a departing CEO; minor news."
+    },
+    {
+      "title": "Asean Banks strengthen cooperation on AI Governance",
+      "reason": "score 5: ASEAN banks strengthening cooperation on AI governance; routine regional policy initiative."
+    },
+    {
+      "title": "Trump Allows Export Controls Modernization Act to Advance as New AI Chip Export Restrictions Target China",
+      "reason": "duplicate of d926814f9ca4"
+    },
+    {
+      "title": "Ambitious , not delusional : Australia big AI gamble",
+      "reason": "score 5: General overview piece on Australia's national AI strategy and investments."
+    },
+    {
+      "title": "Anthropic removes Claude Desktop code after privacy concerns",
+      "reason": "duplicate of e973a400d1c7"
+    },
+    {
+      "title": "Wall Street opens lower as AI trade worries , rising yields hurt risk appetite",
+      "reason": "score 4: Stock market movement commentary driven by AI trade worries; routine financial news."
+    },
+    {
+      "title": "Todd Tucker Apologizes For AI Photo Excluding Riley Burruss",
+      "reason": "score 1: Celebrity social media item about an AI-generated photo; off-topic."
+    },
+    {
+      "title": "Musk , Altman , Zuckerberg , Amodei to testify at House AI hearing",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "Elon Musk , Sam Altman , Mark Zuckerberg and other tech CEOs will testify before Congress in February about AI safety",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "AI , digital lending and 5G to shape India technology sector in 2027 as focus shifts to business value",
+      "reason": "score 5: General outlook on India's technology sector for 2027 covering AI and digital lending; high-level forecast rather than concrete news."
+    },
+    {
+      "title": "AI reached new heights last year . Here are 4 expert predictions for what will happen in 2027",
+      "reason": "score 3: List‑style predictions article; no new development or breakthrough, low news value."
+    },
+    {
+      "title": "Google confirms theft of code from two Gemini AI models in cyberattack ; no customer data accessed",
+      "reason": "duplicate of be491138b01d"
+    },
+    {
+      "title": "Google gave Gemini a VIP pass to my phone ; now Europe wants ChatGPT on the list too",
+      "reason": "score 5: Anecdotal report about a phone integration and a minor EU regulatory comment; not a significant policy change."
+    },
+    {
+      "title": "Were supplying cheap data to AI lab : Razorpay CEO reacts to Bengaluru waiter viral camera setup",
+      "reason": "score 5: Commentary from a CEO about data supply; interesting but not a substantive news event."
+    },
+    {
+      "title": "Elon Musk and Other AI Leaders to Testify in Congress on Guardrails",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "Anthropic has lost the plot",
+      "reason": "score 5: Opinion piece criticizing Anthropic; lacks a concrete news hook."
+    },
+    {
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "reason": "score 5: Reddit discussion about alleged fingerprinting in Claude; interesting but not a verifiable news event."
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "reason": "score 5: Model upload on GitHub; not a frontier‑lab release and appears to be a community variant."
+    },
+    {
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "reason": "score 4: Tiny open‑source TTS model; not a frontier advancement."
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "reason": "score 5: Forward‑looking analysis of AI cost trends for 2027; lacks a concrete event or announcement, more commentary than news."
+    },
+    {
+      "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+      "reason": "not AI: Data breach at Indian Express; no AI angle present."
+    },
+    {
+      "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+      "reason": "not AI: CBI chargesheets in a crypto scam are general crime/legal news with no AI angle; off-topic."
+    },
+    {
+      "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+      "reason": "not AI: Jio Allianz's IRDAI approval to enter general insurance is a business/regulatory story with no AI angle; off-topic."
+    },
+    {
+      "title": "Telangana Extends EV Road Tax Exemption By A Year",
+      "reason": "not AI: Telangana extending EV road tax exemption is general policy news with no AI angle; off-topic."
+    },
+    {
+      "title": "How China’s machinery export curbs threaten India’s smartphone manufacturing ambitions: What it means for Dixon, Lava",
+      "reason": "not AI: China's machinery export curbs affecting India's smartphone manufacturing is general trade/manufacturing news with no AI angle; off-topic for Frontier Wire."
+    },
+    {
+      "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
+      "reason": "not AI: PhysicsWallah's acquisition of SmartSchool is a general ed‑tech deal with no explicit AI component."
+    },
+    {
+      "title": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
+      "reason": "not AI: SpaceX filing for a lunar satellite constellation; unrelated to AI."
+    },
+    {
+      "title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
+      "reason": "duplicate of e973a400d1c7"
+    },
+    {
+      "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+      "reason": "duplicate of 6d55451e1168"
+    },
+    {
+      "title": "AI - Assisted Cyberattack May Have Exposed Records of 459 , 000 Taiwanese Households",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Digi Power X Receives $21 . 4 Million Customer Deposit for $171 . 6 Million , 1 . 6 MW AI Compute Contract",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "written": [],
-  "notes": [],
-  "mode": "breaking",
+  "written": [
+    {
+      "id": "e5b9d03c60fe",
+      "headline": "Anthropic removes Claude Desktop fingerprinting module and deletes data",
+      "category": "safety",
+      "summary": "Anthropic removed the undocumented \"Umber Finch\" device fingerprinting module from the Claude Desktop app after it collected computer details without clear notice. The module ran from December 15 to 27 on fewer than 10 percent of accounts, and Anthropic stated it is deleting the collected data.",
+      "url": "https://techmeme.com/261229/p11",
+      "sources": 4,
+      "quotes": 1
+    }
+  ],
+  "notes": [
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "6 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
   "timings": {
-    "gather": 13.0,
-    "judge": 7.7,
-    "verify and write": -0.0,
-    "tagging": -0.0,
-    "trackers": -0.0,
-    "photos": 0.0,
+    "gather": 151.5,
+    "audit": -0.0,
+    "plan": 9.6,
+    "judge": 213.0,
+    "verify and write": 97.5,
+    "videos": 3.5,
+    "tagging": 0.8,
+    "explainers": -0.0,
+    "trackers": 0.6,
+    "claims": 45.7,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": 82.4,
+    "top voices": -0.0,
+    "briefing": 7.3,
+    "self-review": 0.0,
+    "photos": 0.3,
     "stock photos": 0.0,
-    "alerts": 3.3
+    "daily email": 0.0,
+    "alerts": 2.0
   },
   "ai_tokens_by_stage": {
-    "judge": 3864
+    "plan": 4711,
+    "judge": 28845,
+    "verify and write": 25547,
+    "videos": 4190,
+    "tagging": 1198,
+    "trackers": 607,
+    "claims": 11182,
+    "builders": 8680,
+    "briefing": 2516
   },
-  "fetched": 1764,
-  "fresh": 2,
-  "judged": 2,
-  "kept": 0,
+  "fetched": 2294,
+  "fresh": 48,
+  "plan": {
+    "focus": "Tech giants prepare for congressional safety testimony as Google confirms Gemini model code breach and Anthropic faces tracker backlash.",
+    "priorities": [
+      "Musk , Altman , Zuckerberg , Amodei to testify at House AI hearing (Major tech CEOs including Musk, Altman, Zuckerberg, and Amodei set to testify before Congress on AI safety in February.)",
+      "Google confirms theft of code from two Gemini AI models in cyberattack (Google confirms code theft from two Gemini AI models in a cyberattack over Christmas, though user data remains untouched.)",
+      "Claude Desktop's Umber Finch is the second undisclosed tracker Anthrop (Anthropic under fire as multiple undisclosed trackers ('Umber Finch', 'Glistening Summit') are uncovered in Claude Desktop.)",
+      "MiniMax says it has overhauled its cybersecurity after simulations of  (MiniMax overhauls cybersecurity following simulations of automated AI-powered cyberattacks with unprecedented penetration speeds.)",
+      "Rigetti's largest operational quantum computer goes live at C-DAC’s Be (Rigetti's largest operational quantum computer goes live at C-DAC's Bengaluru facility, bridging quantum and AI infrastructure.)"
+    ],
+    "thin_areas": [
+      "india",
+      "research"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Musk , Altman , Zuckerberg , Amodei to testify at House AI hearing",
+      "Google confirms theft of code from two Gemini AI models in cyberattack",
+      "Claude Desktop's Umber Finch is the second undisclosed tracker Anthrop"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "We are focusing our coverage on high-stakes developments in AI safety governance, major cybersecurity breaches at labs like Google and Anthropic, and hardware infrastructure expansions."
+  },
+  "judged": 45,
+  "kept": 7,
+  "research": {
+    "investigated": 4,
+    "confirmed": 1,
+    "tool_calls": 13
+  },
+  "research_log": [
+    "AI - Assisted Cyberattack May Have Exposed Records of 459 , 000 Taiwan: unconfirmed (searched “AI assisted cyberattack exposed records of 459,000 Taiwanese households”; searched “\"459,000\" Taiwanese households data breach”; searched “AI assisted cyberattack Taiwan households”; searched “459,000 Taiwanese households data breach”)",
+    "Digi Power X Receives $21 . 4 Million Customer Deposit for $171 . 6 Mi: unconfirmed (searched “Digi Power X $21.4 million customer deposit AI compute contract 1.6 MW”; read yahoo.com; read grafa.com; read marketscreener.com; read azcentral.com)",
+    "Nvidia’s biggest startup bets since 2023, from AI labs to robots: unconfirmed (searched “Nvidia biggest startup investments AI labs robots TechCrunch”; read techcrunch.com)",
+    "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran : confirmed (searched “Anthropic Claude Desktop Umber Finch December”; read theverge.com)"
+  ],
+  "threads": [
+    "Claude desktop fingerprinting module data deletion: Anthropic removes Claude Desktop fingerprinting module and d"
+  ],
+  "videos": {
+    "OpenAI": "ok (12 in feed, 0 new)",
+    "Anthropic": "ok (11 in feed, 1 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "Google for Developers": "ok (12 in feed, 1 new)",
+    "AI at Meta": "ok (4 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "NVIDIA": "ok (12 in feed, 2 new)",
+    "Hugging Face": "ok (12 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (11 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 2 new)",
+    "No Priors": "ok (6 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (15 in feed, 0 new)",
+    "Hard Fork": "ok (2 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (3 in feed, 0 new)"
+  },
+  "videos_kept": "10 kept from 10 new",
+  "tagged": 1,
   "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "11 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 3864,
-  "ai_requests_today": 179,
-  "provider_log": []
+  "claims": "471 tracked, 460 open, 0 updated this run",
+  "model_tracker": "81 models, 6 changes today",
+  "builders_sources": {
+    "finance-news": "ok (5)",
+    "finance-hn": "ok (0)",
+    "finance-github": "ok (17)",
+    "finance-dev-finance": "ok (2)",
+    "finance-dev-analytics": "ok (2)",
+    "operations-news": "ok (7)",
+    "operations-hn": "ok (6)",
+    "operations-github": "ok (15)",
+    "operations-dev-automation": "ok (7)",
+    "operations-dev-nocode": "ok (9)",
+    "sports-news": "ok (2)",
+    "sports-hn": "ok (15)",
+    "sports-github": "ok (6)",
+    "sports-dev-sports": "ok (0)",
+    "sports-dev-fitness": "ok (0)",
+    "life-news": "ok (4)",
+    "life-hn": "ok (7)",
+    "life-github": "ok (21)",
+    "life-dev-selfimprovement": "ok (0)",
+    "life-dev-learning": "ok (6)",
+    "show-hn": "failed: ReadTimeout: The read operation timed out",
+    "github-new": "ok (45)",
+    "hf-spaces": "ok (22)",
+    "product-hunt": "ok (10)",
+    "r-localllama": "failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more i",
+    "r-sideproject": "failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'\nF"
+  },
+  "builders": "picked 9 from 64 candidates (finance 2, operations 2, sports 2, life 2, developer 1); 9 with pictures, 0 with videos",
+  "briefing": "3 themes from 20 stories",
+  "photos": "1 saved, 0 unavailable",
+  "alerts": "14 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":10}",
+  "ai_requests_run": 30,
+  "ai_tokens_run": 87476,
+  "ai_requests_today": 209,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: answer cut off; retrying with more room"
+  ]
 }
