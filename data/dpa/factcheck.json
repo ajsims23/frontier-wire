@@ -10803,9 +10803,40 @@
   },
   "a3f1d4a30567": {
    "date": "2026-12-29",
-   "outcome": "retry",
-   "attempts": 1,
-   "why": "ruling failed the checks"
+   "outcome": "confirmed",
+   "note": "The flagged claim is confirmed; source cites an August appeals court ruling after CXMT sued earlier this year.",
+   "edits": {},
+   "rulings": [
+    {
+     "claim": "The decision follows an August appeals court ruling after CXMT sued earlier in the year.",
+     "ruling": "confirmed",
+     "evidence": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)"
+    }
+   ],
+   "sources_read": 1,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 2
+  },
+  "30b76b7a9561": {
+   "date": "2026-12-29",
+   "outcome": "corrected",
+   "note": "Reworded why_it_matters to remove unverified profit claim; source only confirms multi-million-dollar sales.",
+   "edits": {
+    "why_it_matters": {
+     "from": "While many AI hardware startups struggle with poor consumer adoption, Plaud secured a unicorn valuation by building a profitable-scale hardware business backed by multi-million-dollar sales.",
+     "to": "While many AI hardware startups struggle with poor consumer adoption, Plaud secured a unicorn valuation by building a large‑scale hardware business backed by multi‑million‑dollar sales."
+    }
+   },
+   "rulings": [
+    {
+     "claim": "Plaud built a profitable-scale hardware business backed by multi-million-dollar sales.",
+     "ruling": "reword",
+     "evidence": "Plaud had sales of $280 million in 2025 and expects about $560 million this year."
+    }
+   ],
+   "sources_read": 1,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 1
   }
  }
 }
