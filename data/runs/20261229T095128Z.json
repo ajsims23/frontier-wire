@@ -1,0 +1,458 @@
+{
+  "started_at": "2026-12-29T09:51:28+00:00",
+  "review_mode": false,
+  "providers": [
+    "gemini",
+    "groq",
+    "nvidia",
+    "cerebras"
+  ],
+  "sources": {
+    "openai": "ok (1492)",
+    "deepmind": "ok (100)",
+    "google-ai": "ok (20)",
+    "huggingface": "ok (100)",
+    "nvidia": "ok (18)",
+    "anthropic": "ok (6)",
+    "meta-ai": "ok (6)",
+    "xai": "ok (6)",
+    "microsoft-ai": "ok (10)",
+    "mistral": "ok (6)",
+    "mistral-news": "ok (5)",
+    "hf-models": "ok (55)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (9)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (24)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
+  },
+  "dropped": [
+    {
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "reason": "score 4: Routine academic paper on code-video agents; does not meet the high threshold for daily arXiv highlights."
+    },
+    {
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "reason": "score 3: Academic robotics paper on multi-robot manipulation; incremental research without major frontier lab backing or benchmark breakthroughs."
+    },
+    {
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "reason": "score 4: Incremental PEFT and memory scaling research paper; lacks the broader industry impact required for coverage."
+    },
+    {
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "reason": "score 5: Interesting diagnostic method for RL checkpoints, but too niche for core daily coverage."
+    },
+    {
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "reason": "score 3: Standard adaptive LLM cascade and distillation research."
+    },
+    {
+      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+      "reason": "score 3: Specialized machine-learned force fields paper for molecular dynamics; too narrow for general AI news."
+    },
+    {
+      "title": "A predictive framework for non-stationary change-point detection",
+      "reason": "not AI: Statistical change-point detection paper with no direct AI or ML focus."
+    },
+    {
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "reason": "score 3: Financial limit order book prediction paper using tokenization, adjacent to trading applications rather than core AI model development."
+    },
+    {
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "reason": "score 4: Parallel speculative decoding optimization paper; incremental systems research."
+    },
+    {
+      "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+      "reason": "score 3: Routine narrow application paper in cultural heritage imaging."
+    },
+    {
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "reason": "score 3: Specialised linguistic tokenisation paper for Chinese morphology."
+    },
+    {
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "reason": "score 4: Code-to-video evaluation benchmark; incremental contribution."
+    },
+    {
+      "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+      "reason": "score 4: Routine data selection technique for long-context pretraining."
+    },
+    {
+      "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+      "reason": "not AI: Cognitive science paper on dyslexia without an AI angle."
+    },
+    {
+      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+      "reason": "score 4: Incremental compositional visual QA paper."
+    },
+    {
+      "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
+      "reason": "score 3: Routine neural network optimizer paper."
+    },
+    {
+      "title": "CoDiet: What went wrong? A methodological retrospective",
+      "reason": "not AI: Retrospective on personalized nutrition project without AI core relevance."
+    },
+    {
+      "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
+      "reason": "score 4: Theoretical reinforcement learning theory paper."
+    },
+    {
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "reason": "score 4: Incremental paper on out-of-scope actions in LLM agents; doesn't meet the high bar for daily paper selections."
+    },
+    {
+      "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+      "reason": "score 3: Standard multi-hop QA and world models paper; not a major breakthrough."
+    },
+    {
+      "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+      "reason": "score 3: Routine memory utilization study for LLM assistants."
+    },
+    {
+      "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+      "reason": "score 4: Theoretical analysis of autonomy costs and hidden errors in AI agents."
+    },
+    {
+      "title": "Extracting a Bit More from Microscaling Formats",
+      "reason": "score 4: Incremental low-precision microscaling formats paper for LLM serving."
+    },
+    {
+      "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+      "reason": "score 3: Routine paper on multi-agent forum rule evolution and automated design."
+    },
+    {
+      "title": "An $H$-space structure on $S^7$ in homotopy type theory",
+      "reason": "score 5: Autoformalization of homotopy type theory in Agda; interesting niche math/AI intersection but specialized."
+    },
+    {
+      "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+      "reason": "score 4: Incremental robot task planning paper combining LLMs and genetic programming."
+    },
+    {
+      "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
+      "reason": "score 3: Small scale language model for a low-resource language; not a frontier advance."
+    },
+    {
+      "title": "Efficient Agnostic Learning of DNFs with Queries",
+      "reason": "score 3: Theoretical machine learning paper on learning DNFs; too narrow for our audience."
+    },
+    {
+      "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
+      "reason": "score 4: Routine RAG latency reduction paper."
+    },
+    {
+      "title": "Minimax-Optimal Estimation and Debiased Inference for Sparse Neural Network Regression",
+      "reason": "score 3: Theoretical sparse neural network regression paper."
+    },
+    {
+      "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+      "reason": "score 4: Incremental spatial reasoning and solid geometry dataset paper."
+    },
+    {
+      "title": "PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst",
+      "reason": "score 3: Domain-specific geomagnetic storm forecasting paper."
+    },
+    {
+      "title": "Topological Precariousness Index: Identifying Structurally Fragile Architectures at Design Time Using May-Wigner Stability Theory",
+      "reason": "score 3: Theoretical stability theory paper for cyber-physical architectures."
+    },
+    {
+      "title": "The Hate Detection Suite: A Dataset, Classifiers, Prompts, and API for Antisemitism Detection Online",
+      "reason": "score 3: Hate speech and antisemitism dataset paper."
+    },
+    {
+      "title": "AI is making everything sound the same",
+      "reason": "score 4: Routine commentary on AI text homogeneity, lacks significant new reporting or insights."
+    },
+    {
+      "title": "AIM's 2026 Roundtables: 6 Rooms in Bengaluru and 1 in Chicago",
+      "reason": "not AI: A retrospective list of a publication's own roundtables, lacks substantive news content."
+    },
+    {
+      "title": "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High",
+      "reason": "score 4: General US trade deficit figures influenced by infrastructure imports, too broad and macro-level."
+    },
+    {
+      "title": "Why Cypher 2027 Will Take Place Across Three Days",
+      "reason": "not AI: Conference scheduling announcement (Cypher 2027); routine event marketing."
+    },
+    {
+      "title": "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks",
+      "reason": "duplicate of 99528ad32f87"
+    },
+    {
+      "title": "Bandhan Bank Becomes Latest Lender to Flag Cyber Incident",
+      "reason": "duplicate of 7e9200ce538e"
+    },
+    {
+      "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+      "reason": "not AI: Logistics SaaS startup FarEye files for an IPO; no specific AI angle in source."
+    },
+    {
+      "title": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing",
+      "reason": "duplicate of 80876c713cbe"
+    },
+    {
+      "title": "Ola Electric Surges Over 8% On F&O Entry, Meesho Also Makes The Cut",
+      "reason": "not AI: General stock market news about Ola Electric and Meesho entering F&O; no AI angle."
+    },
+    {
+      "title": "What could India’s AI regulation look like? Answers from MeitY’s AI consultation paper",
+      "reason": "duplicate of c2556b318413"
+    },
+    {
+      "title": "India views gen AI companies as service providers, not intermediaries, says Ashwini Vaishnaw",
+      "reason": "duplicate of ecf1f586fa5e"
+    },
+    {
+      "title": "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine",
+      "reason": "duplicate of fb952fa776ce"
+    },
+    {
+      "title": "Realme 17 Ultra design leaked ahead of India launch; detachable cooling fan and RGB lighting revealed",
+      "reason": "not AI: Smartphone leak with gaming cooling case; no AI relevance."
+    },
+    {
+      "title": "FinMin asks PSU banks to step up cyber vigilance",
+      "reason": "duplicate of 88dde7a2cbd7"
+    },
+    {
+      "title": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired",
+      "reason": "score 3: Student project involving AI smart glasses for the visually impaired; minor student/hobbyist project lacking frontier or industry-scale significance."
+    },
+    {
+      "title": "FarEye Technologies files IPO papers",
+      "reason": "not AI: IPO filing for a supply chain tech company, no core AI focus."
+    },
+    {
+      "title": "Govt blocks 674 fraud digital lending apps",
+      "reason": "not AI: Government blocking of fraudulent digital lending apps; no direct AI angle."
+    },
+    {
+      "title": "Insurance infrastructure firm Bharatsure acquires pet insurance brand Mellow Care",
+      "reason": "not AI: Acquisition of a pet insurance brand by Bharatsure; no AI angle."
+    },
+    {
+      "title": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
+      "reason": "not AI: Leak of historical operating system source code from 1992, no AI relevance."
+    },
+    {
+      "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
+      "reason": "score 5: Overview of a university curriculum update, routine academic adoption rather than major industry news."
+    },
+    {
+      "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "reason": "variety: already 2 stories from arxiv.org this run"
+    },
+    {
+      "title": "Trump’s Memo Could Spark a Fire Sale of India’s Stalled GCCs",
+      "reason": "variety: already 2 stories from analyticsindiamag.com this run"
+    },
+    {
+      "title": "Verify users, act on misleading names: What MeitY’s online safety paper proposes against digital arrest scams",
+      "reason": "could not verify yet; will retry next run"
+    }
+  ],
+  "written": [
+    {
+      "id": "419a740965cb",
+      "headline": "New research proposes constant-share rule for self-improving AI systems",
+      "category": "research",
+      "summary": "Researchers introduced a constant-share rule to determine when self-improving AI systems should stop improving and begin deployment. The rule stops improvement once 4% of all model calls are spent without observing scores.",
+      "url": "https://arxiv.org/abs/2612.45343",
+      "sources": 1,
+      "quotes": 0
+    },
+    {
+      "id": "22f572dbc7c3",
+      "headline": "FastRSI optimizes production inference engines without forks",
+      "category": "research",
+      "summary": "Researchers have introduced FastRSI, a removable closed-loop optimization system that works with unmodified production inference engines behind a five-method adapter without forks. Evaluated using DeepSeek-V4.1-Flash on SGLang and SGLang-Diffusion across multiple clusters, the system reaches 2.26x the trial rate of serial cold restarts.",
+      "url": "https://arxiv.org/abs/2612.45300",
+      "sources": 1,
+      "quotes": 0
+    },
+    {
+      "id": "d2f65f3889a0",
+      "headline": "Tencent spent $322M on backed chipmaker Enflame in 11 months",
+      "category": "industry",
+      "summary": "Tencent purchased $322 million in AI chips and services from part-owned Chinese chipmaker Enflame over the first 11 months of 2026. The figure represents 86% of Enflame's sales during that period, according to a Shanghai company filing.",
+      "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
+      "sources": 2,
+      "quotes": 1
+    },
+    {
+      "id": "f84a20d7a45e",
+      "headline": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
+      "category": "policy",
+      "summary": "The Reserve Bank of India warned in a report that the growing use of autonomous AI agents in banking raises concerns over accountability, customer protection, and system supervision. The central bank's Guidance on Responsible Adoption of Artificial Intelligence urges banks to set limits on agent independence and ensure human oversight.",
+      "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+      "sources": 2,
+      "quotes": 0
+    },
+    {
+      "id": "0b525a3efb88",
+      "headline": "Tripura partners with Google and IIT Madras to bring AI into schools",
+      "category": "policy",
+      "summary": "The Government of Tripura signed agreements with IIT Madras and Google on 28 December 2026 to introduce artificial intelligence training and free digital classes in government schools. The initiatives include Project Vidya Shakti for students and the Google AI Educator Series for teacher training.",
+      "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
+      "sources": 5,
+      "quotes": 0
+    }
+  ],
+  "notes": [
+    "not India desk: 'Tencent Spent $322 Mn on Its Own Backed Chipmaker '",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "1 kept item(s) carried over to the next run"
+  ],
+  "mode": "full",
+  "timings": {
+    "gather": 103.3,
+    "audit": 0.0,
+    "plan": 2.0,
+    "judge": 21.9,
+    "verify and write": 147.4,
+    "videos": 10.7,
+    "tagging": 12.6,
+    "explainers": -0.0,
+    "trackers": 26.2,
+    "claims": 3.5,
+    "model tracker": 0.2,
+    "weekly": -0.0,
+    "builders": -0.0,
+    "top voices": -0.0,
+    "briefing": 14.3,
+    "self-review": 0.0,
+    "photos": 2.0,
+    "stock photos": 2.8,
+    "daily email": 0.0,
+    "alerts": 5.2
+  },
+  "ai_tokens_by_stage": {
+    "plan": 5003,
+    "judge": 38373,
+    "verify and write": 27692,
+    "videos": 4212,
+    "tagging": 2337,
+    "trackers": 18712,
+    "claims": 4184,
+    "briefing": 3619
+  },
+  "fetched": 2266,
+  "fresh": 65,
+  "plan": {
+    "focus": "MeitY targets digital arrest scams and online safety as India's AI-driven cyber threats and regulatory framework evolve.",
+    "priorities": [
+      "Verify users, act on misleading names: What MeitY’s online safety pape (Details MeitY's specific online safety proposals against digital arrest scams, following up on Indian AI regulation threads.)",
+      "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsibl (Examines the rise of AI-driven cyber attacks on Indian banks, connecting directly to recent banking security threads.)",
+      "What could India’s AI regulation look like? Answers from MeitY’s AI co (Provides deeper analysis of what India's overarching AI regulation will look like under MeitY's consultation.)",
+      "Trump’s Memo Could Spark a Fire Sale of India’s Stalled GCCs (Explores Trump's policy memo impacts on India's stalled GCCs, bridging business and policy.)",
+      "Reelvolve: Recursively Self-Evolving Code-Video Agents (Interesting arXiv paper on recursive self-evolving code-video agents.)"
+    ],
+    "thin_areas": [
+      "india",
+      "models"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "Verify users, act on misleading names: What MeitY’s online safety pape",
+      "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsibl",
+      "What could India’s AI regulation look like? Answers from MeitY’s AI co"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 3,
+    "reasoning": "We have rich incoming coverage from India regarding MeitY's online safety papers, AI-driven banking attacks, and regulatory direction, aligning well with our active regional threads."
+  },
+  "judged": 65,
+  "kept": 11,
+  "threads": [
+    "Benchmarks and methods for recursive self-improvement in AI : New research proposes constant-share rule for self-improving",
+    "Benchmarks and methods for recursive self-improvement in AI : FastRSI optimizes production inference engines without forks",
+    "Cyber risks and accountability in banking AI: RBI flags accountability risks as autonomous AI agents gain "
+  ],
+  "research": {
+    "investigated": 3,
+    "confirmed": 3,
+    "tool_calls": 7
+  },
+  "research_log": [
+    "Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 M: confirmed (searched “Tencent Enflame chipmaker 2.16 billion yuan sales”; read msn.com; searched “Tencent Enflame chipmaker South China Morning Post”)",
+    "RBI flags accountability risks as autonomous AI agents gain ground in : confirmed (searched “RBI flags accountability risks as autonomous AI agents gain ground in banking”; read indiatimes.com)",
+    "Tripura Partners With Google and IIT Madras to Bring AI Into Schools: confirmed (searched “Tripura Google IIT Madras AI schools”; read devdiscourse.com)"
+  ],
+  "videos": {
+    "OpenAI": "ok (12 in feed, 0 new)",
+    "Anthropic": "ok (11 in feed, 1 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "Google for Developers": "ok (12 in feed, 2 new)",
+    "AI at Meta": "ok (4 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "NVIDIA": "ok (12 in feed, 2 new)",
+    "Hugging Face": "ok (13 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (11 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 1 new)",
+    "No Priors": "ok (6 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 1 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (15 in feed, 0 new)",
+    "Hard Fork": "ok (2 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "9 kept from 10 new",
+  "tagged": 5,
+  "trackers": "filed 7 stories; updated us-china, frontier-race, india-ai, agent-safety",
+  "claims": "469 tracked, 458 open, 0 updated this run",
+  "model_tracker": "81 models, 2 changes today",
+  "briefing": "3 themes from 20 stories",
+  "india_briefing": "4 themes from 5 stories",
+  "photos": "3 saved, 0 unavailable",
+  "stock photos": "2 added",
+  "alerts": "13 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":39}",
+  "ai_requests_run": 34,
+  "ai_tokens_run": 104132,
+  "ai_requests_today": 104,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+    "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
+    "gemini/gemini-3.5-flash: 503 (server busy); trying next model"
+  ]
+}
