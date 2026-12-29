@@ -1,51 +1,50 @@
-## Newsroom self-review, 2026-12-28
+## Newsroom self-review, 2026-12-29
 
-Looked at 26 runs over the last 3 days (61 stories written).
+Looked at 26 runs over the last 3 days (64 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **remove source** · `gdelt`: Remove gdelt source  
-  _Why:_ gdelt is failing frequently (15/26 runs) and returning no useful data.
-- [ ] **remove source** · `gdelt-india`: Remove gdelt-india source  
-  _Why:_ gdelt-india is failing in 18/26 runs, indicating it is unreliable.
-- [ ] **coverage gap** · `DeepSeek, Alibaba (Qwen)`: Add search queries or specialized feeds for DeepSeek and Alibaba (Qwen) to capture their releases.  
-  _Why:_ DeepSeek and Alibaba (Qwen) have no stories this week, despite being major tracked labs.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4 to capture more borderline high-interest stories.  
-  _Why:_ A large number of candidate stories (91) are scoring 4, just below the publishing threshold of 5.
+- [ ] **remove source** · `gdelt-india`: Remove gdelt-india from the sources list.  
+  _Why:_ Returned nothing in 20 out of 26 runs, indicating it is defunct or non-functional.
+- [ ] **remove source** · `gdelt`: Remove gdelt from the sources list.  
+  _Why:_ Returned nothing in 16 out of 26 runs, showing low reliability.
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
+  _Why:_ A high volume of stories (62) are being dropped with a score of 4, just below the publishing threshold of 5. Lowering min_score_to_publish_1_to_10 to 4 would help capture more relevant content.
+- [ ] **coverage gap** · `Alibaba (Qwen)`: Add a reliable RSS feed or source specifically tracking Alibaba / Qwen updates.  
+  _Why:_ Alibaba (Qwen) produced no stories this week, indicating an under-covered lab or source gap.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
  "runs": 26,
- "stories_written": 61,
+ "stories_written": 64,
  "source_failures": {},
  "sources_returning_nothing": {
-  "gdelt": "15/26 runs",
-  "gdelt-india": "18/26 runs"
+  "gdelt-india": "20/26 runs",
+  "gdelt": "16/26 runs"
  },
  "drop_reasons": {
-  "score 4": 91,
-  "not AI": 88,
-  "score 3": 44,
+  "not AI": 87,
+  "score 4": 62,
+  "score 3": 31,
   "could not verify yet": 29,
-  "score 5": 17,
-  "duplicate of 6379234452a7": 5,
-  "could not verify yet after a second try": 5,
-  "duplicate of 628f71eeab1d": 4
+  "score 5": 14,
+  "could not verify yet after a second try": 9,
+  "duplicate of 1089b3a476c4": 9,
+  "duplicate of 7a01de78c53b": 6
  },
  "tracked_labs_without_stories_this_week": [
-  "DeepSeek",
   "Alibaba (Qwen)"
  ],
  "provider_notes": [
+  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
   "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
   "gemini/gemini-3.6-flash: 503 (server busy); trying next model",
-  "gemini/gemini-3.5-flash: answer cut off; retrying with more room",
-  "gemini/gemini-3.5-flash: 503 (server busy); trying next model",
-  "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-  "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model"
+  "gemini/gemini-3.5-flash: answer cut off; retrying with more room"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,

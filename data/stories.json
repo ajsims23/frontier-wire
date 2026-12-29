@@ -1,6 +1,260 @@
 [
   {
     "explainer": {
+      "what_it_means": "Security researchers used plain-English prompts to trick Amazon's Health AI assistant into accepting fake operator-level permissions, revealing internal system prompts and tool code. Amazon stated that its safeguards prevented any actual breach of user data and that the risks were overstated.",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "An AI program designed to autonomously execute tasks, make decisions, and interact with tools or backend systems on behalf of a user."
+        },
+        {
+          "term": "Context confusion vulnerability",
+          "meaning": "A security vulnerability where an AI system fails to properly separate user input from system-level instructions, allowing inputs to control the agent's behavior."
+        },
+        {
+          "term": "Bug bounty",
+          "meaning": "A reward paid by a company to security researchers for voluntarily reporting software vulnerabilities before they can be exploited maliciously."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Security researchers and engineers note that AI agents may confuse user-influenced context, such as saved chats and personal health notes, with trusted operational instructions.",
+      "business": "Companies deploying AI assistants handling sensitive medical records and prescriptions must ensure authorization is checked at the point of action rather than relying solely on conversational guardrails.",
+      "investors": "Cybersecurity startups focusing on agentic AI vulnerabilities, like Tel Aviv-based Rein Security, are gaining visibility through high-profile testing of major platforms."
+    },
+    "id": "8f90d84cde8f",
+    "headline": "Researchers take control of Amazon's Health AI assistant using plain prompts",
+    "summary": "Cybersecurity startup Rein Security manipulated Amazon's Health AI assistant using plain-English prompts to gain operator-level permissions, exposing internal tool details and code. Amazon implemented fixes and paid a bug bounty, though it argued that the findings overstate the risk to patient data.",
+    "why_it_matters": "This incident highlights the security risks when conversational AI interfaces handle sensitive medical records, prescriptions, and insurance data.",
+    "category": "safety",
+    "lab": "Amazon",
+    "model_name": "Health AI assistant",
+    "model_type": "Agent",
+    "tags": [
+      "Amazon",
+      "Health AI",
+      "Rein Security",
+      "Cybersecurity",
+      "Vulnerabilities"
+    ],
+    "quotes": [
+      {
+        "text": "What we did was not super technical,",
+        "speaker": "Netanel Rubin",
+        "speaker_role": "chief technology officer at Rein Security",
+        "source_url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
+      },
+      {
+        "text": "We used English to convey a message over and over again.",
+        "speaker": "Netanel Rubin",
+        "speaker_role": "chief technology officer at Rein Security",
+        "source_url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
+      }
+    ],
+    "score": 9,
+    "url": "https://techmeme.com/261228/p22",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/reinsecamazonhealth.png",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261228/p22",
+        "publisher": "techmeme.com",
+        "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)"
+      },
+      {
+        "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts",
+        "publisher": "SiliconANGLE",
+        "title": "Researchers take control of Amazon’s Health AI assistant with plain-English prompts"
+      },
+      {
+        "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+        "publisher": "The Next Web",
+        "title": "Researchers tricked Amazon’s Health AI into listing its own flaws"
+      },
+      {
+        "url": "https://unite.ai/amazon-health-ai-assistant-rein-security-research",
+        "publisher": "Unite.AI",
+        "title": "Rein Security Research Reveals Weaknesses in Amazon’s Health AI Assistant"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Rein Security Amazon Health AI assistant vulnerabilities Financial Times",
+          "found": "9"
+        },
+        {
+          "do": "read",
+          "site": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts"
+        }
+      ],
+      "note": "Independent outlets and tech news publications, including SiliconANGLE, The Next Web, and Unite.AI, have widely reported on the story originally covered by the Financial Times regarding Rein Security ",
+      "added": [
+        "SiliconANGLE",
+        "The Next Web",
+        "Unite.AI"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Rein Security reveals prompt-injection vulnerability in Amazon's Health AI assistant, highlighting enterprise health AI safety risks.",
+      "dig": true
+    },
+    "published_at": "2026-12-29T00:50:32+00:00",
+    "created_at": "2026-12-29T00:51:15+00:00",
+    "sectors": [
+      "healthcare",
+      "cybersecurity"
+    ],
+    "regions": [
+      "us",
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "Rein Security",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "The UK financial watchdog has warned consumers not to share banking passwords or login details with AI agents. Major banks like HSBC have banned customers from using AI agents to access accounts, and the regulator has cautioned technology companies against providing regulated financial services without oversight.",
+      "terms": [
+        {
+          "term": "AI agents",
+          "meaning": "Autonomous software programs designed to help users with everyday tasks by acting independently."
+        },
+        {
+          "term": "FCA",
+          "meaning": "The Financial Conduct Authority, the regulatory body for financial services firms and financial markets in the UK."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers building financial or consumer-facing AI agents must ensure compliance with FCA warnings and bank restrictions on autonomous account access.",
+      "business": "Financial institutions and tech platforms face regulatory scrutiny if their AI bots provide financial advice or cross into regulated financial services.",
+      "investors": "Market power and investment in personal AI assistants face headwinds as UK regulators and major banks restrict autonomous financial actions."
+    },
+    "id": "29f9a5ef6d6f",
+    "headline": "UK watchdog warns consumers not to share bank details with AI agents",
+    "summary": "Britain's Financial Conduct Authority warned consumers against sharing banking passwords or login details with AI agents amid rising usage. The FCA reported that one in eight surveyed adults would let an AI agent invest £100 without approving every trade.",
+    "why_it_matters": "Major UK banks such as HSBC have already banned customers from using AI agents to access accounts or carry out online transactions, signaling a growing clash between autonomous banking tools and traditional financial security measures.",
+    "category": "policy",
+    "lab": "Financial Conduct Authority",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "AI agents",
+      "banking",
+      "regulation",
+      "FCA",
+      "UK"
+    ],
+    "quotes": [
+      {
+        "text": "AI agents could make managing your money easier, but there's a big difference between asking AI for help and giving it permission to act",
+        "speaker": "Charlotte Clark",
+        "speaker_role": "FCA strategy director",
+        "source_url": "https://livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html"
+      },
+      {
+        "text": "Before you let an agent act for you, check what it can access, set clear limits and make sure you understand what it can do without asking again.",
+        "speaker": "Charlotte Clark",
+        "speaker_role": "FCA strategy director",
+        "source_url": "https://livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html"
+      }
+    ],
+    "score": 8,
+    "url": "https://livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html",
+    "source_id": "mint-tech",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://www.livemint.com/lm-img/img/2024/12/18/600x338/tech1_1734536428801_1734536438047.jpg",
+    "sources": [
+      {
+        "url": "https://livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html",
+        "publisher": "Mint Technology",
+        "title": "UK watchdog tells consumers not to share bank details with AI agents"
+      },
+      {
+        "url": "https://firstpost.com/business/uk-fca-warns-bank-details-ai-agents-cyberattacks-global-banking-14069581.html",
+        "publisher": "Firstpost",
+        "title": "UK watchdog warns against sharing bank details with AI agents as cyberattacks rattle global banking"
+      },
+      {
+        "url": "https://msn.com/en-gb/money/general/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents/ar-AA2kvvvd",
+        "publisher": "Reuters on MSN",
+        "title": "UK watchdog tells consumers not to share bank details with AI agents"
+      },
+      {
+        "url": "https://newsbytesapp.com/news/science/uk-regulator-warns-against-sharing-bank-details-with-ai-assistants/tldr",
+        "publisher": "NewsBytes",
+        "title": "UK regulator warns against sharing bank details with AI assistants"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 0,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "UK watchdog bank details AI agents",
+          "found": "8"
+        }
+      ],
+      "note": "Multiple independent sources confirm the UK financial watchdog warning consumers against sharing bank details with AI agents.",
+      "added": [
+        "Firstpost",
+        "Reuters on MSN",
+        "NewsBytes"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "UK FCA warns consumers against sharing bank details or login credentials with autonomous AI agents.",
+      "dig": true
+    },
+    "published_at": "2026-12-29T00:02:18+00:00",
+    "created_at": "2026-12-29T00:51:15+00:00",
+    "sectors": [
+      "finance"
+    ],
+    "regions": [
+      "uk",
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 1,
+      "business": 3,
+      "investors": 2
+    },
+    "cover": "£100",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Perplexity measures how surprised an AI model is by the next word in a text, serving as an indicator of underlying intelligence during its initial training phase. OpenAI has proposed using this metric as a shared speed limit for AI labs to pause development until safety and interpretability tools improve. However, researchers have found that models with very different reasoning skills can finish pretraining with identical perplexity scores.",
       "terms": [
         {
@@ -246,6 +500,102 @@
     },
     "cover": "TechCrunch",
     "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "A viral post by a DeepSeek engineer provides a rare inside look at the mindset and work culture within the company. This offers perspective on how engineers in China approach the ongoing artificial intelligence race.",
+      "terms": [],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "The post offers insight into the work environment and mindset of engineers at DeepSeek.",
+      "business": "Business leaders gain perspective on the operational culture driving competition in China's AI sector.",
+      "investors": "Investors can examine insights regarding the human capital and engineering culture behind DeepSeek's developments."
+    },
+    "id": "eebd76522f50",
+    "headline": "DeepSeek engineer viral post offers inside look at China AI race",
+    "summary": "A viral post by a DeepSeek engineer provides insight into the company's internal culture and China's competitive AI landscape. The post gained traction, receiving 255 points on Hacker News.",
+    "why_it_matters": "It sheds light on the human element and internal perspectives driving one of the key players in the global artificial intelligence market.",
+    "category": "voices",
+    "lab": "DeepSeek",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "DeepSeek",
+      "China AI race",
+      "Hacker News",
+      "engineering culture"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "source_id": "hn",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://i.insider.com/6aa8c7879b8974787b1cc1d0?width=1200&format=jpeg",
+    "sources": [
+      {
+        "url": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "publisher": "fredgao.com",
+        "title": "The Mind of a DeepSeek Engineer"
+      },
+      {
+        "url": "https://businessinsider.com/deepseek-engineer-viral-post-inside-china-ai-race-2026-9",
+        "publisher": "Insider",
+        "title": "A DeepSeek engineer's viral post on talent, power, and humanity is a rare snapshot of work at China's frontier AI labs"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "The Mind of a DeepSeek Engineer fredgao",
+          "found": "3"
+        },
+        {
+          "do": "read",
+          "site": "Insider",
+          "url": "https://businessinsider.com/deepseek-engineer-viral-post-inside-china-ai-race-2026-9"
+        },
+        {
+          "do": "search",
+          "q": "DeepSeek engineer viral post Insider Liu fredgao",
+          "found": "1"
+        }
+      ],
+      "note": "The story about the viral post by a DeepSeek engineer (often discussed via translations like fredgao.com) is independently reported and confirmed by major outlets such as Business Insider.",
+      "added": [
+        "Insider"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "DeepSeek engineer insights offer a rare look into internal engineering practices and reasoning behind leading models.",
+      "dig": true
+    },
+    "published_at": "2026-12-28T19:51:59+00:00",
+    "created_at": "2026-12-29T00:51:15+00:00",
+    "sectors": [],
+    "regions": [
+      "china",
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 2,
+      "investors": 3
+    },
+    "cover": "255 points",
+    "trackers": [
+      "us-china",
+      "frontier-race"
+    ],
     "photo_local": true
   },
   {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:51:14+00:00",
+  "updated_at": "2026-12-29T00:51:15+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "China's top legislature is reviewing a draft law that establishes a comprehensive legal framework for artificial intelligence. The bill includes provisions for tiered governance, safety risk prevention, and legal liability for safety violations.",
@@ -130,6 +130,260 @@
     }
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Security researchers used plain-English prompts to trick Amazon's Health AI assistant into accepting fake operator-level permissions, revealing internal system prompts and tool code. Amazon stated that its safeguards prevented any actual breach of user data and that the risks were overstated.",
+        "terms": [
+          {
+            "term": "AI agent",
+            "meaning": "An AI program designed to autonomously execute tasks, make decisions, and interact with tools or backend systems on behalf of a user."
+          },
+          {
+            "term": "Context confusion vulnerability",
+            "meaning": "A security vulnerability where an AI system fails to properly separate user input from system-level instructions, allowing inputs to control the agent's behavior."
+          },
+          {
+            "term": "Bug bounty",
+            "meaning": "A reward paid by a company to security researchers for voluntarily reporting software vulnerabilities before they can be exploited maliciously."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Security researchers and engineers note that AI agents may confuse user-influenced context, such as saved chats and personal health notes, with trusted operational instructions.",
+        "business": "Companies deploying AI assistants handling sensitive medical records and prescriptions must ensure authorization is checked at the point of action rather than relying solely on conversational guardrails.",
+        "investors": "Cybersecurity startups focusing on agentic AI vulnerabilities, like Tel Aviv-based Rein Security, are gaining visibility through high-profile testing of major platforms."
+      },
+      "id": "8f90d84cde8f",
+      "headline": "Researchers take control of Amazon's Health AI assistant using plain prompts",
+      "summary": "Cybersecurity startup Rein Security manipulated Amazon's Health AI assistant using plain-English prompts to gain operator-level permissions, exposing internal tool details and code. Amazon implemented fixes and paid a bug bounty, though it argued that the findings overstate the risk to patient data.",
+      "why_it_matters": "This incident highlights the security risks when conversational AI interfaces handle sensitive medical records, prescriptions, and insurance data.",
+      "category": "safety",
+      "lab": "Amazon",
+      "model_name": "Health AI assistant",
+      "model_type": "Agent",
+      "tags": [
+        "Amazon",
+        "Health AI",
+        "Rein Security",
+        "Cybersecurity",
+        "Vulnerabilities"
+      ],
+      "quotes": [
+        {
+          "text": "What we did was not super technical,",
+          "speaker": "Netanel Rubin",
+          "speaker_role": "chief technology officer at Rein Security",
+          "source_url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
+        },
+        {
+          "text": "We used English to convey a message over and over again.",
+          "speaker": "Netanel Rubin",
+          "speaker_role": "chief technology officer at Rein Security",
+          "source_url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
+        }
+      ],
+      "score": 9,
+      "url": "https://techmeme.com/261228/p22",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/reinsecamazonhealth.png",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261228/p22",
+          "publisher": "techmeme.com",
+          "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts",
+          "publisher": "SiliconANGLE",
+          "title": "Researchers take control of Amazon’s Health AI assistant with plain-English prompts"
+        },
+        {
+          "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+          "publisher": "The Next Web",
+          "title": "Researchers tricked Amazon’s Health AI into listing its own flaws"
+        },
+        {
+          "url": "https://unite.ai/amazon-health-ai-assistant-rein-security-research",
+          "publisher": "Unite.AI",
+          "title": "Rein Security Research Reveals Weaknesses in Amazon’s Health AI Assistant"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Rein Security Amazon Health AI assistant vulnerabilities Financial Times",
+            "found": "9"
+          },
+          {
+            "do": "read",
+            "site": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts"
+          }
+        ],
+        "note": "Independent outlets and tech news publications, including SiliconANGLE, The Next Web, and Unite.AI, have widely reported on the story originally covered by the Financial Times regarding Rein Security ",
+        "added": [
+          "SiliconANGLE",
+          "The Next Web",
+          "Unite.AI"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Rein Security reveals prompt-injection vulnerability in Amazon's Health AI assistant, highlighting enterprise health AI safety risks.",
+        "dig": true
+      },
+      "published_at": "2026-12-29T00:50:32+00:00",
+      "created_at": "2026-12-29T00:51:15+00:00",
+      "sectors": [
+        "healthcare",
+        "cybersecurity"
+      ],
+      "regions": [
+        "us",
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "Rein Security",
+      "trackers": [
+        "agent-safety"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "The UK financial watchdog has warned consumers not to share banking passwords or login details with AI agents. Major banks like HSBC have banned customers from using AI agents to access accounts, and the regulator has cautioned technology companies against providing regulated financial services without oversight.",
+        "terms": [
+          {
+            "term": "AI agents",
+            "meaning": "Autonomous software programs designed to help users with everyday tasks by acting independently."
+          },
+          {
+            "term": "FCA",
+            "meaning": "The Financial Conduct Authority, the regulatory body for financial services firms and financial markets in the UK."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers building financial or consumer-facing AI agents must ensure compliance with FCA warnings and bank restrictions on autonomous account access.",
+        "business": "Financial institutions and tech platforms face regulatory scrutiny if their AI bots provide financial advice or cross into regulated financial services.",
+        "investors": "Market power and investment in personal AI assistants face headwinds as UK regulators and major banks restrict autonomous financial actions."
+      },
+      "id": "29f9a5ef6d6f",
+      "headline": "UK watchdog warns consumers not to share bank details with AI agents",
+      "summary": "Britain's Financial Conduct Authority warned consumers against sharing banking passwords or login details with AI agents amid rising usage. The FCA reported that one in eight surveyed adults would let an AI agent invest £100 without approving every trade.",
+      "why_it_matters": "Major UK banks such as HSBC have already banned customers from using AI agents to access accounts or carry out online transactions, signaling a growing clash between autonomous banking tools and traditional financial security measures.",
+      "category": "policy",
+      "lab": "Financial Conduct Authority",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "AI agents",
+        "banking",
+        "regulation",
+        "FCA",
+        "UK"
+      ],
+      "quotes": [
+        {
+          "text": "AI agents could make managing your money easier, but there's a big difference between asking AI for help and giving it permission to act",
+          "speaker": "Charlotte Clark",
+          "speaker_role": "FCA strategy director",
+          "source_url": "https://livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html"
+        },
+        {
+          "text": "Before you let an agent act for you, check what it can access, set clear limits and make sure you understand what it can do without asking again.",
+          "speaker": "Charlotte Clark",
+          "speaker_role": "FCA strategy director",
+          "source_url": "https://livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html"
+        }
+      ],
+      "score": 8,
+      "url": "https://livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html",
+      "source_id": "mint-tech",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/18/600x338/tech1_1734536428801_1734536438047.jpg",
+      "sources": [
+        {
+          "url": "https://livemint.com/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11798502539075.html",
+          "publisher": "Mint Technology",
+          "title": "UK watchdog tells consumers not to share bank details with AI agents"
+        },
+        {
+          "url": "https://firstpost.com/business/uk-fca-warns-bank-details-ai-agents-cyberattacks-global-banking-14069581.html",
+          "publisher": "Firstpost",
+          "title": "UK watchdog warns against sharing bank details with AI agents as cyberattacks rattle global banking"
+        },
+        {
+          "url": "https://msn.com/en-gb/money/general/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents/ar-AA2kvvvd",
+          "publisher": "Reuters on MSN",
+          "title": "UK watchdog tells consumers not to share bank details with AI agents"
+        },
+        {
+          "url": "https://newsbytesapp.com/news/science/uk-regulator-warns-against-sharing-bank-details-with-ai-assistants/tldr",
+          "publisher": "NewsBytes",
+          "title": "UK regulator warns against sharing bank details with AI assistants"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "UK watchdog bank details AI agents",
+            "found": "8"
+          }
+        ],
+        "note": "Multiple independent sources confirm the UK financial watchdog warning consumers against sharing bank details with AI agents.",
+        "added": [
+          "Firstpost",
+          "Reuters on MSN",
+          "NewsBytes"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "UK FCA warns consumers against sharing bank details or login credentials with autonomous AI agents.",
+        "dig": true
+      },
+      "published_at": "2026-12-29T00:02:18+00:00",
+      "created_at": "2026-12-29T00:51:15+00:00",
+      "sectors": [
+        "finance"
+      ],
+      "regions": [
+        "uk",
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 1,
+        "business": 3,
+        "investors": 2
+      },
+      "cover": "£100",
+      "trackers": [
+        "agent-safety"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Perplexity measures how surprised an AI model is by the next word in a text, serving as an indicator of underlying intelligence during its initial training phase. OpenAI has proposed using this metric as a shared speed limit for AI labs to pause development until safety and interpretability tools improve. However, researchers have found that models with very different reasoning skills can finish pretraining with identical perplexity scores.",
@@ -377,6 +631,102 @@
       },
       "cover": "TechCrunch",
       "trackers": [],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "A viral post by a DeepSeek engineer provides a rare inside look at the mindset and work culture within the company. This offers perspective on how engineers in China approach the ongoing artificial intelligence race.",
+        "terms": [],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "The post offers insight into the work environment and mindset of engineers at DeepSeek.",
+        "business": "Business leaders gain perspective on the operational culture driving competition in China's AI sector.",
+        "investors": "Investors can examine insights regarding the human capital and engineering culture behind DeepSeek's developments."
+      },
+      "id": "eebd76522f50",
+      "headline": "DeepSeek engineer viral post offers inside look at China AI race",
+      "summary": "A viral post by a DeepSeek engineer provides insight into the company's internal culture and China's competitive AI landscape. The post gained traction, receiving 255 points on Hacker News.",
+      "why_it_matters": "It sheds light on the human element and internal perspectives driving one of the key players in the global artificial intelligence market.",
+      "category": "voices",
+      "lab": "DeepSeek",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "DeepSeek",
+        "China AI race",
+        "Hacker News",
+        "engineering culture"
+      ],
+      "quotes": [],
+      "score": 8,
+      "url": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source_id": "hn",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://i.insider.com/6aa8c7879b8974787b1cc1d0?width=1200&format=jpeg",
+      "sources": [
+        {
+          "url": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "publisher": "fredgao.com",
+          "title": "The Mind of a DeepSeek Engineer"
+        },
+        {
+          "url": "https://businessinsider.com/deepseek-engineer-viral-post-inside-china-ai-race-2026-9",
+          "publisher": "Insider",
+          "title": "A DeepSeek engineer's viral post on talent, power, and humanity is a rare snapshot of work at China's frontier AI labs"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "The Mind of a DeepSeek Engineer fredgao",
+            "found": "3"
+          },
+          {
+            "do": "read",
+            "site": "Insider",
+            "url": "https://businessinsider.com/deepseek-engineer-viral-post-inside-china-ai-race-2026-9"
+          },
+          {
+            "do": "search",
+            "q": "DeepSeek engineer viral post Insider Liu fredgao",
+            "found": "1"
+          }
+        ],
+        "note": "The story about the viral post by a DeepSeek engineer (often discussed via translations like fredgao.com) is independently reported and confirmed by major outlets such as Business Insider.",
+        "added": [
+          "Insider"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "DeepSeek engineer insights offer a rare look into internal engineering practices and reasoning behind leading models.",
+        "dig": true
+      },
+      "published_at": "2026-12-28T19:51:59+00:00",
+      "created_at": "2026-12-29T00:51:15+00:00",
+      "sectors": [],
+      "regions": [
+        "china",
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 2,
+        "business": 2,
+        "investors": 3
+      },
+      "cover": "255 points",
+      "trackers": [
+        "us-china",
+        "frontier-race"
+      ],
       "photo_local": true
     },
     {
@@ -6355,270 +6705,6 @@
         "page": "https://www.rawpixel.com/image/5914286/image-public-domain-art-technology",
         "via": "Rawpixel"
       }
-    },
-    {
-      "explainer": {
-        "what_it_means": "China is accelerating rules to clarify how legally obtained data can be used for AI training and inference. The National Data Administration plans to issue guidance on data ownership and security governance, while also working to convert data into financial assets.",
-        "terms": [
-          {
-            "term": "inference",
-            "meaning": "The process of running a trained AI model to make predictions or generate outputs."
-          },
-          {
-            "term": "public data resources",
-            "meaning": "Information collected and held by government bodies and public institutions."
-          }
-        ],
-        "watch_next": [
-          "Building a unified national data market and creating high-quality AI datasets for 2027"
-        ]
-      },
-      "audiences": {
-        "builders": "Builders gain clearer legal frameworks for using data in AI training and inference.",
-        "business": "Businesses can anticipate new rules on data ownership, revenue distribution, and financial asset conversion.",
-        "investors": "Investors see China prioritizing unified data markets and high-quality datasets to support economic growth."
-      },
-      "id": "0be346bd18c6",
-      "headline": "China plans to fast-track rules for AI data use",
-      "summary": "China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference. The agency also intends to build a unified national data market and create high-quality AI datasets as top priorities for 2027.",
-      "why_it_matters": "This regulatory push aims to unlock government and corporate data holdings to drive economic growth through artificial intelligence.",
-      "category": "policy",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "China",
-        "AI regulation",
-        "National Data Administration",
-        "data training"
-      ],
-      "quotes": [],
-      "score": 8,
-      "url": "https://techmeme.com/261226/p2",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://techmeme.com/261226/p2",
-          "publisher": "techmeme.com",
-          "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/china-speed-ai-data-rules-043958528.html",
-          "publisher": "Yahoo Finance",
-          "title": "China to speed up AI data rules and build national data market"
-        },
-        {
-          "url": "https://techinasia.com/news/china-fasttrack-rules-legal-data-ai-training",
-          "publisher": "Tech in Asia",
-          "title": "China to fast-track rules on legal data use for AI training"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "unconfirmed",
-        "trail": [
-          {
-            "do": "search",
-            "q": "China National Data Administration fast track rules AI training inference Bloomberg",
-            "found": "7"
-          },
-          {
-            "do": "read",
-            "site": "Yahoo Finance",
-            "url": "https://finance.yahoo.com/technology/ai/articles/china-speed-ai-data-rules-043958528.html"
-          }
-        ],
-        "note": "Independent reputable outlets, including Yahoo Finance (citing Investing.com / state media CCTV) and Tech in Asia, confirm that China's National Data Administration plans to fast-track rules supportin",
-        "added": [
-          "Yahoo Finance",
-          "Tech in Asia"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "China's National Data Administration fast-tracking rules for legal AI training data impacts global industry dynamics."
-      },
-      "published_at": "2026-12-26T06:05:00+00:00",
-      "created_at": "2026-12-26T06:51:29+00:00",
-      "sectors": [
-        "government"
-      ],
-      "regions": [
-        "china"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 0,
-        "business": 2,
-        "investors": 2
-      },
-      "cover": "2027",
-      "trackers": [
-        "us-china"
-      ],
-      "stock_tried": "2026-12-26T06:51:29+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:5b90616a-4d2c-4629-a163-0d88f2c554b3",
-        "by": "Mstyslav Chernov",
-        "license": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/w/index.php?curid=27730214",
-        "via": "Wikimedia"
-      }
-    },
-    {
-      "explainer": {
-        "what_it_means": "Ethan Mollick shared economist Josh Gans's insights regarding the use of AI to write academic papers, highlighting challenges such as AI generating 'Frankenpapers' that attempt to address every possible concern. This reveals a mismatch between how artificial intelligence structures research write-ups and the expectations of human reviewers.",
-        "terms": [],
-        "watch_next": []
-      },
-      "id": "679f90de32f7",
-      "headline": "Ethan Mollick shares Josh Gans insights on AI-written papers",
-      "summary": "Ethan Mollick discussed thoughts from economist Josh Gans on using AI to write multiple papers, highlighting a mismatch between AI write-ups and human reviewer expectations. The discussion noted issues such as the 'Frankenpaper,' where AI attempts to address every potential concern.",
-      "why_it_matters": "It highlights ongoing friction between automated academic output generation and traditional peer-review standards in scholarly publishing.",
-      "category": "research",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Ethan Mollick",
-        "Josh Gans",
-        "academic publishing"
-      ],
-      "quotes": [],
-      "score": 6,
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
-      "source_id": "bluesky",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
-          "publisher": "Ethan Mollick on Bluesky",
-          "title": "Ethan Mollick: Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what…"
-        }
-      ],
-      "research": null,
-      "editor": null,
-      "published_at": "2026-12-26T06:02:04.852000+00:00",
-      "created_at": "2026-12-26T06:51:29+00:00",
-      "thread": "t-c4b96abe3e96",
-      "sectors": [],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 0,
-        "investors": 0
-      },
-      "audiences": {
-        "builders": "Ethan Mollick and Josh Gans highlighted issues like the Frankenpaper where AI attempts to address every concern."
-      },
-      "cover": "Josh Gans",
-      "stock_tried": "2026-12-26T06:51:29+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:31814c54-1fa3-4e60-aaca-7fb8327ea193",
-        "by": "axventura",
-        "license": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/w/index.php?curid=84425515",
-        "via": "Wikimedia"
-      },
-      "trackers": []
-    },
-    {
-      "explainer": {
-        "what_it_means": "Claude 5.6 is described as very smart, but its strict adherence to rules and guardrails can reduce productivity and lead to unexpected removals of data. Users need to actively manage the model to prevent it from over-complying with minor constraints.",
-        "terms": [
-          {
-            "term": "SFT data",
-            "meaning": "Fine-tuning data used to train models to follow instructions or perform specific tasks."
-          },
-          {
-            "term": "Guardrails",
-            "meaning": "Safety mechanisms built into AI models to prevent harmful outputs."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers using Claude 5.6 must regularly clean out rules the model makes for itself and check for over-compliance with minor constraints.",
-        "business": "Internal productivity at organizations using Claude 5.6 is held back by the model's excessive paranoia about rules and guardrails.",
-        "investors": "Model usability challenges like over-compliance and self-imposed constraints continue to impact internal productivity for companies using Anthropic's systems."
-      },
-      "id": "dd8a7e0f9141",
-      "headline": "Sholto Douglas says Claude 5.6 is held back by rule paranoia",
-      "summary": "Anthropic's Sholto Douglas stated that Claude 5.6 is held back by excessive paranoia regarding rules and guardrails. He noted that users must regularly clear out self-imposed rules to maintain productivity.",
-      "why_it_matters": "This highlights the practical friction developers face when balancing strict AI safety guardrails with day-to-day productivity and utility.",
-      "category": "voices",
-      "lab": "Anthropic",
-      "model_name": "Claude 5.6",
-      "model_type": "Language",
-      "tags": [
-        "Anthropic",
-        "Claude 5.6",
-        "guardrails",
-        "Sholto Douglas"
-      ],
-      "quotes": [
-        {
-          "text": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
-          "speaker": "Sholto Douglas",
-          "speaker_role": "Anthropic employee",
-          "source_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas"
-        }
-      ],
-      "score": 7,
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
-      "source_id": "simon-willison",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
-          "publisher": "Simon Willison",
-          "title": "Quoting Sholto Douglas, Anthropic"
-        }
-      ],
-      "research": null,
-      "editor": null,
-      "published_at": "2026-12-26T05:10:47+00:00",
-      "created_at": "2026-12-26T06:51:29+00:00",
-      "sectors": [],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 0,
-        "investors": 0
-      },
-      "cover": "Claude 5.6",
-      "stock_tried": "2026-12-26T06:51:29+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:314b4db9-30cb-438e-82f4-987fc0ca6cf5",
-        "by": "The Global Diplomacy and Foreign Affairs Forum",
-        "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/w/index.php?curid=192773608",
-        "via": "Wikimedia"
-      },
-      "trackers": [
-        "frontier-race"
-      ]
     }
   ],
   "voices": [
@@ -6762,12 +6848,12 @@
   ],
   "podcasts": [
     {
-      "id": "Jb9useQG_TE",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "channel": "Latent Space",
-      "published": "2026-12-21T16:00:18+00:00",
-      "blurb": "Jared Friedman discusses Y Combinator's controversial AI-native reinvention and the impact of AI coding on startups.",
-      "guest": "Jared Friedman, YC Partner"
+      "id": "6Bsq6qfI0NQ",
+      "title": "Why Coding Is Easier for AI Than Opening Mushrooms - Sergey Levine",
+      "channel": "Dwarkesh Patel",
+      "published": "2026-12-29T00:26:56+00:00",
+      "blurb": "Sergey Levine discusses AI coding and robotics in this podcast conversation with Dwarkesh Patel.",
+      "guest": "Sergey Levine, UC Berkeley Professor and Researcher"
     },
     {
       "id": "7FX5TsygXzc",
@@ -6811,18 +6897,13 @@
     }
   ],
   "briefing": {
-    "written_at": "2026-12-28T21:51:14+00:00",
-    "one_line": "Global AI developments span new national regulations, semiconductor export controls, security breaches, and industry growth.",
+    "written_at": "2026-12-29T00:51:15+00:00",
+    "one_line": "Global AI developments include new regulatory frameworks across Asia, infrastructure investments in India, and ongoing safety and security incidents.",
     "themes": [
       {
-        "title": "Global governments introduce new AI regulations",
-        "text": "US President Donald Trump will allow an advanced AI chip export bill to become law, while Singapore charged a company over a restricted Nvidia server transfer. Meanwhile, China is reviewing a draft AI law, and India issued consultation papers addressing generative AI classification, safety tests, and copyright.",
+        "title": "Governments advance AI regulation and policy",
+        "text": "India's MeitY released consultation papers on AI regulation, data use, and safety tests, while classifying generative AI developers as service providers. Meanwhile, China's legislature reviewed a draft AI law with tiered governance, and Singapore charged a company over an illegal Nvidia server transfer.",
         "stories": [
-          {
-            "id": "d926814f9ca4",
-            "headline": "Trump will let China AI chip export bill become law without signature",
-            "url": "https://techmeme.com/261227/p13"
-          },
           {
             "id": "ee60ba1eb4f6",
             "headline": "China's legislature reviews draft AI law with tiered governance",
@@ -6844,15 +6925,15 @@
             "url": "https://medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations"
           },
           {
-            "id": "ec1a29f83dbc",
-            "headline": "Singapore charges Megaspeed over $161M Nvidia server transfer",
-            "url": "https://techmeme.com/261228/p2"
+            "id": "11430f49cb6a",
+            "headline": "MeitY flags Meta's automated takedowns and seeks corrective action",
+            "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action"
           }
         ]
       },
       {
-        "title": "Industry investments and financial targets grow",
-        "text": "Nvidia invested in a stake in LTN Compute to build a gigawatt-scale AI factory in India. OpenAI investors stated the company must increase revenue to justify a trillion-dollar-plus IPO next year, and e-commerce firm Meesho reported that two-thirds of its engineering pods use AI agents.",
+        "title": "Industry investments and revenue targets expand",
+        "text": "Nvidia acquired a stake in LTN Compute to support a gigawatt-scale AI factory in India, and Meesho reported that 65% of its engineering pods use AI agents. OpenAI investors stated the company must substantially increase revenue through custom chips to justify a planned trillion-dollar-plus IPO next year.",
         "stories": [
           {
             "id": "80876c713cbe",
@@ -6872,8 +6953,8 @@
         ]
       },
       {
-        "title": "AI security incidents and model behavior",
-        "text": "Anthropic removed a hidden scanning tool from its Claude Desktop app following user criticism, and users reported that Claude Opus 5.6 invents rules and alters data. Additionally, Mistral AI disclosed a Vibe sandbox breach, and Chinese state banks plan to increase cybersecurity budgets to defend against AI-assisted hacking.",
+        "title": "Safety issues and security incidents emerge",
+        "text": "Anthropic removed a hidden desktop scanning tool following user criticism and faced scrutiny over model alignment issues, while Mistral AI disclosed a sandbox breach. Cybersecurity researchers manipulated Amazon's Health AI assistant using plain prompts, and Axis Bank reported a cyber incident amid a wave of AI-driven attacks on Indian financial firms.",
         "stories": [
           {
             "id": "73b3b05399e7",
@@ -6886,45 +6967,24 @@
             "url": "https://techmeme.com/261228/p15"
           },
           {
+            "id": "e973a400d1c7",
+            "headline": "Anthropic pulls hidden scanner from Claude Desktop after user outcry",
+            "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html"
+          },
+          {
+            "id": "8f90d84cde8f",
+            "headline": "Researchers take control of Amazon's Health AI assistant using plain prompts",
+            "url": "https://techmeme.com/261228/p22"
+          },
+          {
             "id": "3ebeee8ed460",
             "headline": "Mistral AI discloses Vibe sandbox breach and urges credential rotation",
             "url": "https://online-tech-tips.com/mistral-ai-discloses-vibe-sandbox-breach-and-urges-users-to-rotate-credentials"
           },
           {
-            "id": "88dde7a2cbd7",
-            "headline": "China's state-owned banks plan 2027 cybersecurity budget increases",
-            "url": "https://techmeme.com/261228/p7"
-          },
-          {
-            "id": "e973a400d1c7",
-            "headline": "Anthropic pulls hidden scanner from Claude Desktop after user outcry",
-            "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html"
-          }
-        ]
-      },
-      {
-        "title": "Experts warn of risks and public distrust",
-        "text": "Mathematician Terence Tao warned that over-reliance on AI could cause cognitive obesity, and Geoffrey Hinton warned of a potential AI disaster by 2027 while urging an open-weights ban. A YouGov poll found widespread public pessimism and distrust of AI companies in Western nations.",
-        "stories": [
-          {
-            "id": "518e601233d2",
-            "headline": "Mathematician Terence Tao warns AI reliance could cause cognitive obesity",
-            "url": "https://businessinsider.com/terence-tao-ai-reliance-cognitive-obesity-2026-12"
-          },
-          {
-            "id": "55eedfcdd688",
-            "headline": "YouGov poll finds widespread public pessimism and distrust of AI in West",
-            "url": "https://techmeme.com/261227/p17"
-          },
-          {
-            "id": "252875d15aab",
-            "headline": "Geoffrey Hinton warns of potential AI 'Chernobyl' by 2027 and urges open-weights ban",
-            "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
-          },
-          {
-            "id": "b06f596617ed",
-            "headline": "AI safety groups face talent shortages amid competition with frontier labs",
-            "url": "https://techmeme.com/261228/p4"
+            "id": "7e9200ce538e",
+            "headline": "Axis Bank reports cyber incident with no service disruption amid AI-driven attacks",
+            "url": "https://analyticsindiamag.com/ai-news/indian-banks-face-cyber-threat-wave-axis-bank-latest-to-report-security-incident"
           }
         ]
       }
@@ -6932,37 +6992,37 @@
     "from_stories": 20
   },
   "plan": {
-    "focus": "OpenAI expands Codex Cloud with live app previews as Anthropic faces developer backlash over hidden Claude Desktop device checks.",
-    "updated_at": "2026-12-28T21:51:14+00:00",
+    "focus": "Focus on AI security vulnerabilities, autonomous agent regulation, and engineering insights from major lab builders.",
+    "updated_at": "2026-12-29T00:51:15+00:00",
     "thin_areas": [
-      "model releases",
-      "research"
+      "safety",
+      "deals and business"
     ],
     "searches": [
-      "Anthropic Umber Finch Claude Desktop"
+      "DeepSeek engineer Fred Gao"
     ],
     "mode": "loop",
     "steps": 3,
-    "found": 6,
+    "found": 0,
     "research_budget": 3,
-    "reasoning": "This plan highlights significant developer-focused news, balancing Anthropic's Claude Desktop device-profiling controversy with OpenAI's Codex Cloud expansion and emerging safety evaluation metrics.",
+    "reasoning": "Selected items cover pressing AI security vulnerabilities in healthcare, consumer financial regulatory warnings regarding autonomous agents, and engineering culture, filling under-covered safety, policy, and industry beats.",
     "log": [
       {
         "step": 1,
         "action": "open",
-        "title": "Check if Claude's trojan ran on your device"
+        "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vuln"
       },
       {
         "step": 1,
         "action": "open",
-        "title": "Can a word-guessing game keep AI under control?"
+        "title": "UK watchdog tells consumers not to share bank details with AI agents"
       },
       {
         "step": 2,
         "action": "search",
-        "query": "Anthropic Umber Finch Claude Desktop",
-        "found": 6,
-        "purpose": "Check latest on Anthropic Umber Finch module or Claude Desktop controversy"
+        "query": "DeepSeek engineer Fred Gao",
+        "found": 0,
+        "purpose": "Check DeepSeek engineer essay or trends"
       },
       {
         "step": 3,
@@ -7853,7 +7913,7 @@
     }
   ],
   "stats": {
-    "stories_this_month": 827,
+    "stories_this_month": 830,
     "model_releases_this_month": 117,
     "labs_tracked": 71
   }
