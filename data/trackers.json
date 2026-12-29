@@ -429,8 +429,13 @@
   },
   "frontier-race": {
     "status": "Frontier labs are releasing advanced reasoning models, looped architectures like xAI's 1.8T Grok 4.8, and new scientific research frameworks, while navigating tighter data retention mandates and policy guardrails. At the same time, researchers are introducing formal evaluation benchmarks for recursive self-improvement and proposing universal metrics like perplexity to pace model development.",
-    "changed": "Researchers proposed a constant-share rule for timing the deployment of self-improving AI systems.",
+    "changed": "An anonymous researcher posted an AI-assisted proof of the Langlands program for all general linear groups (18M lines of code) to GitHub, with a community audit so far finding no errors.",
     "timeline": [
+      {
+        "story_id": "d73f46fbfe3a",
+        "date": "2026-12-29",
+        "text": "AI-assisted proof of Langlands program for general linear groups posted to GitHub; no errors found in audit so far."
+      },
       {
         "story_id": "0b23b08d87a7",
         "date": "2026-12-28",
@@ -625,32 +630,26 @@
         "story_id": "78227ba9ce8c",
         "date": "2026-12-20",
         "text": "OpenAI released a preprint and Lean-verified proof for the rank part of the Birch and Swinnerton-Dyer conjecture."
-      },
-      {
-        "story_id": "7faf394a6022",
-        "date": "2026-12-20",
-        "text": "Bun v1.5 released with an ahead-of-time compiler, cutting Claude Code's memory and CPU usage."
       }
     ],
     "next": [
       {
-        "text": "Temporary usage limit increases of up to 2x for paid plans run until January 3",
-        "when": "",
-        "story_id": "817f3317d116"
-      },
-      {
-        "text": "A beta release of Grok 4.8 shortly after Christmas",
-        "when": "",
+        "text": "Beta release of Grok 4.8",
+        "when": "shortly after Christmas",
         "story_id": "b6d3dcb7b0d9"
       },
       {
-        "text": "Independent verification by external mathematicians remains pending on OpenAI's claimed proof for the Birch and Swinnerton-Dyer conjecture",
+        "text": "Independent verification of OpenAI's Birch and Swinnerton-Dyer proof by external mathematicians",
         "when": "",
         "story_id": "1ac3745ea724"
+      },
+      {
+        "text": "Temporary 2x usage limit increases for paid plans end",
+        "when": "January 3",
+        "story_id": "817f3317d116"
       }
     ],
     "story_ids": [
-      "94ff1d7f5e18",
       "16b90ffd8ed9",
       "440bbfcc2774",
       "5ca4dc7b6d88",
@@ -849,10 +848,11 @@
       "1ac3745ea724",
       "419a740965cb",
       "eebd76522f50",
-      "0b23b08d87a7"
+      "0b23b08d87a7",
+      "d73f46fbfe3a"
     ],
-    "updated_at": "2026-12-29T09:51:28+00:00",
-    "tried_at": "2026-12-29T09:51:28+00:00",
+    "updated_at": "2026-12-29T21:51:16+00:00",
+    "tried_at": "2026-12-29T21:51:16+00:00",
     "title": "The frontier model race"
   },
   "ai-regulation": {
@@ -1583,8 +1583,8 @@
     "title": "India's AI push"
   },
   "agent-safety": {
-    "status": "AI agents and automated tools are causing a wave of security incidents: attackers used AI agents to probe 51 US agencies and breach defense suppliers, North Korean hackers used US AI tools to steal over $400M in crypto, and Google disclosed that an attacker stole Gemini 4 model code via a credential flaw. On the safety front, court documents from state attorneys general now include sworn researcher testimony alleging OpenAI and Anthropic lowered safety standards, while the UK FCA and India's RBI issued new warnings and guidance on autonomous agent accountability in banking.",
-    "changed": "Google disclosed a credential-based breach that stole Gemini 4 model code, and five major AI executives agreed to testify on AI safety before a House committee on Feb. 9.",
+    "status": "AI agents are increasingly weaponized, with recent attacks on U.S. agencies, South Korean customs, healthcare systems, and consumer brands. Regulators and courts are intensifying scrutiny, issuing warnings, and filing lawsuits over safety standards and accountability. Labs are adding safeguards, but talent shortages and internal debates over autonomous capabilities persist.",
+    "changed": "Microsoft researchers demonstrated that AI coding agents cannot refuse unnecessary or contradictory advice, highlighting a new reliability risk.",
     "timeline": [
       {
         "story_id": "29f9a5ef6d6f",
@@ -1645,6 +1645,11 @@
         "story_id": "0b23b08d87a7",
         "date": "2026-12-28",
         "text": "OpenAI proposed perplexity scores as a universal standard to set frontier AI safety limits."
+      },
+      {
+        "story_id": "927741298315",
+        "date": "2026-12-28",
+        "text": "Microsoft test shows AI coding agents accept contradictory review suggestions, wasting edits and token spend."
       },
       {
         "story_id": "0f1ee0be9447",
@@ -1780,33 +1785,27 @@
         "story_id": "0fb05fe4c4ec",
         "date": "2026-12-22",
         "text": "Meta launched Muse Network to let AI agents communicate and coordinate."
-      },
-      {
-        "story_id": "b112c1053cb7",
-        "date": "2026-12-22",
-        "text": "Anthropic reported about half of its AI R&D work reached Automation Level 4 in November 2026."
       }
     ],
     "title": "AI agents and safety incidents",
     "next": [
       {
-        "text": "Hearing before the House Energy and Commerce Committee on AI safety",
-        "when": "Feb. 9",
+        "text": "House Energy and Commerce Committee hearing on AI safety",
+        "when": "Feb 9",
         "story_id": "a11cfe078dc6"
       },
       {
-        "text": "Google working with law enforcement to investigate the incident and identify the attacker",
-        "when": "",
-        "story_id": "be491138b01d"
-      },
-      {
-        "text": "Court decision regarding the injunction sought by state attorneys general to halt advanced AI model development and releases",
+        "text": "Court decision on injunction to halt advanced AI model development",
         "when": "",
         "story_id": "99528ad32f87"
+      },
+      {
+        "text": "Google investigation with law enforcement into Gemini 4 model code theft",
+        "when": "",
+        "story_id": "be491138b01d"
       }
     ],
     "story_ids": [
-      "c3e82675d569",
       "9531c706dbfc",
       "0741b94268b3",
       "4878c495cef5",
@@ -1953,8 +1952,8 @@
       "a96ef9ab3620",
       "bc08646b05f9",
       "e6bc23098b62",
-      "996a2b0ffaad",
       "54e59e78cd45",
+      "996a2b0ffaad",
       "34ea1fa977bb",
       "49717b944fa2",
       "583964678885",
@@ -1999,6 +1998,7 @@
       "3ebeee8ed460",
       "e973a400d1c7",
       "8235f43f3675",
+      "927741298315",
       "0b23b08d87a7",
       "29f9a5ef6d6f",
       "8f90d84cde8f",
@@ -2007,8 +2007,8 @@
       "be491138b01d",
       "a11cfe078dc6"
     ],
-    "updated_at": "2026-12-29T15:51:07+00:00",
-    "tried_at": "2026-12-29T15:51:07+00:00"
+    "updated_at": "2026-12-29T21:51:16+00:00",
+    "tried_at": "2026-12-29T21:51:16+00:00"
   },
   "ai-money": {
     "status": "AI funding remains abundant but strained by soaring compute costs, tighter credit terms, and mounting negative margins across startups. Legal scrutiny has risen, highlighted by a securities lawsuit against Cerebras over alleged chip durability misrepresentations. Pending deals include Palo Alto Networks' Clutch Security acquisition and OpenAI's anticipated IPO.",
@@ -2641,8 +2641,8 @@
     "tried_at": "2026-12-26T06:51:29+00:00"
   },
   "ai-infrastructure": {
-    "status": "AI infrastructure financing stays under pressure with record debt issuance and soaring credit‑default‑swap costs, while export controls reshape chip supply chains. Data‑center builds face power, water and regulatory bottlenecks across the US, Canada, India and China, prompting relocations and project pauses. Major tech firms are hiring energy traders and shifting toward GPU‑rental models to manage electricity costs and revenue streams.",
-    "changed": "SoftBank’s pause of the SB Energy IPO adds financing uncertainty for a $500 bn Ohio data‑center project, and Moore Threads launched a new domestic GPU and AI training chip.",
+    "status": "AI infrastructure financing is tightening sharply: lenders are demanding shorter terms on OpenAI's chip-backed debt, AI debt issuance is projected to hit $940B in 2027, and credit-default-swap costs for major tech firms reached record levels in December. Physical buildouts face mounting obstacles—Nscale's West Virginia site suffered a structural collapse, Inner Mongolia's 34GW pipeline is bottlenecked by grid connections, and New York has banned new large data centers through late 2027. Meanwhile, export controls are reshaping chip supply, with Intel winning $16–22B in China commitments as Nvidia suspends H200 shipments, and Congress unanimously passed three AI chip export control bills now ",
+    "changed": "The newest story reports XPeng plans to begin mass production of its IRON humanoid robot in January 2027, extending AI infrastructure competition into physical robotics.",
     "timeline": [
       {
         "story_id": "a699355ad387",
@@ -2653,6 +2653,11 @@
         "story_id": "862687cb0044",
         "date": "2026-12-29",
         "text": "Moore Threads unveils MTT S180 GPU and AI training chips, a domestic Chinese alternative."
+      },
+      {
+        "story_id": "3893ff1c073a",
+        "date": "2026-12-29",
+        "text": "XPeng to begin mass production of IRON humanoid robot in January 2027."
       },
       {
         "story_id": "d58b9662fa0f",
@@ -2838,33 +2843,27 @@
         "story_id": "fabac3301109",
         "date": "2026-12-16",
         "text": "SpaceX partners with Broadcom and TSMC to develop a custom AI chip, targeting production by mid-2028."
-      },
-      {
-        "story_id": "375bba7ee0e5",
-        "date": "2026-12-15",
-        "text": "Oracle announced its AI build-out is fully funded through fiscal 2030, reporting $22.1B in Q2 revenue."
       }
     ],
     "title": "The AI infrastructure build-out",
     "next": [
       {
-        "text": "Shipments en route must be completed by Jan 19 2027 to remain eligible.",
-        "when": "Jan 19 2027",
-        "story_id": "c9a7b93877dd"
+        "text": "Presidential decision on signing or vetoing the AI chip export control bills",
+        "when": "",
+        "story_id": "7fb778195c02"
       },
       {
-        "text": "Start of mass production for Intel’s Crescent Island chip scheduled for Q2 2027.",
+        "text": "Start of mass production for Intel's Crescent Island chip",
         "when": "Q2 2027",
         "story_id": "09952d067eac"
       },
       {
-        "text": "SK Hynix quarterly cash installments for its $10 bn AI fund will be paid throughout 2027.",
-        "when": "throughout 2027",
-        "story_id": "225ce5f0f82e"
+        "text": "Mass production of XPeng's IRON humanoid robot",
+        "when": "January 2027",
+        "story_id": "3893ff1c073a"
       }
     ],
     "story_ids": [
-      "d47d52485b26",
       "aed0535c56d2",
       "4d0aab350c5f",
       "2b1c0fdb7a30",
@@ -3063,9 +3062,10 @@
       "2439b5d51133",
       "5d82f5a4f2e6",
       "a699355ad387",
-      "862687cb0044"
+      "862687cb0044",
+      "3893ff1c073a"
     ],
-    "updated_at": "2026-12-29T12:51:31+00:00",
-    "tried_at": "2026-12-29T12:51:31+00:00"
+    "updated_at": "2026-12-29T21:51:16+00:00",
+    "tried_at": "2026-12-29T21:51:16+00:00"
   }
 }
