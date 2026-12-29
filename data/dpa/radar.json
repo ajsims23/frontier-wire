@@ -4567,6 +4567,29 @@
    "rationale": "Removable closed-loop optimization system for unmodified inference engines could help DPA scale high-volume document extraction without engine forks or downtime; warrants evaluation.",
    "updated": "2026-12-29",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "claude-desktop": {
+   "key": "claude-desktop",
+   "name": "Claude Desktop",
+   "first_seen": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "from": "",
+     "to": "hold",
+     "why": "Anthropic's removal of an undocumented device fingerprinting module highlights security risks in desktop AI apps. DPA must audit telemetry and app permissions to ensure client data remains protected."
+    }
+   ],
+   "evidence": [
+    "e5b9d03c60fe"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "Anthropic's removal of an undocumented device fingerprinting module highlights security risks in desktop AI apps. DPA must audit telemetry and app permissions to ensure client data remains protected.",
+   "updated": "2026-12-29",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -4809,6 +4832,7 @@
   "e069a49e574c",
   "e1842b672534",
   "e1872195c96c",
+  "e5b9d03c60fe",
   "e6bc23098b62",
   "e7d20cd75ef8",
   "e973a400d1c7",
@@ -4837,7 +4861,7 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-29T11:21:20+00:00",
+ "updated_at": "2026-12-29T20:21:22+00:00",
  "takeaways": {
   "written_at": "2026-12-28T14:21:14+00:00",
   "sig": "artex:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|information-technology-act:hold|meity-ai-consultation-paper:hold|metr-assessment:hold|skydive:trial",
