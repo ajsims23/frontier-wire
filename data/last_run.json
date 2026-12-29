@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-29T03:51:31+00:00",
+  "started_at": "2026-12-29T06:51:05+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -18,12 +18,12 @@
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)",
-    "mistral-news": "ok (6)",
+    "mistral-news": "ok (7)",
     "hf-models": "ok (55)",
-    "arxiv": "ok (40)",
-    "hf-papers": "ok (11)",
-    "gdelt": "ok (17)",
-    "hn": "ok (24)",
+    "arxiv": "failed: HTTPStatusError: Client error '429 Unknown Error' for url 'https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.CL+OR+",
+    "hf-papers": "ok (9)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
+    "hn": "ok (25)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -44,177 +44,101 @@
   },
   "dropped": [
     {
-      "title": "In race for AI supremacy , tech giants destroy millions of books but not every book lover is aghast",
-      "reason": "score 4: General feature story on AI training data and books without new investigative breakthroughs."
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "reason": "score 4: Hacker News discussion post on rogue AI incidents, lacking sufficient original reporting or depth."
     },
     {
-      "title": "Liron Shapira Warns AI Could Become Harder to Control by 2027",
-      "reason": "score 4: Commentary warning on AI control timelines without new technical evidence."
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "reason": "score 4: Small-scale open-source audio model show HN post, minor developer release."
     },
     {
-      "title": "New Alabama House committee to review AI , data center bills",
-      "reason": "score 4: State-level committee formation for upcoming AI and data center bills is routine local legislative news."
+      "title": "Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study",
+      "reason": "score 4: Study on youth employment trends and AI exposure, general labor market commentary rather than core AI news."
     },
     {
-      "title": "Did Anthropic Just Say Checkmate to Nvidia ?",
-      "reason": "score 3: Clickbait financial stock commentary piece."
+      "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
+      "reason": "duplicate of a250180496f6"
     },
     {
-      "title": "Godfather of AI : It Has Little Incentive to Keep Us Around",
-      "reason": "duplicate of 252875d15aab"
+      "title": "TSMC’s Advanced Chip Prices Could Rise By 10% in 2027: Reports",
+      "reason": "score 5: Reports on TSMC's advanced chip price increases for 2027 due to AI demand; global semiconductor news covered broadly."
     },
     {
-      "title": "Scholar withdraws book chapter after Springer Nature AI row",
-      "reason": "score 4: Minor publishing dispute over AI in an academic book chapter."
+      "title": "Jeevansathi Hit By Cyber Incident Amid Spate Of Attacks On Indian Firms",
+      "reason": "not AI: Cybersecurity incident at a matrimonial platform, general tech security news without an AI focus."
     },
     {
-      "title": "Hochul dissonant approach to AI regulations - City & State New York",
-      "reason": "score 4: Local political commentary on state-level AI regulation approaches."
+      "title": "Perfios Aims Big AI Win With Small Models",
+      "reason": "score 6: Perfios adopting small language models for banking and credit assessment in India, a notable enterprise AI deployment."
     },
     {
-      "title": "AI is now helping spot fraud created by AI including research from the lab of a Nobel Prize winner",
-      "reason": "score 4: Routine application of AI for fraud detection."
+      "title": "Ecommerce’s New Middleman Problem",
+      "reason": "score 3: General ecommerce commentary with a minor passing mention of AI assistants, falling below our relevance threshold."
     },
     {
-      "title": "AI is Changing Manufacturing Work . Are Companies Preparing Their People ?",
-      "reason": "score 3: General manufacturing workforce commentary about AI."
+      "title": "RBI cancels licences of eight NBFCs as digital lending complaints surge",
+      "reason": "not AI: RBI regulatory action on NBFC digital lending licences without an explicit AI angle."
     },
     {
-      "title": "AshRust says he uninstalled Anthropic software over what he calls a spyware experiment · Digg",
-      "reason": "duplicate of e973a400d1c7"
+      "title": "No single detection method works in every context: MeitY weighs options for deepfake regulation",
+      "reason": "duplicate of c2556b318413"
     },
     {
-      "title": "AI is our nuclear moment",
-      "reason": "score 3: General opinion piece comparing AI to nuclear power using familiar talking points."
+      "title": "Why smartphones got more expensive in 2026: Will prices rise further in 2027? | ET TechPulse",
+      "reason": "not AI: Smartphone pricing trends in India, no direct AI relevance."
     },
     {
-      "title": "Stanford Researcher Reports Anthropic Claude Silently Removed Protein Sequences From Training Data – NaturalNews . com",
-      "reason": "score 4: Routine report on protein sequence filtering in model training data from a partisan outlet."
+      "title": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27",
+      "reason": "not AI: General electronics exports and manufacturing report, no AI angle."
     },
     {
-      "title": "Poll : 40 % of Americans Prefer a 2028 Presidential Candidate Who Does Not Use AI – NaturalNews . com",
-      "reason": "score 3: General consumer poll about political candidates and AI."
-    },
-    {
-      "title": "Andrew Garfield invites OpenAI employees to screening of his new Sam Altman movie amid fears of 9 / 11 style AI attack in 2027",
-      "reason": "score 2: Tabloid report on a movie screening and speculative fears."
-    },
-    {
-      "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
-      "reason": "not AI: Theme park safety regulation news with no AI angle."
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "reason": "duplicate of e973a400d1c7"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "reason": "score 4: Retread of general speculation about AI and cybersecurity workloads at year-end, lacking specific news."
-    },
-    {
-      "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
-      "reason": "score 3: General roundup of startup hiring trends and funding news, with minor mention of AI."
-    },
-    {
-      "title": "AI-driven cyber threats make urgent encryption upgrades critical, warn Salesforce CEO Marc Benioff",
-      "reason": "score 5: Generic commentary on encryption and AI-driven threats by Salesforce CEO, duplicating existing coverage of AI cybersecurity concerns and cyberattacks."
-    },
-    {
-      "title": "What to know about how new US chip export curbs would impact China and the world",
-      "reason": "score 4: Duplicates existing coverage of the US chip export bill for China (Trump letting it become law without signature)."
-    },
-    {
-      "title": "How Karan Jain is building Carrum into a profitable fleet management business",
-      "reason": "not AI: Fleet management business update with no AI angle."
-    },
-    {
-      "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
-      "reason": "duplicate of e973a400d1c7"
+      "title": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
-  "written": [
-    {
-      "id": "99528ad32f87",
-      "headline": "Court documents allege OpenAI and Anthropic lowered AI safety standards",
-      "category": "safety",
-      "summary": "Court documents filed by four state attorneys general contain sworn statements from current and former OpenAI and Anthropic researchers alleging that the companies lowered safety standards and waived reviews to launch new products. The lawsuit seeks an injunction to halt the development or release of more advanced AI models until independent safety verification is established.",
-      "url": "https://bworldonline.com/technology/2026/12/29/803712/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
-      "sources": 5,
-      "quotes": 1
-    },
-    {
-      "id": "a250180496f6",
-      "headline": "Ant Group-founded humanoid robotics firm Robbyant raises ~$840M Series A",
-      "category": "industry",
-      "summary": "Chinese AI and humanoid robotics company Robbyant raised 6 billion yuan (~$840 million) in a Series A financing round. The company was founded by Ant Group in December 2024.",
-      "url": "https://techmeme.com/261228/p24",
-      "sources": 4,
-      "quotes": 0
-    },
-    {
-      "id": "7ebc278a309e",
-      "headline": "California implements new laws regulating AI chatbots, workplace use and immigration",
-      "category": "policy",
-      "summary": "Beginning in January 2027, California is implementing new state laws that regulate artificial intelligence use in business, customer service chatbots, and employment practices. Measures include requirements for private businesses to disclose AI chatbots, notify employees of AI-driven layoffs, and restrict automated workplace monitoring.",
-      "url": "https://thebusinessjournal.com/california-new-laws-2027",
-      "sources": 5,
-      "quotes": 0
-    },
-    {
-      "id": "5dc133bf0bd4",
-      "headline": "AWS scales Forward-Deployed Engineering teams to bridge enterprise AI gap",
-      "category": "industry",
-      "summary": "Amazon Web Services is expanding its Forward-Deployed Engineering teams globally and growing its presence in India to address enterprise AI adoption challenges. According to AWS VP Asa Kalavade, closing the last-mile gap between complex cloud infrastructure and custom business workflows requires direct customer engagement and programmatic upskilling.",
-      "url": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
-      "sources": 2,
-      "quotes": 1
-    }
-  ],
+  "written": [],
   "notes": [
-    "dropped unverifiable quote (Asa Kalavade): As much as you can do it through programmatic ways, that's h…"
+    "1 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 184.9,
-    "audit": 0.0,
-    "plan": 1.6,
-    "judge": 11.5,
-    "verify and write": 92.0,
-    "videos": 1.3,
-    "tagging": 2.1,
+    "gather": 97.6,
+    "audit": -0.0,
+    "plan": 6.8,
+    "judge": 15.1,
+    "verify and write": 3.7,
+    "videos": 2.3,
+    "tagging": -0.0,
     "explainers": -0.0,
-    "trackers": 49.1,
-    "claims": 8.2,
+    "trackers": -0.0,
+    "claims": -0.0,
     "model tracker": 0.1,
     "weekly": -0.0,
     "builders": -0.0,
-    "top voices": -0.0,
-    "briefing": 2.8,
-    "self-review": 0.0,
-    "photos": 0.7,
+    "top voices": 14.4,
+    "briefing": -0.0,
+    "self-review": -0.0,
+    "photos": -0.0,
     "stock photos": -0.0,
     "daily email": -0.0,
-    "alerts": 3.6
+    "alerts": 1.1
   },
   "ai_tokens_by_stage": {
-    "plan": 3564,
-    "judge": 15010,
-    "verify and write": 31660,
-    "tagging": 1979,
-    "trackers": 20327,
-    "claims": 4301,
-    "briefing": 4100
+    "plan": 2803,
+    "judge": 9110,
+    "verify and write": 2873,
+    "videos": 3026,
+    "top voices": 7642
   },
-  "fetched": 2286,
-  "fresh": 27,
+  "fetched": 2229,
+  "fresh": 13,
   "plan": {
-    "focus": "Anthropic retracts its controversial Claude Desktop device profiling feature amid user backlash, while humanoid robotics secures massive new funding in China.",
+    "focus": "MeitY weighs deepfake regulations as cyber incidents and AI adoption grow across India's tech ecosystem.",
     "priorities": [
-      "Anthropic removes a Claude Desktop \"fraud prevention\" test that profil (Follow-up on Anthropic pulling its hidden scanner/fraud prevention test from Claude Desktop following user outcry.)",
-      "Former OpenAI , Anthropic researchers detail effort to lower safety st (Court documents reveal former OpenAI and Anthropic researchers detailing efforts to lower safety standards.)",
-      "Robbyant, a Chinese AI company specializing in humanoid robotics that  (Major funding milestone for Robbyant, a Chinese humanoid robotics company founded by Ant Group.)",
-      "AI-driven cyber threats make urgent encryption upgrades critical, warn (Salesforce CEO Marc Benioff highlights AI-driven cyber threats making urgent encryption upgrades critical in India.)",
-      "California new laws for 2027 : AI , immigration and employment (New California laws for 2027 concerning AI, employment, and immigration.)"
+      "No single detection method works in every context: MeitY weighs option (Follows MeitY's regulatory approach to deepfakes and AI safety standards.)",
+      "Perfios Aims Big AI Win With Small Models (Highlights enterprise deployment of small language models in Indian fintech.)",
+      "RBI cancels licences of eight NBFCs as digital lending complaints surg (Covers regulatory crackdowns on digital lending and automated financial systems.)",
+      "Jeevansathi Hit By Cyber Incident Amid Spate Of Attacks On Indian Firm (Tracks ongoing cyber incidents affecting Indian consumer tech platforms.)"
     ],
     "thin_areas": [
       "india",
@@ -222,30 +146,23 @@
     ],
     "searches": [],
     "dig_deeper": [
-      "Anthropic removes a Claude Desktop \"fraud prevention\" test that profil",
-      "Former OpenAI , Anthropic researchers detail effort to lower safety st",
-      "Robbyant, a Chinese AI company specializing in humanoid robotics that "
+      "No single detection method works in every context: MeitY weighs option",
+      "Perfios Aims Big AI Win With Small Models"
     ],
     "mode": "loop",
     "steps": 1,
-    "research_budget": 4,
-    "reasoning": "We focus on the fallout from Anthropic's device-profiling feature withdrawal and whistleblower allegations on safety standards, alongside hardware and regional AI updates."
+    "research_budget": 3,
+    "reasoning": "We are focusing on AI in India and policy developments surrounding deepfakes, cybersecurity, and financial technology regulation, addressing under-covered areas in our recent publishing mix."
   },
-  "judged": 26,
-  "kept": 4,
+  "judged": 13,
+  "kept": 1,
   "research": {
-    "investigated": 4,
-    "confirmed": 4,
-    "tool_calls": 10
+    "investigated": 1,
+    "confirmed": 0,
+    "tool_calls": 3
   },
   "research_log": [
-    "Former OpenAI , Anthropic researchers detail effort to lower safety st: confirmed (searched “Former OpenAI Anthropic researchers detail effort to lower safety standards court documents”; read techcrunch.com)",
-    "Robbyant, a Chinese AI company specializing in humanoid robotics that : confirmed (searched “Robbyant Ant Group Series A 840 million yuan 6 billion”; read msn.com; read unite.ai)",
-    "California new laws for 2027 : AI , immigration and employment: confirmed (searched “California new laws 2027 AI immigration employment”; read lamag.com)",
-    "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job i: confirmed (searched “Asa Kalavade AWS FDE YourStory”; searched “Asa Kalavade AWS FDE ninjas”; read businessinsider.com)"
-  ],
-  "threads": [
-    "AI researchers depart labs and court documents detail safety: Court documents allege OpenAI and Anthropic lowered AI safet"
+    "This 17-year-old from Mumbai has developed AI glasses that read, descr: unconfirmed (searched “Ali Khorakiwala AI glasses Mumbai 17 year old”; searched “Ali Khorakiwala AI glasses”; searched “Ali Khorakiwala Mumbai”)"
   ],
   "videos": {
     "OpenAI": "ok (12 in feed, 0 new)",
@@ -254,36 +171,44 @@
     "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "NVIDIA": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "ok (12 in feed, 2 new)",
     "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Mistral AI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Two Minute Papers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Lex Fridman": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
     "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
     "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "ok (2 in feed, 0 new)",
     "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "ok (4 in feed, 0 new)",
     "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
   },
-  "tagged": 4,
-  "trackers": "filed 5 stories; updated ai-regulation, india-ai, agent-safety, ai-money",
-  "claims": "467 tracked, 456 open, 0 updated this run",
-  "model_tracker": "81 models, 0 changes today",
-  "briefing": "3 themes from 20 stories",
-  "india_briefing": "3 themes from 9 stories",
-  "photos": "4 saved, 0 unavailable",
-  "alerts": "10 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":31}",
-  "ai_requests_run": 32,
-  "ai_tokens_run": 80941,
-  "ai_requests_today": 61,
-  "provider_log": [
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model"
-  ]
+  "videos_kept": "3 kept from 3 new",
+  "trackers": "filed 0 stories; no tracker changed",
+  "claims": "467 tracked, 456 open",
+  "model_tracker": "81 models, 2 changes today",
+  "top_voices_sources": {
+    "tv-mollick": "ok (0)",
+    "tv-lambert": "ok (0)",
+    "tv-swyx": "ok (7)",
+    "tv-dwarkesh": "ok (1)",
+    "tv-raschka": "ok (0)",
+    "tv-karpathy": "ok (0)",
+    "tv-evans": "ok (0)",
+    "x-coverage": "ok (1 of 5 articles, bing)",
+    "hn": "ok (0)"
+  },
+  "top_voices": "3 debates from 45 posts by 8 people; 4 portraits, 3 pictures",
+  "photos": "0 saved, 0 unavailable",
+  "alerts": "8 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":4}",
+  "ai_requests_run": 9,
+  "ai_tokens_run": 25454,
+  "ai_requests_today": 70,
+  "provider_log": []
 }
