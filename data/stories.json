@@ -1,6 +1,386 @@
 [
   {
     "explainer": {
+      "what_it_means": "Qwen-Image-3.5 is a hosted image generation and editing model created by Alibaba. It allows users to perform iterative edits on images while preserving details across multiple rounds and supports native transparent outputs without requiring a separate background removal step.",
+      "terms": [
+        {
+          "term": "4-channel RGBA",
+          "meaning": "An image model that natively outputs files with transparency information alongside red, green, and blue color channels."
+        },
+        {
+          "term": "consistent_edit",
+          "meaning": "An API parameter that attempts to preserve the parts of an image outside the requested edit during iterative changes."
+        }
+      ],
+      "watch_next": []
+    },
+    "benchmarks": [
+      {
+        "model": "Qwen-Image-3.5",
+        "benchmark": "Image Edit Arena",
+        "score": "1,481"
+      }
+    ],
+    "audiences": {
+      "builders": "Developers can access the hosted model through QwenCloud and Alibaba Cloud Model Studio, using new API parameters like consistent_edit and force_rgba.",
+      "business": "Enterprises needing multi-turn image generation, consistent editing across long chains, and native transparency can use the model via Alibaba's cloud at $0.008 per input image and $0.012 per 1K output.",
+      "investors": "Alibaba is positioning its proprietary Qwen model in the competitive AI imaging market with specific pricing and cloud-only hosting."
+    },
+    "id": "89bdcbb81b25",
+    "headline": "Alibaba releases Qwen-Image-3.5 for multi-turn image editing",
+    "summary": "Alibaba launched Qwen-Image-3.5, a hosted model for image generation and multi-turn editing. The model scores 1,481 on single image edits in the Image Edit Arena and is priced at $0.012 per 1K output images.",
+    "why_it_matters": "Unlike traditional image models that generate single outputs, Qwen-Image-3.5 is specifically engineered for long editing chains of 100 or more rounds while maintaining visual consistency.",
+    "category": "models",
+    "lab": "Alibaba (Qwen)",
+    "model_name": "Qwen-Image-3.5",
+    "model_type": "Vision-language",
+    "tags": [
+      "Qwen-Image-3.5",
+      "Alibaba",
+      "image generation",
+      "AI editing"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techmeme.com/261230/p19",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992881-scaled.png",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261230/p19",
+        "publisher": "techmeme.com",
+        "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)"
+      },
+      {
+        "url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
+        "publisher": "Analytics India Magazine",
+        "title": "Qwen's New Image Model Takes on the Challenge of Consistent AI Editing"
+      },
+      {
+        "url": "https://marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model",
+        "publisher": "MarkTechPost",
+        "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "top",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Alibaba Qwen Image 3.5",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "MarkTechPost",
+          "url": "https://marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model"
+        }
+      ],
+      "note": "Independent outlets such as MarkTechPost and Analytics India Magazine, as well as Techmeme, have reported on Alibaba's unveiling of Qwen-Image-3.5 for image generation and multi-turn editing.",
+      "added": [
+        "MarkTechPost"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Alibaba releases Qwen-Image-3.5 with advanced consistency and transparency features."
+    },
+    "published_at": "2026-12-30T12:35:01+00:00",
+    "created_at": "2026-12-30T12:51:14+00:00",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "Qwen-Image-3.5",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Indian startups raised $11.1 billion in 2026, marking an 8% increase from the previous year. Within this growth, AI startups secured $2.19 billion across 153 deals, positioning the sector just behind fintech.",
+      "terms": [
+        {
+          "term": "startup funding",
+          "meaning": "The total amount of money raised by startups in equity financing rounds."
+        },
+        {
+          "term": "unicorn",
+          "meaning": "Private startup companies valued at over $1 billion."
+        },
+        {
+          "term": "median round",
+          "meaning": "The middle value in a dataset, separating the higher half from the lower half."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "AI developers in India face a market where capital is concentrated in fewer deals, making early-stage funding harder to secure.",
+      "business": "Indian tech executives navigate an ecosystem where AI secured $2.19 Bn across 153 deals, ranking just behind fintech.",
+      "investors": "Venture capital in India shifted as AI attracted $2.19 Bn and growth-stage funding overtook late-stage funding for the first time."
+    },
+    "id": "1368b3172373",
+    "headline": "Indian startup funding reaches four-year high of $11.1 billion in 2026",
+    "summary": "Indian startup funding rose 8% to $11.1 billion in 2026 across 1,058 deals, with AI startups securing $2.19 billion across 153 deals. The broader market saw 13 startups turn unicorn and 22 new-age tech companies go public.",
+    "why_it_matters": "The growth in overall funding masks a concentration of capital that left most smaller AI startups out of the funding rounds despite the sector's high aggregate total.",
+    "category": "industry",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "India",
+      "funding",
+      "startupss",
+      "AI",
+      "venture capital"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
+    "source_id": "aim",
+    "desk": "india",
+    "ai_relevance": "core",
+    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-SOC-100.jpg",
+    "sources": [
+      {
+        "url": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
+        "publisher": "Analytics India Magazine",
+        "title": "Indian AI Raised $1.7 Bn in 2026—And Left Most Startups Out in the Cold"
+      },
+      {
+        "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026",
+        "publisher": "Inc42",
+        "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026"
+      }
+    ],
+    "research": null,
+    "editor": {
+      "priority": true,
+      "why": "Analytics India Magazine breaks down the $1.7B Indian AI funding landscape in 2026."
+    },
+    "published_at": "2026-12-30T12:14:18+00:00",
+    "created_at": "2026-12-30T12:51:14+00:00",
+    "sectors": [],
+    "regions": [
+      "india"
+    ],
+    "deal": {
+      "type": "funding",
+      "company": "",
+      "amount": "$11.1 billion",
+      "usd": 11100000000.0
+    },
+    "relevance": {
+      "builders": 1,
+      "business": 2,
+      "investors": 3
+    },
+    "cover": "$11.1 billion",
+    "trackers": [
+      "india-ai",
+      "ai-money"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Leading executives from major artificial intelligence companies are scheduled to testify before US congressional committees. The hearings follow a Democratic sweep in the midterm elections driven by campaigns for tighter federal oversight of the industry.",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "A system capable of acting autonomously to achieve goals without constant human prompts."
+        }
+      ],
+      "watch_next": [
+        "The House Energy and Commerce Committee hearing featuring AI company CEOs is scheduled for February 9."
+      ]
+    },
+    "audiences": {
+      "builders": "This story has no direct impact on developers and engineers building AI applications.",
+      "business": "Companies face potential federal regulation as a newly-elected Democratic majority Congress prepares to question leading AI executives on industry safety and oversight.",
+      "investors": "Market participants are weighing whether upcoming congressional hearings will result in binding legislation or remain political theater with limited market impact."
+    },
+    "id": "d129f712adcd",
+    "headline": "Musk, Altman and other AI bosses to face US Congress as Democrats seek regulation",
+    "summary": "The chief executives of major US artificial intelligence companies, including Elon Musk, Sam Altman, and Dario Amodei, will testify before the House Energy and Commerce Committee on February 9. The hearing marks an early push by the incoming Democratic majority to introduce tighter federal regulation and oversight to an industry that has remained largely unregulated.",
+    "why_it_matters": "The upcoming hearings signal a shift away from federal leniency toward increased scrutiny of artificial intelligence, potentially challenging the industry's self-governance model.",
+    "category": "policy",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "US Congress",
+      "AI regulation",
+      "House Energy and Commerce Committee",
+      "Democratic majority"
+    ],
+    "quotes": [
+      {
+        "text": "The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails",
+        "speaker": "Frank Pallone Jr.",
+        "speaker_role": "Incoming Chairman of the House Energy and Commerce Committee",
+        "source_url": "https://english.aawsat.com/technology/5358402-musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation"
+      },
+      {
+        "text": "These excerpts are clearly taken out of context",
+        "speaker": "Alexandr Wang",
+        "speaker_role": "Chief AI Officer at Meta",
+        "source_url": "https://english.aawsat.com/technology/5358402-musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation"
+      }
+    ],
+    "score": 7,
+    "url": "https://english.aawsat.com/technology/5358402-musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation",
+    "source_id": "gdelt",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1930000.jpeg.webp?VersionId=sCHuJrPKQ6kqWHQ9WzC9glEqcWqW7uD.",
+    "sources": [
+      {
+        "url": "https://english.aawsat.com/technology/5358402-musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation",
+        "publisher": "english.aawsat.com",
+        "title": "Musk , Altman Among AI Bosses to Face US Congress as Democrats Seek Regulation"
+      },
+      {
+        "url": "https://morningstar.com/news/marketwatch/2026123090/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech",
+        "publisher": "morningstar.com",
+        "title": "AI top CEOs to face off with new Democratic - led Congress . Why more safety rules could benefit Big Tech ."
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "created_at": "2026-12-30T12:51:14+00:00",
+    "thread": "t-1b80f30c0254",
+    "sectors": [],
+    "regions": [
+      "us"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 0,
+      "business": 3,
+      "investors": 2
+    },
+    "cover": "February 9",
+    "trackers": [
+      "ai-regulation"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Mathematicians maintain collections of unproven mathematical ideas, called conjectures, which researchers typically spend years trying to prove. In 2026, the volume of proofs submitted for one professor's graph theory collection increased dramatically from a couple per year to around 200, driven by artificial intelligence.",
+      "terms": [],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "AI tools are being used by mathematicians to automatically generate hundreds of proofs for previously unsolved conjectures.",
+      "business": "The dramatic increase in automated mathematical proofs demonstrates a significant leap in AI reasoning capabilities applicable to specialized domains.",
+      "investors": "Accelerating AI performance in specialized fields like mathematics points toward broader utility and commercial application."
+    },
+    "id": "51e430b134ad",
+    "headline": "AI drives surge in mathematical proofs for graph theory conjectures",
+    "summary": "Math professor Ermelinda DeLaViña received about 200 proofs for her collection of over 500 graph theory conjectures in 2026, an increase from one or two per year driven by AI. The surge in submissions illustrates a major shift in how mathematical problems are tackled.",
+    "why_it_matters": "This shift from a handful of manual submissions to hundreds of AI-driven proofs highlights a fundamental acceleration in mathematical research capacity.",
+    "category": "research",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "mathematics",
+      "graph theory",
+      "AI proofs",
+      "Ermelinda DeLaViña"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://techmeme.com/261230/p14",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": null,
+    "sources": [
+      {
+        "url": "https://techmeme.com/261230/p14",
+        "publisher": "techmeme.com",
+        "title": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)"
+      },
+      {
+        "url": "https://msn.com/en-us/news/other/ai-is-so-good-at-math-that-i-solved-a-problem-no-one-could-crack-for-decades/ar-AA2kuRXE",
+        "publisher": "The Wall Street Journal on MSN",
+        "title": "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 0,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Ermelinda DeLaViña graph theory AI Wall Street Journal",
+          "found": "4"
+        },
+        {
+          "do": "search",
+          "q": "AI is so good at math that I solved a problem no one could crack for decades Wall Street J",
+          "found": "9"
+        },
+        {
+          "do": "search",
+          "q": "Ermelinda DeLaViña Wall Street Journal",
+          "found": "3"
+        }
+      ],
+      "note": "The Wall Street Journal article by Ben Cohen discusses AI's impact on math, featuring mathematics and graph theory conjectures. (Referred via MSN/WSJ syndication).",
+      "added": [
+        "The Wall Street Journal on MSN"
+      ]
+    },
+    "editor": null,
+    "published_at": "2026-12-30T10:15:02+00:00",
+    "created_at": "2026-12-30T12:51:14+00:00",
+    "sectors": [
+      "science"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 1,
+      "investors": 0
+    },
+    "cover": "200 proofs",
+    "trackers": [],
+    "stock_tried": "2026-12-30T12:51:14+00:00",
+    "photo_local": true,
+    "image_kind": "stock",
+    "photo_credit": {
+      "key": "ov:2c833669-a272-4a49-a3bd-22d653e200e8",
+      "by": "Tim Evanson",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/w/index.php?curid=27624194",
+      "via": "Wikimedia"
+    }
+  },
+  {
+    "explainer": {
       "what_it_means": "Indian ministries can now download locally developed AI models and run them on their own servers, so any documents they process stay inside government‑controlled networks. This prevents data from being sent to overseas AI services that could store or misuse it.",
       "terms": [
         {
@@ -211,6 +591,124 @@
     },
     "cover": "108-qubit",
     "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "SK Hynix is spending approximately $7 billion on equipment from ASML over a two-year period to manufacture more memory chips for artificial intelligence. The purchase includes deep ultraviolet lithography machines, with payments made as each machine is delivered and acquired.",
+      "terms": [
+        {
+          "term": "Deep ultraviolet (DUV) lithography",
+          "meaning": "Equipment that uses light to print microscopic circuit patterns onto silicon wafers for semiconductor manufacturing."
+        },
+        {
+          "term": "HBM4E",
+          "meaning": "A type of high-bandwidth memory used in artificial intelligence hardware."
+        }
+      ],
+      "watch_next": [
+        "SK Hynix plans to open a new factory in Yongin, south of Seoul, early next year."
+      ]
+    },
+    "audiences": {
+      "builders": "SK Hynix is acquiring DUV lithography tools from ASML over the next two years to support expanding AI memory production capacity.",
+      "business": "SK Hynix is committing roughly $7 billion to ASML equipment purchases over two years, aligning with capacity expansions by rivals Samsung and Micron amid tight memory markets.",
+      "investors": "SK Hynix stock rose about 1% following the announcement of its $6.94 billion equipment deal with ASML, aimed at boosting AI chip manufacturing capacity."
+    },
+    "id": "552137281184",
+    "headline": "SK Hynix commits ~$7B to ASML equipment purchases for AI memory capacity",
+    "summary": "SK Hynix is spending approximately $7 billion on ASML deep ultraviolet lithography equipment over two years to expand AI memory chip production. Payments will be made as the machinery is delivered and acquired by 2028.",
+    "why_it_matters": "The hardware investment arrives as memory manufacturers like SK Hynix, Samsung, and Micron race to build out factory capacity to meet intense data center demand.",
+    "category": "industry",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "SK Hynix",
+      "ASML",
+      "DUV lithography",
+      "AI memory",
+      "Semiconductors"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://techmeme.com/261230/p13",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/image-159.png",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261230/p13",
+        "publisher": "techmeme.com",
+        "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)"
+      },
+      {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-gains-7-120942934.html",
+        "publisher": "Yahoo Finance",
+        "title": "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal"
+      },
+      {
+        "url": "https://msn.com/en-us/news/other/sk-hynix-to-buy-69-billion-worth-of-duv-chipmaking-tools-from-asml/ar-AA2kBh1m",
+        "publisher": "Reuters on MSN",
+        "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML"
+      },
+      {
+        "url": "https://invezz.com/news/2026/12/30/sk-hynix-stock-rises-as-6-94b-asml-duv-equipment-deal-boosts-ai-capacity",
+        "publisher": "Invezz",
+        "title": "SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "SK Hynix ASML DUV lithography equipment 7 billion Mark Anderson Bloomberg",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-gains-7-120942934.html"
+        }
+      ],
+      "note": "Multiple reputable outlets and financial sources (including Yahoo Finance, Reuters, WSJ, and Invezz) report that SK Hynix plans to spend approximately $7 billion on ASML's DUV lithography equipment ov",
+      "added": [
+        "Yahoo Finance",
+        "Reuters on MSN",
+        "The Wall Street Journal on MSN",
+        "Invezz"
+      ]
+    },
+    "editor": null,
+    "published_at": "2026-12-30T09:35:02+00:00",
+    "created_at": "2026-12-30T12:51:14+00:00",
+    "thread": "t-2176e3b82679",
+    "sectors": [
+      "manufacturing"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": {
+      "type": "investment",
+      "company": "SK Hynix",
+      "amount": "",
+      "usd": null
+    },
+    "relevance": {
+      "builders": 1,
+      "business": 3,
+      "investors": 3
+    },
+    "cover": "~$7B",
+    "trackers": [
+      "ai-infrastructure"
+    ],
     "photo_local": true
   },
   {
@@ -15543,7 +16041,8 @@
     "trackers": [
       "ai-infrastructure"
     ],
-    "photo_local": true
+    "photo_local": true,
+    "thread": "t-2176e3b82679"
   },
   {
     "audiences": {
