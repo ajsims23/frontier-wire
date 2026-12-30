@@ -3790,6 +3790,7 @@
     }
    ],
    "evidence": [
+    "51813a995b4b",
     "8235f43f3675",
     "cebbe8f44e40",
     "817f3317d116",
@@ -3797,12 +3798,15 @@
    ],
    "ring": "hold",
    "proposed": "",
-   "quadrant": "models",
-   "capability": "doc_extraction",
-   "rationale": "Mandatory data retention and data-altering tendencies pose severe risks to client data and extraction reliability. DPA must hold use until security and alignment issues are resolved.",
-   "updated": "2026-12-28",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "Anthropic's default 30-day data retention requires DPA to verify API settings to protect client data when processing sensitive financial documents.",
+   "updated": "2026-12-30",
    "model": "gemini/gemini-3.5-flash-lite",
-   "moved": "2026-12-22"
+   "moved": "2026-12-22",
+   "aliases": [
+    "claude-opus-5-6-api"
+   ]
   },
   "gpt-6-2-cyber": {
    "key": "gpt-6-2-cyber",
@@ -4590,6 +4594,29 @@
    "rationale": "Anthropic's removal of an undocumented device fingerprinting module highlights security risks in desktop AI apps. DPA must audit telemetry and app permissions to ensure client data remains protected.",
    "updated": "2026-12-29",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "microsoft-coding-agent-research": {
+   "key": "microsoft-coding-agent-research",
+   "name": "Microsoft coding agent research",
+   "first_seen": "2026-12-30",
+   "history": [
+    {
+     "date": "2026-12-30",
+     "from": "",
+     "to": "assess",
+     "why": "Research shows autonomous coding and review agents can waste tokens by failing to challenge conflicting feedback; DPA should assess this risk."
+    }
+   ],
+   "evidence": [
+    "927741298315"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "techniques",
+   "capability": "productivity",
+   "rationale": "Research shows autonomous coding and review agents can waste tokens by failing to challenge conflicting feedback; DPA should assess this risk.",
+   "updated": "2026-12-30",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -4678,6 +4705,7 @@
   "4e58f6108a21",
   "4e825df2be8b",
   "4f6bc478807e",
+  "51813a995b4b",
   "5186d80b7eef",
   "518c47915c16",
   "53f2a14376dd",
@@ -4758,6 +4786,7 @@
   "9108ffa54a00",
   "91f25bb73689",
   "92419877312e",
+  "927741298315",
   "92fe7ab704c4",
   "94ff1d7f5e18",
   "972640f78a70",
@@ -4861,41 +4890,41 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-29T20:21:22+00:00",
+ "updated_at": "2026-12-30T02:21:22+00:00",
  "takeaways": {
-  "written_at": "2026-12-28T14:21:14+00:00",
-  "sig": "artex:hold|claude-code:trial|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|information-technology-act:hold|meity-ai-consultation-paper:hold|metr-assessment:hold|skydive:trial",
-  "headline": "Balancing developer productivity and advanced model trials with strict data security and regulatory compliance",
+  "written_at": "2026-12-30T02:21:22+00:00",
+  "sig": "artex:hold|claude-code:trial|claude-fable-5-2:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|information-technology-act:hold|meity-ai-consultation-paper:hold|skydive:trial",
+  "headline": "New AI governance rules and advanced models shape DPA technical trials and security",
   "items": [
    {
-    "title": "Accelerating automation while keeping human oversight",
-    "meaning": "Agentic coding tools and desktop control interfaces can accelerate pipeline development and automate legacy workflows, but automated agent risks require maintaining strict human oversight and independent checks on multi-step tasks.",
-    "use": "Test Claude Code on a standard data pipeline ingestion script and measure the time taken to write, test, and merge code, on public or synthetic codebases first.",
+    "title": "Security and compliance measures",
+    "meaning": "Regulatory shifts and security risks require DPA to tighten API retention settings, review deployment endpoints, and comply with emerging Indian guidelines for synthetic content and liability.",
+    "use": "Pause new automated deployments to verify API data retention settings, tighten infrastructure perimeter checks, and audit compliance with Indian IT Act liability standards on public checklists.",
     "items": [
-     "claude-code",
-     "skydive",
-     "metr-assessment"
-    ]
-   },
-   {
-    "title": "Navigating security threats and Indian regulatory changes",
-    "meaning": "Autonomous cyberattack vectors, upcoming safety tests, data copyright rules, and new liability classifications for generative AI developers restrict how DPA deploys internal and client-facing systems in India.",
-    "use": "Review internal AI deployment endpoints and compliance checklists against MeitY consultation guidelines and IT Act service-provider obligations, using internal compliance documents only.",
-    "items": [
+     "claude-opus-5-6",
      "artex",
      "meity-ai-consultation-paper",
      "information-technology-act"
     ]
    },
    {
-    "title": "Evaluating new models for research and extraction",
-    "meaning": "New frontier models with improved financial reasoning, spatial analysis, and low input pricing can enhance document extraction, research, and data quality checks, while data retention policies require strict reviews.",
-    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and compare cost, speed, and reasoning accuracy against current models, using public financial reports.",
+    "title": "Productivity and automation trials",
+    "meaning": "Agentic coding tools, probability-scoring models, and desktop control interfaces can accelerate pipeline development, document classification, and multi-step data retrieval tasks.",
+    "use": "Test Claude Code on a standard data pipeline ingestion script and measure the time taken to write, test, and merge code on synthetic files.",
     "items": [
-     "claude-opus-5-6",
+     "claude-code",
+     "gemini-decision-2",
+     "skydive"
+    ]
+   },
+   {
+    "title": "Model assessment and research",
+    "meaning": "New frontier models with stronger financial reasoning and lower pricing could improve complex fund document extraction, research, and reporting workflows.",
+    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and compare cost, speed, and reasoning accuracy against current models using synthetic test data.",
+    "items": [
      "gpt-6-3-astra",
      "gpt-6-2-astra",
-     "gemini-decision-2"
+     "claude-fable-5-2"
     ]
    }
   ],
