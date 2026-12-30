@@ -1,100 +1,93 @@
-## Frontier Wire newsroom run — 2026-12-30T00:51:14+00:00
+## Frontier Wire newsroom run — 2026-12-30T03:51:06+00:00
 
-Fetched 2316 items · fresh 59 · judged 44 · kept 5 · **written 4**
-AI: 32 requests, 89,692 tokens this run · 32 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 34,158, judge 27,221, trackers 5,361, plan 4,788, claims 3,985, videos 3,722, briefing 3,379, audit 3,226, tagging 2,051, self-review 1,801
-Editor-in-chief: Google investigates Gemini code theft, Anthropic faces privacy scrutiny over Claude desktop, and chip smuggling schemes surface.
-  Priorities: Google is working with the FBI on the theft of Gemini 4 Carbon and Hyd (FBI involvement and specifics on stolen Gemini 4 Carbon and Hydrogen model code.); An analysis of Claude Desktop's Umber Finch test finds it could collec (Detailed technical breakdown of Claude Desktop's Umber Finch module and device collection.); Smugglers detail schemes to get Nvidia chips into China, including a s (Fascinating smuggling details regarding Nvidia chips into China via extreme evasion tactics.); Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society (Meta AI chief's unsparing comments on human labor and obsolescence.); Elon Musk , Sam Altman among 5 tech titans summoned for US Congress he (Top AI executives summoned for US Congressional hearings on AI regulation.)
-  Thin areas: models, voices
-  Dig deeper: Google is working with the FBI on the theft of Gemini 4 Carbon and Hyd; An analysis of Claude Desktop's Umber Finch test finds it could collec; Smugglers detail schemes to get Nvidia chips into China, including a s
-Research agent: investigated 4 stories with 9 tool calls, confirmed 4
+Fetched 2289 items · fresh 76 · judged 69 · kept 1 · **written 1**
+AI: 19 requests, 72,552 tokens this run · 51 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: judge 41,958, verify and write 9,803, top voices 7,733, plan 4,845, briefing 3,314, claims 2,883, tagging 1,208, trackers 808
+Editor-in-chief: Anthropic removes its controversial desktop device check, while major AI infrastructure and chip financing deals draw scrutiny.
+  Priorities: NetNewsLedger - Anthropic disables Claude Desktop device - check test  (Follows up on the Claude desktop fingerprinting module controversy and data deletion response.); Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Rep (Highlights massive capital expenditures and debt financing tied to AI chip demand.); Meta AI Chief Apologizes for Language Used at Founder Event (Captures industry fallout and executive commentary surrounding Meta AI leadership remarks.)
+  Thin areas: models, india
+  Dig deeper: NetNewsLedger - Anthropic disables Claude Desktop device - check test ; Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Rep; Meta AI Chief Apologizes for Language Used at Founder Event
+Research agent: investigated 1 stories with 2 tool calls, confirmed 1
 Daily briefing: 3 themes from 20 stories
-Threads updated: Singapore probes and accuses Megaspeed over Nvidia chip dive: Smugglers use fake damage and fire claims to sneak Nvidia ch; Claude desktop fingerprinting module data deletion: Analysis details Claude Desktop device check used to catch r; Claude desktop fingerprinting module data deletion: Anthropic data retention policy for Opus 5.6 sparks backlash
-Videos: 7 kept from 7 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 1 new), AI at Meta ok (4 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (11 in feed, 1 new), Hugging Face ok (12 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (11 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (15 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (3 in feed, 0 new)
-Daily self-check: coverage 100% of 9 significant stories; 0 missed, 0 added to this run
-Photos: 3 saved, 0 unavailable
-Alerts: 7 events sent: {"subscribers":6,"sent":0,"queued":29}
-Claims: 474 tracked, 463 open, 0 updated this run
-Trackers: filed 1 stories; updated us-china
-Model tracker: 81 models, 2 changes today
-Tagged 4 stories by sector, region and deal
-Self-review written (see the newsroom issue)
-Time: gather 50s, audit 3s, plan 2s, judge 10s, verify and write 120s, videos 4s, tagging 2s, trackers 8s, claims 2s, briefing 146s, self-review 1s, photos 2s, stock photos 1s, alerts 5s
+Threads updated: Meta AI chief leaked audio fallout: Meta AI Chief Apologizes for Language Used at Founders Event
+Videos: no new videos · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
+Top Voices: 3 debates from 45 posts by 8 people (2 removed by checks); 3 portraits, 3 pictures
+Photos: 1 saved, 0 unavailable
+Alerts: 6 events sent: {"subscribers":6,"sent":0,"queued":8}
+Claims: 474 tracked, 463 open, 1 updated this run
+Trackers: filed 0 stories; no tracker changed
+Model tracker: 81 models, 4 changes today
+Tagged 1 stories by sector, region and deal
+India briefing: 3 themes from 4 stories
+Time: gather 121s, plan 11s, judge 204s, verify and write 13s, videos 2s, claims 1s, top voices 20s, briefing 6s, alerts 15s
 
 ### New stories
-- **voices** — [Meta AI chief Alexandr Wang’s leaked audio reveals private views on AI future](https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)  
-  Meta chief AI officer Alexandr Wang stated in a leaked recording from a private summer event that AI will surpass human capabilities in business and work. Wang later apologized for his language and stated that his comments were taken out of context from a debate exploring provocative scenarios.  
-  _5 source(s), 2 verified quote(s)_
-- **industry** — [Smugglers use fake damage and fire claims to sneak Nvidia chips into China](https://techmeme.com/261229/p25)  
-  Smugglers in China are using a new method to bypass U.S. export controls by disguising Nvidia AI servers as broken electronic waste or claiming they were destroyed in a fire. According to five semiconductor smugglers, the tactic involves obtaining scrap metal certification for fully operational hardware to ship it overseas without export inspections.  
-  _5 source(s), 0 verified quote(s)_
-- **research** — [Analysis details Claude Desktop device check used to catch resellers](https://techmeme.com/261229/p23)  
-  Anthropic removed an undocumented device-checking module called umber-finch from Claude Desktop after researchers discovered it collected hardware and system details. An Anthropic employee stated the module was a test to detect account farms and resellers and did not read user chats.  
-  _3 source(s), 0 verified quote(s)_
-- **policy** — [Anthropic data retention policy for Opus 5.6 sparks backlash](https://techmeme.com/261229/p24)  
-  Anthropic now keeps Claude Opus 5.6 API usage data for 30 days by default instead of offering zero data retention. This change has sparked backlash from some companies.  
-  _2 source(s), 0 verified quote(s)_
+- **voices** — [Meta AI Chief Apologizes for Language Used at Founders Event](https://econotimes.com/Meta-AI-Chief-Apologizes-for-Language-Used-at-Founders-Event-1790635)  
+  Meta chief AI officer Alexandr Wang apologized on X after a recording surfaced of him telling startup founders that AI would surpass humans in building businesses and making money. Wang stated that his remarks were taken out of context from a debate exploring provocative scenarios.  
+  _12 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- A hidden scanner found in Claude desktop app raises questions about AI privacy – Sentinel and Enterprise — duplicate of e973a400d1c7
-- A hidden scanner found in Claude desktop app raises questions about AI privacy – Pottsville Republican Herald — duplicate of e973a400d1c7
-- Google system breached by hacker who stole Gemini AI code — duplicate of be491138b01d
-- AI CEOs To Testify Before Congress In February | News Radio 103 . 1 and 810 WGY — duplicate of a11cfe078dc6
-- AI CEOs To Testify Before Congress In February — duplicate of a11cfe078dc6
-- Could AI make human entrepreneurs obsolete ? NYT on Meta AI chief unsparing comments — score 4: Duplicate of Meta's AI chief commentary story.
-- Be nice to AI , for your own safety , professors warn — score 4: Routine commentary on AI politeness and safety.
-- Leaders of top AI companies are set to testify before Congress in February as security fears grow — duplicate of a11cfe078dc6
-- US markets trade lower amid AI chip export concerns , rising Treasury yields and geopolitical tensions — score 3: Broad market wrap-up mentioning chip concerns alongside macroeconomic factors.
-- How Apple restrained AI strategy became its smartest PR victory of 2026 — score 4: Retrospective PR commentary on Apple's AI strategy.
-- Google says hacker stole code of two Gemini AI models — duplicate of be491138b01d
-- Retard humans will soon be replaced by AI , Meta executive claims — score 4: Duplicate of Meta's AI chief commentary story.
-- AI CEOs To Testify Before Congress In February | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX — duplicate of a11cfe078dc6
-- Tech leaders to testify in Congress on AI — duplicate of a11cfe078dc6
-- AI CEOs To Testify Before Congress In February | Newsradio WFLA Orlando — duplicate of a11cfe078dc6
-- AI CEOs To Testify Before Congress In February | KOA 850 AM & 94 . 1 FM — duplicate of a11cfe078dc6
-- Why is everyone excited to be unemployed? — score 3: General Hacker News discussion thread on unemployment sentiment; no substantive reporting or original AI commentary.
-- Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture — score 4: Covers the same comments by Meta's AI chief already covered in 5290b11f2773.
-- We dug, we pestered, we published: our favorite scoops of 2026 — score 3: Year-end retrospective listicle of TechCrunch scoops.
-- Google reports cyber intrusion , says attacker copied code from two Gemini AI models — duplicate of be491138b01d
-- Cops seek stronger bank safeguards against AI - driven cyber fraud — score 4: Routine local police statements on bank cyber fraud in India.
-- AI must not outpace ethics , say experts at meet in Amritsar — score 3: Routine conference generalities on AI ethics in Amritsar.
-- From AI to MSP , agriculture navigates a year of change — not AI: General agriculture year-in-review article with no substantial AI focus.
-- Google Gemini AI models hit by cyberattack , versions of code stolen — duplicate of be491138b01d
-- Parliamentary panel calls for AI - based surveillance , time - bound action to curb illegal mining — score 4: Parliamentary panel recommendation on illegal mining using AI surveillance, peripheral relevance.
-- India limited exposure to AI stocks could become an advantage in 2027 , but a global AI crash remains a risk : SBI MF — score 4: Commentary on stock market exposure to AI by mutual fund, routine financial outlook.
-- Elon Musk , Sam Altman among 5 tech titans summoned for US Congress hearing on AI regulation — duplicate of a11cfe078dc6
-- Google confirms code of two Gemini AI models stolen in cyberattack ; no customer data accessed — duplicate of be491138b01d
-- Dont fear the AI takeover as yet , robots are just Creative Monkey for now , says one of America most - popular physicists , Michio Kaku ; tells and why he is not worried — score 3: Routine commentary and general musings on AI by a physicist.
-- AI , digital lending and 5G to shape India technology sector in 2027 as focus shifts to business value — score 4: Broad year-ahead tech sector outlook mentioning AI alongside 5G and lending.
-- AI to Transform India Small Businesses by 2027 , Says Microsoft India President — score 4: Routine executive predictions about AI transforming small businesses.
-- L & T Vyoma . AI unveils LTN Compute with NVIDIA — duplicate of 80876c713cbe
-- AI Developments in 2026 : 9 Defining Global Moments — score 3: Year-end review listicle of global AI moments, not breaking news.
-- Gen Z founder says AI companies are paying him up to Rs 9 lakh for handmade art — score 3: Anecdotal human art commission story with minor AI adjacency, not significant AI news.
-- Ethan Mollick: It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15… — score 4: Brief social media post teasing a comparison without substantive content.
-- Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be "hard" to recreate from the stolen copies (Financial Times) — duplicate of be491138b01d
-- China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware) — duplicate of 862687cb0044
-- A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters) — not AI: Crypto and financial derivatives regulation news with no AI relevance.
-- TDP MP Sana Sathish Meets FM , Seeks Tax Incentives for AI & Semiconductors — could not verify yet; will retry next run
+- Obstacle Shape Optimization with Differentiable Voronoi Mesher — score 3: Routine fluid flow optimization paper with limited general AI breakthrough significance.
+- RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps — score 4: Incremental speculative decoding inference paper.
+- Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation — score 3: Crowd velocity generation paper, specialized application.
+- Scaling General Architectures and Optimizers with Automatic Parameterization — score 4: General architecture and optimizer scaling research paper, incremental theoretical work.
+- From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy — score 4: Paper analyzing LLM sycophancy subtypes; incremental behavioral study.
+- VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout — score 4: Audio-visual full-duplex dialogue dataset paper; useful resource but routine arXiv release.
+- The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives — score 2: Evolutionary algorithm limitations study, tangential to core frontier AI.
+- SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models — score 4: Multi-hop fourth-party risk benchmark for LLM agents; standard academic evaluation paper.
+- Evaluation of post hoc explanations: fusing fidelity, explainability and robustness — score 3: Incremental paper on post hoc explanation evaluation, not a landmark advance.
+- Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models — score 3: Routine MoE channel pruning paper.
+- Continual Self-Improvement for Personal Agents — score 4: Incremental research paper on self-improvement for personal agents.
+- Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning — score 3: Specialized paper on mechanized verification of federated learning aggregation rules.
+- Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel — score 5: Interesting paper on recursive self-improvement for chip design, but still academic preprint.
+- Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents — score 5: Security research on prompt injection sanitizers; notable vulnerability study but academic paper.
+- DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization — score 3: Routine quantization paper for diffusion transformers.
+- Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them — score 4: Interpretability paper testing latent thoughts.
+- Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing — score 3: Image editing agent research paper.
+- PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings — score 4: Patent prior-art embedding model paper, incremental application of LoRA.
+- More Information Can Worsen Alignment in Spectral JEPAs — score 4: Incremental research paper on spectral JEPAs alignment, below the threshold for daily coverage.
+- Demystifying Maximum Attention-Logit Dynamics in Muon Training — score 4: Specialized research paper analyzing attention-logit dynamics in Muon training.
+- Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation — score 4: Narrow academic paper on decision models for tool-result validation.
+- BanglaGram: A Large-Scale Machine-Checked Resource for Bengali Grammar in Lean 4 — score 3: Academic resource paper linking Bengali grammar to Lean 4, not a core AI frontier advance.
+- What Models Leave Behind: Building Richer CoT Traces from Answers and Actions — score 4: Paper on building CoT traces from closed-source model outputs; interesting technique but incremental.
+- NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi — score 3: Regional speech-to-speech assistant dataset/model paper, routine arXiv submission.
+- Learning ReLU Networks with Few Negative Output Weights in Polynomial Time — score 3: Theoretical machine learning paper on learning ReLU networks.
+- A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs — score 3: Purely theoretical paper on agnostic learning of biased ReLU networks.
+- Towards Green JPEG AI Decoding via Dual-Stage Mixed-Norm Clipping — score 3: Incremental research paper on JPEG AI decoding sparsification.
+- Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies — score 4: Robotics research paper on action-chunking and replanning policies, standard arXiv fare.
+- Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models — score 3: Incremental academic paper on downstream feature fusion for electroencephalography models.
+- ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping — score 3: Niche academic paper on spatio-temporal bipartite transformers for EEG-based dementia classification.
+- Finding Errors Is Not Enough: Auditing Repair Opportunities in Continuous Korean Sign Language Interfaces — score 3: Niche study examining repair opportunities in Korean Sign Language interface prototypes.
+- Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting — score 3: Narrow empirical study analyzing LLM agent behavior in electric vehicle charging schedules.
+- Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning — score 4: Specialized paper on data poisoning techniques targeting physical hardware wear in robot learning.
+- Deixis: Following Counterfactual Robot Instructions through Two Points — score 4: Routine robotics paper proposing spatial pointing input for vision-language-action instruction compliance.
+- Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation — score 4: Academic survey reviewing token efficiency techniques in reasoning models.
+- Rate, class, and a pinned token: an exact stability threshold in the attention flow — score 4: Theoretical paper analyzing stability thresholds in transformer attention flow dynamics.
+- A Square Law for Directional Curvature in Deep Linear Networks — score 4: Theoretical study analyzing directional curvature and optimizer dynamics in deep linear networks.
+- Bounded Observation and Evidence-Strength Matching in Automated Web Testing — score 3: Incremental paper on observation limits and evidence evaluation for web testing AI agents.
+- When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks — score 4: Routine academic paper on LLM evaluation efficiency, below Frontier Wire threshold.
+- AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving — score 4: Incremental VLA research paper for autonomous driving, not a landmark breakthrough.
+- AI raced ahead in 2026 despite doomsday warnings and opposition to data centers — score 4: Year-end retrospective summary of AI trends, largely rehashing known events.
+- Taiwan high - end PCB shipments , prices rise as AI demand grows — score 4: General PCB supply chain update driven by AI demand, lacks specific enterprise or product news.
+- NetNewsLedger - Anthropic disables Claude Desktop device - check test after privacy concerns — duplicate of e973a400d1c7
+- OpenAI float : The AI float that may determine the sharemarket fate in 2027 — score 4: Speculative commentary on OpenAI's rumored upcoming public float, rehashes previous financial speculation.
+- 2026 review : AI boom drives multiyear memory deals for Samsung , SK Hynix and Micron — score 5: Year-end memory market review focusing on Samsung, SK Hynix, and Micron multiyear deals driven by AI demand.
+- Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims — score 4: Vague commentary on research outages and AI fraud claims without a clear newsworthy event.
+- Meta AI chief , 29 , brands humans r **** d and says his lab will soon help control the global economy , leaving everyone else like a skeleton , a dry bone — duplicate of 5290b11f2773
+- Quoting Amos Wenger — score 4: Brief quote about coding by hand vs AI agents, lacks substantive analysis.
+- Simon Willison: Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to… — score 3: Personal social media post about using OpenAI features for 3D printing.
+- A federal judge rules Trump Media's Truth API, which sells "real-time" access to Trump's Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety) — not AI: Legal ruling on Trump Media API; no AI relevance.
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society: confirmed (searched “Alexandr Wang Meta AI chief humans stupid NYT”; read nytimes.com; read techcrunch.com)
-- Smugglers detail schemes to get Nvidia chips into China, including a s: confirmed (searched “Smugglers Nvidia chips China fire South Korean data center The Information”; read sbs.co.kr)
-- An analysis of Claude Desktop's Umber Finch test finds it could collec: confirmed (searched “Patrick Wardle Claude Desktop Umber Finch”; searched “Patrick Wardle Objective See Claude Desktop Umber Finch”)
-- Anthropic now keeps Opus 5.6 API usage data for 30 days by default, af: confirmed (searched “Anthropic Opus 5.6 API usage data 30 days data retention Laura Bratton The Information”; read theinformation.com)
+- Meta AI Chief Apologizes for Language Used at Founder Event: confirmed (searched “Meta AI Chief Apologizes Language Founder Event”; read foxbusiness.com)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id 5290b11f2773 for 'Could AI make human entrepreneurs obsolete ? NYT o'
-- ignored made-up duplicate id 5290b11f2773 for 'Retard humans will soon be replaced by AI , Meta e'
-- ignored made-up duplicate id 5290b11f2773 for 'Meta has been selling a sunny story about AI, but '
-- dropped non-quote (Addy Osmani): was a test on some Claude Desktop accounts to help us catch …
-- dropped non-quote (Addy Osmani): overzealous in what was being collected.…
-- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
-- 1 kept item(s) carried over to the next run
-- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
-- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
+- dropped non-quote (Alexandr Wang): totally dumb and wrong…
+- gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: 503 (server busy); trying next model
