@@ -4640,6 +4640,29 @@
    "rationale": "ZeroLattice could eventually help run local coding assistants and document extraction tools more cost-effectively on a single workstation, but needs evaluation for DPA-style tasks first.",
    "updated": "2026-12-30",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "aikosh-platform": {
+   "key": "aikosh-platform",
+   "name": "AIKosh platform",
+   "first_seen": "2026-12-30",
+   "history": [
+    {
+     "date": "2026-12-30",
+     "from": "",
+     "to": "hold",
+     "why": "MeitY restricts uploading sensitive data to foreign platforms, permitting indigenous models on secure networks. DPA must ensure client data for Indian public sector work stays on approved secure infrastructure."
+    }
+   ],
+   "evidence": [
+    "baec1a78b4b3"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "policy",
+   "capability": "governance",
+   "rationale": "MeitY restricts uploading sensitive data to foreign platforms, permitting indigenous models on secure networks. DPA must ensure client data for Indian public sector work stays on approved secure infrastructure.",
+   "updated": "2026-12-30",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -4854,6 +4877,7 @@
   "b898a1b2127c",
   "ba049826a989",
   "ba1de1a869d3",
+  "baec1a78b4b3",
   "be55de3d45eb",
   "be8d227365bc",
   "bedf120268d6",
@@ -4914,27 +4938,27 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-30T08:21:03+00:00",
+ "updated_at": "2026-12-30T11:21:36+00:00",
  "takeaways": {
-  "written_at": "2026-12-30T02:21:22+00:00",
-  "sig": "artex:hold|claude-code:trial|claude-fable-5-2:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|information-technology-act:hold|meity-ai-consultation-paper:hold|skydive:trial",
-  "headline": "New AI governance rules and advanced models shape DPA technical trials and security",
+  "written_at": "2026-12-30T11:21:36+00:00",
+  "sig": "aikosh-platform:hold|artex:hold|claude-code:trial|claude-fable-5-2:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-ai-consultation-paper:hold|skydive:trial",
+  "headline": "Govern model security and compliance while testing new agentic coding and research tools",
   "items": [
    {
-    "title": "Security and compliance measures",
-    "meaning": "Regulatory shifts and security risks require DPA to tighten API retention settings, review deployment endpoints, and comply with emerging Indian guidelines for synthetic content and liability.",
-    "use": "Pause new automated deployments to verify API data retention settings, tighten infrastructure perimeter checks, and audit compliance with Indian IT Act liability standards on public checklists.",
+    "title": "Enforce strict security and compliance controls",
+    "meaning": "Stricter data rules, cyber threats, and policy consultations require DPA to verify API settings, review security perimeters, and ensure local compliance for sensitive financial-services data.",
+    "use": "Review all active API data retention settings and ensure Indian public sector work stays on approved secure infrastructure, while pausing unverified external models until guardrails are confirmed.",
     "items": [
      "claude-opus-5-6",
      "artex",
      "meity-ai-consultation-paper",
-     "information-technology-act"
+     "aikosh-platform"
     ]
    },
    {
-    "title": "Productivity and automation trials",
-    "meaning": "Agentic coding tools, probability-scoring models, and desktop control interfaces can accelerate pipeline development, document classification, and multi-step data retrieval tasks.",
-    "use": "Test Claude Code on a standard data pipeline ingestion script and measure the time taken to write, test, and merge code on synthetic files.",
+    "title": "Trial agentic coding and workflow tools",
+    "meaning": "Agentic tools and new models could accelerate pipeline building, document classification, data quality checks, and legacy UI automation across operations.",
+    "use": "Test Claude Code on a standard data pipeline ingestion script to measure time taken to write, test, and merge code using synthetic scripts first.",
     "items": [
      "claude-code",
      "gemini-decision-2",
@@ -4942,9 +4966,9 @@
     ]
    },
    {
-    "title": "Model assessment and research",
-    "meaning": "New frontier models with stronger financial reasoning and lower pricing could improve complex fund document extraction, research, and reporting workflows.",
-    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and compare cost, speed, and reasoning accuracy against current models using synthetic test data.",
+    "title": "Assess advanced models for research workflows",
+    "meaning": "New frontier models with stronger financial reasoning and lower pricing could improve research, company analysis, and alternative-investment document extraction.",
+    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and compare cost, speed, and reasoning accuracy against current models using public documents.",
     "items": [
      "gpt-6-3-astra",
      "gpt-6-2-astra",
