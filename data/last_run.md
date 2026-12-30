@@ -1,93 +1,110 @@
-## Frontier Wire newsroom run — 2026-12-30T03:51:06+00:00
+## Frontier Wire newsroom run — 2026-12-30T06:38:43+00:00
 
-Fetched 2289 items · fresh 76 · judged 69 · kept 1 · **written 1**
-AI: 19 requests, 72,552 tokens this run · 51 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: judge 41,958, verify and write 9,803, top voices 7,733, plan 4,845, briefing 3,314, claims 2,883, tagging 1,208, trackers 808
-Editor-in-chief: Anthropic removes its controversial desktop device check, while major AI infrastructure and chip financing deals draw scrutiny.
-  Priorities: NetNewsLedger - Anthropic disables Claude Desktop device - check test  (Follows up on the Claude desktop fingerprinting module controversy and data deletion response.); Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Rep (Highlights massive capital expenditures and debt financing tied to AI chip demand.); Meta AI Chief Apologizes for Language Used at Founder Event (Captures industry fallout and executive commentary surrounding Meta AI leadership remarks.)
-  Thin areas: models, india
-  Dig deeper: NetNewsLedger - Anthropic disables Claude Desktop device - check test ; Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Rep; Meta AI Chief Apologizes for Language Used at Founder Event
-Research agent: investigated 1 stories with 2 tool calls, confirmed 1
-Daily briefing: 3 themes from 20 stories
-Threads updated: Meta AI chief leaked audio fallout: Meta AI Chief Apologizes for Language Used at Founders Event
+Fetched 2266 items · fresh 58 · judged 58 · kept 5 · **written 4**
+AI: 34 requests, 98,643 tokens this run · 85 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: judge 35,519, verify and write 28,430, trackers 17,002, briefing 6,399, plan 4,925, claims 4,277, tagging 2,091
+Editor-in-chief: Oracle borrows $15.7B from Broadcom for OpenAI custom silicon, while India's tech and AI landscape sees major shifts.
+  Priorities: Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle int (Major infrastructure and chip deal involving Oracle, Broadcom, and OpenAI.); Frontier AI labs need clear limits on user monitoring, independent ove (Debjani Ghosh highlights key governance and monitoring limits for frontier AI labs in India.); ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 (ZeroLattice breakthrough running a 95B model at 2M context on a single consumer GPU.); Indias tech net additions fall 13.5 pc to 2.57 lakh in 2026; GCCs buck (Quess Corp data on India's tech net additions and GCC resilience in 2026.); The OpenAI Foundation met its goal of committing $1B to 200+ organizat (OpenAI Foundation hits its $1B philanthropic commitment goal early.)
+  Thin areas: india, business
+  Dig deeper: Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle int; Frontier AI labs need clear limits on user monitoring, independent ove; ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32
+Research agent: investigated 4 stories with 10 tool calls, confirmed 3
+Daily briefing: 4 themes from 20 stories
 Videos: no new videos · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
-Top Voices: 3 debates from 45 posts by 8 people (2 removed by checks); 3 portraits, 3 pictures
-Photos: 1 saved, 0 unavailable
-Alerts: 6 events sent: {"subscribers":6,"sent":0,"queued":8}
-Claims: 474 tracked, 463 open, 1 updated this run
-Trackers: filed 0 stories; no tracker changed
-Model tracker: 81 models, 4 changes today
-Tagged 1 stories by sector, region and deal
-India briefing: 3 themes from 4 stories
-Time: gather 121s, plan 11s, judge 204s, verify and write 13s, videos 2s, claims 1s, top voices 20s, briefing 6s, alerts 15s
+Photos: 2 saved, 0 unavailable
+Alerts: 14 events sent: {"subscribers":6,"sent":0,"queued":35}
+Claims: 474 tracked, 463 open, 0 updated this run
+Trackers: filed 4 stories; updated ai-regulation, ai-infrastructure, ai-money
+Model tracker: 81 models, 6 changes today
+Tagged 4 stories by sector, region and deal
+India briefing: 4 themes from 5 stories
+Time: gather 109s, plan 11s, judge 28s, verify and write 110s, videos 3s, tagging 8s, trackers 50s, claims 33s, briefing 12s, stock photos 4s, alerts 6s
 
 ### New stories
-- **voices** — [Meta AI Chief Apologizes for Language Used at Founders Event](https://econotimes.com/Meta-AI-Chief-Apologizes-for-Language-Used-at-Founders-Event-1790635)  
-  Meta chief AI officer Alexandr Wang apologized on X after a recording surfaced of him telling startup founders that AI would surpass humans in building businesses and making money. Wang stated that his remarks were taken out of context from a debate exploring provocative scenarios.  
-  _12 source(s), 0 verified quote(s)_
+- **research** — [ZeroLattice engine runs 95B model at 2M context on single RTX 5090](https://arxiv.org/abs/2612.47041)  
+  Researchers presented ZeroLattice, a C++20 and CUDA engine that runs the 95.2B-parameter Mistral 5 Nano model within the 32 GB VRAM of a single RTX 5090 GPU at a 2-million-token context length. The system achieves 320 to 333 tokens per second raw decode speed without offloading weights to system RAM.  
+  _1 source(s), 0 verified quote(s)_
+- **industry** — [Oracle borrows $15.7B from Broadcom for OpenAI chips](https://techmeme.com/261230/p4)  
+  Oracle arranged to borrow up to $15.7 billion from Broadcom to purchase custom-designed Jalapeño data center chips for OpenAI. The delayed-draw term loan features a 5.5% interest rate and runs in installments through 2029.  
+  _4 source(s), 0 verified quote(s)_
+- **industry** — [OpenAI Foundation meets $1B commitment goal early](https://techmeme.com/261230/p2)  
+  The OpenAI Foundation met its goal of committing $1 billion to over 200 organizations in December, three months early. The organization has disbursed about a third of the funds so far.  
+  _3 source(s), 0 verified quote(s)_
+- **policy** — [Debjani Ghosh calls for independent oversight and limits on AI user monitoring](https://livemint.com/technology/frontier-ai-labs-need-clear-limits-on-user-monitoring-independent-oversight-debjani-ghosh-11798607750883.html)  
+  NITI Aayog Distinguished Fellow Debjani Ghosh urged frontier AI labs to follow clear rules on user consent, data privacy, and independent oversight. Her comments follow recent security and privacy incidents involving companies including Anthropic, Google, and Mistral.  
+  _2 source(s), 2 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Obstacle Shape Optimization with Differentiable Voronoi Mesher — score 3: Routine fluid flow optimization paper with limited general AI breakthrough significance.
-- RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps — score 4: Incremental speculative decoding inference paper.
-- Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation — score 3: Crowd velocity generation paper, specialized application.
-- Scaling General Architectures and Optimizers with Automatic Parameterization — score 4: General architecture and optimizer scaling research paper, incremental theoretical work.
-- From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy — score 4: Paper analyzing LLM sycophancy subtypes; incremental behavioral study.
-- VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout — score 4: Audio-visual full-duplex dialogue dataset paper; useful resource but routine arXiv release.
-- The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives — score 2: Evolutionary algorithm limitations study, tangential to core frontier AI.
-- SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models — score 4: Multi-hop fourth-party risk benchmark for LLM agents; standard academic evaluation paper.
-- Evaluation of post hoc explanations: fusing fidelity, explainability and robustness — score 3: Incremental paper on post hoc explanation evaluation, not a landmark advance.
-- Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models — score 3: Routine MoE channel pruning paper.
-- Continual Self-Improvement for Personal Agents — score 4: Incremental research paper on self-improvement for personal agents.
-- Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning — score 3: Specialized paper on mechanized verification of federated learning aggregation rules.
-- Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel — score 5: Interesting paper on recursive self-improvement for chip design, but still academic preprint.
-- Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents — score 5: Security research on prompt injection sanitizers; notable vulnerability study but academic paper.
-- DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization — score 3: Routine quantization paper for diffusion transformers.
-- Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them — score 4: Interpretability paper testing latent thoughts.
-- Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing — score 3: Image editing agent research paper.
-- PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings — score 4: Patent prior-art embedding model paper, incremental application of LoRA.
-- More Information Can Worsen Alignment in Spectral JEPAs — score 4: Incremental research paper on spectral JEPAs alignment, below the threshold for daily coverage.
-- Demystifying Maximum Attention-Logit Dynamics in Muon Training — score 4: Specialized research paper analyzing attention-logit dynamics in Muon training.
-- Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation — score 4: Narrow academic paper on decision models for tool-result validation.
-- BanglaGram: A Large-Scale Machine-Checked Resource for Bengali Grammar in Lean 4 — score 3: Academic resource paper linking Bengali grammar to Lean 4, not a core AI frontier advance.
-- What Models Leave Behind: Building Richer CoT Traces from Answers and Actions — score 4: Paper on building CoT traces from closed-source model outputs; interesting technique but incremental.
-- NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi — score 3: Regional speech-to-speech assistant dataset/model paper, routine arXiv submission.
-- Learning ReLU Networks with Few Negative Output Weights in Polynomial Time — score 3: Theoretical machine learning paper on learning ReLU networks.
-- A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs — score 3: Purely theoretical paper on agnostic learning of biased ReLU networks.
-- Towards Green JPEG AI Decoding via Dual-Stage Mixed-Norm Clipping — score 3: Incremental research paper on JPEG AI decoding sparsification.
-- Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies — score 4: Robotics research paper on action-chunking and replanning policies, standard arXiv fare.
-- Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models — score 3: Incremental academic paper on downstream feature fusion for electroencephalography models.
-- ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping — score 3: Niche academic paper on spatio-temporal bipartite transformers for EEG-based dementia classification.
-- Finding Errors Is Not Enough: Auditing Repair Opportunities in Continuous Korean Sign Language Interfaces — score 3: Niche study examining repair opportunities in Korean Sign Language interface prototypes.
-- Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting — score 3: Narrow empirical study analyzing LLM agent behavior in electric vehicle charging schedules.
-- Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning — score 4: Specialized paper on data poisoning techniques targeting physical hardware wear in robot learning.
-- Deixis: Following Counterfactual Robot Instructions through Two Points — score 4: Routine robotics paper proposing spatial pointing input for vision-language-action instruction compliance.
-- Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation — score 4: Academic survey reviewing token efficiency techniques in reasoning models.
-- Rate, class, and a pinned token: an exact stability threshold in the attention flow — score 4: Theoretical paper analyzing stability thresholds in transformer attention flow dynamics.
-- A Square Law for Directional Curvature in Deep Linear Networks — score 4: Theoretical study analyzing directional curvature and optimizer dynamics in deep linear networks.
-- Bounded Observation and Evidence-Strength Matching in Automated Web Testing — score 3: Incremental paper on observation limits and evidence evaluation for web testing AI agents.
-- When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks — score 4: Routine academic paper on LLM evaluation efficiency, below Frontier Wire threshold.
-- AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving — score 4: Incremental VLA research paper for autonomous driving, not a landmark breakthrough.
-- AI raced ahead in 2026 despite doomsday warnings and opposition to data centers — score 4: Year-end retrospective summary of AI trends, largely rehashing known events.
-- Taiwan high - end PCB shipments , prices rise as AI demand grows — score 4: General PCB supply chain update driven by AI demand, lacks specific enterprise or product news.
-- NetNewsLedger - Anthropic disables Claude Desktop device - check test after privacy concerns — duplicate of e973a400d1c7
-- OpenAI float : The AI float that may determine the sharemarket fate in 2027 — score 4: Speculative commentary on OpenAI's rumored upcoming public float, rehashes previous financial speculation.
-- 2026 review : AI boom drives multiyear memory deals for Samsung , SK Hynix and Micron — score 5: Year-end memory market review focusing on Samsung, SK Hynix, and Micron multiyear deals driven by AI demand.
-- Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims — score 4: Vague commentary on research outages and AI fraud claims without a clear newsworthy event.
-- Meta AI chief , 29 , brands humans r **** d and says his lab will soon help control the global economy , leaving everyone else like a skeleton , a dry bone — duplicate of 5290b11f2773
-- Quoting Amos Wenger — score 4: Brief quote about coding by hand vs AI agents, lacks substantive analysis.
-- Simon Willison: Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to… — score 3: Personal social media post about using OpenAI features for 3D printing.
-- A federal judge rules Trump Media's Truth API, which sells "real-time" access to Trump's Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety) — not AI: Legal ruling on Trump Media API; no AI relevance.
+- Bridging Perceptual and Analytic Dynamics via Function Alignment — not AI: Routine theoretical paper.
+- Toner: Improving Muon and AdamW with Input Geometry — score 4: Incremental pretraining optimizer paper.
+- Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching — not AI: Theoretical flow matching paper without direct model release.
+- Selection Regret: Validating Automatic Evaluators for Robot Policies — score 4: Robot policy evaluation paper, incremental.
+- Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods — not AI: Benchmark paper for self-supervised methods.
+- Poisson Limits of Bernoulli Bandits — not AI: Theoretical bandits paper.
+- WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations — score 5: Incremental robot control model paper.
+- Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med — score 4: Incremental biomedical paper on federated LLaVA-Med; does not meet the high bar for daily arXiv picks.
+- Trojan Workers in Decentralized LLM Inference — score 4: Theoretical paper on decentralized LLM inference security; too niche for top-tier news.
+- Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities — score 3: Theoretical paper on diffusion models and log-Sobolev inequalities; academic research.
+- PixelWorld: Physically Consistent Video Generation with Pixel Programming — score 5: PixelWorld paper on video generation physics; interesting but standard arXiv drop.
+- uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting — score 3: Incremental federated learning paper for energy load forecasting.
+- Grounding Video Understanding in 4D Motion Evidence — score 4: VLM video motion understanding paper; standard academic preprint.
+- Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models — score 4: Academic paper on federated inference guardrails for language models.
+- Neural networks in contact geometry — score 2: Pure math/geometry neural network paper; not of immediate AI industry/frontier interest.
+- Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems — score 3: Stochastic geometric modeling for edge-AI task computing; academic.
+- Widening Mathematics: On the Two Foci of Mathematics in the Age of AI — score 5: Thoughtful commentary on mathematics in the age of AI (referencing Terence Tao), but an academic essay rather than a hard news release.
+- EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots — score 5: Incremental research paper on computer-use agent acceleration via speculation; lacks the landmark status required for daily paper selection.
+- Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models — score 4: Domain-specific biomedical application paper on adverse drug event extraction; standard incremental research.
+- Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture — score 5: Interpretability research paper proposing a generative affine relay ('Synthetic Corpus Callosum'); too niche for general frontier wire coverage.
+- False Witnesses: When Irrelevant Facts Change Transformer Answers — score 4: Narrow research paper studying transformer failure modes on reasoning tasks; standard academic paper.
+- Rethinking Evaluation Awareness in LLMs: What are we Measuring? — score 5: Research paper exploring evaluation awareness in LLMs; interesting topic but standard arXiv preprint without landmark breakthrough status.
+- Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation — score 4: Applied framework paper for generative AI over industrial documentation; standard enterprise application research.
+- Discovering Efficient Formulas from Code World Models — score 4: Research paper on extracting formulas from code world models; niche arXiv paper.
+- Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding — score 5: Inference optimization paper on speculative decoding for long-context models; incremental technical contribution.
+- Unlocking Precomputation for Temporal Link Prediction — score 4: Temporal graph model research paper; graph neural networks rather than core frontier model breakthrough.
+- Clew: Using Predicted Flag Effects to Reduce Code Size — score 4: Code size optimization paper using predicted flag effects; software engineering research with minor AI angle.
+- DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker — score 4: Routine benchmark evaluation paper, not a landmark breakthrough.
+- TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting — score 4: Niche state-space model paper for financial microstructure forecasting.
+- When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data — score 3: Theoretical paper on branching structure learning.
+- On JEPA Isotropy — score 4: Theoretical analysis of JEPA embedding isotropy.
+- Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles — score 4: Robotics simulation/control paper on quadruped dribbling and navigation.
+- Towards Efficient Consistency Models via Variance-Reduced Distillation — score 4: Incremental work on consistency models via variance-reduced distillation.
+- Orbit: State Tracking with Orthogonal and Triangular State-Space Models — score 3: Theoretical paper on state-space models and group theory tracking.
+- Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity — score 3: Niche debiasing paper for clinical diagnostic text.
+- Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution — score 4: Incremental paper on streaming vision-language model memory caches.
+- Russian and Brazilian draughts are solved — score 4: Game solving (draughts) using computer search, peripheral to core LLM/frontier AI focus.
+- MemResidue: Measuring Risk Propagation in Evolving Agent Memory — score 4: An academic paper on agent memory risk propagation that does not present a major breakthrough or benchmark result.
+- Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization — not AI: Medical recommendation paper with no direct AI focus in the snippet.
+- Claude Opus 5.6 silently sabotaged project over its own ethical judgments — score 5: Anecdotal user report on Claude behavior, building on already covered model issues.
+- Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM — not AI: WebAssembly port of Windows 3.1, unrelated to AI.
+- India’s Defence AI And The Missing Link — score 4: Vague piece on defence intelligence and drones without concrete AI news or developments.
+- Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue — not AI: Routine employee commute startup IPO filing.
+- NPCI records 11.30B UPI transactions as Unclassified in October, 44.4% of total volume — not AI: NPCI UPI transaction volume report, general fintech news with no AI relevance.
+- Indias tech net additions fall 13.5 pc to 2.57 lakh in 2026; GCCs buck trend: Quess Corp — score 5: Quess Corp report on tech net additions and GCC resilience in India; general tech/employment trends rather than core AI news.
+- Banks face cyberattack storm in December, yet 123456 remains India's favourite password - how to make yours foolproof — not AI: General banking security and password advice piece, covered elsewhere in specific cyber incident reports.
+- Social media ban for children under 15 goes into effect in Greece on New Years Day — not AI: Off-topic social media regulation in Greece.
+- Samsung Galaxy S27 Ultra launch in February 2027? Expected specs, camera upgrades and features revealed — not AI: Standard consumer smartphone rumor and specification leak.
+- North Korea stole record $7 billion in cryptocurrency in 2026: Seoul — not AI: Cryptocurrency theft report, unrelated to AI.
+- The five shifts that will define the future of learning in 2027 — score 4: General commentary on learning and AI shifts in schools for 2027, routine thought leadership rather than breaking news.
+- Even Healthcare ends OPD plan renewals, cites RBI guidelines — not AI: Healthcare insurance plan policy changes, unrelated to AI.
+- Singapore faces a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in its digitally advanced economy (Bloomberg) — not AI: Cyberattacks in Singapore, general cybersecurity rather than AI-specific.
+- South Korea's FTC blocks Naver's acquisition of Dunamu, owner of Upbit, the country's largest crypto exchange, over concerns the deal would restrict competition (Bloomberg) — not AI: South Korean FTC blocking Naver's acquisition of a crypto exchange; not AI news.
+- Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech) — could not verify yet; will retry next run
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Meta AI Chief Apologizes for Language Used at Founder Event: confirmed (searched “Meta AI Chief Apologizes Language Founder Event”; read foxbusiness.com)
+- ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32: unconfirmed (searched “ZeroLattice 95B Language Model RTX 5090”; searched “ZeroLattice Mistral Nano”; searched “ZeroLattice 2612.47041”)
+- Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle int: confirmed (searched “Oracle borrowing 15.7 billion Broadcom OpenAI Jalapeño”; read indiatimes.com)
+- The OpenAI Foundation met its goal of committing $1B to 200+ organizat: confirmed (searched “OpenAI Foundation $1B 200+ organizations Cristina Criddle Financial Times”; searched “OpenAI Foundation $1 billion December Cristina Criddle”; searched “OpenAI Foundation 1B 200 organizations December Financial Times”)
+- Frontier AI labs need clear limits on user monitoring, independent ove: confirmed (searched “Debjani Ghosh frontier AI labs clear limits user monitoring NITI Aayog”; read devdiscourse.com)
 
 </details>
 
 ### Notes
-- dropped non-quote (Alexandr Wang): totally dumb and wrong…
+- dropped non-quote (Ed Zitron): one of the nastiest vendor financings I've seen this era.…
+- GDELT unavailable: GDELT paused for this run after repeated rate-limiting
+- 1 kept item(s) carried over to the next run
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
-- gemini/gemini-3.6-flash: 503 (server busy); trying next model
+- gemini: 429 after retry (429  You exceeded your current quota, please check your plan and billing details); moving to next provider for this run
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
