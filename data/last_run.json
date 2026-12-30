@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-29T21:51:16+00:00",
+  "started_at": "2026-12-30T00:51:14+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -18,12 +18,12 @@
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
     "mistral": "ok (6)",
-    "mistral-news": "ok (1)",
+    "mistral-news": "ok (0)",
     "hf-models": "ok (55)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (11)",
-    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (28)",
+    "hf-papers": "ok (12)",
+    "gdelt": "ok (30)",
+    "hn": "ok (27)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -34,7 +34,7 @@
     "mint-tech": "ok (35)",
     "et-tech": "ok (50)",
     "yourstory": "ok (20)",
-    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "gdelt-india": "ok (19)",
     "crunchbase-news": "ok (10)",
     "import-ai": "ok (10)",
     "simon-willison": "ok (30)",
@@ -44,202 +44,329 @@
   },
   "dropped": [
     {
-      "title": "Why Anthropic is a bad company",
-      "reason": "score 4: Hacker News discussion link discussing Anthropic criticism without significant standalone reporting."
+      "title": "A hidden scanner found in Claude desktop app raises questions about AI privacy – Sentinel and Enterprise",
+      "reason": "duplicate of e973a400d1c7"
     },
     {
-      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "reason": "not AI: Cryptography research paper on hash collisions unrelated to AI."
+      "title": "A hidden scanner found in Claude desktop app raises questions about AI privacy – Pottsville Republican Herald",
+      "reason": "duplicate of e973a400d1c7"
     },
     {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "reason": "score 5: General roundup of Nvidia startup investments which is a routine industry retrospective rather than breaking news."
-    },
-    {
-      "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
-      "reason": "score 5: Early-stage startup profile with minor significance for enterprise AI adoption."
-    },
-    {
-      "title": "Datasette video advent calendar retrospective",
-      "reason": "not AI: Retrospective on a Datasette video advent calendar project without direct AI focus."
-    },
-    {
-      "title": "Simon Willison: I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra and Claude Opus 5.6…",
-      "reason": "score 4: Brief social post noting the use of frontier models in video editing for a personal project retrospective."
-    },
-    {
-      "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
-      "reason": "not AI: Vulnerability disclosure in Linux glibc rather than an AI development."
-    },
-    {
-      "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
-      "reason": "score 4: Routine commentary and philosophical predictions by an executive, better suited for lower scores."
-    },
-    {
-      "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
-      "reason": "duplicate of ec1a29f83dbc"
-    },
-    {
-      "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+      "title": "Google system breached by hacker who stole Gemini AI code",
       "reason": "duplicate of be491138b01d"
     },
     {
-      "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+      "title": "AI CEOs To Testify Before Congress In February | News Radio 103 . 1 and 810 WGY",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "AI CEOs To Testify Before Congress In February",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "Could AI make human entrepreneurs obsolete ? NYT on Meta AI chief unsparing comments",
+      "reason": "score 4: Duplicate of Meta's AI chief commentary story."
+    },
+    {
+      "title": "Be nice to AI , for your own safety , professors warn",
+      "reason": "score 4: Routine commentary on AI politeness and safety."
+    },
+    {
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "US markets trade lower amid AI chip export concerns , rising Treasury yields and geopolitical tensions",
+      "reason": "score 3: Broad market wrap-up mentioning chip concerns alongside macroeconomic factors."
+    },
+    {
+      "title": "How Apple restrained AI strategy became its smartest PR victory of 2026",
+      "reason": "score 4: Retrospective PR commentary on Apple's AI strategy."
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models",
       "reason": "duplicate of be491138b01d"
     },
     {
-      "title": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
-      "reason": "could not verify yet after a second try; dropped"
+      "title": "Retard humans will soon be replaced by AI , Meta executive claims",
+      "reason": "score 4: Duplicate of Meta's AI chief commentary story."
+    },
+    {
+      "title": "AI CEOs To Testify Before Congress In February | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "Tech leaders to testify in Congress on AI",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "AI CEOs To Testify Before Congress In February | Newsradio WFLA Orlando",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "AI CEOs To Testify Before Congress In February | KOA 850 AM & 94 . 1 FM",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "Why is everyone excited to be unemployed?",
+      "reason": "score 3: General Hacker News discussion thread on unemployment sentiment; no substantive reporting or original AI commentary."
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "reason": "score 4: Covers the same comments by Meta's AI chief already covered in 5290b11f2773."
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "reason": "score 3: Year-end retrospective listicle of TechCrunch scoops."
+    },
+    {
+      "title": "Google reports cyber intrusion , says attacker copied code from two Gemini AI models",
+      "reason": "duplicate of be491138b01d"
+    },
+    {
+      "title": "Cops seek stronger bank safeguards against AI - driven cyber fraud",
+      "reason": "score 4: Routine local police statements on bank cyber fraud in India."
+    },
+    {
+      "title": "AI must not outpace ethics , say experts at meet in Amritsar",
+      "reason": "score 3: Routine conference generalities on AI ethics in Amritsar."
+    },
+    {
+      "title": "From AI to MSP , agriculture navigates a year of change",
+      "reason": "not AI: General agriculture year-in-review article with no substantial AI focus."
+    },
+    {
+      "title": "Google Gemini AI models hit by cyberattack , versions of code stolen",
+      "reason": "duplicate of be491138b01d"
+    },
+    {
+      "title": "Parliamentary panel calls for AI - based surveillance , time - bound action to curb illegal mining",
+      "reason": "score 4: Parliamentary panel recommendation on illegal mining using AI surveillance, peripheral relevance."
+    },
+    {
+      "title": "India limited exposure to AI stocks could become an advantage in 2027 , but a global AI crash remains a risk : SBI MF",
+      "reason": "score 4: Commentary on stock market exposure to AI by mutual fund, routine financial outlook."
+    },
+    {
+      "title": "Elon Musk , Sam Altman among 5 tech titans summoned for US Congress hearing on AI regulation",
+      "reason": "duplicate of a11cfe078dc6"
+    },
+    {
+      "title": "Google confirms code of two Gemini AI models stolen in cyberattack ; no customer data accessed",
+      "reason": "duplicate of be491138b01d"
+    },
+    {
+      "title": "Dont fear the AI takeover as yet , robots are just Creative Monkey for now , says one of America most - popular physicists , Michio Kaku ; tells and why he is not worried",
+      "reason": "score 3: Routine commentary and general musings on AI by a physicist."
+    },
+    {
+      "title": "AI , digital lending and 5G to shape India technology sector in 2027 as focus shifts to business value",
+      "reason": "score 4: Broad year-ahead tech sector outlook mentioning AI alongside 5G and lending."
+    },
+    {
+      "title": "AI to Transform India Small Businesses by 2027 , Says Microsoft India President",
+      "reason": "score 4: Routine executive predictions about AI transforming small businesses."
+    },
+    {
+      "title": "L & T Vyoma . AI unveils LTN Compute with NVIDIA",
+      "reason": "duplicate of 80876c713cbe"
+    },
+    {
+      "title": "AI Developments in 2026 : 9 Defining Global Moments",
+      "reason": "score 3: Year-end review listicle of global AI moments, not breaking news."
+    },
+    {
+      "title": "Gen Z founder says AI companies are paying him up to Rs 9 lakh for handmade art",
+      "reason": "score 3: Anecdotal human art commission story with minor AI adjacency, not significant AI news."
+    },
+    {
+      "title": "Ethan Mollick: It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15…",
+      "reason": "score 4: Brief social media post teasing a comparison without substantive content."
+    },
+    {
+      "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+      "reason": "duplicate of be491138b01d"
+    },
+    {
+      "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
+      "reason": "duplicate of 862687cb0044"
+    },
+    {
+      "title": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
+      "reason": "not AI: Crypto and financial derivatives regulation news with no AI relevance."
+    },
+    {
+      "title": "TDP MP Sana Sathish Meets FM , Seeks Tax Incentives for AI & Semiconductors",
+      "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "927741298315",
-      "headline": "Microsoft researchers test whether AI coding agents can reject unnecessary advice",
-      "category": "research",
-      "summary": "Microsoft researchers planted conflicting review comments on a C# pull request to test whether AI coding agents could reject unnecessary advice. The agent agreed to both contradictory suggestions, resulting in wasted edits, commits, and token spend while returning the code to its original state.",
-      "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop",
-      "sources": 1,
+      "id": "5290b11f2773",
+      "headline": "Meta AI chief Alexandr Wang’s leaked audio reveals private views on AI future",
+      "category": "voices",
+      "summary": "Meta chief AI officer Alexandr Wang stated in a leaked recording from a private summer event that AI will surpass human capabilities in business and work. Wang later apologized for his language and stated that his comments were taken out of context from a debate exploring provocative scenarios.",
+      "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "sources": 5,
+      "quotes": 2
+    },
+    {
+      "id": "fcd11f251e5f",
+      "headline": "Smugglers use fake damage and fire claims to sneak Nvidia chips into China",
+      "category": "industry",
+      "summary": "Smugglers in China are using a new method to bypass U.S. export controls by disguising Nvidia AI servers as broken electronic waste or claiming they were destroyed in a fire. According to five semiconductor smugglers, the tactic involves obtaining scrap metal certification for fully operational hardware to ship it overseas without export inspections.",
+      "url": "https://techmeme.com/261229/p25",
+      "sources": 5,
       "quotes": 0
     },
     {
-      "id": "3893ff1c073a",
-      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "category": "industry",
-      "summary": "XPeng founder and CEO Xiaopeng He stated that the company's humanoid robotics business could generate more profit than its automotive business within three to four years. The Chinese electric vehicle maker plans to begin mass production of its IRON humanoid robot in January 2027.",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "id": "cfe14aafb9fe",
+      "headline": "Analysis details Claude Desktop device check used to catch resellers",
+      "category": "research",
+      "summary": "Anthropic removed an undocumented device-checking module called umber-finch from Claude Desktop after researchers discovered it collected hardware and system details. An Anthropic employee stated the module was a test to detect account farms and resellers and did not read user chats.",
+      "url": "https://techmeme.com/261229/p23",
       "sources": 3,
       "quotes": 0
     },
     {
-      "id": "d73f46fbfe3a",
-      "headline": "GitHub user posts AI‑assisted proof of general linear groups in Langlands program",
-      "category": "research",
-      "summary": "An anonymous researcher uploaded 18 million lines of code to GitHub claiming an AI‑assisted proof of the Langlands program for all general linear groups; a community audit has so far found no errors.",
-      "url": "https://techmeme.com/261229/p16",
+      "id": "51813a995b4b",
+      "headline": "Anthropic data retention policy for Opus 5.6 sparks backlash",
+      "category": "policy",
+      "summary": "Anthropic now keeps Claude Opus 5.6 API usage data for 30 days by default instead of offering zero data retention. This change has sparked backlash from some companies.",
+      "url": "https://techmeme.com/261229/p24",
       "sources": 2,
-      "quotes": 1
+      "quotes": 0
     }
   ],
   "notes": [
-    "tracker frontier-race: status failed the checks; kept the previous one"
+    "ignored made-up duplicate id 5290b11f2773 for 'Could AI make human entrepreneurs obsolete ? NYT o'",
+    "ignored made-up duplicate id 5290b11f2773 for 'Retard humans will soon be replaced by AI , Meta e'",
+    "ignored made-up duplicate id 5290b11f2773 for 'Meta has been selling a sunny story about AI, but '",
+    "dropped non-quote (Addy Osmani): was a test on some Claude Desktop accounts to help us catch …",
+    "dropped non-quote (Addy Osmani): overzealous in what was being collected.…",
+    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
+    "1 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 99.1,
-    "audit": 0.0,
-    "plan": 2.0,
-    "judge": 12.5,
-    "verify and write": 239.1,
-    "videos": 42.0,
-    "tagging": 1.4,
+    "gather": 50.3,
+    "audit": 2.9,
+    "plan": 1.5,
+    "judge": 10.5,
+    "verify and write": 120.3,
+    "videos": 3.6,
+    "tagging": 2.0,
     "explainers": -0.0,
-    "trackers": 68.4,
-    "claims": 8.2,
+    "trackers": 8.0,
+    "claims": 2.2,
     "model tracker": 0.1,
-    "weekly": -0.0,
-    "builders": -0.0,
-    "top voices": -0.0,
-    "briefing": 2.6,
-    "self-review": 0.0,
-    "photos": 0.4,
-    "stock photos": 0.0,
-    "daily email": 0.0,
-    "alerts": 3.5
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 146.3,
+    "self-review": 1.4,
+    "photos": 2.4,
+    "stock photos": 1.0,
+    "daily email": -0.0,
+    "alerts": 4.7
   },
   "ai_tokens_by_stage": {
-    "plan": 3019,
-    "judge": 10524,
-    "verify and write": 32915,
-    "videos": 4393,
-    "tagging": 2163,
-    "trackers": 16285,
+    "audit": 3226,
+    "plan": 4788,
+    "judge": 27221,
+    "verify and write": 34158,
+    "videos": 3722,
+    "tagging": 2051,
+    "trackers": 5361,
     "claims": 3985,
-    "briefing": 2638
+    "briefing": 3379,
+    "self-review": 1801
   },
-  "fetched": 2268,
-  "fresh": 15,
+  "fetched": 2316,
+  "fresh": 59,
+  "audit": "coverage 100% of 9 significant stories; 0 missed, 0 added to this run",
   "plan": {
-    "focus": "Major AI security breaches, chip conduit investigations, and deep tech developments shape the latest industry landscape.",
+    "focus": "Google investigates Gemini code theft, Anthropic faces privacy scrutiny over Claude desktop, and chip smuggling schemes surface.",
     "priorities": [
-      "Experts call the Google hack the first publicly known code theft from  (Google's Gemini code theft and broader lab security breaches mark a pivotal moment for AI IP protection.)",
-      "Sources and documents detail how Alice Huang turned Megaspeed into a c (New details on the Megaspeed Nvidia chip conduit expose complex networks bypassing export controls.)",
-      "Microsoft researchers test whether AI coding agents can reject unneces (Microsoft research into AI coding agents accepting or rejecting advice addresses practical developer workflows.)",
-      "XPeng CEO says humanoid robots could become more profitable than its c (XPeng CEO's projection on humanoid robot profitability signals a major shift in industrial strategy.)",
-      "Rigetti's largest operational quantum computer goes live at C-DAC’s Be (Rigetti's quantum computer launch at C-DAC Bengaluru highlights major tech advancement in India.)"
+      "Google is working with the FBI on the theft of Gemini 4 Carbon and Hyd (FBI involvement and specifics on stolen Gemini 4 Carbon and Hydrogen model code.)",
+      "An analysis of Claude Desktop's Umber Finch test finds it could collec (Detailed technical breakdown of Claude Desktop's Umber Finch module and device collection.)",
+      "Smugglers detail schemes to get Nvidia chips into China, including a s (Fascinating smuggling details regarding Nvidia chips into China via extreme evasion tactics.)",
+      "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society (Meta AI chief's unsparing comments on human labor and obsolescence.)",
+      "Elon Musk , Sam Altman among 5 tech titans summoned for US Congress he (Top AI executives summoned for US Congressional hearings on AI regulation.)"
     ],
     "thin_areas": [
-      "india",
-      "research"
+      "models",
+      "voices"
     ],
     "searches": [],
     "dig_deeper": [
-      "Experts call the Google hack the first publicly known code theft from ",
-      "Sources and documents detail how Alice Huang turned Megaspeed into a c",
-      "Microsoft researchers test whether AI coding agents can reject unneces"
+      "Google is working with the FBI on the theft of Gemini 4 Carbon and Hyd",
+      "An analysis of Claude Desktop's Umber Finch test finds it could collec",
+      "Smugglers detail schemes to get Nvidia chips into China, including a s"
     ],
     "mode": "loop",
     "steps": 1,
     "research_budget": 4,
-    "reasoning": "Focusing on critical security disclosures (Google Gemini hack), chip smuggling revelations (Megaspeed), and quantum/robotics developments across India and global markets to provide rigorous analysis for builders and investors."
+    "reasoning": "The news cycle is heavily dominated by major security breaches (Gemini code theft, Claude desktop scrutiny), hardware/smuggling maneuvers, and upcoming congressional oversight. We will focus our reporting desk on these critical developments."
   },
-  "judged": 15,
-  "kept": 4,
+  "judged": 44,
+  "kept": 5,
   "research": {
     "investigated": 4,
-    "confirmed": 2,
-    "tool_calls": 12
+    "confirmed": 4,
+    "tool_calls": 9
   },
   "research_log": [
-    "Microsoft researchers test whether AI coding agents can reject unneces: unconfirmed (searched “Microsoft researchers AI coding agents reject unnecessary advice”; searched “Microsoft software factory experiment learning loop conversation loop”)",
-    "XPeng CEO says humanoid robots could become more profitable than its c: confirmed (searched “XPeng CEO humanoid robots profitable cars TechCrunch”; read bloomberg.com; read thenextweb.com)",
-    "An anonymous GitHub user posts a claimed AI-assisted proof of part of : confirmed (searched “Scientific American Joseph Howlett Langlands program GitHub”; read scientificamerican.com; searched “\"Langlands program\" \"Scientific American\" \"Joseph Howlett\"”)",
-    "Rigetti's largest operational quantum computer goes live at C-DAC’s Be: unconfirmed (searched “Rigetti 108-qubit Cepheus C-DAC Bengaluru”; read kalkinemedia.com; read yahoo.com; read marketscreener.com)"
+    "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society: confirmed (searched “Alexandr Wang Meta AI chief humans stupid NYT”; read nytimes.com; read techcrunch.com)",
+    "Smugglers detail schemes to get Nvidia chips into China, including a s: confirmed (searched “Smugglers Nvidia chips China fire South Korean data center The Information”; read sbs.co.kr)",
+    "An analysis of Claude Desktop's Umber Finch test finds it could collec: confirmed (searched “Patrick Wardle Claude Desktop Umber Finch”; searched “Patrick Wardle Objective See Claude Desktop Umber Finch”)",
+    "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, af: confirmed (searched “Anthropic Opus 5.6 API usage data 30 days data retention Laura Bratton The Information”; read theinformation.com)"
+  ],
+  "threads": [
+    "Singapore probes and accuses Megaspeed over Nvidia chip dive: Smugglers use fake damage and fire claims to sneak Nvidia ch",
+    "Claude desktop fingerprinting module data deletion: Analysis details Claude Desktop device check used to catch r",
+    "Claude desktop fingerprinting module data deletion: Anthropic data retention policy for Opus 5.6 sparks backlash"
   ],
   "videos": {
     "OpenAI": "ok (12 in feed, 0 new)",
-    "Anthropic": "ok (11 in feed, 1 new)",
+    "Anthropic": "ok (11 in feed, 0 new)",
     "Google DeepMind": "ok (13 in feed, 0 new)",
     "Google for Developers": "ok (12 in feed, 1 new)",
     "AI at Meta": "ok (4 in feed, 0 new)",
     "Microsoft Research": "ok (9 in feed, 0 new)",
-    "NVIDIA": "ok (11 in feed, 2 new)",
+    "NVIDIA": "ok (11 in feed, 1 new)",
     "Hugging Face": "ok (12 in feed, 1 new)",
     "Mistral AI": "ok (0 in feed, 0 new)",
     "xAI": "ok (1 in feed, 0 new)",
     "Two Minute Papers": "ok (11 in feed, 1 new)",
     "AI Explained": "ok (15 in feed, 0 new)",
     "Lex Fridman": "ok (15 in feed, 1 new)",
-    "Dwarkesh Patel": "ok (15 in feed, 2 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
     "No Priors": "ok (6 in feed, 0 new)",
-    "Latent Space": "ok (15 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
     "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
     "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (15 in feed, 1 new)",
+    "Big Technology Podcast": "ok (15 in feed, 0 new)",
     "Hard Fork": "ok (2 in feed, 0 new)",
     "The Cognitive Revolution": "ok (9 in feed, 0 new)",
     "Lenny's Podcast": "ok (3 in feed, 0 new)",
     "20VC": "ok (3 in feed, 0 new)"
   },
-  "videos_kept": "6 kept from 11 new",
-  "tagged": 3,
-  "trackers": "filed 3 stories; updated frontier-race, agent-safety, ai-infrastructure",
-  "claims": "473 tracked, 462 open, 0 updated this run",
-  "model_tracker": "81 models, 8 changes today",
+  "videos_kept": "7 kept from 7 new",
+  "tagged": 4,
+  "trackers": "filed 1 stories; updated us-china",
+  "claims": "474 tracked, 463 open, 0 updated this run",
+  "model_tracker": "81 models, 2 changes today",
   "briefing": "3 themes from 20 stories",
+  "self_review": "19 lines written to data/self_review.md",
   "photos": "3 saved, 0 unavailable",
-  "alerts": "18 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":24}",
-  "ai_requests_run": 31,
-  "ai_tokens_run": 75922,
-  "ai_requests_today": 241,
+  "stock photos": "1 added",
+  "alerts": "7 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":29}",
+  "ai_requests_run": 32,
+  "ai_tokens_run": 89692,
+  "ai_requests_today": 32,
   "provider_log": [
-    "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-    "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
-    "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
-    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
+    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
+    "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes"
   ]
 }
