@@ -1,6 +1,144 @@
 [
   {
     "explainer": {
+      "what_it_means": "Certain privacy applications on the blockchain use a mathematical component called the BN254 curve to verify user actions securely. An Ethereum researcher has warned that advancements in AI make this curve vulnerable, putting hundreds of millions of dollars at risk. Users of affected protocols are urged to withdraw their funds, as some of these systems cannot be easily updated.",
+      "terms": [
+        {
+          "term": "BN254 curve",
+          "meaning": "A mathematical curve used in cryptography to secure transactions and verify proofs in privacy protocols."
+        },
+        {
+          "term": "Zero-knowledge proof (zk proof)",
+          "meaning": "A cryptographic proof that allows one party to prove to another that a statement is true without revealing any information beyond the statement itself."
+        },
+        {
+          "term": "Trusted setup",
+          "meaning": "A phase in cryptographic systems where initial parameters are generated, which if broken can allow fake proofs to be created."
+        }
+      ],
+      "watch_next": [
+        "Privacy Pools v1 may soon disable new deposits.",
+        "An 8-day in-person marathon organized by the Ethereum Foundation to make leanVM production-grade."
+      ]
+    },
+    "audiences": {
+      "builders": "Developers relying on BN254 or planning migrations to BLS12-381 or post-quantum alternatives must evaluate their cryptographic dependencies.",
+      "business": "Executives at privacy protocols face immediate withdrawals and the challenge of migrating infrastructure before potential exploitation.",
+      "investors": "Roughly half a billion dollars remains exposed across multiple chains in privacy pools tied to BN254."
+    },
+    "id": "0f6c36eaeb97",
+    "headline": "Ethereum researcher warns privacy protocols face risks from AI vulnerability",
+    "summary": "Ethereum researcher Justin Drake urged users to safely withdraw funds from Tornado Cash, RAILGUN, and Privacy Pools due to a potential AI vulnerability in the BN254 cryptographic curve. Approximately $500 million remains exposed across multiple chains, according to his estimates.",
+    "why_it_matters": "The warning highlights the urgent operational risks facing immutable smart contracts when underlying cryptographic primitives are suddenly called into question without a ready upgrade path.",
+    "category": "safety",
+    "lab": "Ethereum Foundation",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "crypto",
+      "privacy",
+      "security",
+      "BN254"
+    ],
+    "quotes": [
+      {
+        "text": "Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to “trust me bro”. No Lean 4, no zk proof, no PDF. Just my word and reputation. I strongly urge users of Tornado Cash, R...",
+        "speaker": "Justin Drake",
+        "speaker_role": "Ethereum researcher",
+        "source_url": "https://techmeme.com/261231/p12"
+      }
+    ],
+    "score": 9,
+    "url": "https://techmeme.com/261231/p12",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261231/p12",
+        "publisher": "techmeme.com",
+        "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)"
+      },
+      {
+        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+        "publisher": "Cointelegraph",
+        "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk"
+      },
+      {
+        "url": "https://cryptobriefing.com/justin-drake-warns-privacy-protocols-500m-risk",
+        "publisher": "Crypto Briefing",
+        "title": "Ethereum researcher urges users to exit Tornado Cash, RAILGUN and Privacy Pools, says about $500M may be at risk"
+      },
+      {
+        "url": "https://unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk",
+        "publisher": "Unite.AI",
+        "title": "Justin Drake Urges Withdrawals From BN254 Pools Citing AI Risk"
+      },
+      {
+        "url": "https://cryptotimes.io/2026/12/31/justin-drake-says-500m-exposed-urges-tornado-cash-railgun-pool-exits",
+        "publisher": "The Crypto Times",
+        "title": "Justin Drake Says $500M Exposed, Urges Tornado Cash & RAILGUN Pool Exits"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 2,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Justin Drake Tornado Cash RAILGUN Privacy Pools BN254 curve AI",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
+        },
+        {
+          "do": "read",
+          "site": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/justin-drake-warns-privacy-protocols-500m-risk"
+        }
+      ],
+      "note": "Multiple reputable outlets including Cointelegraph, Crypto Briefing, and Unite.AI report that Ethereum researcher Justin Drake has urged users to safely exit Tornado Cash, RAILGUN, and Privacy Pools d",
+      "added": [
+        "Cointelegraph",
+        "Crypto Briefing",
+        "Unite.AI",
+        "The Crypto Times"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Ethereum researcher warns cryptographic curves face imminent AI vulnerability, threatening privacy pools.",
+      "dig": true
+    },
+    "published_at": "2026-12-31T17:35:02+00:00",
+    "created_at": "2026-12-31T18:50:59+00:00",
+    "sectors": [
+      "finance",
+      "cybersecurity"
+    ],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 2
+    },
+    "cover": "$500 million",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Xcel Energy will supply power to a major technology company's data center under a 20-year agreement. The utility plans to build about 4.4 gigawatts of new generation capacity to meet the contract's requirements. The effort involves an estimated $8 billion investment.",
       "terms": [
         {
@@ -120,6 +258,235 @@
       "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/113484468",
       "via": "Wikimedia"
     }
+  },
+  {
+    "explainer": {
+      "what_it_means": "OpenAI reported an operating loss of $13.5 billion in a single quarter, exceeding the entire operating history of competitor Anthropic. At the same time, OpenAI plans to go public in the first half of 2027 and is aiming for a $1.25 trillion valuation, even as its cash burn rises and revenue growth slows.",
+      "terms": [
+        {
+          "term": "cash burn",
+          "meaning": "The rate at which a company uses up its available cash reserves."
+        },
+        {
+          "term": "market cap",
+          "meaning": "The total valuation of a company's traded shares in the public market."
+        },
+        {
+          "term": "stock-based compensation",
+          "meaning": "A non-cash form of compensation using company shares, included in operating loss calculations."
+        }
+      ],
+      "watch_next": [
+        "OpenAI is aiming to list its IPO in the first half of 2027."
+      ]
+    },
+    "audiences": {
+      "builders": "OpenAI's infrastructure plans and burn rates dictate the pace of spending and hardware demand for suppliers like Oracle and NVIDIA.",
+      "business": "OpenAI's third-quarter operating loss of $13.5 billion contrasts with Anthropic's positive cash flow of $2.6 billion and higher revenue of nearly $17 billion.",
+      "investors": "OpenAI is aiming for a first-half 2027 IPO while targeting a $1.25 trillion valuation despite operating losses and cooling revenue growth."
+    },
+    "id": "c0031e9907d3",
+    "headline": "OpenAI posts $13.5 billion quarterly loss as IPO plans proceed",
+    "summary": "OpenAI recorded a $13.5 billion operating loss in the third quarter, exceeding all operating losses incurred by Anthropic since 2021. Despite slowing revenue growth and projected cash burns of $45 billion in 2026 and $40 billion in 2027, OpenAI is aiming for a public listing in the first half of 2027.",
+    "why_it_matters": "The contrast highlights a widening financial chasm between two leading AI labs as OpenAI's massive infrastructure spending relies heavily on sustained market momentum.",
+    "category": "industry",
+    "lab": "OpenAI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "IPO",
+      "financials",
+      "operating loss"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+    "source_id": "hn",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
+    "sources": [
+      {
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+        "publisher": "247wallst.com",
+        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/openai-lost-more-money-3-151944771.html",
+        "publisher": "Yahoo Finance",
+        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History — and It Still Wants to Go Public."
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "OpenAI lost more money in 3 months than Anthropic",
+          "found": "9"
+        },
+        {
+          "do": "read",
+          "site": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-lost-more-money-3-151944771.html"
+        }
+      ],
+      "note": "The story is independently reported by multiple outlets (including 24/7 Wall St., Yahoo Finance, and The Motley Fool) discussing OpenAI's reported financial losses compared to Anthropic's history base",
+      "added": [
+        "Yahoo Finance"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Unprecedented financial comparison between OpenAI and Anthropic highlights high-stakes capital burn.",
+      "dig": true
+    },
+    "published_at": "2026-12-31T15:09:24+00:00",
+    "created_at": "2026-12-31T18:50:59+00:00",
+    "thread": "t-f7c12831437b",
+    "sectors": [
+      "finance"
+    ],
+    "regions": [
+      "us"
+    ],
+    "deal": {
+      "type": "ipo",
+      "company": "OpenAI",
+      "amount": "$13.5 billion",
+      "usd": 13500000000.0
+    },
+    "relevance": {
+      "builders": 1,
+      "business": 3,
+      "investors": 3
+    },
+    "cover": "$13.5 billion",
+    "trackers": [
+      "ai-money"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "The Indian IT sector faced a sharp downturn in 2026 as investors worried that artificial intelligence tools would write and maintain code, reducing the billable hours traditionally charged to clients. Despite heavy technology investments globally, Indian IT stocks experienced volatility and steep declines from their 52-week highs.",
+      "terms": [
+        {
+          "term": "AI agents",
+          "meaning": "Software programs designed to autonomously execute complex tasks rather than just answer questions."
+        },
+        {
+          "term": "Capex",
+          "meaning": "Capital expenditure, representing the funds used by companies to acquire and upgrade physical assets like data centers and chips."
+        },
+        {
+          "term": "Nifty IT index",
+          "meaning": "A benchmark index tracking major information technology companies listed on the National Stock Exchange of India."
+        }
+      ],
+      "watch_next": [
+        "Market performance and business model adjustments across the Indian IT sector through 2027."
+      ]
+    },
+    "audiences": {
+      "builders": "AI tools capable of writing and maintaining code raised concerns that clients will pay for fewer billable hours.",
+      "business": "Indian IT stocks faced a volatile year with the Nifty IT index down about 16% for 2026 amid concerns over artificial intelligence and traditional business models.",
+      "investors": "Major tech companies guided to combined 2026 capex of about $720-740 billion, while Anthropic raised $81.3 billion in a record IPO."
+    },
+    "id": "abdafbfa9807",
+    "headline": "AI disruption fears weigh on Indian IT stocks and business models in 2026",
+    "summary": "The Nifty IT index declined about 16% in 2026 as investors worried that artificial intelligence tools could reduce demand for traditional billable hours. Heavyweight stocks including Infosys, Wipro, and LTM suffered significant losses amid changing technology spending patterns.",
+    "why_it_matters": "While the broader technology sector saw record capital expenditure and large overseas fundraisings like Anthropic's IPO, traditional IT services providers faced fundamental questions over who captures the financial savings generated by faster AI-driven work.",
+    "category": "industry",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "Indian IT",
+      "Artificial Intelligence",
+      "Nifty IT",
+      "Stock Market",
+      "2026"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
+    "source_id": "aim",
+    "desk": "india",
+    "ai_relevance": "core",
+    "image": "https://images.cnbctv18.com/uploads/2026/12/g-images-38-2026-12-84c7f53f516bb84618567256c52e6072.jpg?im=FitAndFill,width=1200,height=675",
+    "sources": [
+      {
+        "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
+        "publisher": "Analytics India Magazine",
+        "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model"
+      },
+      {
+        "url": "https://cnbctv18.com/technology/artificial-intelligence-ai-impact-agents-indian-it-sector-nifty-it-stocks-2026-review-2027-outlook-anthropic-ipo-20063142.htm",
+        "publisher": "CNBCTV18",
+        "title": "AI in 2026: A record IPO, a rogue agent scare and a tough year for Indian IT"
+      },
+      {
+        "url": "https://zeebiz.com/market-news/news-it-stocks-in-2026-only-3-of-10-nifty-it-shares-end-2026-higher-check-years-biggest-gainers-losers-407939",
+        "publisher": "Zee Business",
+        "title": "IT Stocks in 2026: Only 3 of 10 Nifty IT shares rise, 7 fall—Check out year's biggest gainers & losers"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "AI Indian IT stocks 2026 business model",
+          "found": "12"
+        },
+        {
+          "do": "search",
+          "q": "CNBCTV18 AI impact agents indian it stocks 2026",
+          "found": "9"
+        },
+        {
+          "do": "read",
+          "site": "CNBCTV18",
+          "url": "https://cnbctv18.com/technology/artificial-intelligence-ai-impact-agents-indian-it-sector-nifty-it-stocks-2026-review-2027-outlook-anthropic-ipo-20063142.htm"
+        }
+      ],
+      "note": "Multiple reputable independent sources (including CNBCTV18 and Zee Business) report on the impact of AI on Indian IT stocks and business models in 2026, aligning with the Analytics India Magazine stor",
+      "added": [
+        "CNBCTV18",
+        "Zee Business"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "Deep dive into how generative AI permanently broke the traditional Indian IT services business model in 2026.",
+      "dig": true
+    },
+    "published_at": "2026-12-31T13:00:00+00:00",
+    "created_at": "2026-12-31T18:50:59+00:00",
+    "sectors": [
+      "finance",
+      "software"
+    ],
+    "regions": [
+      "india"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 1,
+      "business": 3,
+      "investors": 3
+    },
+    "cover": "16%",
+    "photo_local": true
   },
   {
     "explainer": {

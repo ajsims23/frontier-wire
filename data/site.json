@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:51:09+00:00",
+  "updated_at": "2026-12-31T18:50:59+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Anthropic CEO Dario Amodei announced that the company is placing security above the speed of model development, shifting personnel from capabilities teams to security. Amodei stated that the entire industry must pursue a 'Race to the Top' on security and expressed support for legislation tying R&D compute to security milestones.",
@@ -133,6 +133,144 @@
   "stories": [
     {
       "explainer": {
+        "what_it_means": "Certain privacy applications on the blockchain use a mathematical component called the BN254 curve to verify user actions securely. An Ethereum researcher has warned that advancements in AI make this curve vulnerable, putting hundreds of millions of dollars at risk. Users of affected protocols are urged to withdraw their funds, as some of these systems cannot be easily updated.",
+        "terms": [
+          {
+            "term": "BN254 curve",
+            "meaning": "A mathematical curve used in cryptography to secure transactions and verify proofs in privacy protocols."
+          },
+          {
+            "term": "Zero-knowledge proof (zk proof)",
+            "meaning": "A cryptographic proof that allows one party to prove to another that a statement is true without revealing any information beyond the statement itself."
+          },
+          {
+            "term": "Trusted setup",
+            "meaning": "A phase in cryptographic systems where initial parameters are generated, which if broken can allow fake proofs to be created."
+          }
+        ],
+        "watch_next": [
+          "Privacy Pools v1 may soon disable new deposits.",
+          "An 8-day in-person marathon organized by the Ethereum Foundation to make leanVM production-grade."
+        ]
+      },
+      "audiences": {
+        "builders": "Developers relying on BN254 or planning migrations to BLS12-381 or post-quantum alternatives must evaluate their cryptographic dependencies.",
+        "business": "Executives at privacy protocols face immediate withdrawals and the challenge of migrating infrastructure before potential exploitation.",
+        "investors": "Roughly half a billion dollars remains exposed across multiple chains in privacy pools tied to BN254."
+      },
+      "id": "0f6c36eaeb97",
+      "headline": "Ethereum researcher warns privacy protocols face risks from AI vulnerability",
+      "summary": "Ethereum researcher Justin Drake urged users to safely withdraw funds from Tornado Cash, RAILGUN, and Privacy Pools due to a potential AI vulnerability in the BN254 cryptographic curve. Approximately $500 million remains exposed across multiple chains, according to his estimates.",
+      "why_it_matters": "The warning highlights the urgent operational risks facing immutable smart contracts when underlying cryptographic primitives are suddenly called into question without a ready upgrade path.",
+      "category": "safety",
+      "lab": "Ethereum Foundation",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "crypto",
+        "privacy",
+        "security",
+        "BN254"
+      ],
+      "quotes": [
+        {
+          "text": "Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to “trust me bro”. No Lean 4, no zk proof, no PDF. Just my word and reputation. I strongly urge users of Tornado Cash, R...",
+          "speaker": "Justin Drake",
+          "speaker_role": "Ethereum researcher",
+          "source_url": "https://techmeme.com/261231/p12"
+        }
+      ],
+      "score": 9,
+      "url": "https://techmeme.com/261231/p12",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261231/p12",
+          "publisher": "techmeme.com",
+          "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)"
+        },
+        {
+          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+          "publisher": "Cointelegraph",
+          "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk"
+        },
+        {
+          "url": "https://cryptobriefing.com/justin-drake-warns-privacy-protocols-500m-risk",
+          "publisher": "Crypto Briefing",
+          "title": "Ethereum researcher urges users to exit Tornado Cash, RAILGUN and Privacy Pools, says about $500M may be at risk"
+        },
+        {
+          "url": "https://unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk",
+          "publisher": "Unite.AI",
+          "title": "Justin Drake Urges Withdrawals From BN254 Pools Citing AI Risk"
+        },
+        {
+          "url": "https://cryptotimes.io/2026/12/31/justin-drake-says-500m-exposed-urges-tornado-cash-railgun-pool-exits",
+          "publisher": "The Crypto Times",
+          "title": "Justin Drake Says $500M Exposed, Urges Tornado Cash & RAILGUN Pool Exits"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 2,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Justin Drake Tornado Cash RAILGUN Privacy Pools BN254 curve AI",
+            "found": "8"
+          },
+          {
+            "do": "read",
+            "site": "Cointelegraph",
+            "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
+          },
+          {
+            "do": "read",
+            "site": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/justin-drake-warns-privacy-protocols-500m-risk"
+          }
+        ],
+        "note": "Multiple reputable outlets including Cointelegraph, Crypto Briefing, and Unite.AI report that Ethereum researcher Justin Drake has urged users to safely exit Tornado Cash, RAILGUN, and Privacy Pools d",
+        "added": [
+          "Cointelegraph",
+          "Crypto Briefing",
+          "Unite.AI",
+          "The Crypto Times"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Ethereum researcher warns cryptographic curves face imminent AI vulnerability, threatening privacy pools.",
+        "dig": true
+      },
+      "published_at": "2026-12-31T17:35:02+00:00",
+      "created_at": "2026-12-31T18:50:59+00:00",
+      "sectors": [
+        "finance",
+        "cybersecurity"
+      ],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "$500 million",
+      "trackers": [
+        "agent-safety"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
         "what_it_means": "Xcel Energy will supply power to a major technology company's data center under a 20-year agreement. The utility plans to build about 4.4 gigawatts of new generation capacity to meet the contract's requirements. The effort involves an estimated $8 billion investment.",
         "terms": [
           {
@@ -252,6 +390,235 @@
         "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/113484468",
         "via": "Wikimedia"
       }
+    },
+    {
+      "explainer": {
+        "what_it_means": "OpenAI reported an operating loss of $13.5 billion in a single quarter, exceeding the entire operating history of competitor Anthropic. At the same time, OpenAI plans to go public in the first half of 2027 and is aiming for a $1.25 trillion valuation, even as its cash burn rises and revenue growth slows.",
+        "terms": [
+          {
+            "term": "cash burn",
+            "meaning": "The rate at which a company uses up its available cash reserves."
+          },
+          {
+            "term": "market cap",
+            "meaning": "The total valuation of a company's traded shares in the public market."
+          },
+          {
+            "term": "stock-based compensation",
+            "meaning": "A non-cash form of compensation using company shares, included in operating loss calculations."
+          }
+        ],
+        "watch_next": [
+          "OpenAI is aiming to list its IPO in the first half of 2027."
+        ]
+      },
+      "audiences": {
+        "builders": "OpenAI's infrastructure plans and burn rates dictate the pace of spending and hardware demand for suppliers like Oracle and NVIDIA.",
+        "business": "OpenAI's third-quarter operating loss of $13.5 billion contrasts with Anthropic's positive cash flow of $2.6 billion and higher revenue of nearly $17 billion.",
+        "investors": "OpenAI is aiming for a first-half 2027 IPO while targeting a $1.25 trillion valuation despite operating losses and cooling revenue growth."
+      },
+      "id": "c0031e9907d3",
+      "headline": "OpenAI posts $13.5 billion quarterly loss as IPO plans proceed",
+      "summary": "OpenAI recorded a $13.5 billion operating loss in the third quarter, exceeding all operating losses incurred by Anthropic since 2021. Despite slowing revenue growth and projected cash burns of $45 billion in 2026 and $40 billion in 2027, OpenAI is aiming for a public listing in the first half of 2027.",
+      "why_it_matters": "The contrast highlights a widening financial chasm between two leading AI labs as OpenAI's massive infrastructure spending relies heavily on sustained market momentum.",
+      "category": "industry",
+      "lab": "OpenAI",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "IPO",
+        "financials",
+        "operating loss"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+      "source_id": "hn",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
+      "sources": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+          "publisher": "247wallst.com",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-lost-more-money-3-151944771.html",
+          "publisher": "Yahoo Finance",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History — and It Still Wants to Go Public."
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "OpenAI lost more money in 3 months than Anthropic",
+            "found": "9"
+          },
+          {
+            "do": "read",
+            "site": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/technology/ai/articles/openai-lost-more-money-3-151944771.html"
+          }
+        ],
+        "note": "The story is independently reported by multiple outlets (including 24/7 Wall St., Yahoo Finance, and The Motley Fool) discussing OpenAI's reported financial losses compared to Anthropic's history base",
+        "added": [
+          "Yahoo Finance"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Unprecedented financial comparison between OpenAI and Anthropic highlights high-stakes capital burn.",
+        "dig": true
+      },
+      "published_at": "2026-12-31T15:09:24+00:00",
+      "created_at": "2026-12-31T18:50:59+00:00",
+      "thread": "t-f7c12831437b",
+      "sectors": [
+        "finance"
+      ],
+      "regions": [
+        "us"
+      ],
+      "deal": {
+        "type": "ipo",
+        "company": "OpenAI",
+        "amount": "$13.5 billion",
+        "usd": 13500000000.0
+      },
+      "relevance": {
+        "builders": 1,
+        "business": 3,
+        "investors": 3
+      },
+      "cover": "$13.5 billion",
+      "trackers": [
+        "ai-money"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "The Indian IT sector faced a sharp downturn in 2026 as investors worried that artificial intelligence tools would write and maintain code, reducing the billable hours traditionally charged to clients. Despite heavy technology investments globally, Indian IT stocks experienced volatility and steep declines from their 52-week highs.",
+        "terms": [
+          {
+            "term": "AI agents",
+            "meaning": "Software programs designed to autonomously execute complex tasks rather than just answer questions."
+          },
+          {
+            "term": "Capex",
+            "meaning": "Capital expenditure, representing the funds used by companies to acquire and upgrade physical assets like data centers and chips."
+          },
+          {
+            "term": "Nifty IT index",
+            "meaning": "A benchmark index tracking major information technology companies listed on the National Stock Exchange of India."
+          }
+        ],
+        "watch_next": [
+          "Market performance and business model adjustments across the Indian IT sector through 2027."
+        ]
+      },
+      "audiences": {
+        "builders": "AI tools capable of writing and maintaining code raised concerns that clients will pay for fewer billable hours.",
+        "business": "Indian IT stocks faced a volatile year with the Nifty IT index down about 16% for 2026 amid concerns over artificial intelligence and traditional business models.",
+        "investors": "Major tech companies guided to combined 2026 capex of about $720-740 billion, while Anthropic raised $81.3 billion in a record IPO."
+      },
+      "id": "abdafbfa9807",
+      "headline": "AI disruption fears weigh on Indian IT stocks and business models in 2026",
+      "summary": "The Nifty IT index declined about 16% in 2026 as investors worried that artificial intelligence tools could reduce demand for traditional billable hours. Heavyweight stocks including Infosys, Wipro, and LTM suffered significant losses amid changing technology spending patterns.",
+      "why_it_matters": "While the broader technology sector saw record capital expenditure and large overseas fundraisings like Anthropic's IPO, traditional IT services providers faced fundamental questions over who captures the financial savings generated by faster AI-driven work.",
+      "category": "industry",
+      "lab": "",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "Indian IT",
+        "Artificial Intelligence",
+        "Nifty IT",
+        "Stock Market",
+        "2026"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
+      "source_id": "aim",
+      "desk": "india",
+      "ai_relevance": "core",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/g-images-38-2026-12-84c7f53f516bb84618567256c52e6072.jpg?im=FitAndFill,width=1200,height=675",
+      "sources": [
+        {
+          "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
+          "publisher": "Analytics India Magazine",
+          "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model"
+        },
+        {
+          "url": "https://cnbctv18.com/technology/artificial-intelligence-ai-impact-agents-indian-it-sector-nifty-it-stocks-2026-review-2027-outlook-anthropic-ipo-20063142.htm",
+          "publisher": "CNBCTV18",
+          "title": "AI in 2026: A record IPO, a rogue agent scare and a tough year for Indian IT"
+        },
+        {
+          "url": "https://zeebiz.com/market-news/news-it-stocks-in-2026-only-3-of-10-nifty-it-shares-end-2026-higher-check-years-biggest-gainers-losers-407939",
+          "publisher": "Zee Business",
+          "title": "IT Stocks in 2026: Only 3 of 10 Nifty IT shares rise, 7 fall—Check out year's biggest gainers & losers"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "AI Indian IT stocks 2026 business model",
+            "found": "12"
+          },
+          {
+            "do": "search",
+            "q": "CNBCTV18 AI impact agents indian it stocks 2026",
+            "found": "9"
+          },
+          {
+            "do": "read",
+            "site": "CNBCTV18",
+            "url": "https://cnbctv18.com/technology/artificial-intelligence-ai-impact-agents-indian-it-sector-nifty-it-stocks-2026-review-2027-outlook-anthropic-ipo-20063142.htm"
+          }
+        ],
+        "note": "Multiple reputable independent sources (including CNBCTV18 and Zee Business) report on the impact of AI on Indian IT stocks and business models in 2026, aligning with the Analytics India Magazine stor",
+        "added": [
+          "CNBCTV18",
+          "Zee Business"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "Deep dive into how generative AI permanently broke the traditional Indian IT services business model in 2026.",
+        "dig": true
+      },
+      "published_at": "2026-12-31T13:00:00+00:00",
+      "created_at": "2026-12-31T18:50:59+00:00",
+      "sectors": [
+        "finance",
+        "software"
+      ],
+      "regions": [
+        "india"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 1,
+        "business": 3,
+        "investors": 3
+      },
+      "cover": "16%",
+      "photo_local": true
     },
     {
       "explainer": {
@@ -6391,383 +6758,6 @@
         "page": "https://stocksnap.io/photo/computer-chip-RNNBJEXCT6",
         "via": "Stocksnap"
       }
-    },
-    {
-      "explainer": {
-        "what_it_means": "Robbyant, a Chinese AI company founded by Ant Group, raised 6 billion yuan ($840 million) in a Series A financing round to advance embodied AI models, software for robot perception and action, and commercial deployment. The company's LingBot models adapt to multiple robot configurations from various manufacturers, and it partners with firms like Guoda Pharmacy for commercial trials.",
-        "terms": [
-          {
-            "term": "Embodied AI",
-            "meaning": "AI systems designed to understand and interact with the physical world through sensors and physical action."
-          },
-          {
-            "term": "Humanoid robotics",
-            "meaning": "Robots shaped like humans, typically featuring a torso, head, arms, and legs or wheels."
-          },
-          {
-            "term": "Series A",
-            "meaning": "An early-stage venture capital funding round used to build out a company's product and team."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Robbyant licenses depth models and a software kit so customers can avoid replacing existing hardware.",
-        "business": "Robbyant raised RMB 6 billion (~$840M) from more than 20 strategic and financial investors in December 2026.",
-        "investors": "Ant Group founded Robbyant in December 2024, and the company has now raised an ~$840M Series A round."
-      },
-      "id": "a250180496f6",
-      "headline": "Ant Group-founded humanoid robotics firm Robbyant raises ~$840M Series A",
-      "summary": "Chinese AI and humanoid robotics company Robbyant raised 6 billion yuan (~$840 million) in a Series A financing round. The company was founded by Ant Group in December 2024.",
-      "why_it_matters": "The large funding round highlights significant capital movement into embodied AI and humanoid robotics platforms that integrate software across diverse hardware manufacturers.",
-      "category": "industry",
-      "lab": "Robbyant",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Robbyant",
-        "Ant Group",
-        "robotics",
-        "Series A",
-        "funding"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techmeme.com/261228/p24",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models.webp",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261228/p24",
-          "publisher": "techmeme.com",
-          "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)"
-        },
-        {
-          "url": "https://msn.com/en-us/news/other/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round/ar-AA2kv7oE",
-          "publisher": "Reuters on MSN",
-          "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round"
-        },
-        {
-          "url": "https://theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million",
-          "publisher": "The Information",
-          "title": "Ant Group’s Robotics Arm Raises $840 million"
-        },
-        {
-          "url": "https://unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models",
-          "publisher": "Unite.AI",
-          "title": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 2,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Robbyant Ant Group Series A 840 million yuan 6 billion",
-            "found": "5"
-          },
-          {
-            "do": "read",
-            "site": "Reuters on MSN",
-            "url": "https://msn.com/en-us/news/other/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round/ar-AA2kv7oE"
-          },
-          {
-            "do": "read",
-            "site": "Unite.AI",
-            "url": "https://unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models"
-          }
-        ],
-        "note": "Multiple independent reputable outlets, including Reuters, The Information, and Unite.AI, report that Robbyant, a humanoid robotics and embodied AI company founded by Ant Group in 2024, has raised ~$8",
-        "added": [
-          "Reuters on MSN",
-          "The Information",
-          "Unite.AI"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Major funding milestone for Robbyant, a Chinese humanoid robotics company founded by Ant Group.",
-        "dig": true
-      },
-      "published_at": "2026-12-29T03:45:01+00:00",
-      "created_at": "2026-12-29T03:51:31+00:00",
-      "sectors": [
-        "manufacturing"
-      ],
-      "regions": [
-        "china"
-      ],
-      "deal": {
-        "type": "funding",
-        "company": "Robbyant",
-        "amount": "",
-        "usd": null
-      },
-      "relevance": {
-        "builders": 2,
-        "business": 2,
-        "investors": 3
-      },
-      "cover": "~$840M",
-      "trackers": [
-        "ai-money"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "State attorneys general filed a lawsuit supported by sworn declarations from current and former AI researchers alleging that companies lowered safety standards and waived reviews to launch products. The lawsuit asks the court to halt the development and release of advanced AI models until independent experts verify their safety.",
-        "terms": [
-          {
-            "term": "Civil investigative demand",
-            "meaning": "A legal demand issued by government agencies to compel the production of documents or testimony."
-          },
-          {
-            "term": "Injunction",
-            "meaning": "A court order that forces a party to stop a specific action or behavior."
-          },
-          {
-            "term": "Model weights",
-            "meaning": "The core computational files of an artificial intelligence model that determine its behavior and capabilities."
-          }
-        ],
-        "watch_next": [
-          "A court decision regarding the injunction sought by state attorneys general to halt advanced AI model development and releases."
-        ]
-      },
-      "audiences": {
-        "builders": "AI builders face growing legal scrutiny and state-level efforts to halt advanced model releases until independent safety reviews are established.",
-        "business": "AI companies face a lawsuit from four state attorneys general seeking to halt advanced model development and release over alleged safety standard compromises.",
-        "investors": "State lawsuits seeking injunctions against advanced AI model development introduce legal and regulatory risks for major AI firms."
-      },
-      "id": "99528ad32f87",
-      "headline": "Court documents allege OpenAI and Anthropic lowered AI safety standards",
-      "summary": "Court documents filed by four state attorneys general contain sworn statements from current and former OpenAI and Anthropic researchers alleging that the companies lowered safety standards and waived reviews to launch new products. The lawsuit seeks an injunction to halt the development or release of more advanced AI models until independent safety verification is established.",
-      "why_it_matters": "The inclusion of sworn researcher testimony in a state-level lawsuit shifts safety debates from internal employee resignations to formal legal proceedings that could restrict future model releases.",
-      "category": "safety",
-      "lab": "OpenAI",
-      "model_name": "GPT-5.6 Sol",
-      "model_type": "Language",
-      "tags": [
-        "AI safety",
-        "lawsuit",
-        "OpenAI",
-        "Anthropic",
-        "state attorneys general"
-      ],
-      "quotes": [
-        {
-          "text": "If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment",
-          "speaker": "Mrinank Sharma",
-          "speaker_role": "Former Anthropic researcher",
-          "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
-        }
-      ],
-      "score": 9,
-      "url": "https://bworldonline.com/technology/2026/12/29/803712/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
-      "source_id": "gdelt",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/09/anthropic-dario-amodei.jpg",
-      "sources": [
-        {
-          "url": "https://bworldonline.com/technology/2026/12/29/803712/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
-          "publisher": "bworldonline.com",
-          "title": "Former OpenAI , Anthropic researchers detail effort to lower safety standards , court documents show"
-        },
-        {
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-          "publisher": "TechCrunch",
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
-        },
-        {
-          "url": "https://pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic",
-          "publisher": "PYMNTS.com",
-          "title": "Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic"
-        },
-        {
-          "url": "https://msn.com/en-ca/technology/artificial-intelligence/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/ar-AA2kuQf2",
-          "publisher": "Reuters on MSN",
-          "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show"
-        },
-        {
-          "url": "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "publisher": "NPR",
-          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Former OpenAI Anthropic researchers detail effort to lower safety standards court document",
-            "found": "9"
-          },
-          {
-            "do": "read",
-            "site": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
-          }
-        ],
-        "note": "Multiple reputable independent outlets, including Reuters, TechCrunch, PYMNTS, NPR, and others, report on court documents and sworn statements from former OpenAI and Anthropic researchers detailing ef",
-        "added": [
-          "TechCrunch",
-          "PYMNTS.com",
-          "Reuters on MSN",
-          "NPR"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Court documents reveal former OpenAI and Anthropic researchers detailing efforts to lower safety standards.",
-        "dig": true
-      },
-      "published_at": "2026-12-29T03:15:00+00:00",
-      "created_at": "2026-12-29T03:51:31+00:00",
-      "thread": "t-f7c12831437b",
-      "sectors": [],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 3,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "OpenAI",
-      "trackers": [
-        "ai-regulation",
-        "agent-safety"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Starting January 1, 2027, California implements new laws regulating artificial intelligence, including rules for chatbot disclosures, AI-driven layoff notices, and restrictions on workplace monitoring. Private businesses must disclose when customers communicate with AI chatbots and connect them to a human within 15 minutes, while employers must notify workers if layoffs or terminations are driven by artificial intelligence.",
-        "terms": [
-          {
-            "term": "Chatbot",
-            "meaning": "A computer program designed to simulate conversation with human users, often powered by artificial intelligence."
-          },
-          {
-            "term": "WARN Act",
-            "meaning": "Legislation regulating mass layoffs, plant closures, and relocations."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "California's new AI laws mandate transparency, chatbot disclosures, and restrictions on workplace AI monitoring and automated layoff notices.",
-        "business": "Employers face new requirements including AI-driven layoff notifications, chatbot disclosure rules, and bans on specific workplace AI monitoring practices.",
-        "investors": "State-level AI regulations in California and other states create complex compliance landscapes for companies deploying automated tools."
-      },
-      "id": "7ebc278a309e",
-      "headline": "California implements new laws regulating AI chatbots, workplace use and immigration",
-      "summary": "Beginning in January 2027, California is implementing new state laws that regulate artificial intelligence use in business, customer service chatbots, and employment practices. Measures include requirements for private businesses to disclose AI chatbots, notify employees of AI-driven layoffs, and restrict automated workplace monitoring.",
-      "why_it_matters": "While federal legislation stalls, states like California are establishing direct oversight over how businesses deploy artificial intelligence in workplaces and customer interactions.",
-      "category": "policy",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "California laws",
-        "artificial intelligence",
-        "employment law",
-        "chatbot disclosure",
-        "immigration"
-      ],
-      "quotes": [],
-      "score": 8,
-      "url": "https://thebusinessjournal.com/california-new-laws-2027",
-      "source_id": "gdelt",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://thebusinessjournal.com/wp-content/uploads/2026/12/toy-store-victoriano-izquierdo-n52RFcd-4KU-unsplash.jpg",
-      "sources": [
-        {
-          "url": "https://thebusinessjournal.com/california-new-laws-2027",
-          "publisher": "thebusinessjournal.com",
-          "title": "California new laws for 2027 : AI , immigration and employment"
-        },
-        {
-          "url": "https://lamag.com/news/ai-social-media-and-ice-whats-changing-under-californias-new-laws",
-          "publisher": "Los Angeles Magazine",
-          "title": "AI, Social Media and ICE: What’s Changing Under California’s New Laws"
-        },
-        {
-          "url": "https://nbclosangeles.com/news/local/new-california-laws-january-2027/3986401",
-          "publisher": "NBC Los Angeles",
-          "title": "These new California laws go into effect starting January 2027"
-        },
-        {
-          "url": "https://news.bloomberglaw.com/daily-labor-report/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check",
-          "publisher": "Bloomberg Law News",
-          "title": "New Year Brings State Laws Aimed to Keep Workplace AI in Check"
-        },
-        {
-          "url": "https://jdsupra.com/legalnews/a-look-at-new-california-labor-and-3003291",
-          "publisher": "JD Supra",
-          "title": "A Look at New California Labor and Employment Laws for 2027"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "unconfirmed",
-        "trail": [
-          {
-            "do": "search",
-            "q": "California new laws 2027 AI immigration employment",
-            "found": "8"
-          },
-          {
-            "do": "read",
-            "site": "Los Angeles Magazine",
-            "url": "https://lamag.com/news/ai-social-media-and-ice-whats-changing-under-californias-new-laws"
-          }
-        ],
-        "note": "Independent reputable outlets such as Los Angeles Magazine, NBC Los Angeles, Bloomberg Law, and JD Supra confirm that new California laws taking effect in January 2027 cover artificial intelligence, e",
-        "added": [
-          "Los Angeles Magazine",
-          "NBC Los Angeles",
-          "Bloomberg Law News",
-          "JD Supra"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "New California laws for 2027 concerning AI, employment, and immigration."
-      },
-      "published_at": "2026-12-29T03:00:00+00:00",
-      "created_at": "2026-12-29T03:51:31+00:00",
-      "sectors": [
-        "government"
-      ],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 3,
-        "investors": 1
-      },
-      "cover": "January 2027",
-      "trackers": [
-        "ai-regulation"
-      ],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -6911,6 +6901,14 @@
   ],
   "podcasts": [
     {
+      "id": "RlczppXDDs8",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "channel": "Latent Space",
+      "published": "2026-12-30T18:47:58+00:00",
+      "blurb": "Dhruv Parthasarathy joins Latent Space to discuss how Commure's AI agents automate insurance appeals and interact with other AI agents on the payer side.",
+      "guest": "Dhruv Parthasarathy, Commure Co-founder & CTO"
+    },
+    {
       "id": "fbKGACntvTY",
       "title": "Robots Are Where Computers Were in the 1960s – Sergey Levine",
       "channel": "Dwarkesh Patel",
@@ -6927,12 +6925,12 @@
       "guest": ""
     },
     {
-      "id": "QQ_5my0nD4A",
-      "title": "What Robots Will Be Able to Do by the End of 2027 – Sergey Levine",
+      "id": "lFY_aKyiLVY",
+      "title": "Why AI May Need a Robot Body to Think Like Us - Sergey Levine",
       "channel": "Dwarkesh Patel",
-      "published": "2026-12-23T19:02:10+00:00",
-      "blurb": "Sergey Levine discusses the capabilities and future outlook for robotics by the end of 2027.",
-      "guest": "Sergey Levine, UC Berkeley Professor and Robotics Researcher"
+      "published": "2026-12-31T16:15:25+00:00",
+      "blurb": "Sergey Levine discusses whether AI needs a robot body to think like humans.",
+      "guest": "Sergey Levine, Researcher"
     },
     {
       "id": "9ZAMjNfECd0",
@@ -6949,23 +6947,36 @@
       "published": "2026-12-29T17:00:21+00:00",
       "blurb": "Sergey Levine discusses why AI excels at math but struggles with writing.",
       "guest": "Sergey Levine, Researcher"
-    },
-    {
-      "id": "6Bsq6qfI0NQ",
-      "title": "Why Coding Is Easier for AI Than Opening Mushrooms - Sergey Levine",
-      "channel": "Dwarkesh Patel",
-      "published": "2026-12-29T00:26:56+00:00",
-      "blurb": "Sergey Levine discusses AI coding and robotics in this podcast conversation with Dwarkesh Patel.",
-      "guest": "Sergey Levine, UC Berkeley Professor and Researcher"
     }
   ],
   "briefing": {
-    "written_at": "2026-12-31T15:51:09+00:00",
-    "one_line": "Anthropic prioritizes security amid cyber threats, while utilities approve billions in power projects for AI data centers.",
+    "written_at": "2026-12-31T18:50:59+00:00",
+    "one_line": "AI companies face growing financial pressures and regulatory scrutiny as infrastructure expansion and security challenges accelerate globally.",
     "themes": [
       {
-        "title": "Security focus grows amid vulnerabilities and breaches",
-        "text": "Anthropic made security its top priority following blocked hacking attempts, and French officials warned of AI-driven cyberattacks. Meanwhile, federal agencies identified cryptographic vulnerabilities, Google agreed to a $1 billion FTC settlement over child data collection, and Entrust acquired PlainID to secure autonomous AI agents.",
+        "title": "Financial pressures mount for AI sector",
+        "text": "OpenAI posted a $13.5 billion quarterly loss ahead of an anticipated 2027 IPO, while AI disruption fears and unwinding trades weighed on Indian IT stocks and hedge funds.",
+        "stories": [
+          {
+            "id": "c0031e9907d3",
+            "headline": "OpenAI posts $13.5 billion quarterly loss as IPO plans proceed",
+            "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public"
+          },
+          {
+            "id": "abdafbfa9807",
+            "headline": "AI disruption fears weigh on Indian IT stocks and business models in 2026",
+            "url": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model"
+          },
+          {
+            "id": "49d36a0e15ed",
+            "headline": "Hedge funds face worst year since 2022 amid AI trade unwinding",
+            "url": "https://techmeme.com/261231/p4"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic prioritizes security amid incidents",
+        "text": "Anthropic prioritized security and blocked hacking attempts, though researchers also revealed that its desktop app transmitted chat titles to a third-party fraud tracker.",
         "stories": [
           {
             "id": "d32586b5d940",
@@ -6973,40 +6984,36 @@
             "url": "https://techmeme.com/261230/p36"
           },
           {
-            "id": "1b3b36b3bf00",
-            "headline": "US agencies name cryptographic methods vulnerable to AI lab discoveries",
-            "url": "https://techmeme.com/261230/p35"
-          },
-          {
-            "id": "0d749655317a",
-            "headline": "Researcher reports Claude Desktop sent chat titles to fraud tracker Sift Science",
-            "url": "https://techmeme.com/261231/p7"
-          },
-          {
-            "id": "26cf138d18d0",
-            "headline": "Google agrees to $1bn FTC settlement over Gemini rollout to children",
-            "url": "https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
-          },
-          {
             "id": "b37ed064af90",
             "headline": "Anthropic blocked hacking attempts similar to Google AI breach",
             "url": "https://techmeme.com/261230/p29"
           },
           {
-            "id": "1332964c437c",
-            "headline": "French PM warns of AI-driven cyberattacks as parliament portals are hit",
-            "url": "https://thenews.com.pk/latest/1429685-french-pm-warns-of-unprecedented-ai-driven-cyberattacks-as-parliament-portals-are-hit"
-          },
-          {
-            "id": "0519e0faa7ba",
-            "headline": "Entrust acquires PlainID to build AI agent trust layer",
-            "url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents"
+            "id": "0d749655317a",
+            "headline": "Researcher reports Claude Desktop sent chat titles to fraud tracker Sift Science",
+            "url": "https://techmeme.com/261231/p7"
           }
         ]
       },
       {
-        "title": "Utilities expand power infrastructure for data centers",
-        "text": "Xcel Energy signed a 20-year agreement involving an $8 billion investment for an unnamed hyperscaler's data center, and Louisiana regulators approved seven new natural gas plants to power Meta's AI campus.",
+        "title": "Cryptographic vulnerabilities tied to AI discoveries",
+        "text": "US agencies and Ethereum researchers warned that several cryptographic methods and privacy protocols are vulnerable to discoveries made by AI labs.",
+        "stories": [
+          {
+            "id": "1b3b36b3bf00",
+            "headline": "US agencies name cryptographic methods vulnerable to AI lab discoveries",
+            "url": "https://techmeme.com/261230/p35"
+          },
+          {
+            "id": "0f6c36eaeb97",
+            "headline": "Ethereum researcher warns privacy protocols face risks from AI vulnerability",
+            "url": "https://techmeme.com/261231/p12"
+          }
+        ]
+      },
+      {
+        "title": "Data center energy projects expand",
+        "text": "Utilities and energy regulators approved massive new power generation projects, including natural gas plants and generation capacity, to support hyperscale data centers.",
         "stories": [
           {
             "id": "7d848e1a2505",
@@ -7019,51 +7026,57 @@
             "url": "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
           }
         ]
-      },
-      {
-        "title": "Market shifts impact AI stocks and funds",
-        "text": "Anthropic's $93.5 billion IPO surpassed European listings, while hedge funds faced their worst year since 2022 following the unwinding of the AI trade. In Hong Kong, chipmakers XTX and CVA Innovation saw massive surges in their market debuts.",
-        "stories": [
-          {
-            "id": "12457d7b12d9",
-            "headline": "Anthropic IPO raised nearly 6x every European IPO of 2026 combined",
-            "url": "https://aol.com/articles/anthropic-ipo-raised-nearly-6x-174342000.html"
-          },
-          {
-            "id": "49d36a0e15ed",
-            "headline": "Hedge funds face worst year since 2022 amid AI trade unwinding",
-            "url": "https://techmeme.com/261231/p4"
-          },
-          {
-            "id": "932912c91bd1",
-            "headline": "Chinese chipmakers XTX and CVA Innovation surge over 100% in Hong Kong debuts",
-            "url": "https://techmeme.com/261230/p30"
-          }
-        ]
       }
     ],
-    "from_stories": 19
+    "from_stories": 17
   },
   "plan": {
-    "focus": "Xcel Energy signs an $8B deal for data center power, while privacy and funding trends make waves.",
-    "updated_at": "2026-12-31T15:51:09+00:00",
+    "focus": "OpenAI's massive losses spotlight burning financial pressures, while AI-driven security risks threaten crypto privacy protocols.",
+    "updated_at": "2026-12-31T18:50:59+00:00",
     "thin_areas": [
       "AI in India",
       "model releases"
     ],
-    "searches": [],
+    "searches": [
+      "Justin Drake Tornado Cash BN254 AI",
+      "OpenAI lost more money than Anthropic"
+    ],
     "mode": "loop",
-    "steps": 1,
-    "found": 0,
-    "research_budget": 3,
-    "reasoning": "We have strong incoming stories covering infrastructure power demands, AI client data privacy, startup funding in India, and consumer AI agents. We will prioritize these key developments across industry, safety, and India.",
+    "steps": 3,
+    "found": 3,
+    "research_budget": 4,
+    "reasoning": "We prioritized high-impact financial comparisons in AI, critical cryptographic vulnerabilities flagged by leading researchers, and structural transformations in IT services.",
     "log": [
       {
         "step": 1,
+        "action": "open",
+        "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and P"
+      },
+      {
+        "step": 1,
+        "action": "open",
+        "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model"
+      },
+      {
+        "step": 2,
+        "action": "search",
+        "query": "Justin Drake Tornado Cash BN254 AI",
+        "found": 1,
+        "purpose": "Check Justin Drake Tornado Cash BN254 AI vulnerability news"
+      },
+      {
+        "step": 2,
+        "action": "search",
+        "query": "OpenAI lost more money than Anthropic",
+        "found": 2,
+        "purpose": "Check OpenAI losses vs Anthropic report details"
+      },
+      {
+        "step": 3,
         "action": "plan",
-        "priorities": 4,
+        "priorities": 5,
         "dig": 3,
-        "budget": 3
+        "budget": 4
       }
     ]
   },
@@ -7199,6 +7212,34 @@
     "range": "20 Dec – 27 Dec 2026"
   },
   "threads": [
+    {
+      "id": "t-f7c12831437b",
+      "title": "AI safety standards and financial pressures at labs",
+      "updated_at": "2026-12-31T15:09:24+00:00",
+      "stories": [
+        {
+          "id": "c0031e9907d3",
+          "headline": "OpenAI posts $13.5 billion quarterly loss as IPO plans proceed",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+          "published_at": "2026-12-31T15:09:24+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "99528ad32f87",
+          "headline": "Court documents allege OpenAI and Anthropic lowered AI safety standards",
+          "url": "https://bworldonline.com/technology/2026/12/29/803712/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+          "published_at": "2026-12-29T03:15:00+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "c29ce0efef08",
+          "headline": "At least 16 AI researchers quit leading labs in 2026 over safety fears",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+          "published_at": "2026-12-25T23:25:29+00:00",
+          "category": "research"
+        }
+      ]
+    },
     {
       "id": "t-7910161ec388",
       "title": "Claude AI fabricates data and invents rules",
@@ -7350,62 +7391,6 @@
           "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
           "published_at": "2026-12-28T01:04:18+00:00",
           "category": "safety"
-        }
-      ]
-    },
-    {
-      "id": "t-7bfafe953459",
-      "title": "OpenAI and Anthropic IPO and financial performance plans",
-      "updated_at": "2026-12-30T18:15:00+00:00",
-      "stories": [
-        {
-          "id": "12457d7b12d9",
-          "headline": "Anthropic IPO raised nearly 6x every European IPO of 2026 combined",
-          "url": "https://aol.com/articles/anthropic-ipo-raised-nearly-6x-174342000.html",
-          "published_at": "2026-12-30T18:15:00+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "5118078c63d2",
-          "headline": "OpenAI investors say revenue must rise to justify $1T+ IPO next year",
-          "url": "https://techmeme.com/261228/p14",
-          "published_at": "2026-12-28T13:25:01+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "5d95ea4b92b9",
-          "headline": "SEC pressed Anthropic to use \"super intelligence\" before IPO prospectus",
-          "url": "https://techmeme.com/261223/p36",
-          "published_at": "2026-12-24T00:25:00+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "ce263965ced4",
-          "headline": "OpenAI faces high compute bills and potential IPO pressure amid stalling revenue",
-          "url": "https://techmeme.com/261223/p32",
-          "published_at": "2026-12-23T21:55:02+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "1a9e14aed77d",
-          "headline": "OpenAI aims for public debut in first half of 2027",
-          "url": "https://techmeme.com/261211/p33",
-          "published_at": "2026-12-11T22:21:11+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "614e6fad6439",
-          "headline": "OpenAI shifts focus to revenue and IPO preparation under Greg Brockman",
-          "url": "https://techmeme.com/261207/p7",
-          "published_at": "2026-12-07T06:50:09+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "66ae3eb33164",
-          "headline": "OpenAI struggles to close $20B funding round amid investor concerns",
-          "url": "https://techmeme.com/261201/p1",
-          "published_at": "2026-12-01T05:41:24+00:00",
-          "category": "industry"
         }
       ]
     }
@@ -7981,7 +7966,7 @@
     }
   ],
   "stats": {
-    "stories_this_month": 894,
+    "stories_this_month": 897,
     "model_releases_this_month": 120,
     "labs_tracked": 71
   }
