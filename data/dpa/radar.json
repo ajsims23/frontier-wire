@@ -4585,14 +4585,15 @@
     }
    ],
    "evidence": [
+    "0d749655317a",
     "e5b9d03c60fe"
    ],
    "ring": "hold",
    "proposed": "",
    "quadrant": "policy",
    "capability": "governance",
-   "rationale": "Anthropic's removal of an undocumented device fingerprinting module highlights security risks in desktop AI apps. DPA must audit telemetry and app permissions to ensure client data remains protected.",
-   "updated": "2026-12-29",
+   "rationale": "Remains on hold due to telemetry risks involving third-party data transmission and fingerprinting modules, requiring strict audit of desktop AI apps before allowing use with client data.",
+   "updated": "2026-12-31",
    "model": "gemini/gemini-3.5-flash-lite"
   },
   "microsoft-coding-agent-research": {
@@ -4764,6 +4765,7 @@
   "06d6426bd3ad",
   "0c4b1d191aa4",
   "0cefd4c68688",
+  "0d749655317a",
   "0dbf0858a4ba",
   "0eed3d618a97",
   "10e9675f3c04",
@@ -5034,27 +5036,27 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-31T11:21:03+00:00",
+ "updated_at": "2026-12-31T14:21:01+00:00",
  "takeaways": {
-  "written_at": "2026-12-30T11:21:36+00:00",
-  "sig": "aikosh-platform:hold|artex:hold|claude-code:trial|claude-fable-5-2:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-ai-consultation-paper:hold|skydive:trial",
-  "headline": "Govern model security and compliance while testing new agentic coding and research tools",
+  "written_at": "2026-12-31T14:21:01+00:00",
+  "sig": "artex:hold|claude-code:trial|claude-desktop:hold|claude-fable-5-2:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-ai-consultation-paper:hold|skydive:trial",
+  "headline": "Security guardrails tighten as new financial models and agent tools enter trial",
   "items": [
    {
-    "title": "Enforce strict security and compliance controls",
-    "meaning": "Stricter data rules, cyber threats, and policy consultations require DPA to verify API settings, review security perimeters, and ensure local compliance for sensitive financial-services data.",
-    "use": "Review all active API data retention settings and ensure Indian public sector work stays on approved secure infrastructure, while pausing unverified external models until guardrails are confirmed.",
+    "title": "Security and compliance controls",
+    "meaning": "Default data retention, third-party telemetry, cyberattack vectors, and upcoming Indian regulations pose security and compliance risks for DPA's infrastructure and sensitive financial client data.",
+    "use": "Audit API data retention settings, verify desktop tool telemetry, enforce strict access perimeters, and review upcoming MeitY compliance guidelines using internal synthetic documents only.",
     "items": [
      "claude-opus-5-6",
      "artex",
      "meity-ai-consultation-paper",
-     "aikosh-platform"
+     "claude-desktop"
     ]
    },
    {
-    "title": "Trial agentic coding and workflow tools",
-    "meaning": "Agentic tools and new models could accelerate pipeline building, document classification, data quality checks, and legacy UI automation across operations.",
-    "use": "Test Claude Code on a standard data pipeline ingestion script to measure time taken to write, test, and merge code using synthetic scripts first.",
+    "title": "Trials for pipelines and automation",
+    "meaning": "Agentic coding tools, probability-scoring models, and desktop control interfaces could accelerate data pipelines, document classification, and agentic workflows for DPA.",
+    "use": "Test Claude Code on a standard pipeline script, run Gemini Decision 2 on document classification samples, and trial Skydive on synthetic portal export tasks.",
     "items": [
      "claude-code",
      "gemini-decision-2",
@@ -5062,9 +5064,9 @@
     ]
    },
    {
-    "title": "Assess advanced models for research workflows",
-    "meaning": "New frontier models with stronger financial reasoning and lower pricing could improve research, company analysis, and alternative-investment document extraction.",
-    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and compare cost, speed, and reasoning accuracy against current models using public documents.",
+    "title": "Evaluating advanced financial models",
+    "meaning": "New frontier models with lower costs and stronger reasoning could improve research, reporting, and complex document extraction workflows.",
+    "use": "Test GPT-6.3 Astra and Fable 5.2 on complex research and financial extraction prompts using public datasets to compare cost and accuracy.",
     "items": [
      "gpt-6-3-astra",
      "gpt-6-2-astra",
