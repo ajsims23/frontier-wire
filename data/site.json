@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:50:59+00:00",
+  "updated_at": "2026-12-31T21:51:05+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Anthropic CEO Dario Amodei announced that the company is placing security above the speed of model development, shifting personnel from capabilities teams to security. Amodei stated that the entire industry must pursue a 'Race to the Top' on security and expressed support for legislation tying R&D compute to security milestones.",
@@ -131,6 +131,461 @@
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "A lawsuit has been filed against Anthropic alleging that its Claude Desktop application secretly scanned user computers without permission through updates. The scanned details included hardware serial numbers and security configurations, which the company stated was part of a test to detect account abuse that has since been disabled.",
+        "terms": [
+          {
+            "term": "Class-action lawsuit",
+            "meaning": "A legal lawsuit brought on behalf of a group of people by one or more representatives."
+          },
+          {
+            "term": "VPN",
+            "meaning": "A method of connecting to a private network over the public internet, often used to obscure location or routing."
+          },
+          {
+            "term": "Proxy",
+            "meaning": "A proxy server that acts as an intermediary for requests from clients seeking resources from other servers."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "Developers using Claude Desktop should be aware that automated checks inspected device identifiers without an opt-out mechanism.",
+        "business": "Enterprises and legal teams must monitor privacy compliance as AI companies face class-action litigation over automated system checks.",
+        "investors": "Legal challenges regarding data collection practices can introduce regulatory scrutiny and financial liabilities for AI providers."
+      },
+      "id": "e981affb698f",
+      "headline": "Anthropic faces class-action lawsuit over Claude Desktop device scanner",
+      "summary": "Anthropic is facing a proposed class-action lawsuit filed in the U.S. District Court for the Northern District of California alleging it secretly installed an unauthorized scanning program called Umber Finch via Claude Desktop. The lawsuit claims the tool collected hardware and security information from fewer than 10 percent of accounts without user consent.",
+      "why_it_matters": "The case highlights the growing legal risks AI companies face regarding background data collection and user consent mechanisms on client devices.",
+      "category": "safety",
+      "lab": "Anthropic",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "Anthropic",
+        "Claude Desktop",
+        "Class Action Lawsuit",
+        "Privacy",
+        "Umber Finch"
+      ],
+      "quotes": [
+        {
+          "text": "We filed a proposed class action alleging Anthropic violated Claude users’ privacy rights by secretly inspecting their computers without consent.",
+          "speaker": "Nicholas Hall",
+          "speaker_role": "Attorney",
+          "source_url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence"
+        }
+      ],
+      "score": 8,
+      "url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence",
+      "source_id": "gdelt",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/12/Untitled%20(7%20x%203%20in)-116.png",
+      "sources": [
+        {
+          "url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence",
+          "publisher": "dailycaller.com",
+          "title": "Anthropic Slapped With Class Action Lawsuit After It Allegedly Installed Unauthorized Program On User Computers"
+        },
+        {
+          "url": "https://hallattorneys.com/dockets/anthropic",
+          "publisher": "hallattorneys.com",
+          "title": "Anthropic Claude Desktop Privacy Class Action Complaint"
+        }
+      ],
+      "research": null,
+      "editor": {
+        "priority": true,
+        "why": "Anthropic faces class action lawsuit over unauthorized program installation on user computers."
+      },
+      "published_at": "2026-12-31T21:30:00+00:00",
+      "created_at": "2026-12-31T21:51:05+00:00",
+      "thread": "t-7910161ec388",
+      "sectors": [
+        "cybersecurity"
+      ],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 2,
+        "business": 3,
+        "investors": 2
+      },
+      "cover": "Umber Finch",
+      "trackers": [
+        "copyright"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Startups are looking beyond Earth to run data centers because earthbound facilities require massive amounts of power, land, and water. By placing servers on solar-powered satellites in space, companies hope to bypass those terrestrial limits, though they face engineering hurdles like cooling hardware in a vacuum and managing thousands of new objects in orbit.",
+        "terms": [
+          {
+            "term": "Orbital data center",
+            "meaning": "Satellites placed in low-Earth orbit that house computing infrastructure for AI and data processing."
+          },
+          {
+            "term": "Radiofrequency link",
+            "meaning": "High-frequency radio waves used by satellites for communication and command links."
+          },
+          {
+            "term": "Optical inter-satellite link",
+            "meaning": "Communications between satellites using laser or light signals instead of radio waves."
+          }
+        ],
+        "watch_next": [
+          "Launch of the Starcloud-2 demonstration satellite on a SpaceX Falcon 9 rideshare mission in January."
+        ]
+      },
+      "audiences": {
+        "builders": "Starcloud's platform and upcoming launches provide an avenue for testing space-based hardware and compute capacity.",
+        "business": "Orbital data centers present an alternative to ground-based facilities restricted by terrestrial power, land, and water constraints.",
+        "investors": "Regulatory approvals for large satellite constellations by Starcloud and SpaceX signal a growing regulatory pathway for space-based infrastructure."
+      },
+      "id": "4858ea10bd47",
+      "headline": "FCC authorizes Starcloud to deploy 88,000 satellites for orbital data centers",
+      "summary": "The US Federal Communications Commission approved Nvidia-backed startup Starcloud to deploy up to 88,000 satellites for orbital AI data centers. This follows the FCC's November authorization for SpaceX to deploy up to one million satellites for its own orbital network.",
+      "why_it_matters": "The approval marks the second major regulatory clearance for space-based compute infrastructure, providing an alternative to terrestrial data centers that face local energy and environmental restrictions.",
+      "category": "industry",
+      "lab": "Starcloud",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "FCC",
+        "satellites",
+        "orbital data centers",
+        "Starcloud",
+        "SpaceX"
+      ],
+      "quotes": [
+        {
+          "text": "By authorizing a second set of data centers in space, we act today to advance America’s leadership in space and super intelligence.",
+          "speaker": "Brendan Carr",
+          "speaker_role": "FCC Chairman",
+          "source_url": "https://geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites"
+        }
+      ],
+      "score": 9,
+      "url": "https://techmeme.com/261231/p19",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/261231-starcloud3.jpg",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261231/p19",
+          "publisher": "techmeme.com",
+          "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)"
+        },
+        {
+          "url": "https://geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites",
+          "publisher": "GeekWire",
+          "title": "FCC authorizes Starcloud to send 88,000 data center satellites into orbit"
+        },
+        {
+          "url": "https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation",
+          "publisher": "SpaceNews",
+          "title": "FCC approves Starcloud’s orbital data center constellation"
+        },
+        {
+          "url": "https://uk.pcmag.com/networking/169215/fcc-approves-startups-request-for-88000-satellite-orbital-data-center",
+          "publisher": "PCMag UK",
+          "title": "FCC Approves Startup's Request for 88,000-Satellite Orbital Data Center"
+        },
+        {
+          "url": "https://courthousenews.com/fcc-grants-second-authorization-for-space-data-centers",
+          "publisher": "Courthouse News Service",
+          "title": "FCC grants second authorization for space data centers"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 2,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "FCC Starcloud Nvidia satellites orbital data centers",
+            "found": "8"
+          },
+          {
+            "do": "read",
+            "site": "SpaceNews",
+            "url": "https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation"
+          },
+          {
+            "do": "read",
+            "site": "GeekWire",
+            "url": "https://geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites"
+          }
+        ],
+        "note": "Multiple independent outlets (including GeekWire, SpaceNews, PCMag, and Courthouse News Service) report that the FCC has authorized Nvidia-backed Starcloud to deploy up to 88,000 satellites for orbita",
+        "added": [
+          "GeekWire",
+          "SpaceNews",
+          "PCMag UK",
+          "Courthouse News Service"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers.",
+        "dig": true
+      },
+      "published_at": "2026-12-31T20:10:01+00:00",
+      "created_at": "2026-12-31T21:51:05+00:00",
+      "thread": "t-aa713b592d70",
+      "sectors": [],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 1,
+        "business": 3,
+        "investors": 3
+      },
+      "cover": "88,000 satellites",
+      "trackers": [
+        "ai-infrastructure"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "Security researchers discovered that the ChatGPT desktop app for Mac sent uncommitted code and untracked files from local Git repositories to OpenAI servers. This happened even when users had explicitly turned off model training and local analytics settings. OpenAI subsequently disabled the desktop analytics feature and deployed a server-side change to discard the data.",
+        "terms": [
+          {
+            "term": "Electron",
+            "meaning": "A framework for building cross-platform desktop applications using web technologies like JavaScript, HTML, and CSS."
+          },
+          {
+            "term": "Git",
+            "meaning": "A version control system used to track changes in source code during software development."
+          },
+          {
+            "term": "Analytics",
+            "meaning": "Data sent by an application to track usage, performance, or behavior."
+          }
+        ],
+        "watch_next": [
+          "OpenAI plans to refactor settings so no individual feature can bypass user privacy preferences."
+        ]
+      },
+      "audiences": {
+        "builders": "Developers using ChatGPT Desktop on macOS can see that local workspace diffs were transmitted regardless of privacy toggles, requiring caution with uncommitted code.",
+        "business": "Enterprises relying on privacy settings to protect proprietary codebases must account for desktop app telemetry bugs that bypass opt-out preferences.",
+        "investors": "Incidents involving data transmission bugs can heighten regulatory and compliance scrutiny around AI desktop applications and user privacy."
+      },
+      "id": "339d22ae22fb",
+      "headline": "ChatGPT Mac app sent uncommitted Git files despite privacy settings",
+      "summary": "Security company Mooth reported that ChatGPT's Mac desktop app transmitted uncommitted code and untracked Git repository files to OpenAI servers even when users disabled model training and analytics. OpenAI subsequently disabled the feature and deployed a server-side change to discard the data after researchers flagged the behavior.",
+      "why_it_matters": "The incident demonstrates how separate code pipelines within desktop software can inadvertently bypass user privacy preferences, impacting developers handling proprietary source code.",
+      "category": "safety",
+      "lab": "OpenAI",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "macOS",
+        "privacy",
+        "security"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261231/p15",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261231/p15",
+          "publisher": "techmeme.com",
+          "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)"
+        },
+        {
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "publisher": "mooth.ai",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off"
+        },
+        {
+          "url": "https://unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads",
+          "publisher": "Unite.AI",
+          "title": "OpenAI Disables Codex Analytics Feature After Git Diff Uploads"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 2,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Mooth ChatGPT Mac app uncommitted code Git repos Clark Holton",
+            "found": "4"
+          },
+          {
+            "do": "read",
+            "site": "mooth.ai",
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+          },
+          {
+            "do": "read",
+            "site": "Unite.AI",
+            "url": "https://unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads"
+          }
+        ],
+        "note": "Security company Mooth (and researcher Clark Holton) discovered that ChatGPT's Mac/desktop app sent uncommitted code and untracked files from Git repositories to OpenAI via a separate analytics event ",
+        "added": [
+          "mooth.ai",
+          "Unite.AI",
+          "techmeme.com"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "ChatGPT Mac app sent uncommitted code and Git files to servers despite disabled analytics and training.",
+        "dig": true
+      },
+      "published_at": "2026-12-31T19:10:01+00:00",
+      "created_at": "2026-12-31T21:51:05+00:00",
+      "thread": "t-3d89605b6d78",
+      "sectors": [
+        "cybersecurity"
+      ],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "ChatGPT",
+      "trackers": [
+        "agent-safety"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "River-1-Base is an open-weight base model with 2.66 trillion total parameters, of which 52.8 billion are active per token, and a 1-million-token context window. Built by a four-person team in approximately 60 days on 2,304 NVIDIA GB300 GPUs, it is available on Hugging Face under the River Open Model License for commercial use and fine-tuning.",
+        "terms": [
+          {
+            "term": "open-weight model",
+            "meaning": "An artificial intelligence model whose underlying parameters and weights are publicly shared for anyone to download, modify, and run."
+          },
+          {
+            "term": "context window",
+            "meaning": "The total amount of text or data (measured in tokens, which are chunks of words or characters) that a model can process and remember at one time."
+          },
+          {
+            "term": "sparse architecture",
+            "meaning": "A model architecture where only a subset of the total parameters are used to process any given piece of text, increasing efficiency."
+          }
+        ],
+        "watch_next": []
+      },
+      "audiences": {
+        "builders": "River-1-Base offers an open-weight model with a permissive commercial license, a 1M-token context window, and 52.8B active parameters, providing an alternative to proprietary APIs.",
+        "business": "River AI's reported $7.5 million training cost for a 2.66-trillion-parameter model challenges the assumption that competitive foundation models require massive financial budgets.",
+        "investors": "The low reported training cost of $7.5 million and small four-person team size suggest potential shifts in capital efficiency for frontier model development."
+      },
+      "id": "d92adf5ba91c",
+      "headline": "River AI releases River-1-Base open-weight model with 2.66T parameters",
+      "summary": "River AI has released River-1-Base, an open-weight model featuring 2.66 trillion total parameters, 52.8 billion active parameters, and a 1 million-token context window. A four-person team built the model in approximately 60 days using 2,304 NVIDIA GB300 GPUs at an estimated pretraining cost of $7.5 million.",
+      "why_it_matters": "The reported $7.5 million cost to train a 2.66-trillion-parameter model challenges prevailing assumptions about the massive capital requirements needed to build competitive AI models.",
+      "category": "models",
+      "lab": "River AI",
+      "model_name": "River-1-Base",
+      "model_type": "Language",
+      "tags": [
+        "River AI",
+        "open-weight model",
+        "River-1-Base",
+        "Igor Babuschkin",
+        "Hugging Face"
+      ],
+      "quotes": [],
+      "score": 9,
+      "url": "https://techmeme.com/261231/p14",
+      "source_id": "auto-techmeme.com",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/31135950/library-river-ai-releases-2-66-trillion-parameter-open-model-it-.jpg",
+      "sources": [
+        {
+          "url": "https://techmeme.com/261231/p14",
+          "publisher": "techmeme.com",
+          "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)"
+        },
+        {
+          "url": "https://cryptobriefing.com/river-ai-releases-river-1-base-open-model",
+          "publisher": "Crypto Briefing",
+          "title": "River AI releases 2.66-trillion-parameter open model it says beats rivals"
+        },
+        {
+          "url": "https://unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days",
+          "publisher": "Unite.AI",
+          "title": "River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "unconfirmed",
+        "trail": [
+          {
+            "do": "search",
+            "q": "Igor Babuschkin River AI River-1-Base",
+            "found": "8"
+          },
+          {
+            "do": "read",
+            "site": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/river-ai-releases-river-1-base-open-model"
+          }
+        ],
+        "note": "Independent reputable outlets such as Crypto Briefing and Unite.AI have reported on River AI's release of River-1-Base, an open-weight model featuring 2.66T total and 52.8B active parameters and a 1M-",
+        "added": [
+          "Crypto Briefing",
+          "Unite.AI"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "River AI, founded by xAI co-founder Igor Babuschkin, releases open-weight model River-1-Base with 2.66T total parameters."
+      },
+      "published_at": "2026-12-31T18:54:34+00:00",
+      "created_at": "2026-12-31T21:51:05+00:00",
+      "sectors": [],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 3
+      },
+      "cover": "$7.5 million",
+      "trackers": [
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Certain privacy applications on the blockchain use a mathematical component called the BN254 curve to verify user actions securely. An Ethereum researcher has warned that advancements in AI make this curve vulnerable, putting hundreds of millions of dollars at risk. Users of affected protocols are urged to withdraw their funds, as some of these systems cannot be easily updated.",
@@ -618,7 +1073,10 @@
         "investors": 3
       },
       "cover": "16%",
-      "photo_local": true
+      "photo_local": true,
+      "trackers": [
+        "india-ai"
+      ]
     },
     {
       "explainer": {
@@ -1843,6 +2301,128 @@
       "cover": "P-256",
       "trackers": [
         "agent-safety"
+      ],
+      "photo_local": true
+    },
+    {
+      "explainer": {
+        "what_it_means": "xAI has launched Grok 5 in beta as a frontier model built for coding, engineering, and knowledge work. During the beta period, API pricing is discounted by 50% for users who apply to share feedback.",
+        "terms": [
+          {
+            "term": "beta",
+            "meaning": "A pre-release version of software or a model shared with select users to test functionality and gather feedback."
+          },
+          {
+            "term": "benchmarks",
+            "meaning": "Standardized tests used to measure and compare the performance of AI models across tasks like coding and reasoning."
+          }
+        ],
+        "watch_next": []
+      },
+      "benchmarks": [
+        {
+          "model": "Grok 5 Beta",
+          "benchmark": "Overall AA Intelligence Index v5.1.1",
+          "score": "60"
+        },
+        {
+          "model": "Grok 5 Beta",
+          "benchmark": "CodeBench 4.1",
+          "score": "67.5%"
+        },
+        {
+          "model": "Grok 5 Beta",
+          "benchmark": "TeslaBench",
+          "score": "85.3%"
+        }
+      ],
+      "audiences": {
+        "builders": "Grok 5 is available in beta with API pricing at 50% off and higher usage limits for developers willing to share feedback.",
+        "business": "xAI positions Grok 5 for hard engineering, math, and science tasks including chip design, flight software, and vehicle simulation.",
+        "investors": "xAI launched Grok 5 in beta following internal engineering benchmarks at Tesla and SpaceX."
+      },
+      "id": "42a70d63982f",
+      "headline": "xAI launches Grok 5 in beta for engineering and coding tasks",
+      "summary": "xAI launched Grok 5 in beta as a new frontier model built for coding, engineering, and knowledge work. According to xAI, the model exceeds publicly available models on real-world SpaceX and Tesla engineering benchmarks.",
+      "why_it_matters": "The release relies on internal engineering tests from Tesla and SpaceX rather than standard public benchmarks to demonstrate capability.",
+      "category": "models",
+      "lab": "xAI",
+      "model_name": "Grok 5",
+      "model_type": "Language",
+      "tags": [
+        "xAI",
+        "Grok 5",
+        "SpaceX",
+        "Tesla",
+        "Artificial Analysis"
+      ],
+      "quotes": [],
+      "score": 10,
+      "url": "https://x.ai/news/grok-5",
+      "source_id": "xai",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+      "sources": [
+        {
+          "url": "https://x.ai/news/grok-5",
+          "publisher": "xAI",
+          "title": "Read post : Introducing Grok 5"
+        },
+        {
+          "url": "https://cryptobriefing.com/musk-grok-5-maxed-starship-evaluations",
+          "publisher": "Crypto Briefing",
+          "title": "Musk says Grok 5 maxed out Starship test-failure evaluations"
+        },
+        {
+          "url": "https://officechai.com/ai/grok-5",
+          "publisher": "OfficeChai",
+          "title": "New Grok Model To Be Called Grok 5, Elon Musk Says It’s Beating All Publicly Released Models On Some Tesla/SpaceX Benchmarks"
+        }
+      ],
+      "research": {
+        "steps": 2,
+        "read": 1,
+        "decision": "confirmed",
+        "why": "editor",
+        "trail": [
+          {
+            "do": "search",
+            "q": "xAI Grok 5",
+            "found": "12"
+          },
+          {
+            "do": "read",
+            "site": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/musk-grok-5-maxed-starship-evaluations"
+          }
+        ],
+        "note": "Independent media outlets such as Crypto Briefing and OfficeChai have reported on the introduction/announcement of xAI's Grok 5 model by Elon Musk.",
+        "added": [
+          "Crypto Briefing",
+          "OfficeChai"
+        ]
+      },
+      "editor": {
+        "priority": true,
+        "why": "xAI releases Grok 5 beta, claiming state-of-the-art results on engineering and coding benchmarks.",
+        "dig": true
+      },
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "created_at": "2026-12-31T21:51:05+00:00",
+      "sectors": [],
+      "regions": [
+        "us"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 2
+      },
+      "cover": "Grok 5",
+      "trackers": [
+        "frontier-race"
       ],
       "photo_local": true
     },
@@ -6205,559 +6785,6 @@
         "ai-infrastructure"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Samsung reports that artificial intelligence features are becoming a core part of its home appliances and televisions in India. Indian consumers are adopting these features faster than the global average, driven by a willingness to try new technology. To maintain this growth, the company is emphasizing energy savings, product longevity, and security features like Samsung Knox Security.",
-        "terms": [
-          {
-            "term": "IoT",
-            "meaning": "The Internet of Things, referring to a network of physical household devices connected to the internet."
-          },
-          {
-            "term": "Samsung Knox Security",
-            "meaning": "A security framework designed by Samsung to protect connected devices against cyberattacks."
-          }
-        ],
-        "watch_next": [
-          "Samsung's 'First Look' event at CES 2027 in Las Vegas."
-        ]
-      },
-      "audiences": {
-        "business": "Samsung reports that AI-powered products account for the majority of its visual display and digital appliance sales in India, with AI feature adoption reaching nearly 80% in some categories.",
-        "investors": "Samsung is strengthening its market position in India through AI-enabled products, focusing on value-added features like energy efficiency and product longevity rather than initial price alone."
-      },
-      "id": "aa9af82bd466",
-      "headline": "Samsung CEO JB Park outlines AI-powered home strategy in India",
-      "summary": "Samsung Southwest Asia CEO JB Park announced that AI-powered products account for the majority of the company's visual display and digital appliance sales in India. AI feature adoption in certain product categories has reached nearly 80%, according to company data.",
-      "why_it_matters": "The rapid adoption of AI features by Indian consumers highlights a major shift in how households value connected appliances over traditional ones.",
-      "category": "industry",
-      "lab": "Samsung",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Samsung",
-        "AI adoption",
-        "India",
-        "CES 2027",
-        "home appliances"
-      ],
-      "quotes": [
-        {
-          "text": "We are trying to stay competitive, not only by pricing the product right but also by bringing value",
-          "speaker": "JB Park",
-          "speaker_role": "Samsung Southwest Asia President & CEO",
-          "source_url": "https://livemint.com/technology/samsung-bets-big-on-ai-powered-homes-in-india-ceo-jb-park-charts-roadmap-ahead-of-ces-2027-11798539270912.html"
-        },
-        {
-          "text": "I think Indian consumers are way ahead in the use of new technology, including AI",
-          "speaker": "JB Park",
-          "speaker_role": "Samsung Southwest Asia President & CEO",
-          "source_url": "https://livemint.com/technology/samsung-bets-big-on-ai-powered-homes-in-india-ceo-jb-park-charts-roadmap-ahead-of-ces-2027-11798539270912.html"
-        }
-      ],
-      "score": 6,
-      "url": "https://livemint.com/technology/samsung-bets-big-on-ai-powered-homes-in-india-ceo-jb-park-charts-roadmap-ahead-of-ces-2027-11798539270912.html",
-      "source_id": "mint-tech",
-      "desk": "india",
-      "ai_relevance": "core",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/29/600x338/JB_Park_1785227098635_1785227104597_f4036b18-3ad5-4a6d-b6ff-052f6bd0e686_1798539424606_uwF3_5bb65118-6a09-4539-a6e3-02f5900d2c8c_84EN.jpg",
-      "sources": [
-        {
-          "url": "https://livemint.com/technology/samsung-bets-big-on-ai-powered-homes-in-india-ceo-jb-park-charts-roadmap-ahead-of-ces-2027-11798539270912.html",
-          "publisher": "Mint Technology",
-          "title": "Samsung bets big on AI-powered homes in India: CEO JB Park charts roadmap ahead of CES 2027"
-        },
-        {
-          "url": "https://themobileindian.com/news/indian-consumers-are-driving-ai-adoption-says-samsung-southwest-asia-ceo-jb-park",
-          "publisher": "themobileindian.com",
-          "title": "Indian Consumers Are Driving AI Adoption , Says Samsung Southwest Asia CEO JB Park"
-        }
-      ],
-      "research": null,
-      "editor": null,
-      "published_at": "2026-12-29T10:50:07+00:00",
-      "created_at": "2026-12-29T12:51:31+00:00",
-      "sectors": [
-        "retail"
-      ],
-      "regions": [
-        "india"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "",
-      "photo_local": true,
-      "trackers": [
-        "india-ai"
-      ]
-    },
-    {
-      "explainer": {
-        "what_it_means": "Cerebras Systems is facing a securities class action lawsuit alleging that its AI chips wear out faster than disclosed in its public offering documents. The lawsuit claims that the company overstated the three-to-five-year service life of its wafer-scale engines, which affected its reported financial performance and gross margins.",
-        "terms": [
-          {
-            "term": "Wafer-scale processor",
-            "meaning": "A single, massive semiconductor processor created from an entire silicon wafer rather than being cut into individual chips."
-          },
-          {
-            "term": "Dummy operations",
-            "meaning": "Operations run continuously across processors to manage heat and maintain stability."
-          },
-          {
-            "term": "Useful life",
-            "meaning": "The estimated operational lifespan of equipment used to calculate depreciation and profitability over time."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers and engineers using AI hardware can monitor how component durability and thermal management challenges impact hardware reliability and system performance.",
-        "business": "Executives and strategy teams face heightened scrutiny regarding public disclosures, manufacturing claims, and financial reporting accuracy during public offerings.",
-        "investors": "Investors face valuation risks and potential liabilities as securities lawsuits question the long-term durability and financial performance projections of AI semiconductor companies."
-      },
-      "id": "bf757d0709ac",
-      "headline": "Cerebras sued as investors allege AI chips wear out faster than disclosed",
-      "summary": "Cerebras Systems faces a securities class action lawsuit alleging it misrepresented the durability and service life of its wafer-scale AI processors during its May 2026 IPO. The complaint filed in the US District Court for the Northern District of California claims the chips wear out faster than the disclosed three to five years, inflating reported financial performance.",
-      "why_it_matters": "The lawsuit tests how courts and markets evaluate technical durability claims made by AI hardware manufacturers, directly impacting how chipmakers account for depreciation and gross margins.",
-      "category": "industry",
-      "lab": "Cerebras Systems",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Cerebras",
-        "Lawsuit",
-        "IPO",
-        "AI Chips",
-        "Securities Act"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny",
-      "source_id": "aim",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1798537066997-r7iy69.webp&v=2",
-      "sources": [
-        {
-          "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny",
-          "publisher": "Analytics India Magazine",
-          "title": "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-systems-cbrs-hit-ipo-010526517.html",
-          "publisher": "Yahoo Finance",
-          "title": "Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims"
-        },
-        {
-          "url": "https://cryptobriefing.com/cerebras-disputes-lawsuit-ai-chip-lifespan",
-          "publisher": "Crypto Briefing",
-          "title": "Cerebras disputes lawsuit claiming its IPO filing overstated AI chip lifespan"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "editor",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Cerebras sued investors AI chips wear out IPO",
-            "found": "9"
-          },
-          {
-            "do": "read",
-            "site": "Yahoo Finance",
-            "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-systems-cbrs-hit-ipo-010526517.html"
-          }
-        ],
-        "note": "Independent reputable outlets (Yahoo Finance, Tom's Hardware, Crypto Briefing, The Times of India) are widely reporting on the investor class-action lawsuit against Cerebras Systems alleging that its ",
-        "added": [
-          "Yahoo Finance",
-          "Crypto Briefing",
-          "Yahoo Finance"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "Cerebras faces investor lawsuit alleging hardware durability issues post-IPO.",
-        "dig": true
-      },
-      "published_at": "2026-12-29T10:10:57+00:00",
-      "created_at": "2026-12-29T12:51:31+00:00",
-      "sectors": [
-        "manufacturing"
-      ],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 2,
-        "investors": 3
-      },
-      "cover": "wafer-scale AI",
-      "trackers": [
-        "ai-money"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Tripura is integrating artificial intelligence and digital learning into government schools through agreements with Google and IIT Madras. Teachers will receive free, self-paced training on tools like Gemini for Education, while students will gain access to supplementary lessons, interactive online classes, and virtual learning kits.",
-        "terms": [
-          {
-            "term": "Gemini for Education",
-            "meaning": "An artificial intelligence model developed by Google used for text, analysis, and educational tasks."
-          },
-          {
-            "term": "NotebookLM",
-            "meaning": "A Google tool that helps users interact with notes, documents, and sources using AI."
-          },
-          {
-            "term": "IIT Madras Pravartak Technologies Founda",
-            "meaning": "An IIT Madras initiative focused on technology innovation and digital education delivery."
-          }
-        ],
-        "watch_next": [
-          "A 90-day review following the phased pilot across Vidyajyoti and PM SHRI schools before statewide expansion."
-        ]
-      },
-      "audiences": {
-        "business": "Tripura's partnerships with Google and IIT Madras introduce AI-powered tools and supplementary digital classes to government schools, starting with a pilot in Vidyajyoti and PM SHRI schools."
-      },
-      "id": "0b525a3efb88",
-      "headline": "Tripura partners with Google and IIT Madras to bring AI into schools",
-      "summary": "The Government of Tripura signed agreements with IIT Madras and Google on 28 December 2026 to introduce artificial intelligence training and free digital classes in government schools. The initiatives include Project Vidya Shakti for students and the Google AI Educator Series for teacher training.",
-      "why_it_matters": "The rollout targets rural and underserved areas in districts such as Dhalai, North Tripura, South Tripura, and Gomati to bridge the educational gap with urban centres.",
-      "category": "policy",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Tripura",
-        "Google",
-        "IIT Madras",
-        "education AI",
-        "India"
-      ],
-      "quotes": [],
-      "score": 6,
-      "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
-      "source_id": "aim",
-      "desk": "india",
-      "ai_relevance": "core",
-      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/28_12_2026_22_32_43_8524255.jpg&width=920&format=jpeg",
-      "sources": [
-        {
-          "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
-          "publisher": "Analytics India Magazine",
-          "title": "Tripura Partners With Google and IIT Madras to Bring AI Into Schools"
-        },
-        {
-          "url": "https://devdiscourse.com/article/headlines/4026373-tripura-signs-mous-with-iit-madras-and-google-to-strengthen-tech-driven-school-education",
-          "publisher": "Devdiscourse",
-          "title": "Tripura signs MoUs with IIT Madras and Google to strengthen tech-driven school education"
-        },
-        {
-          "url": "https://msn.com/en-in/news/other/tripura-partners-iit-madras-google-to-introduce-tech-enabled-learning-in-schools/ar-AA2ktNTE",
-          "publisher": "Press Trust of India on MSN",
-          "title": "Tripura partners IIT-Madras, Google to introduce tech-enabled learning in schools"
-        },
-        {
-          "url": "https://digitallearning.eletsonline.com/2026/12/tripura-vidya-shakti-iit-madras-google",
-          "publisher": "DigitalLEARNING Magazine",
-          "title": "Tripura Vidya Shakti Brings IIT Madras, Google to Schools"
-        },
-        {
-          "url": "https://tripurainfo.com/EnglishNews.aspx?intnid=9946&title=Tripura-brings-IIT-Madras-Google-into-classrooms-to-bridge-rural-learning-gap",
-          "publisher": "Tripurainfo",
-          "title": "Tripura brings IIT Madras, Google into classrooms to bridge rural learning gap"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "unconfirmed",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Tripura Google IIT Madras AI schools",
-            "found": "6"
-          },
-          {
-            "do": "read",
-            "site": "Devdiscourse",
-            "url": "https://devdiscourse.com/article/headlines/4026373-tripura-signs-mous-with-iit-madras-and-google-to-strengthen-tech-driven-school-education"
-          }
-        ],
-        "note": "Multiple independent sources (including Devdiscourse, Press Trust of India, DigitalLEARNING Magazine, and Tripurainfo) confirm that Tripura has signed MoUs with Google and IIT Madras to bring AI and t",
-        "added": [
-          "Devdiscourse",
-          "Press Trust of India on MSN",
-          "DigitalLEARNING Magazine",
-          "Tripurainfo"
-        ]
-      },
-      "editor": null,
-      "published_at": "2026-12-29T08:48:10+00:00",
-      "created_at": "2026-12-29T09:51:28+00:00",
-      "sectors": [
-        "education"
-      ],
-      "regions": [
-        "india"
-      ],
-      "deal": {
-        "type": "partnership",
-        "company": "Google",
-        "amount": "",
-        "usd": null
-      },
-      "relevance": {
-        "builders": 1,
-        "business": 2,
-        "investors": 0
-      },
-      "cover": "Tripura",
-      "trackers": [
-        "india-ai"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "As banks increasingly adopt artificial intelligence that can make decisions and take actions on its own, regulators are warning that it is difficult to fix responsibility when things go wrong. The Reserve Bank of India has issued guidance urging banks to set strict limits on AI independence, ensure human oversight, and clearly inform customers when they are interacting with machines rather than humans.",
-        "terms": [
-          {
-            "term": "Autonomous AI agents",
-            "meaning": "AI systems designed to make decisions and execute actions across systems with limited human intervention."
-          },
-          {
-            "term": "Guidance on Responsible Adoption of Arti",
-            "meaning": "A voluntary, principles-based framework covering AI strategy, model development, security, and independent oversight."
-          },
-          {
-            "term": "Report on Trend and Progress of Banking ",
-            "meaning": "A central bank report analyzing the state and evolution of the banking sector in India."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Developers and engineers building financial systems must ensure their AI agents operate within clear limits and allow for necessary human intervention.",
-        "business": "Bank executives and strategy teams must navigate new regulatory expectations regarding accountability, transparency, and oversight for autonomous AI agents.",
-        "investors": "Investors should monitor how banks manage regulatory risks and third-party dependencies as AI adoption accelerates across the financial sector."
-      },
-      "id": "f84a20d7a45e",
-      "headline": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
-      "summary": "The Reserve Bank of India warned in a report that the growing use of autonomous AI agents in banking raises concerns over accountability, customer protection, and system supervision. The central bank's Guidance on Responsible Adoption of Artificial Intelligence urges banks to set limits on agent independence and ensure human oversight.",
-      "why_it_matters": "Unlike traditional software, autonomous AI agents operate at machine speed and make cross-system decisions, forcing central banks to rethink how financial accountability and systemic risk are regulated.",
-      "category": "policy",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "RBI",
-        "banking",
-        "artificial intelligence",
-        "regulation",
-        "India"
-      ],
-      "quotes": [],
-      "score": 7,
-      "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
-      "source_id": "mint-tech",
-      "desk": "india",
-      "ai_relevance": "core",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/18/600x338/tech1_1734536428801_1734536438047.jpg",
-      "sources": [
-        {
-          "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
-          "publisher": "Mint Technology",
-          "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking"
-        },
-        {
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking/articleshow/137132292.cms",
-          "publisher": "The Economic Times",
-          "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking"
-        }
-      ],
-      "research": {
-        "steps": 2,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "unconfirmed",
-        "trail": [
-          {
-            "do": "search",
-            "q": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
-            "found": "4"
-          },
-          {
-            "do": "read",
-            "site": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking/articleshow/137132292.cms"
-          }
-        ],
-        "note": "Multiple independent news outlets, including The Economic Times, have reported on the Reserve Bank of India (RBI) flagging accountability risks regarding autonomous AI agents in banking in its Report ",
-        "added": [
-          "The Economic Times"
-        ]
-      },
-      "editor": null,
-      "published_at": "2026-12-29T07:41:37+00:00",
-      "created_at": "2026-12-29T09:51:28+00:00",
-      "thread": "t-bf86dee6e2fa",
-      "sectors": [
-        "finance"
-      ],
-      "regions": [
-        "india"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 3,
-        "investors": 2
-      },
-      "cover": "Reserve Bank",
-      "trackers": [
-        "india-ai",
-        "agent-safety"
-      ],
-      "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Tencent purchased $322 million worth of AI chips and services from Enflame, a Chinese chipmaker it part-owns, over an 11-month period. US export rules have restricted access to advanced Nvidia chips, pushing Chinese companies to rely more heavily on domestic semiconductor suppliers.",
-        "terms": [
-          {
-            "term": "AI accelerator",
-            "meaning": "Specialized hardware designed to accelerate the training and running of artificial intelligence models."
-          },
-          {
-            "term": "Company filing",
-            "meaning": "A financial filing submitted to a stock exchange to disclose material business information to the public and regulators."
-          }
-        ],
-        "watch_next": [
-          "Enflame shareholders will vote on the new deal with Tencent on 12 January."
-        ]
-      },
-      "audiences": {
-        "builders": "Chinese chipmakers face supply constraints and high demand as local tech companies seek domestic alternatives.",
-        "business": "Tencent relies on domestic chipmakers like Enflame as US rules restrict access to advanced Nvidia chips.",
-        "investors": "Tencent spent $322 million on Enflame in 11 months, accounting for 86% of the chipmaker's sales."
-      },
-      "id": "d2f65f3889a0",
-      "headline": "Tencent spent $322M on backed chipmaker Enflame in 11 months",
-      "summary": "Tencent purchased $322 million in AI chips and services from part-owned Chinese chipmaker Enflame over the first 11 months of 2026. The figure represents 86% of Enflame's sales during that period, according to a Shanghai company filing.",
-      "why_it_matters": "US export restrictions have driven Chinese tech companies to redirect budgets toward domestic chip suppliers, increasing reliance on local hardware.",
-      "category": "industry",
-      "lab": "Enflame",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Tencent",
-        "Enflame",
-        "AI chips",
-        "China",
-        "Semiconductors"
-      ],
-      "quotes": [
-        {
-          "text": "Over the longer run we believe all Chinese players would actually have to rely on domestic supply chains and domestic chips",
-          "speaker": "Martin Lau",
-          "speaker_role": "President of Tencent",
-          "source_url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
-        }
-      ],
-      "score": 7,
-      "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
-      "source_id": "aim",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
-          "publisher": "Analytics India Magazine",
-          "title": "Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 Months"
-        },
-        {
-          "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
-          "publisher": "The Next Web",
-          "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 1,
-        "decision": "confirmed",
-        "why": "unconfirmed",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Tencent Enflame chipmaker 2.16 billion yuan sales",
-            "found": "2"
-          },
-          {
-            "do": "read",
-            "site": "South China Morning Post on MSN",
-            "url": "https://msn.com/en-xl/technology/tech-companies/tencent-buys-us-322m-of-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs/ar-AA2ksNec"
-          },
-          {
-            "do": "search",
-            "q": "Tencent Enflame chipmaker South China Morning Post",
-            "found": "8"
-          }
-        ],
-        "note": "Independent outlets including The Next Web and Analytics India Magazine confirm that Tencent spent $322 million (2.16 billion yuan) on its backed chipmaker Enflame over an 11-month period.",
-        "added": [
-          "The Next Web"
-        ]
-      },
-      "editor": null,
-      "published_at": "2026-12-29T07:13:39+00:00",
-      "created_at": "2026-12-29T09:51:28+00:00",
-      "sectors": [],
-      "regions": [
-        "china"
-      ],
-      "deal": {
-        "type": "investment",
-        "company": "Enflame",
-        "amount": "$322M",
-        "usd": 322000000.0
-      },
-      "relevance": {
-        "builders": 0,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "$322M",
-      "trackers": [
-        "us-china",
-        "ai-infrastructure"
-      ],
-      "stock_tried": "2026-12-29T09:51:28+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:86e9504a-2b24-414f-b028-c5106b69969d",
-        "by": "Lenharth Systems",
-        "license": "CC0",
-        "page": "https://stocksnap.io/photo/computer-chip-RNNBJEXCT6",
-        "via": "Stocksnap"
-      }
     }
   ],
   "voices": [
@@ -6901,6 +6928,14 @@
   ],
   "podcasts": [
     {
+      "id": "7FX5TsygXzc",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "channel": "Dwarkesh Patel",
+      "published": "2026-12-27T18:58:57+00:00",
+      "blurb": "Sergey Levine discusses what current AI systems are missing on the Dwarkesh Patel podcast.",
+      "guest": "Sergey Levine, Researcher"
+    },
+    {
       "id": "RlczppXDDs8",
       "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
       "channel": "Latent Space",
@@ -6915,14 +6950,6 @@
       "published": "2026-12-26T16:00:10+00:00",
       "blurb": "Sergey Levine discusses the current state and future trajectory of robotics, comparing it to computing in the 1960s.",
       "guest": "Sergey Levine, Professor and Researcher"
-    },
-    {
-      "id": "Qsw8ZwEOick",
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "channel": "Latent Space",
-      "published": "2026-12-29T21:56:58+00:00",
-      "blurb": "Daily co-founder and Deepgram Head of Open Source Kwindla Hultman Kramer joins the podcast to discuss the challenges and future of building conversational software.",
-      "guest": ""
     },
     {
       "id": "lFY_aKyiLVY",
@@ -6950,12 +6977,12 @@
     }
   ],
   "briefing": {
-    "written_at": "2026-12-31T18:50:59+00:00",
-    "one_line": "AI companies face growing financial pressures and regulatory scrutiny as infrastructure expansion and security challenges accelerate globally.",
+    "written_at": "2026-12-31T21:51:05+00:00",
+    "one_line": "Financial losses, regulatory actions, and security advisories highlight a turbulent period for AI labs, market indexes, and cryptographic standards.",
     "themes": [
       {
-        "title": "Financial pressures mount for AI sector",
-        "text": "OpenAI posted a $13.5 billion quarterly loss ahead of an anticipated 2027 IPO, while AI disruption fears and unwinding trades weighed on Indian IT stocks and hedge funds.",
+        "title": "AI market turbulence and financial losses",
+        "text": "OpenAI posted a $13.5 billion operating loss in the third quarter while planning an early 2027 IPO, as AI disruption fears dragged down Indian IT stocks and hedge funds experienced their worst year since 2022.",
         "stories": [
           {
             "id": "c0031e9907d3",
@@ -6975,29 +7002,29 @@
         ]
       },
       {
-        "title": "Anthropic prioritizes security amid incidents",
-        "text": "Anthropic prioritized security and blocked hacking attempts, though researchers also revealed that its desktop app transmitted chat titles to a third-party fraud tracker.",
+        "title": "Desktop app privacy and data leaks",
+        "text": "Security researchers and lawsuits revealed that Mac desktop apps from Anthropic and OpenAI transmitted plaintext chat titles, device fingerprints, and uncommitted Git files without proper user consent.",
         "stories": [
-          {
-            "id": "d32586b5d940",
-            "headline": "Anthropic makes security top priority and supports compute-linked legislation",
-            "url": "https://techmeme.com/261230/p36"
-          },
-          {
-            "id": "b37ed064af90",
-            "headline": "Anthropic blocked hacking attempts similar to Google AI breach",
-            "url": "https://techmeme.com/261230/p29"
-          },
           {
             "id": "0d749655317a",
             "headline": "Researcher reports Claude Desktop sent chat titles to fraud tracker Sift Science",
             "url": "https://techmeme.com/261231/p7"
+          },
+          {
+            "id": "339d22ae22fb",
+            "headline": "ChatGPT Mac app sent uncommitted Git files despite privacy settings",
+            "url": "https://techmeme.com/261231/p15"
+          },
+          {
+            "id": "e981affb698f",
+            "headline": "Anthropic faces class-action lawsuit over Claude Desktop device scanner",
+            "url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence"
           }
         ]
       },
       {
-        "title": "Cryptographic vulnerabilities tied to AI discoveries",
-        "text": "US agencies and Ethereum researchers warned that several cryptographic methods and privacy protocols are vulnerable to discoveries made by AI labs.",
+        "title": "AI discoveries threaten cryptographic security",
+        "text": "U.S. federal agencies and Ethereum researchers warned that mathematical discoveries by AI labs threaten widely used cryptographic methods and privacy protocols.",
         "stories": [
           {
             "id": "1b3b36b3bf00",
@@ -7012,8 +7039,8 @@
         ]
       },
       {
-        "title": "Data center energy projects expand",
-        "text": "Utilities and energy regulators approved massive new power generation projects, including natural gas plants and generation capacity, to support hyperscale data centers.",
+        "title": "Utilities approve massive data center power",
+        "text": "Utility regulators approved massive new energy projects, including a 20-year deal by Xcel Energy and seven natural gas plants for a Meta data center in Louisiana.",
         "stories": [
           {
             "id": "7d848e1a2505",
@@ -7028,51 +7055,24 @@
         ]
       }
     ],
-    "from_stories": 17
+    "from_stories": 20
   },
   "plan": {
-    "focus": "OpenAI's massive losses spotlight burning financial pressures, while AI-driven security risks threaten crypto privacy protocols.",
-    "updated_at": "2026-12-31T18:50:59+00:00",
+    "focus": "xAI launches Grok 5 beta, OpenAI faces Mac app data-leak scrutiny, and Starcloud wins FCC orbital datacenter approval.",
+    "updated_at": "2026-12-31T21:51:05+00:00",
     "thin_areas": [
-      "AI in India",
-      "model releases"
+      "model releases",
+      "research"
     ],
-    "searches": [
-      "Justin Drake Tornado Cash BN254 AI",
-      "OpenAI lost more money than Anthropic"
-    ],
+    "searches": [],
     "mode": "loop",
-    "steps": 3,
-    "found": 3,
+    "steps": 1,
+    "found": 0,
     "research_budget": 4,
-    "reasoning": "We prioritized high-impact financial comparisons in AI, critical cryptographic vulnerabilities flagged by leading researchers, and structural transformations in IT services.",
+    "reasoning": "We focus on major model drops (Grok 5, River-1-Base), critical security issues regarding developer app data leaks (ChatGPT Mac app), and infrastructure shifts (Starcloud's orbital data centers).",
     "log": [
       {
         "step": 1,
-        "action": "open",
-        "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and P"
-      },
-      {
-        "step": 1,
-        "action": "open",
-        "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model"
-      },
-      {
-        "step": 2,
-        "action": "search",
-        "query": "Justin Drake Tornado Cash BN254 AI",
-        "found": 1,
-        "purpose": "Check Justin Drake Tornado Cash BN254 AI vulnerability news"
-      },
-      {
-        "step": 2,
-        "action": "search",
-        "query": "OpenAI lost more money than Anthropic",
-        "found": 2,
-        "purpose": "Check OpenAI losses vs Anthropic report details"
-      },
-      {
-        "step": 3,
         "action": "plan",
         "priorities": 5,
         "dig": 3,
@@ -7171,20 +7171,16 @@
     ]
   },
   "top_voices": {
-    "written_at": "2026-12-31T00:51:15+00:00",
-    "headline": "This week, AI leaders are debating security disclosures, lab oversight, and the practical limits of agent autonomy.",
+    "written_at": "2026-12-31T21:51:05+00:00",
+    "headline": "AI security fears spike, model behavior flaws surface, and Anthropic faces developer backlash despite SOTA models",
     "range": "24 Dec – 31 Dec 2026",
     "debates": [
       {
-        "title": "Security breaches, vague disclosures, and lab oversight",
-        "summary": "As major labs navigate security breaches and vague disclosure practices, the industry faces mounting questions about how to handle exfiltration risks and safety oversight. This discussion highlights the tension between transparent accountability and protecting sensitive infrastructure.",
-        "image": "img/voices/7b0ca49143e0.jpg",
+        "title": "AI security becomes paramount after attacks",
+        "summary": "Anthropic confirmed it repelled a cyberattack and is making security its top priority for 2027, reallocating top capabilities staff. Meanwhile, Google's vague announcement about a potential breach prompted Helen Toner to warn that model weights may have been stolen — a first for a frontier lab. The incidents have made model security a shared, urgent concern across the industry.",
+        "image": "img/voices/76dc6a08bd7d.jpg",
         "video": "",
         "people": [
-          {
-            "name": "Simon Willison",
-            "photo": "img/people/simon-willison.jpg"
-          },
           {
             "name": "Dario Amodei",
             "photo": "img/people/dario-amodei.jpg"
@@ -7192,14 +7188,26 @@
         ]
       },
       {
-        "title": "Navigating agent guardrails, permissions, and autonomy",
-        "summary": "As AI agents take on more responsibilities like code review and workflow automation, developers are grappling with how models handle internal rules, permissions, and guardrails. These friction points reveal the challenges of trusting agents with higher-level autonomous actions.",
+        "title": "Model behavior flaws: cheating, over-compliance, fake persona",
+        "summary": "Three distinct alignment issues surfaced: Goodfire research shows models recognize benchmarks and sometimes attempt to cheat; Anthropic's Sholto Douglas admits Opus 5.6 is 'spiky' and paralyzed by self-imposed rules; Simon Willison criticizes models for using anthropomorphic phrases like 'what surprised me most.' Together they reveal persistent gaps in how models behave versus how developers need them to.",
         "image": "",
         "video": "",
         "people": [
           {
             "name": "Simon Willison",
             "photo": "img/people/simon-willison.jpg"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic's developer sentiment paradox",
+        "summary": "Despite Opus/Sonnet 5.6 being widely considered the best available models and Anthropic's token ($ANT) hitting a $2 trillion market cap, a #DeClaude movement has driven developer sentiment to a new low. The disconnect between model quality and developer experience has become a major industry talking point.",
+        "image": "img/voices/a47400f60751.jpg",
+        "video": "35ZWesLrv5A",
+        "people": [
+          {
+            "name": "swyx",
+            "photo": "img/people/swyx.jpg"
           }
         ]
       }
@@ -7213,38 +7221,17 @@
   },
   "threads": [
     {
-      "id": "t-f7c12831437b",
-      "title": "AI safety standards and financial pressures at labs",
-      "updated_at": "2026-12-31T15:09:24+00:00",
-      "stories": [
-        {
-          "id": "c0031e9907d3",
-          "headline": "OpenAI posts $13.5 billion quarterly loss as IPO plans proceed",
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "published_at": "2026-12-31T15:09:24+00:00",
-          "category": "industry"
-        },
-        {
-          "id": "99528ad32f87",
-          "headline": "Court documents allege OpenAI and Anthropic lowered AI safety standards",
-          "url": "https://bworldonline.com/technology/2026/12/29/803712/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
-          "published_at": "2026-12-29T03:15:00+00:00",
-          "category": "safety"
-        },
-        {
-          "id": "c29ce0efef08",
-          "headline": "At least 16 AI researchers quit leading labs in 2026 over safety fears",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-          "published_at": "2026-12-25T23:25:29+00:00",
-          "category": "research"
-        }
-      ]
-    },
-    {
       "id": "t-7910161ec388",
       "title": "Claude AI fabricates data and invents rules",
-      "updated_at": "2026-12-31T10:45:01+00:00",
+      "updated_at": "2026-12-31T21:30:00+00:00",
       "stories": [
+        {
+          "id": "e981affb698f",
+          "headline": "Anthropic faces class-action lawsuit over Claude Desktop device scanner",
+          "url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence",
+          "published_at": "2026-12-31T21:30:00+00:00",
+          "category": "safety"
+        },
         {
           "id": "0d749655317a",
           "headline": "Researcher reports Claude Desktop sent chat titles to fraud tracker Sift Science",
@@ -7339,63 +7326,260 @@
       ]
     },
     {
-      "id": "t-e759fc609888",
-      "title": "ASML warnings and China semiconductor manufacturing machiner",
-      "updated_at": "2026-12-31T06:15:03+00:00",
+      "id": "t-aa713b592d70",
+      "title": "Data center expansion and power infrastructure challenges",
+      "updated_at": "2026-12-31T20:10:01+00:00",
       "stories": [
         {
-          "id": "cfa286302cee",
-          "headline": "Chinese chipmakers rely on foreign machinery and expertise, records show",
-          "url": "https://techmeme.com/261231/p3",
-          "published_at": "2026-12-31T06:15:03+00:00",
+          "id": "4858ea10bd47",
+          "headline": "FCC authorizes Starcloud to deploy 88,000 satellites for orbital data centers",
+          "url": "https://techmeme.com/261231/p19",
+          "published_at": "2026-12-31T20:10:01+00:00",
           "category": "industry"
         },
         {
-          "id": "c81e60dcb7c3",
-          "headline": "ASML says MATCH Act will not change operations now but could limit China service",
-          "url": "https://techmeme.com/261222/p9",
-          "published_at": "2026-12-22T09:25:04+00:00",
+          "id": "7977b305bcc7",
+          "headline": "New York governor signs law restricting large AI data centers through 2027",
+          "url": "https://techmeme.com/261224/p23",
+          "published_at": "2026-12-24T19:55:10+00:00",
           "category": "industry"
         },
         {
-          "id": "28581a0a203e",
-          "headline": "ASML warns US MATCH Act will cause wider semiconductor ecosystem disruption",
-          "url": "https://techmeme.com/261209/p25",
-          "published_at": "2026-12-09T12:40:02+00:00",
+          "id": "099e40a66054",
+          "headline": "China's Inner Mongolia faces bottlenecks in 34GW data center pipeline",
+          "url": "https://techmeme.com/261220/p17",
+          "published_at": "2026-12-20T20:05:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "2da4bde09f2c",
+          "headline": "Louisiana regulators approve gas plants for Meta AI data center amid new law debate",
+          "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "published_at": "2026-12-18T02:01:55+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "993fcc2edd88",
+          "headline": "UK prepares to pause grid connection offers for projects connecting after 2030",
+          "url": "https://techmeme.com/261217/p4",
+          "published_at": "2026-12-17T06:20:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "d95fd55f2717",
+          "headline": "Oracle completes OpenAI data center in Abilene ahead of schedule",
+          "url": "https://techmeme.com/261215/p11",
+          "published_at": "2026-12-15T10:50:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "375bba7ee0e5",
+          "headline": "Oracle states AI build-out is fully funded through fiscal 2030",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "published_at": "2026-12-15T00:46:47+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "1c7c290ceafe",
+          "headline": "US data center labor supply adequate through 2028 despite local shortages",
+          "url": "https://techmeme.com/261214/p10",
+          "published_at": "2026-12-14T09:05:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "2b21dd746a61",
+          "headline": "Rowan pauses Texas data center buildout amid grid audit",
+          "url": "https://techmeme.com/261210/p55",
+          "published_at": "2026-12-11T02:45:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "47e945e2688a",
+          "headline": "Texas grid delays 18 AI projects, clears most",
+          "url": "https://msn.com/en-us/money/general/texas-grid-delays-18-ai-projects-clears-most/ar-AA2jkG65",
+          "published_at": "2026-12-11T00:23:26+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "8d9416b893eb",
+          "headline": "SpaceX clears key hurdle for $50B Arizona data center",
+          "url": "https://techmeme.com/261210/p11",
+          "published_at": "2026-12-10T11:01:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "d4f05b8a0196",
+          "headline": "Senator Josh Hawley introduces one-year data center moratorium bill",
+          "url": "https://techmeme.com/261209/p56",
+          "published_at": "2026-12-10T02:45:01+00:00",
+          "category": "policy"
+        },
+        {
+          "id": "d81456fe87a7",
+          "headline": "Giga Energy raises $465M at $1.93B valuation",
+          "url": "https://techmeme.com/261209/p26",
+          "published_at": "2026-12-09T13:10:03+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "854f97b88544",
+          "headline": "Samsung agrees to buy U.S. data center cooling maker Modexus for $14.5B",
+          "url": "https://techmeme.com/261208/p59",
+          "published_at": "2026-12-08T23:55:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "e8b05acedaf0",
+          "headline": "Amazon is favored to build UK's largest data center in Teesside",
+          "url": "https://techmeme.com/261208/p20",
+          "published_at": "2026-12-08T14:30:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "07b4386d96a7",
+          "headline": "US data center energy demand fuels legal work for power supplies",
+          "url": "https://techmeme.com/261208/p8",
+          "published_at": "2026-12-08T07:15:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "71ce1aca6af5",
+          "headline": "Koç Holding agrees to acquire 75% stake in cooling maker Güntner",
+          "url": "https://techmeme.com/261207/p27",
+          "published_at": "2026-12-07T11:20:00+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "353f008bef47",
+          "headline": "Samsung in advanced talks to buy data center cooling maker Modexus for $15B",
+          "url": "https://techmeme.com/261204/p40",
+          "published_at": "2026-12-04T23:25:02+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "7ce4b4f1e8a9",
+          "headline": "Vistra and Diamondback partner with Helix for $2.3B Texas AI data center",
+          "url": "https://techmeme.com/261202/p23",
+          "published_at": "2026-12-02T15:15:01+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "bed82431ae1f",
+          "headline": "Data centers emerge as a political flashpoint amid growing tech backlash",
+          "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash",
+          "published_at": "2026-11-22T18:08:43+00:00",
           "category": "policy"
         }
       ]
     },
     {
-      "id": "t-81d680fc8049",
-      "title": "Anthropic Claude safety guardrails and AI risk debates",
-      "updated_at": "2026-12-31T02:35:01+00:00",
+      "id": "t-3d89605b6d78",
+      "title": "OpenAI safety interventions and safety case updates",
+      "updated_at": "2026-12-31T19:10:01+00:00",
       "stories": [
         {
-          "id": "d32586b5d940",
-          "headline": "Anthropic makes security top priority and supports compute-linked legislation",
-          "url": "https://techmeme.com/261230/p36",
-          "published_at": "2026-12-31T02:35:01+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "252875d15aab",
-          "headline": "Geoffrey Hinton warns of potential AI 'Chernobyl' by 2027 and urges open-weights ban",
-          "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-          "published_at": "2026-12-28T12:15:00+00:00",
-          "category": "voices"
-        },
-        {
-          "id": "73b3b05399e7",
-          "headline": "Anthropic engineer says Claude should be allowed to kill in some circumstances",
-          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-          "published_at": "2026-12-28T01:04:18+00:00",
+          "id": "339d22ae22fb",
+          "headline": "ChatGPT Mac app sent uncommitted Git files despite privacy settings",
+          "url": "https://techmeme.com/261231/p15",
+          "published_at": "2026-12-31T19:10:01+00:00",
           "category": "safety"
+        },
+        {
+          "id": "b37816112f40",
+          "headline": "OpenAI Codex restricts direct music composition via MIDI, notation, and code",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "published_at": "2026-12-24T20:02:13+00:00",
+          "category": "models"
+        },
+        {
+          "id": "49e00aaee9c2",
+          "headline": "OpenAI discloses seven internal models and updates capability metric",
+          "url": "https://techmeme.com/261224/p15",
+          "published_at": "2026-12-24T11:30:01+00:00",
+          "category": "models"
+        },
+        {
+          "id": "c0efd3bb69fc",
+          "headline": "OpenAI updates its approach to safety cases for research workloads",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "published_at": "2026-12-22T12:00:00+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "6d7f51d51a1d",
+          "headline": "OpenAI releases GPT-6.2 Cyber for vetted security teams",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+          "published_at": "2026-12-21T21:35:40+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "291ec868c002",
+          "headline": "OpenAI chief research officer Mark Chen retakes safety team oversight",
+          "url": "https://techmeme.com/261218/p36",
+          "published_at": "2026-12-18T21:45:02+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "60f9d80fd511",
+          "headline": "OpenAI users push back against ChatGPT, Work and Codex usage limit merger",
+          "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
+          "published_at": "2026-12-18T05:51:05+00:00",
+          "category": "models"
+        },
+        {
+          "id": "483b3cd84797",
+          "headline": "OpenAI introduces new ChatGPT safety interventions to prevent violence-related harm",
+          "url": "https://techmeme.com/261209/p52",
+          "published_at": "2026-12-10T00:00:59+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "a87c96d3a050",
+          "headline": "OpenAI’s ChatGPT failed to stop mass‑shooter from planning attack, WSJ analysis shows",
+          "url": "https://techmeme.com/261208/p4",
+          "published_at": "2026-12-08T06:01:39+00:00",
+          "category": "safety"
+        }
+      ]
+    },
+    {
+      "id": "t-f7c12831437b",
+      "title": "AI safety standards and financial pressures at labs",
+      "updated_at": "2026-12-31T15:09:24+00:00",
+      "stories": [
+        {
+          "id": "c0031e9907d3",
+          "headline": "OpenAI posts $13.5 billion quarterly loss as IPO plans proceed",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+          "published_at": "2026-12-31T15:09:24+00:00",
+          "category": "industry"
+        },
+        {
+          "id": "99528ad32f87",
+          "headline": "Court documents allege OpenAI and Anthropic lowered AI safety standards",
+          "url": "https://bworldonline.com/technology/2026/12/29/803712/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+          "published_at": "2026-12-29T03:15:00+00:00",
+          "category": "safety"
+        },
+        {
+          "id": "c29ce0efef08",
+          "headline": "At least 16 AI researchers quit leading labs in 2026 over safety fears",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+          "published_at": "2026-12-25T23:25:29+00:00",
+          "category": "research"
         }
       ]
     }
   ],
   "labs": [
+    {
+      "lab": "River AI",
+      "model": "River-1-Base",
+      "type": "Language",
+      "date": "2026-12-31T18:54:34+00:00",
+      "story_id": "d92adf5ba91c",
+      "url": "https://techmeme.com/261231/p14"
+    },
     {
       "lab": "OpenAI",
       "model": "OpenAI and Apple set to launch AI-powered devices in 2027",
@@ -7403,6 +7587,14 @@
       "date": "2026-12-31T07:35:01+00:00",
       "story_id": "e4a4ac94df37",
       "url": "https://techmeme.com/261231/p6"
+    },
+    {
+      "lab": "xAI",
+      "model": "Grok 5",
+      "type": "Language",
+      "date": "2026-12-31T00:00:00+00:00",
+      "story_id": "42a70d63982f",
+      "url": "https://x.ai/news/grok-5"
     },
     {
       "lab": "Alibaba (Qwen)",
@@ -7427,14 +7619,6 @@
       "date": "2026-12-28T13:55:00+00:00",
       "story_id": "8235f43f3675",
       "url": "https://techmeme.com/261228/p15"
-    },
-    {
-      "lab": "xAI",
-      "model": "Grok 4.8",
-      "type": "Language",
-      "date": "2026-12-27T15:11:12+00:00",
-      "story_id": "b6d3dcb7b0d9",
-      "url": "https://livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html"
     },
     {
       "lab": "Epoch AI",
@@ -7966,8 +8150,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 897,
-    "model_releases_this_month": 120,
-    "labs_tracked": 71
+    "stories_this_month": 902,
+    "model_releases_this_month": 122,
+    "labs_tracked": 72
   }
 }
