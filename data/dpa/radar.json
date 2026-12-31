@@ -4585,14 +4585,15 @@
     }
    ],
    "evidence": [
+    "e981affb698f",
     "0d749655317a",
     "e5b9d03c60fe"
    ],
    "ring": "hold",
    "proposed": "",
-   "quadrant": "policy",
+   "quadrant": "tools",
    "capability": "governance",
-   "rationale": "Remains on hold due to telemetry risks involving third-party data transmission and fingerprinting modules, requiring strict audit of desktop AI apps before allowing use with client data.",
+   "rationale": "Remains on hold due to unresolved telemetry and endpoint data collection concerns in desktop AI clients, reinforcing the need for strict internal audits of subprocessors.",
    "updated": "2026-12-31",
    "model": "gemini/gemini-3.5-flash-lite"
   },
@@ -4756,6 +4757,52 @@
    "rationale": "Training-free KV cache compression to 3 bits could help DPA run long-context financial models more efficiently on standard hardware; needs evaluation on DPA-style document tasks.",
    "updated": "2026-12-31",
    "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "chatgpt-mac-app": {
+   "key": "chatgpt-mac-app",
+   "name": "ChatGPT Mac app",
+   "first_seen": "2026-12-31",
+   "history": [
+    {
+     "date": "2026-12-31",
+     "from": "",
+     "to": "hold",
+     "why": "Placed on hold because desktop AI apps may transmit uncommitted files or telemetry unexpectedly, posing risks to client code and proprietary financial data."
+    }
+   ],
+   "evidence": [
+    "339d22ae22fb"
+   ],
+   "ring": "hold",
+   "proposed": "",
+   "quadrant": "tools",
+   "capability": "governance",
+   "rationale": "Placed on hold because desktop AI apps may transmit uncommitted files or telemetry unexpectedly, posing risks to client code and proprietary financial data.",
+   "updated": "2026-12-31",
+   "model": "gemini/gemini-3.5-flash-lite"
+  },
+  "grok-5": {
+   "key": "grok-5",
+   "name": "Grok 5",
+   "first_seen": "2026-12-31",
+   "history": [
+    {
+     "date": "2026-12-31",
+     "from": "",
+     "to": "assess",
+     "why": "Placed in assess to evaluate xAI's new frontier model for internal engineering, coding, and software development workflows on DPA-style tasks."
+    }
+   ],
+   "evidence": [
+    "42a70d63982f"
+   ],
+   "ring": "assess",
+   "proposed": "",
+   "quadrant": "models",
+   "capability": "research",
+   "rationale": "Placed in assess to evaluate xAI's new frontier model for internal engineering, coding, and software development workflows on DPA-style tasks.",
+   "updated": "2026-12-31",
+   "model": "gemini/gemini-3.5-flash-lite"
   }
  },
  "considered": [
@@ -4812,6 +4859,7 @@
   "31089e719fc9",
   "329aa057841b",
   "33459b9ff99a",
+  "339d22ae22fb",
   "342b02683d2c",
   "348713c1d368",
   "34df69ab9cbb",
@@ -4833,6 +4881,7 @@
   "3f1ac81e6e95",
   "3f6a1b00c524",
   "41fb10bb0093",
+  "42a70d63982f",
   "42a733130eca",
   "434be2e7a9b5",
   "459fb45d2a37",
@@ -5011,6 +5060,7 @@
   "e6bc23098b62",
   "e7d20cd75ef8",
   "e973a400d1c7",
+  "e981affb698f",
   "e9e709dd7903",
   "ea45337e78bf",
   "ec16a49b7025",
@@ -5036,41 +5086,40 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2026-12-31T14:21:01+00:00",
+ "updated_at": "2026-12-31T23:20:57+00:00",
  "takeaways": {
-  "written_at": "2026-12-31T14:21:01+00:00",
-  "sig": "artex:hold|claude-code:trial|claude-desktop:hold|claude-fable-5-2:assess|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-ai-consultation-paper:hold|skydive:trial",
-  "headline": "Security guardrails tighten as new financial models and agent tools enter trial",
+  "written_at": "2026-12-31T23:20:57+00:00",
+  "sig": "aikosh-platform:hold|artex:hold|claude-code:trial|claude-desktop:hold|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-ai-consultation-paper:hold|skydive:trial",
+  "headline": "New models and coding tools expand DPA's research and pipeline capabilities while strict data rules demand rigorous tool oversight",
   "items": [
    {
-    "title": "Security and compliance controls",
-    "meaning": "Default data retention, third-party telemetry, cyberattack vectors, and upcoming Indian regulations pose security and compliance risks for DPA's infrastructure and sensitive financial client data.",
-    "use": "Audit API data retention settings, verify desktop tool telemetry, enforce strict access perimeters, and review upcoming MeitY compliance guidelines using internal synthetic documents only.",
+    "title": "Tighten security and compliance controls",
+    "meaning": "Default data retention, endpoint scanning, cyber threats, and MeitY rules require strict security guardrails, policy compliance, and audit protocols across DPA's data pipelines, document extraction, and internal systems.",
+    "use": "Verify API retention settings, audit desktop app permissions, review infrastructure access controls, and ensure public sector data stays on approved secure networks using non-client test files first.",
     "items": [
      "claude-opus-5-6",
+     "claude-desktop",
      "artex",
-     "meity-ai-consultation-paper",
-     "claude-desktop"
+     "meity-ai-consultation-paper"
     ]
    },
    {
-    "title": "Trials for pipelines and automation",
-    "meaning": "Agentic coding tools, probability-scoring models, and desktop control interfaces could accelerate data pipelines, document classification, and agentic workflows for DPA.",
-    "use": "Test Claude Code on a standard pipeline script, run Gemini Decision 2 on document classification samples, and trial Skydive on synthetic portal export tasks.",
+    "title": "Trial agentic coding and automation tools",
+    "meaning": "Agentic coding tools, desktop control interfaces, and probability-scoring models could accelerate engineering pipelines, automate legacy UI workflows, and improve data quality checks and classification.",
+    "use": "Test Claude Code on a standard pipeline script, run Skydive on 10 portal login tasks, and evaluate Gemini Decision 2 on 100 classification samples using public data.",
     "items": [
      "claude-code",
-     "gemini-decision-2",
-     "skydive"
+     "skydive",
+     "gemini-decision-2"
     ]
    },
    {
-    "title": "Evaluating advanced financial models",
-    "meaning": "New frontier models with lower costs and stronger reasoning could improve research, reporting, and complex document extraction workflows.",
-    "use": "Test GPT-6.3 Astra and Fable 5.2 on complex research and financial extraction prompts using public datasets to compare cost and accuracy.",
+    "title": "Assess new frontier models for financial research",
+    "meaning": "Advanced financial reasoning and lower pricing in new frontier models could streamline complex private equity fund document extraction, credit research, and financial reporting workflows.",
+    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and GPT-6.2 Astra on 30 private equity fund reports using synthetic or public datasets to compare accuracy.",
     "items": [
      "gpt-6-3-astra",
-     "gpt-6-2-astra",
-     "claude-fable-5-2"
+     "gpt-6-2-astra"
     ]
    }
   ],
