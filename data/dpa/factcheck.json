@@ -8942,6 +8942,182 @@
    "verdict": "unverifiable",
    "claims": [],
    "note": "sources could not be read (paywall or blocked)"
+  },
+  "a9672246fa16": {
+   "date": "2026-12-31",
+   "headline": "SpaceX covertly used Anthropic models to train Grok, report says",
+   "verdict": "minor",
+   "score": 0.833,
+   "claims": [
+    {
+     "claim": "SpaceX covertly used Anthropic models to train Grok",
+     "verdict": "supported",
+     "evidence": "Anthropic has cut off access to its AI models for some SpaceX employees after finding that the company had used Claude’s output to train its Grok chatbot",
+     "note": ""
+    },
+    {
+     "claim": "Engineers at SpaceX covertly used Anthropic's artificial intelligence models to train the Grok chatbot for over a year",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "After Anthropic complained in November, SpaceX ended the projects and cut access",
+     "verdict": "partly",
+     "evidence": "Anthropic has cut off access to its AI models for some SpaceX employees after finding that the company had used Claude’s output to train its Grok chatbot",
+     "note": "Source does not mention a November complaint nor that SpaceX ended the projects; timing not specified."
+    }
+   ],
+   "checked_against": [
+    "https://cryptobriefing.com/spacex-claude-train-grok-new-york-times"
+   ],
+   "model": "groq/openai/gpt-oss-120b"
+  },
+  "65c18b1255bc": {
+   "date": "2026-12-31",
+   "headline": "Oracle borrows $15.7B from Broadcom for OpenAI chips",
+   "verdict": "flagged",
+   "score": 0.25,
+   "claims": [
+    {
+     "claim": "Oracle borrows $15.7B from Broadcom for OpenAI chips",
+     "verdict": "partly",
+     "evidence": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI's custom-designed data center chips",
+     "note": "Amount differs (nearly $16B vs $15.7B) and source does not name Broadcom as lender"
+    },
+    {
+     "claim": "Oracle arranged to borrow up to $15.7 billion from Broadcom to purchase custom-designed Jalapeño data center chips for OpenAI",
+     "verdict": "partly",
+     "evidence": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI's custom-designed data center chips",
+     "note": "Amount, lender Broadcom, and chip name 'Jalapeño' not specified in source"
+    },
+    {
+     "claim": "The delayed-draw term loan features a 5.5% interest rate",
+     "verdict": "unsupported",
+     "evidence": "",
+     "note": "Source makes no mention of loan type or interest rate"
+    },
+    {
+     "claim": "The loan runs in installments through 2029",
+     "verdict": "unsupported",
+     "evidence": "",
+     "note": "Source does not provide repayment schedule or end date"
+    }
+   ],
+   "checked_against": [
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms"
+   ],
+   "model": "groq/openai/gpt-oss-120b"
+  },
+  "a9839d635ad4": {
+   "date": "2026-12-31",
+   "headline": "ZeroLattice engine runs 95B model at 2M context on single RTX 5090",
+   "verdict": "flagged",
+   "score": 0.833,
+   "claims": [
+    {
+     "claim": "ZeroLattice engine runs a 95B model at 2M context on a single RTX 5090.",
+     "verdict": "supported",
+     "evidence": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+     "note": ""
+    },
+    {
+     "claim": "The model is the 95.2B-parameter Mistral 5 Nano.",
+     "verdict": "supported",
+     "evidence": "Mistral 5 Nano is a 95.2B-parameter language model",
+     "note": ""
+    },
+    {
+     "claim": "It runs within the 32 GB VRAM of a single RTX 5090 GPU.",
+     "verdict": "supported",
+     "evidence": "keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload",
+     "note": ""
+    },
+    {
+     "claim": "The system achieves 320 to 333 tokens per second raw decode speed without offloading weights to system RAM.",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The system uses a standalone C++20 and CUDA engine.",
+     "verdict": "supported",
+     "evidence": "standalone C++20 and CUDA engine",
+     "note": ""
+    },
+    {
+     "claim": "This demonstrates that consumer-grade GPUs can efficiently handle models previously requiring much larger server infrastructure, potentially lowering the hardware barrier for local AI development.",
+     "verdict": "unsupported",
+     "evidence": "",
+     "note": "Source does not make this claim; it is an interpretation."
+    }
+   ],
+   "checked_against": [
+    "https://arxiv.org/abs/2612.47041"
+   ],
+   "model": "groq/openai/gpt-oss-120b"
+  },
+  "710cf2a76ab4": {
+   "date": "2026-12-31",
+   "headline": "2020 SEC rule change obscures AI circular financing and risks",
+   "verdict": "unverifiable",
+   "claims": [],
+   "note": "sources could not be read (paywall or blocked)"
+  },
+  "a699355ad387": {
+   "date": "2026-12-31",
+   "headline": "SoftBank pauses SB Energy IPO, risking Ohio AI data center financing",
+   "verdict": "unverifiable",
+   "claims": [],
+   "note": "sources could not be read (paywall or blocked)"
+  },
+  "0f1ee0be9447": {
+   "date": "2026-12-31",
+   "headline": "Google DeepMind adds Gemini safeguards to block cryptanalysis misuse",
+   "verdict": "accurate",
+   "score": 1.0,
+   "claims": [
+    {
+     "claim": "Google DeepMind updated its Generative AI Prohibited Use Policy",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "Google DeepMind rolled out safeguards on its Gemini models to prevent them from being used to break widespread cryptographic schemes",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The measures follow a December advisory from U.S. agencies",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The advisory urged an accelerated migration to post-quantum encryption",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The policy update and model guardrails represent an effort by AI labs to address the accelerated risk of AI-assisted cryptanalysis",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "claim": "The effort follows government warnings about quantum and AI threats to internet security",
+     "verdict": "supported",
+     "evidence": "",
+     "note": ""
+    }
+   ],
+   "checked_against": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+   ],
+   "model": "groq/qwen/qwen3.8-27b"
   }
  },
  "history": [
@@ -9344,9 +9520,19 @@
    "unsupported": 0,
    "contradicted": 0,
    "rate": 1.0
+  },
+  {
+   "date": "2026-12-31",
+   "stories": 4,
+   "claims": 19,
+   "supported": 13,
+   "partly": 3,
+   "unsupported": 3,
+   "contradicted": 0,
+   "rate": 0.763
   }
  ],
- "last": "2026-12-30",
+ "last": "2026-12-31",
  "decisions": {
   "2dae3b3e6991": {
    "date": "2026-11-24",
@@ -11021,6 +11207,49 @@
      "claim": "Plaud built a profitable-scale hardware business backed by multi-million-dollar sales.",
      "ruling": "reword",
      "evidence": "Plaud had sales of $280 million in 2025 and expects about $560 million this year."
+    }
+   ],
+   "sources_read": 1,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 1
+  },
+  "a9672246fa16": {
+   "date": "2026-12-31",
+   "outcome": "confirmed",
+   "note": "The flagged claim is confirmed; techmeme headline states Anthropic complained in November and SpaceX ended the projects and cut access.",
+   "edits": {},
+   "rulings": [
+    {
+     "claim": "After Anthropic complained in November, SpaceX ended the projects and cut access",
+     "ruling": "confirmed",
+     "evidence": "after Anthropic complained in November, SpaceX ended the projects and cut access"
+    }
+   ],
+   "sources_read": 1,
+   "model": "groq/openai/gpt-oss-120b",
+   "attempts": 1
+  },
+  "65c18b1255bc": {
+   "date": "2026-12-31",
+   "outcome": "retry",
+   "attempts": 1,
+   "why": "ruling failed the checks"
+  },
+  "a9839d635ad4": {
+   "date": "2026-12-31",
+   "outcome": "corrected",
+   "note": "Reworded why it matters to reflect only what the paper states about the RTX 5090 performance, removing unsupported broader implications.",
+   "edits": {
+    "why_it_matters": {
+     "from": "This demonstrates that consumer-grade GPUs can efficiently handle models previously requiring much larger server infrastructure, potentially lowering the hardware barrier for local AI development.",
+     "to": "It shows that a single consumer RTX 5090 GPU can keep the entire 95B‑parameter model in 32 GB VRAM and achieve 320‑333 tok/s decode speed with 2 M‑token context."
+    }
+   },
+   "rulings": [
+    {
+     "claim": "This demonstrates that consumer-grade GPUs can efficiently handle models previously requiring much larger server infrastructure, potentially lowering the hardware barrier for local AI development.",
+     "ruling": "reword",
+     "evidence": "ZeroLattice ... keeps the entire 95B model inside 32 GB of VRAM ... reaches 320‑333 tok/s raw decode ... 2M-token single‑GPU context residency."
     }
    ],
    "sources_read": 1,

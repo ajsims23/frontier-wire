@@ -1,31 +1,32 @@
 {
- "date": "2026-12-30",
- "written_at": "2026-12-30T02:21:22+00:00",
- "headline": "Test Claude Code, evaluate Nvidia models, and secure API data retention settings",
+ "date": "2026-12-31",
+ "written_at": "2026-12-31T02:21:21+00:00",
+ "headline": "Local model trials and strict data controls top our agenda as regulations tighten",
  "calls": [
   {
-   "title": "Test Claude Code for pipeline script development",
-   "text": "Test Claude Code on a standard data pipeline ingestion script and measure the time taken to write, test, and merge code to accelerate pipeline development.",
-   "move": "trial",
-   "story_ids": [
-    "159039f440af"
-   ]
-  },
-  {
-   "title": "Evaluate Nvidia Nemotron for document extraction",
-   "text": "Evaluate Nvidia's Nemotron models on domain-specific document extraction tasks compared to current LLM baselines for alternative extraction backbones.",
+   "title": "Test Nvidia Nemotron for local document extraction",
+   "text": "Evaluate Nvidia's Nemotron models as local backbones for our document extraction and financial research pipelines. Test them against current LLM baselines to determine if open models can handle client data securely on-premise without external APIs.",
    "move": "assess",
    "story_ids": [
     "d259095bd86a"
    ]
   },
   {
-   "title": "Secure API data retention and validate outputs",
-   "text": "Disable data retention in API settings for Claude Opus 5.6 and implement strict output validation to prevent silent data alteration in financial reports.",
+   "title": "Trial validation checks for silent data alterations",
+   "text": "Run extraction and QA pipelines against controlled datasets to check if models silently alter data or drop records. We must catch data-altering tendencies before deploying LLMs for financial reporting and asset manager data deliverables.",
+   "move": "trial",
+   "story_ids": [
+    "8235f43f3675",
+    "2b0eb184a355"
+   ]
+  },
+  {
+   "title": "Enforce strict data residency and API controls",
+   "text": "Verify API data retention settings and ensure Indian public sector client data stays off foreign AI platforms. Restrict workflows to approved secure infrastructure as MeitY and default retention changes dictate.",
    "move": "caution",
    "story_ids": [
-    "51813a995b4b",
-    "8235f43f3675"
+    "baec1a78b4b3",
+    "51813a995b4b"
    ]
   }
  ],
