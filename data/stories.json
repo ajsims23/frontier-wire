@@ -1,6 +1,134 @@
 [
   {
     "explainer": {
+      "what_it_means": "U.S. federal agencies have publicly identified specific cryptographic algorithms that are at risk after artificial intelligence labs discovered underlying mathematical weaknesses. Organizations are urged to immediately protect systems using older methods like DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography, while planning faster transitions for widely used elliptic curve methods.",
+      "terms": [
+        {
+          "term": "Public-key cryptography",
+          "meaning": "Mathematical systems used to secure internet traffic, digital signatures, and remote logins via public and private keys."
+        },
+        {
+          "term": "Post-quantum cryptography (PQC)",
+          "meaning": "Encryption standards designed to remain secure against quantum computer attacks."
+        },
+        {
+          "term": "Elliptic curve cryptography",
+          "meaning": "A type of public-key cryptography based on the algebraic structure of elliptic curves over finite fields."
+        }
+      ],
+      "watch_next": []
+    },
+    "audiences": {
+      "builders": "Developers and engineers using elliptic curve cryptography like P-256 or Ed25519 must accelerate migration to post-quantum cryptography standards.",
+      "business": "Critical infrastructure operators and enterprises relying on legacy algorithms like DSA and deprecated Diffie-Hellman groups face immediate mitigation demands from U.S. agencies.",
+      "investors": "Market focus on cybersecurity shifts toward post-quantum cryptography vendors and migration tools following U.S. agency warnings about AI-driven mathematical vulnerabilities."
+    },
+    "id": "1b3b36b3bf00",
+    "headline": "US agencies name cryptographic methods vulnerable to AI lab discoveries",
+    "summary": "U.S. federal agencies publicly identified cryptographic algorithms vulnerable to mathematical discoveries made by AI labs and urged immediate mitigation for the highest-risk methods. The advisory covers DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and widely used elliptic curve methods like P-256 and Ed25519.",
+    "why_it_matters": "This marks the first time U.S. officials have collectively named specific cryptographic methods threatened by AI-assisted mathematical research, prompting an accelerated push toward post-quantum standards.",
+    "category": "safety",
+    "lab": "",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "cryptography",
+      "AI labs",
+      "NSA",
+      "CISA",
+      "cybersecurity"
+    ],
+    "quotes": [],
+    "score": 9,
+    "url": "https://techmeme.com/261230/p35",
+    "source_id": "auto-techmeme.com",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://cdn.nextgov.com/media/img/cd/2026/12/30/GettyImages_2283773175/open-graph.jpg",
+    "sources": [
+      {
+        "url": "https://techmeme.com/261230/p35",
+        "publisher": "techmeme.com",
+        "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)"
+      },
+      {
+        "url": "https://techmeme.com/261230/p32",
+        "publisher": "techmeme.com",
+        "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)"
+      },
+      {
+        "url": "https://nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028",
+        "publisher": "Nextgov",
+        "title": "US officials detail cryptography most at risk from recent AI labs’ discoveries"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography",
+        "publisher": "Bleeping Computer",
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
+      },
+      {
+        "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries",
+        "publisher": "SiliconANGLE",
+        "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries"
+      },
+      {
+        "url": "https://cryptobriefing.com/us-agencies-flag-dsa-diffie-hellman-vulnerable",
+        "publisher": "Crypto Briefing",
+        "title": "US agencies flag DSA, Diffie-Hellman groups and pairing-based crypto as highly vulnerable"
+      }
+    ],
+    "research": {
+      "steps": 2,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "editor",
+      "trail": [
+        {
+          "do": "search",
+          "q": "US agencies DSA deprecated Diffie Hellman pairing based cryptography AI labs",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "Nextgov",
+          "url": "https://nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028"
+        }
+      ],
+      "note": "Independent reputable outlets including Nextgov/FCW, Bleeping Computer, SiliconANGLE, and Crypto Briefing confirm that US agencies have named specific vulnerable cryptographic algorithms (DSA, depreca",
+      "added": [
+        "Nextgov",
+        "Bleeping Computer",
+        "SiliconANGLE",
+        "Crypto Briefing"
+      ]
+    },
+    "editor": {
+      "priority": true,
+      "why": "NSA and US agencies warn that AI lab findings threaten key cryptographic standards like Ed25519 and P-256.",
+      "dig": true
+    },
+    "published_at": "2026-12-31T00:35:02+00:00",
+    "created_at": "2026-12-31T00:51:15+00:00",
+    "sectors": [
+      "cybersecurity"
+    ],
+    "regions": [
+      "us"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "P-256",
+    "trackers": [
+      "agent-safety"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Two Chinese chip suppliers completed their initial public offerings in Hong Kong, with their share prices more than doubling on their first day of trading. These public debuts concluded the largest year for initial public offerings in Hong Kong since 2010.",
       "terms": [],
       "watch_next": []
@@ -671,6 +799,126 @@
     },
     "cover": "Grok",
     "trackers": [],
+    "photo_local": true
+  },
+  {
+    "explainer": {
+      "what_it_means": "Judges can use AI for research, summarisation and drafting, but they must personally check the AI‑generated content and make the final decision themselves. The AI output is a tool, not a substitute for the judge’s reasoning, ensuring accountability and accuracy.",
+      "terms": [
+        {
+          "term": "Human-in-the-Loop",
+          "meaning": "A requirement that a human reviews and approves AI decisions before they become final."
+        },
+        {
+          "term": "Judge-in-the-Loop",
+          "meaning": "The specific application of Human-in-the-Loop to judges, meaning they must remain the ultimate decision‑maker."
+        },
+        {
+          "term": "AI-assisted judgment",
+          "meaning": "A judgment drafted with help from artificial‑intelligence tools for research or drafting, not a standalone AI decision."
+        }
+      ],
+      "watch_next": [
+        "Implementation of the Supreme Court's Draft Regulations for the Use of Artificial Intelligence in Courts, 2026"
+      ]
+    },
+    "audiences": {
+      "builders": "Developers of legal AI tools must build features that allow judges to easily verify and edit generated content.",
+      "business": "Law firms and corporate litigants need to anticipate that AI‑generated drafts will still require human review, affecting workflow and cost.",
+      "investors": "Investors in legal‑tech startups should note that regulatory emphasis on human oversight may shape product roadmaps and market adoption."
+    },
+    "id": "671d3f733f98",
+    "headline": "Delhi High Court mandates human oversight for AI-assisted judgments",
+    "summary": "The Delhi High Court ruled that judges may use AI tools but must verify outputs, overturning a commercial court order against Akasa Air for relying on AI without independent review. The bench emphasized a mandatory ‘Judge-in-the-Loop’ approach.",
+    "why_it_matters": "It establishes a legal precedent that AI cannot replace judicial reasoning, influencing how courts globally may adopt AI.",
+    "category": "policy",
+    "lab": "Delhi High Court",
+    "model_name": "",
+    "model_type": "",
+    "tags": [],
+    "quotes": [],
+    "score": 7,
+    "url": "https://newindianexpress.com/cities/delhi/2026/Dec/30/judges-cannot-abdicate-responsibility-to-ai-delhi-high-court-mandates-human-oversight-in-judgments",
+    "source_id": "gdelt-india",
+    "desk": "india",
+    "ai_relevance": "core",
+    "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-08%2F7hpcabck%2FANI_20261130085848_o3w72Xv.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "sources": [
+      {
+        "url": "https://newindianexpress.com/cities/delhi/2026/Dec/30/judges-cannot-abdicate-responsibility-to-ai-delhi-high-court-mandates-human-oversight-in-judgments",
+        "publisher": "newindianexpress.com",
+        "title": "Judges cannot abdicate responsibility to AI : Delhi High Court mandates human oversight in judgments"
+      },
+      {
+        "url": "https://indiatvnews.com/news/india/delhi-high-court-lays-down-first-guidelines-on-ai-use-by-judges-stresses-need-for-human-oversight-2026-12-30-1063186",
+        "publisher": "India TV News",
+        "title": "Delhi High Court lays down guidelines on AI use by judges, stresses need for human oversight"
+      },
+      {
+        "url": "https://ndtv.com/delhi-news/delhi-high-court-sets-guidelines-for-ai-use-in-trial-courts-12528778",
+        "publisher": "NDTV",
+        "title": "Delhi High Court Sets Guidelines For AI Use In Trial Courts"
+      },
+      {
+        "url": "https://millenniumpost.in/big-stories/judge-in-the-loop-mandatory-for-ai-assisted-judgments-judges-cannot-abdicate-responsibility-delhi-hc-688902",
+        "publisher": "MillenniumPost",
+        "title": "‘Judge-in-the-loop’ mandatory for AI-assisted judgments, judges cannot abdicate responsibility: Delhi HC"
+      },
+      {
+        "url": "https://theprint.in/india/delhi-hc-sets-ai-use-rules-for-trial-courts-says-judges-must-verify-ai-outputs-themselves/3139952",
+        "publisher": "The Print",
+        "title": "Delhi HC sets AI use rules for trial courts, says judges must verify AI outputs themselves"
+      },
+      {
+        "url": "https://lawbeat.in/news-updates/delhi-hc-sets-aside-akasa-air-decree-ai-use-judgment-1665670",
+        "publisher": "LawBeat",
+        "title": "AI Used To Draft Judgment Without Proper Application Of Mind: Delhi HC Sets Aside ₹1.08 Crore Decree Against Akasa Air"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 1,
+      "decision": "confirmed",
+      "why": "unconfirmed",
+      "trail": [
+        {
+          "do": "search",
+          "q": "Delhi High Court AI judgments human oversight",
+          "found": "8"
+        },
+        {
+          "do": "read",
+          "site": "The Print",
+          "url": "https://theprint.in/india/delhi-hc-sets-ai-use-rules-for-trial-courts-says-judges-must-verify-ai-outputs-themselves/3139952"
+        }
+      ],
+      "note": "Multiple independent media outlets (including India TV News, NDTV, Millennium Post, The Print, and LawBeat) report that the Delhi High Court has issued guidelines mandating human oversight ('judge-in-",
+      "added": [
+        "India TV News",
+        "NDTV",
+        "MillenniumPost",
+        "The Print"
+      ]
+    },
+    "editor": null,
+    "published_at": "2026-12-30T14:30:00+00:00",
+    "created_at": "2026-12-31T00:51:15+00:00",
+    "sectors": [
+      "legal"
+    ],
+    "regions": [
+      "india"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 2,
+      "business": 3,
+      "investors": 1
+    },
+    "cover": "",
+    "trackers": [
+      "ai-regulation"
+    ],
     "photo_local": true
   },
   {

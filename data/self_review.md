@@ -1,52 +1,46 @@
-## Newsroom self-review, 2026-12-30
+## Newsroom self-review, 2026-12-31
 
-Looked at 28 runs over the last 3 days (78 stories written).
+Looked at 28 runs over the last 3 days (81 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **fix source** · `gdelt`: Check and update the GDELT API endpoint or authentication; ensure the query parameters match the current API spec.  
-  _Why:_ gdelt returned nothing in 16 of 28 runs, likely due to API change or endpoint issue.
-- [ ] **remove source** · `gdelt-india`: Temporarily remove gdelt-india from the source list until a reliable feed is restored.  
-  _Why:_ gdelt‑india returned nothing in 21 of 28 runs, providing no value and wasting run slots.
-- [ ] **add source** · `Alibaba (Qwen)`: Add a dedicated source for Qwen/Alibaba AI news (e.g., monitor their blog or RSS feed).  
-  _Why:_ The Alibaba (Qwen) lab produced no stories this week, indicating a coverage gap for major Chinese AI research.
-- [ ] **coverage gap** · `Alibaba (Qwen)`: Create a custom scraper or RSS monitor for Alibaba’s AI announcements and feed it into the pipeline.  
-  _Why:_ No stories were generated from the tracked lab "Alibaba (Qwen)" despite being listed, suggesting under‑coverage.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish from 5 to 4 to capture more borderline‑quality stories while still filtering low‑score content.  
-  _Why:_ 108 stories were dropped for score 4 and 67 for score 3; the current min_score_to_publish is 5, which may be too strict.
+- [ ] **remove source** · `gdelt-india`: Remove gdelt-india source due to poor reliability.  
+  _Why:_ gdelt-india failed to return results in 22 out of 28 runs.
+- [ ] **remove source** · `gdelt`: Remove gdelt source to avoid wasted runs.  
+  _Why:_ gdelt returned nothing in 14 out of 28 runs, indicating high unreliability.
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
+  _Why:_ A large volume of stories (176 with score 4) are being dropped just below the publication threshold of 5, while 48 stories of score 5 were published. Lowering the minimum publication score slightly could increase coverage without sacrificing quality.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
  "runs": 28,
- "stories_written": 78,
+ "stories_written": 81,
  "source_failures": {},
  "sources_returning_nothing": {
-  "gdelt": "16/28 runs",
-  "gdelt-india": "21/28 runs"
+  "gdelt": "14/28 runs",
+  "gdelt-india": "22/28 runs"
  },
  "drop_reasons": {
-  "not AI": 117,
-  "score 4": 108,
-  "score 3": 67,
-  "could not verify yet": 39,
-  "score 5": 33,
-  "duplicate of a11cfe078dc6": 11,
-  "variety": 10,
-  "could not verify yet after a second try": 9
+  "score 4": 176,
+  "not AI": 163,
+  "score 3": 109,
+  "score 5": 48,
+  "could not verify yet": 42,
+  "duplicate of be491138b01d": 24,
+  "score 2": 14,
+  "could not verify yet after a second try": 13
  },
- "tracked_labs_without_stories_this_week": [
-  "Alibaba (Qwen)"
- ],
+ "tracked_labs_without_stories_this_week": [],
  "provider_notes": [
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
+  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
   "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.6-flash: answer cut off; retrying with more room",
   "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
   "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
-  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-  "groq/qwen/qwen3.8-27b: couldn't force a tool call; retrying without forcing",
-  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model"
+  "groq/openai/gpt-oss-120b: garbled tool call",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
+  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,

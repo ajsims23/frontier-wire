@@ -1,69 +1,84 @@
-## Frontier Wire newsroom run — 2026-12-30T21:51:05+00:00
+## Frontier Wire newsroom run — 2026-12-31T00:51:15+00:00
 
-Fetched 2293 items · fresh 36 · judged 22 · kept 3 · **written 2**
-AI: 26 requests, 64,804 tokens this run · 250 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 15,719, trackers 15,628, judge 15,393, plan 4,001, videos 3,891, claims 3,840, tagging 3,618, briefing 2,714
-Editor-in-chief: Google reports a Christmas Day AI model code theft by a hacker, while Anthropic detects and foils similar intrusion attempts.
-  Priorities: Google says AI code for models was stolen by hacker on Christmas Day (Major cybersecurity and model IP security incident involving Google AI source code.); Source: Anthropic detected and foiled attempts to break into its syste (Anthropic reports similar break-in attempts detected and foiled with no data stolen.); SpaceX used Anthropic AI to train Grok (Developments on the SpaceX/Anthropic Grok training controversy.); Meta AI chief apologizes for using a slur at a private event (Follows the Meta AI chief leaked audio / slur controversy storyline.); Lokesh Pushes AI Skills for Every Household (Expands AI skills and policy focus in India.)
-  Thin areas: india, models
-  Dig deeper: Google says AI code for models was stolen by hacker on Christmas Day; Source: Anthropic detected and foiled attempts to break into its syste; SpaceX used Anthropic AI to train Grok
-Research agent: investigated 3 stories with 8 tool calls, confirmed 2
-Daily briefing: 3 themes from 20 stories
-Videos: 7 kept from 7 new · OpenAI ok (12 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 1 new), AI at Meta ok (4 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (10 in feed, 1 new), Hugging Face ok (12 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (11 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 2 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (3 in feed, 0 new)
-Photos: 0 saved, 0 unavailable
-Alerts: 21 events sent: {"subscribers":6,"sent":0,"queued":19}
+Fetched 2303 items · fresh 43 · judged 35 · kept 2 · **written 2**
+AI: 27 requests, 91,140 tokens this run · 27 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: judge 33,309, verify and write 17,071, trackers 10,417, top voices 7,030, videos 4,895, plan 4,612, claims 3,741, briefing 3,737, audit 3,155, tagging 1,912, self-review 1,261
+Editor-in-chief: Cryptographic vulnerabilities from AI lab findings, Google Gemini 4 code theft, and Anthropic's tracking code retreat dominate the landscape.
+  Priorities: US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-ba (NSA and US agencies warn that AI lab findings threaten key cryptographic standards like Ed25519 and P-256.); Gemini 4 AI models from Google had codes stolen over Christmas break , (Google reports code theft for its Gemini 4 AI models over Christmas break.); Anthropic pulls hidden tracking code after user backlash (Anthropic pulls hidden tracking code following user backlash over data privacy.); A US federal judge rejects Google, Meta, and TikTok's bid to block a C (Federal judge rejects tech giants' bid to block California's under-16 addictive features law.); Coinbase says an attacker stole ~$87.5M of its corporate funds on Dece (Coinbase suffers an $87.5M corporate funds theft via a Solana deposit flaw.)
+  Thin areas: models, india
+  Dig deeper: US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-ba; Gemini 4 AI models from Google had codes stolen over Christmas break ,; Anthropic pulls hidden tracking code after user backlash
+Research agent: investigated 2 stories with 5 tool calls, confirmed 2
+Daily briefing: 4 themes from 20 stories
+Videos: 7 kept from 7 new · OpenAI ok (13 in feed, 1 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 1 new), AI at Meta ok (4 in feed, 0 new), Microsoft Research ok (9 in feed, 0 new), NVIDIA ok (10 in feed, 1 new), Hugging Face ok (12 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (11 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 1 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 1 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (14 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (3 in feed, 0 new)
+Top Voices: 2 debates from 43 posts by 9 people (1 removed by checks); 3 portraits, 2 pictures
+Daily self-check: coverage 90% of 10 significant stories; 1 missed, 0 added to this run
+Photos: 2 saved, 0 unavailable
+Alerts: 4 events sent: {"subscribers":6,"sent":0,"queued":15}
 Claims: 482 tracked, 471 open, 0 updated this run
-Trackers: filed 3 stories; updated agent-safety, ai-infrastructure, ai-money
-Model tracker: 81 models, 12 changes today
+Trackers: filed 2 stories; updated ai-regulation, agent-safety
+Model tracker: 81 models, 0 changes today
 Tagged 2 stories by sector, region and deal
-Time: gather 168s, plan 4s, judge 6s, verify and write 32s, videos 3s, tagging 59s, trackers 46s, claims 4s, briefing 3s, stock photos 2s, alerts 3s
+India briefing: 3 themes from 5 stories
+Self-review written (see the newsroom issue)
+Time: gather 75s, audit 10s, plan 3s, judge 99s, verify and write 267s, videos 4s, tagging 13s, trackers 78s, claims 25s, top voices 84s, briefing 3s, self-review 1s, alerts 2s
 
 ### New stories
-- **safety** — [Anthropic blocked hacking attempts similar to Google AI breach](https://techmeme.com/261230/p29)  
-  Anthropic detected and blocked hacking attempts against its systems around the same time Google reported a similar breach. A source stated there is no indication that any data was stolen.  
-  _2 source(s), 0 verified quote(s)_
-- **industry** — [Chinese chipmakers XTX and CVA Innovation surge over 100% in Hong Kong debuts](https://techmeme.com/261230/p30)  
-  Chinese memory chipmaker XTX surged 114% and AI chip designer CVA Innovation gained 110% in their respective Hong Kong market debuts. These listings capped Hong Kong's largest year for initial public offerings since 2010.  
-  _4 source(s), 0 verified quote(s)_
+- **safety** — [US agencies name cryptographic methods vulnerable to AI lab discoveries](https://techmeme.com/261230/p35)  
+  U.S. federal agencies publicly identified cryptographic algorithms vulnerable to mathematical discoveries made by AI labs and urged immediate mitigation for the highest-risk methods. The advisory covers DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and widely used elliptic curve methods like P-256 and Ed25519.  
+  _6 source(s), 0 verified quote(s)_
+- **policy** — [Delhi High Court mandates human oversight for AI-assisted judgments](https://newindianexpress.com/cities/delhi/2026/Dec/30/judges-cannot-abdicate-responsibility-to-ai-delhi-high-court-mandates-human-oversight-in-judgments)  
+  The Delhi High Court ruled that judges may use AI tools but must verify outputs, overturning a commercial court order against Akasa Air for relying on AI without independent review. The bench emphasized a mandatory ‘Judge-in-the-Loop’ approach.  
+  _6 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Animal rights groups leverage drones and AI against farmers — score 4: Peripheral use of drones and AI by activists against farmers; too niche and adjacent.
-- Google says AI code for models was stolen by hacker on Christmas Day — duplicate of be491138b01d
-- Selloff in AI sector leads U . S . stocks lower Wednesday — score 3: Generic market stock update mentioning AI selloff.
-- Hacker steals Google powerful AI code , feds search for attacker — duplicate of be491138b01d
-- Evening briefing : Attack on homeless branded shameful , AI impact on NI business , and bobsleigh gold medallist Co Antrim inspiration – The Irish News — not AI: General evening briefing containing various unrelated items and no substantive AI reporting.
-- Labour board calls out former CRA employee AI use — score 4: Routine labor dispute regarding employee AI use, minor local administrative news.
-- How AI fake news can shape our health system – if we let it — score 4: Opinion piece on health misinformation and AI fake news, offers no new empirical findings or developments.
-- New California laws on booster seats for older kids , social media and AI — duplicate of 7ebc278a309e
-- When it comes to AI in health care , some say the future looks utopian . Others see a darker world — score 3: General commentary on utopian versus dystopian views of healthcare AI without specific news value.
-- Meta AI chief apologizes for using a slur at a private event — duplicate of eb216e1ae2a5
-- EXCLUSIVE : Meet The Sleuths Behind The Great AI Audit Upending Science — score 4: Promotional/teaser style profile about scientific auditing of AI, lacks concrete details on breakthrough research or papers.
-- Prediction : A $5 , 000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best - Case Scenario — score 2: Stock investment prediction and speculation listicle on Anthropic, explicitly flagged as low value.
-- NRG Energy First Bring Your Own Power Gas - Fired Plant to Supply AI Hyperscaler in Texas — duplicate of b348967e963b
-- Claude 5.6 now bans genealogical research? — score 3: Hacker News discussion thread on user complaints about Claude 5.6 content policy restrictions. Too anecdotal and minor compared to major model policy updates.
-- SpaceX used Anthropic AI to train Grok — duplicate of a9672246fa16
-- Shrooms.md – recreational drugs for your agent — score 3: Hacker News community project repository for AI agent tools, lacks significant frontier research or lab backing.
-- CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar — not AI: Crypto transactions enforcement case with no AI relevance.
-- Simon Willison: I've seen both ChatGPT and Claude say things like "what surprised me most was..." and I absolutely hate it — score 2: Trivial commentary on LLM stylistic phrasing.
-- Melanie Mitchell: I wrote something new. aiguide.substack.com/p/recursive-... — score 3: Link to a new Substack post without substantive text provided.
-- Lokesh Pushes AI Skills for Every Household — could not verify yet; will retry next run
+- Gemini 4 AI models from Google had codes stolen over Christmas break , Google says — duplicate of be491138b01d
+- Selloff in AI sector leads U . S . stocks lower Wednesday — score 3: Routine stock market sell-off commentary.
+- Google Gemini 4 code was stolen over Christmas , and one unanswered question decides how much trouble were in — duplicate of be491138b01d
+- Use AI to challenge , not confirm , your investment case — score 3: General advice piece on using AI for investment cases.
+- Rogue agents , data centers , Nvidia : 3 AI stories from 2026 — score 3: Year-end review listicle summarizing 2026 AI themes.
+- PlayStation Can Now Use Your Personal Data to Train AI , and Players Are Finding No Clear Way to Opt Out — duplicate of 6d55451e1168
+- AI has proven to be both blessing and curse — score 2: Generic end-of-year opinion piece reflecting on AI pros and cons without new news or substantive analysis.
+- Yelp Stock Drops 1 . 86 % and Nears Its 12 - Month Low as Weak Restaurant Ads Overshadow Its Fast - Growing AI Bet — score 3: Routine daily stock movement for Yelp driven by advertising revenue, with AI mentioned only as a secondary business effort.
+- Anthropic pulls hidden tracking code after user backlash — duplicate of e973a400d1c7
+- World bids farewell to year of war , AI fears and climate devastation — score 2: Generic year-end news summary mentioning AI alongside broader global headlines, lacking specific AI news.
+- New deepfake laws January 1 2027 : AI image rules and penalties by state — score 5: Summary roundup of upcoming state-level deepfake laws taking effect, lacking novel policy announcements or breakthroughs.
+- Inside Apple 27 . 3 Siri AI power - user shift : Why bulk inbox triage and desktop cleanup matter more than chatbots — score 4: Consumer feature analysis and commentary on Apple Siri email and file management updates.
+- Nobody asked for this AI future — score 5: Opinion essay by Nate Silver on public skepticism toward AI lab visions, representing commentary rather than breaking news.
+- AI cannot replace human wisdom : Sinha — score 3: Routine public remarks by J&K Lt Governor Manoj Sinha emphasizing human wisdom over AI, containing no concrete policy action.
+- Lokesh Pushes AI Skills for Every Household — score 4: General political statements by Andhra Pradesh IT Minister regarding AI skilling, lacking detailed policy commitments or funding programs.
+- Sundar Pichai Among Five Tech Leaders Set for House AI Hearing — duplicate of d129f712adcd
+- AI in 2026 : Reshaping Jobs , Investment and Global Policy — duplicate of d129f712adcd
+- Sundar Pichai , Elon Musk and Sam Altman to Face Congressional Hearing on AI Regulation — duplicate of d129f712adcd
+- Alibaba launches Qwen - Image - 3 . 5 with support for 500 image edits , multilingual text generation — duplicate of 89bdcbb81b25
+- Indian economy resilient amid global uncertainties , but geopolitical , AI risks persist : RBI — score 4: RBI economic report noting general AI risks; too broad and macro-focused for Frontier Wire readers.
+- 7 Best AI Knowledge Management Systems for Insurance Contact Centers - InfotechLead 7 Best AI Knowledge Management Systems for Insurance 2027 — not AI: SEO listicle of knowledge management systems for insurance contact centers.
+- Supreme Court defining year : Menstrual rights , passive euthanasia , SIR & AI — score 3: Supreme Court year-end review mentioning general legal aspects of AI; too broad and non-specific.
+- From Qualcomm to Amazon , thousands of US workers may lose jobs in January 2027 amid AI - driven layoffs — score 4: General layoff roundup citing AI trends; lacks specific original AI news.
+- Canada AI champion Cohere and the race for enterprise AI — score 4: Profile piece on Cohere and enterprise AI race; routine feature rehash.
+- Jamie Dimon Ai Job Loss Advice : JPMorgan Chase CEO Jamie Dimon agrees that AI will eliminate jobs , but says that does not mean people wont have other jobs ; my advice to people is ... — score 4: Routine Jamie Dimon quote on AI and job displacement; standard commentary.
+- Meta AI chief Alexandr Wang apologises after leaked remarks calling humans stupid , says AI could replace workers — duplicate of eb216e1ae2a5
+- Aap deshbhakt ho ...: Rahul Gandhi throws weight behind TGT - PGT protesters in UP amid AI paper row ; targets BJP , RSS — not AI: Political news mentioning a paper exam dispute, not an AI news item.
+- Govt bars sensitive data uploads to unapproved AI platforms , permits indigenous models on secure networks : MeitY — duplicate of baec1a78b4b3
+- Totally Dumb And Wrong : Meta AI Chief Alexandr Wang Apologises Over Offensive Human Intelligence Remark — duplicate of eb216e1ae2a5
+- A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters) — not AI: General tech regulation (California under-16 addictive features law) without a specific AI angle in the source.
+- Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk) — not AI: Crypto exploit (Coinbase Solana deposit flaw) with no AI relevance.
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- Source: Anthropic detected and foiled attempts to break into its syste: confirmed (searched “Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google”; read reuters.com)
-- Lokesh Pushes AI Skills for Every Household: unconfirmed (searched “Lokesh AI skills every household Andhra Pradesh”; searched “Nara Lokesh AI skills household Andhra Pradesh”; searched “"Lokesh" "AI skills" household”)
-- Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Inno: confirmed (searched “XTX CVA Innovation Hong Kong IPO debuts Bloomberg”; read marketscreener.com; read msn.com)
+- US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-ba: confirmed (searched “US agencies DSA deprecated Diffie Hellman pairing based cryptography AI labs”; read nextgov.com)
+- Judges cannot abdicate responsibility to AI : Delhi High Court mandate: confirmed (searched “Delhi High Court AI judgments human oversight”; read theprint.in; read ndtv.com)
 
 </details>
 
 ### Notes
-- 1 kept item(s) carried over to the next run
-- explainers skipped: saving the rest of today's AI budget for news
-- builders skipped: saving the rest of today's AI budget for news
-- top voices skipped: saving the rest of today's AI budget for news
-- self-review skipped: saving the rest of today's AI budget for news
+- dropped non-quote (five U.S. federal agencies): novel findings that pose a risk to some traditional public k…
+- dropped non-quote (the bench): No judgment, order or finding may be reached through algorit…
+- dropped non-quote (the bench): Thus, Judge-in-the-Loop (JITL) is Mandatory.…
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini/gemini-3.6-flash: answer cut off; retrying with more room
 - gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model
+- gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes
+- groq/openai/gpt-oss-120b: per-minute limit hit; trying next model
