@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-31T21:51:05+00:00",
+  "started_at": "2027-01-01T00:51:09+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -21,9 +21,9 @@
     "mistral-news": "ok (0)",
     "hf-models": "ok (55)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (11)",
-    "gdelt": "ok (15)",
-    "hn": "ok (21)",
+    "hf-papers": "ok (10)",
+    "gdelt": "ok (8)",
+    "hn": "ok (24)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -44,200 +44,161 @@
   },
   "dropped": [
     {
-      "title": "When AI Changes A Doctor Mind , Who Follows Up ? - OpEd",
-      "reason": "not AI: General opinion piece on AI in medicine without concrete new developments."
+      "title": "AI dreams take stage at CES exhibit but fears lurk in background",
+      "reason": "score 3: Vague preview/preview teaser about CES AI exhibits without substantive news."
     },
     {
-      "title": "2026 was the year that AI became impossible to ignore",
-      "reason": "not AI: Year-in-review summary of general AI trends."
+      "title": "Ask HN : What explains Anthropic recent string of unpopular decisions ?",
+      "reason": "score 3: Hacker News discussion thread asking about recent Anthropic decisions, speculative rather than news."
     },
     {
-      "title": "Mortgage renewals , AI scams among Canadian top money worries in 2026",
-      "reason": "not AI: General survey on Canadian financial worries including scams."
+      "title": "Op - Ed : Let not be naïve about the Gemini theft : AI is fundamentally insecure",
+      "reason": "score 4: Opinion piece on AI security following the Gemini theft, offering no new facts."
     },
     {
-      "title": "Lenovo accelerates AI , HPC convergence",
-      "reason": "score 5: Vendor marketing and product announcement on AI and HPC convergence from Lenovo."
+      "title": "World bids farewell to year of war , AI fears and climate devastation",
+      "reason": "not AI: General end-of-year review article mentioning AI fears in passing, not an AI news story."
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "reason": "score 2: Duplicate of d92adf5ba91c (River-1-Base release)"
+      "title": "Why AI Will Never Achieve Consciousness",
+      "reason": "score 3: Philosophical opinion piece on AI consciousness, not a novel development or research breakthrough."
     },
     {
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "reason": "score 4: Campaign finance trivia about political donations from Anthropic employees; lacks direct AI policy or safety significance."
+      "title": "Not prepared : B . C . not ready for AI threats , opposition , former MLAs say",
+      "reason": "score 3: Routine political commentary about regional preparedness for AI threats."
     },
     {
-      "title": "Unrequested \"safety\" changes by Claude",
-      "reason": "score 4: Individual user report about unrequested behavior in Claude; too anecdotal."
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "reason": "score 4: Social media observation about model refusal behavior, minor interest."
     },
     {
-      "title": "Maybe We're All a Bit Liable?",
-      "reason": "score 4: Blog post exploring general legal liability issues around AI without breaking new legal ground."
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "reason": "duplicate of 51e430b134ad"
-    },
-    {
-      "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
-      "reason": "score 7: Artificial Analysis benchmark ranking showing Grok 5's position relative to competing frontier models."
-    },
-    {
-      "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
-      "reason": "score 7: Grok 5 beta pricing and availability details for subscribers and testers."
-    },
-    {
-      "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
-      "reason": "score 5: Duplicate of 42a70d63982f (Introducing Grok 5)"
-    },
-    {
-      "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
-      "reason": "duplicate of eb216e1ae2a5"
-    },
-    {
-      "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
-      "reason": "score 7: US government acquires warrant for up to 10% equity in AI air traffic startup Air Space Intelligence following FAA contract."
+      "title": "unkernel",
+      "reason": "not AI: General WebAssembly and Linux kernel project; no AI angle."
     },
     {
       "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+      "reason": "could not verify yet after a second try; dropped"
+    },
+    {
+      "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
       "reason": "could not verify yet; will retry next run"
     },
     {
-      "title": "Musk Says SpaceX Runs 1 . 2 Million Newer Nvidia Chips ; Quarterly Results Give No Count",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "reason": "could not verify yet; will retry next run"
+    },
+    {
+      "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
       "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "42a70d63982f",
-      "headline": "xAI launches Grok 5 in beta for engineering and coding tasks",
-      "category": "models",
-      "summary": "xAI launched Grok 5 in beta as a new frontier model built for coding, engineering, and knowledge work. According to xAI, the model exceeds publicly available models on real-world SpaceX and Tesla engineering benchmarks.",
-      "url": "https://x.ai/news/grok-5",
-      "sources": 3,
-      "quotes": 0
-    },
-    {
-      "id": "4858ea10bd47",
-      "headline": "FCC authorizes Starcloud to deploy 88,000 satellites for orbital data centers",
-      "category": "industry",
-      "summary": "The US Federal Communications Commission approved Nvidia-backed startup Starcloud to deploy up to 88,000 satellites for orbital AI data centers. This follows the FCC's November authorization for SpaceX to deploy up to one million satellites for its own orbital network.",
-      "url": "https://techmeme.com/261231/p19",
-      "sources": 5,
-      "quotes": 1
-    },
-    {
-      "id": "339d22ae22fb",
-      "headline": "ChatGPT Mac app sent uncommitted Git files despite privacy settings",
+      "id": "f0f5e73fa2f2",
+      "headline": "FSF examines legal and licensing questions around LLM-generated code",
       "category": "safety",
-      "summary": "Security company Mooth reported that ChatGPT's Mac desktop app transmitted uncommitted code and untracked Git repository files to OpenAI servers even when users disabled model training and analytics. OpenAI subsequently disabled the feature and deployed a server-side change to discard the data after researchers flagged the behavior.",
-      "url": "https://techmeme.com/261231/p15",
-      "sources": 3,
-      "quotes": 0
-    },
-    {
-      "id": "d92adf5ba91c",
-      "headline": "River AI releases River-1-Base open-weight model with 2.66T parameters",
-      "category": "models",
-      "summary": "River AI has released River-1-Base, an open-weight model featuring 2.66 trillion total parameters, 52.8 billion active parameters, and a 1 million-token context window. A four-person team built the model in approximately 60 days using 2,304 NVIDIA GB300 GPUs at an estimated pretraining cost of $7.5 million.",
-      "url": "https://techmeme.com/261231/p14",
-      "sources": 3,
-      "quotes": 0
-    },
-    {
-      "id": "e981affb698f",
-      "headline": "Anthropic faces class-action lawsuit over Claude Desktop device scanner",
-      "category": "safety",
-      "summary": "Anthropic is facing a proposed class-action lawsuit filed in the U.S. District Court for the Northern District of California alleging it secretly installed an unauthorized scanning program called Umber Finch via Claude Desktop. The lawsuit claims the tool collected hardware and security information from fewer than 10 percent of accounts without user consent.",
-      "url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence",
+      "summary": "The Free Software Foundation's Licensing and Compliance Lab is studying the interaction between free-software licensing and large language models. The organization is running a survey of free-software projects to gather information before issuing its own guidance.",
+      "url": "https://gnu.org/philosophy/tentative-no-llm-code.html",
       "sources": 2,
-      "quotes": 1
+      "quotes": 0
+    },
+    {
+      "id": "8b75178096b7",
+      "headline": "SpaceX launches Grok 5 beta and River AI releases River-1-Base",
+      "category": "voices",
+      "summary": "SpaceX launched a closed beta for Grok 5, a 1.8 trillion parameter model trained on 220,000 NVIDIA GPUs that scores 60 on the Artificial Analysis Intelligence Index. Concurrently, newcomer River AI released River-1-Base, a 2.66 trillion parameter open-weight model built by four people in 60 days.",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "sources": 5,
+      "quotes": 0
+    },
+    {
+      "id": "32e14424f696",
+      "headline": "Google Labs relies on small teams and quick pivots for AI hits",
+      "category": "models",
+      "summary": "Google's experimental unit, Google Labs, uses small teams and quick pivots to develop AI products such as the household assistant CC, Gemini Notebook, and Flow. The unit operates as a low-cost counterweight to Google's massive spending on infrastructure.",
+      "url": "https://techmeme.com/261231/p24",
+      "sources": 3,
+      "quotes": 0
     }
   ],
   "notes": [
-    "ignored made-up duplicate id d92adf5ba91c for 'River-1-Base: 2.66T-parameter open-weight model'",
-    "ignored made-up duplicate id 42a70d63982f for 'SpaceXSI launches Grok 5 beta for coding, engineer'",
+    "dropped non-quote (Josh Woodward): We’re “trying to figure out where we think the world is goin…",
     "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
-    "2 kept item(s) carried over to the next run"
+    "3 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 116.5,
-    "audit": -0.0,
-    "plan": 1.2,
-    "judge": 5.2,
-    "verify and write": 138.0,
-    "videos": 3.2,
-    "tagging": 3.4,
+    "gather": 144.4,
+    "audit": 2.5,
+    "plan": 3.8,
+    "judge": 5.5,
+    "verify and write": 65.1,
+    "videos": 5.9,
+    "tagging": 3.6,
     "explainers": -0.0,
-    "trackers": 197.2,
-    "claims": 9.7,
-    "model tracker": 0.1,
+    "trackers": 3.9,
+    "claims": 4.5,
+    "model tracker": 0.2,
     "weekly": -0.0,
     "builders": -0.0,
-    "top voices": 174.1,
-    "briefing": 1.3,
-    "self-review": 0.0,
-    "photos": 1.4,
-    "stock photos": 0.0,
+    "top voices": -0.0,
+    "briefing": 4.1,
+    "self-review": 3.0,
+    "photos": 0.4,
+    "stock photos": 0.7,
     "daily email": 0.0,
-    "alerts": 5.2
+    "alerts": 3.2
   },
   "ai_tokens_by_stage": {
-    "plan": 3885,
-    "judge": 15277,
-    "verify and write": 39544,
-    "videos": 3902,
-    "tagging": 2391,
-    "trackers": 22058,
-    "claims": 4408,
-    "top voices": 20772,
-    "briefing": 2716
+    "audit": 3246,
+    "plan": 2976,
+    "judge": 9934,
+    "verify and write": 23683,
+    "videos": 4018,
+    "tagging": 1856,
+    "trackers": 5234,
+    "claims": 3990,
+    "briefing": 2847,
+    "self-review": 1312
   },
-  "fetched": 2275,
-  "fresh": 30,
+  "fetched": 2270,
+  "fresh": 16,
+  "audit": "coverage 100% of 8 significant stories; 0 missed, 0 added to this run",
   "plan": {
-    "focus": "xAI launches Grok 5 beta, OpenAI faces Mac app data-leak scrutiny, and Starcloud wins FCC orbital datacenter approval.",
+    "focus": "OpenAI admits a Codex bug leaked local code changes while Anthropic faces intense scrutiny over privacy and security decisions.",
     "priorities": [
-      "Read post : Introducing Grok 5 (xAI releases Grok 5 beta, claiming state-of-the-art results on engineering and coding benchmarks.)",
-      "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code (ChatGPT Mac app sent uncommitted code and Git files to servers despite disabled analytics and training.)",
-      "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satelli (FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers.)",
-      "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an op (River AI, founded by xAI co-founder Igor Babuschkin, releases open-weight model River-1-Base with 2.66T total parameters.)",
-      "Anthropic Slapped With Class Action Lawsuit After It Allegedly Install (Anthropic faces class action lawsuit over unauthorized program installation on user computers.)"
+      "OpenAI says a bug from June caused the Codex app to send local code ch (OpenAI discloses another data leakage bug involving local code changes via Codex.)",
+      "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, mo (Tesla demonstrates autonomous Optimus Gen 3 humanoid robots performing complex physical tasks.)",
+      "How Google Labs, the experimental unit behind Gemini Notebook, Flow, a (Bloomberg profiles Google Labs' rapid prototyping strategy for experimental AI agents and Gemini tools.)",
+      "Please Do Not Install Code Generated by LLMs into GNU Packages (GNU project issues formal warning against installing LLM-generated code in software packages.)",
+      "Grok 5 and River-1-Base (Simon Willison analyzes the release of Grok 5 and River-1-Base.)"
     ],
     "thin_areas": [
-      "models",
-      "research"
+      "research",
+      "models"
     ],
     "searches": [],
     "dig_deeper": [
-      "Read post : Introducing Grok 5",
-      "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code",
-      "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satelli"
+      "OpenAI says a bug from June caused the Codex app to send local code ch",
+      "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, mo",
+      "How Google Labs, the experimental unit behind Gemini Notebook, Flow, a"
     ],
     "mode": "loop",
     "steps": 1,
-    "research_budget": 4,
-    "reasoning": "We focus on major model drops (Grok 5, River-1-Base), critical security issues regarding developer app data leaks (ChatGPT Mac app), and infrastructure shifts (Starcloud's orbital data centers)."
+    "research_budget": 3,
+    "reasoning": "Focusing on major vendor software security disclosures, hardware/robotics breakthroughs, and open-source governance."
   },
-  "judged": 21,
+  "judged": 15,
   "kept": 7,
   "research": {
-    "investigated": 4,
-    "confirmed": 4,
-    "tool_calls": 10
+    "investigated": 3,
+    "confirmed": 3,
+    "tool_calls": 8
   },
   "research_log": [
-    "Read post : Introducing Grok 5: confirmed (searched “xAI Grok 5”; read cryptobriefing.com)",
-    "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satelli: confirmed (searched “FCC Starcloud Nvidia satellites orbital data centers”; read spacenews.com; read geekwire.com)",
-    "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code: confirmed (searched “Mooth ChatGPT Mac app uncommitted code Git repos Clark Holton”; read mooth.ai; read unite.ai)",
-    "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an op: confirmed (searched “Igor Babuschkin River AI River-1-Base”; read cryptobriefing.com)"
-  ],
-  "threads": [
-    "Data center expansion and power infrastructure challenges: FCC authorizes Starcloud to deploy 88,000 satellites for orb",
-    "OpenAI safety interventions and safety case updates: ChatGPT Mac app sent uncommitted Git files despite privacy s",
-    "Claude AI fabricates data and invents rules: Anthropic faces class-action lawsuit over Claude Desktop dev"
+    "Please Do Not Install Code Generated by LLMs into GNU Packages: confirmed (searched “Please Do Not Install Code Generated by LLMs into GNU Packages”; searched “GNU philosophy tentative no llm code”; searched “GNU LLM code guidelines”)",
+    "Grok 5 and River-1-Base: confirmed (searched “Grok 5 SpaceX River 1 Base”; searched “River 1 Base AI model”)",
+    "How Google Labs, the experimental unit behind Gemini Notebook, Flow, a: confirmed (searched “Google Labs Simon Tokumine Bloomberg small teams quick pivots”; searched “Google Labs Bloomberg Simon Tokumine”; read bloomberglaw.com)"
   ],
   "videos": {
     "OpenAI": "ok (13 in feed, 0 new)",
@@ -252,57 +213,30 @@
     "xAI": "ok (1 in feed, 0 new)",
     "Two Minute Papers": "ok (11 in feed, 1 new)",
     "AI Explained": "ok (15 in feed, 0 new)",
-    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 1 new)",
     "Dwarkesh Patel": "ok (15 in feed, 0 new)",
     "No Priors": "ok (6 in feed, 0 new)",
-    "Latent Space": "ok (15 in feed, 1 new)",
+    "Latent Space": "ok (15 in feed, 2 new)",
     "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
     "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (13 in feed, 1 new)",
+    "Big Technology Podcast": "ok (13 in feed, 0 new)",
     "Hard Fork": "ok (2 in feed, 0 new)",
     "The Cognitive Revolution": "ok (9 in feed, 0 new)",
     "Lenny's Podcast": "ok (3 in feed, 0 new)",
     "20VC": "ok (3 in feed, 0 new)"
   },
-  "videos_kept": "8 kept from 8 new",
-  "tagged": 5,
-  "trackers": "filed 6 stories; updated frontier-race, india-ai, copyright, agent-safety",
+  "videos_kept": "9 kept from 9 new",
+  "tagged": 3,
+  "trackers": "filed 1 stories; updated frontier-race",
   "claims": "488 tracked, 477 open, 0 updated this run",
-  "model_tracker": "80 models, 6 changes today",
-  "top_voices_sources": {
-    "tv-mollick": "ok (0)",
-    "tv-lambert": "ok (1)",
-    "tv-swyx": "ok (8)",
-    "tv-dwarkesh": "ok (0)",
-    "tv-raschka": "ok (1)",
-    "tv-karpathy": "ok (0)",
-    "tv-evans": "ok (0)",
-    "x-coverage": "ok (2 of 6 articles, bing)",
-    "hn": "ok (0)"
-  },
-  "top_voices": "3 debates from 46 posts by 9 people (3 removed by checks); 3 portraits, 4 pictures",
+  "model_tracker": "80 models, 2 changes today",
   "briefing": "4 themes from 20 stories",
-  "photos": "5 saved, 0 unavailable",
-  "alerts": "19 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":40}",
-  "ai_requests_run": 36,
-  "ai_tokens_run": 114953,
-  "ai_requests_today": 222,
-  "provider_log": [
-    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model",
-    "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/openai/gpt-oss-120b: request over its 8,000-token limit; retrying with a 1,747-token answer",
-    "groq/openai/gpt-oss-120b: request over its 8,000-token limit; retrying with a 1,200-token answer",
-    "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
-    "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-    "groq/qwen/qwen3.8-27b: request over its 7,000-token limit; retrying with a 2,422-token answer",
-    "groq/qwen/qwen3.8-27b: request over its 7,000-token limit; retrying with a 1,844-token answer",
-    "groq/qwen/qwen3.8-27b: request over its 7,000-token limit; retrying with a 1,266-token answer",
-    "groq/qwen/qwen3.8-27b: request too large for this model; trying next model",
-    "groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing",
-    "groq/openai/gpt-oss-20b: per-minute limit hit; trying next model",
-    "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room"
-  ]
+  "self_review": "17 lines written to data/self_review.md",
+  "photos": "2 saved, 0 unavailable",
+  "stock photos": "1 added",
+  "alerts": "6 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":20}",
+  "ai_requests_run": 26,
+  "ai_tokens_run": 59096,
+  "ai_requests_today": 26,
+  "provider_log": []
 }

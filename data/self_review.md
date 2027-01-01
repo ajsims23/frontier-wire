@@ -1,46 +1,46 @@
-## Newsroom self-review, 2026-12-31
+## Newsroom self-review, 2027-01-01
 
-Looked at 28 runs over the last 3 days (81 stories written).
+Looked at 27 runs over the last 3 days (78 stories written).
 Tick the suggestions you want applied; nothing changes until a person approves it.
 
-- [ ] **remove source** · `gdelt-india`: Remove gdelt-india source due to poor reliability.  
-  _Why:_ gdelt-india failed to return results in 22 out of 28 runs.
-- [ ] **remove source** · `gdelt`: Remove gdelt source to avoid wasted runs.  
-  _Why:_ gdelt returned nothing in 14 out of 28 runs, indicating high unreliability.
-- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4.  
-  _Why:_ A large volume of stories (176 with score 4) are being dropped just below the publication threshold of 5, while 48 stories of score 5 were published. Lowering the minimum publication score slightly could increase coverage without sacrificing quality.
+- [ ] **remove source** · `gdelt-india`: Remove gdelt-india source  
+  _Why:_ Returns nothing in 22 out of 27 runs, indicating a dead or unproductive feed.
+- [ ] **remove source** · `mistral-news`: Remove mistral-news source  
+  _Why:_ Returns nothing in 13 out of 27 runs.
+- [ ] **tune** · `min_score_to_publish_1_to_10`: Lower min_score_to_publish_1_to_10 from 5 to 4 to increase published stories.  
+  _Why:_ 186 candidate stories were dropped with a score of 4, just below the current publish threshold of 5, indicating potential high-quality content being missed.
 
 <details><summary>Statistics the agent reviewed</summary>
 
 ```json
 {
- "runs": 28,
- "stories_written": 81,
+ "runs": 27,
+ "stories_written": 78,
  "source_failures": {},
  "sources_returning_nothing": {
-  "gdelt": "14/28 runs",
-  "gdelt-india": "22/28 runs"
+  "gdelt-india": "22/27 runs",
+  "mistral-news": "13/27 runs"
  },
  "drop_reasons": {
-  "score 4": 176,
-  "not AI": 163,
-  "score 3": 109,
-  "score 5": 48,
-  "could not verify yet": 42,
-  "duplicate of be491138b01d": 24,
-  "score 2": 14,
-  "could not verify yet after a second try": 13
+  "score 4": 186,
+  "not AI": 174,
+  "score 3": 145,
+  "score 5": 56,
+  "could not verify yet": 40,
+  "duplicate of be491138b01d": 25,
+  "score 2": 15,
+  "duplicate of e973a400d1c7": 14
  },
  "tracked_labs_without_stories_this_week": [],
  "provider_notes": [
   "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-  "groq/openai/gpt-oss-120b: per-minute limit hit; trying next model",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini: unreachable or too slow (ReadTimeout); resting it for 2 minutes",
-  "groq/openai/gpt-oss-120b: couldn't force a tool call; retrying without forcing",
-  "groq/openai/gpt-oss-120b: garbled tool call",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model",
-  "gemini/gemini-3.5-flash-lite: 503 (server busy); trying next model"
+  "groq/qwen/qwen3.8-27b: request over its 7,000-token limit; retrying with a 2,422-token answer",
+  "groq/qwen/qwen3.8-27b: request over its 7,000-token limit; retrying with a 1,844-token answer",
+  "groq/qwen/qwen3.8-27b: request over its 7,000-token limit; retrying with a 1,266-token answer",
+  "groq/qwen/qwen3.8-27b: request too large for this model; trying next model",
+  "groq/openai/gpt-oss-20b: couldn't force a tool call; retrying without forcing",
+  "groq/openai/gpt-oss-20b: per-minute limit hit; trying next model",
+  "nvidia/nvidia/nemotron-3-ultra-550b-a55b: answer cut off; retrying with more room"
  ],
  "current_settings": {
   "min_score_to_publish_1_to_10": 5,
