@@ -1,5 +1,5 @@
 {
-  "started_at": "2027-01-01T00:51:09+00:00",
+  "started_at": "2027-01-01T03:51:04+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -22,7 +22,7 @@
     "hf-models": "ok (55)",
     "arxiv": "ok (40)",
     "hf-papers": "ok (10)",
-    "gdelt": "ok (8)",
+    "gdelt": "ok (0) via Bing News (GDELT unavailable)",
     "hn": "ok (24)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
@@ -44,199 +44,334 @@
   },
   "dropped": [
     {
-      "title": "AI dreams take stage at CES exhibit but fears lurk in background",
-      "reason": "score 3: Vague preview/preview teaser about CES AI exhibits without substantive news."
+      "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
+      "reason": "score 3: Standard arXiv theoretical machine learning preprint on generative diffusion models."
     },
     {
-      "title": "Ask HN : What explains Anthropic recent string of unpopular decisions ?",
-      "reason": "score 3: Hacker News discussion thread asking about recent Anthropic decisions, speculative rather than news."
+      "title": "Cross-modal drifting",
+      "reason": "score 3: Standard theoretical machine learning arXiv preprint on conditional distributions."
     },
     {
-      "title": "Op - Ed : Let not be naïve about the Gemini theft : AI is fundamentally insecure",
-      "reason": "score 4: Opinion piece on AI security following the Gemini theft, offering no new facts."
+      "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "reason": "score 3: Academic preprint on evaluating time series foundation models."
     },
     {
-      "title": "World bids farewell to year of war , AI fears and climate devastation",
-      "reason": "not AI: General end-of-year review article mentioning AI fears in passing, not an AI news story."
+      "title": "CHAT: Automated, constrained and hard-label attacks on tabular models",
+      "reason": "score 3: Academic preprint on adversarial robustness and attacks on tabular models."
     },
     {
-      "title": "Why AI Will Never Achieve Consciousness",
-      "reason": "score 3: Philosophical opinion piece on AI consciousness, not a novel development or research breakthrough."
+      "title": "Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks",
+      "reason": "score 3: Academic preprint on Bayesian network approximations."
     },
     {
-      "title": "Not prepared : B . C . not ready for AI threats , opposition , former MLAs say",
-      "reason": "score 3: Routine political commentary about regional preparedness for AI threats."
+      "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels",
+      "reason": "score 3: Domain-specific medical imaging dataset paper."
     },
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "reason": "score 4: Social media observation about model refusal behavior, minor interest."
+      "title": "ReCarve: Exact Unlearning When Shards Are Carved from the Data",
+      "reason": "score 4: Academic machine unlearning research paper."
     },
     {
-      "title": "unkernel",
-      "reason": "not AI: General WebAssembly and Linux kernel project; no AI angle."
+      "title": "Gaussian approximation for covariance-mixture posteriors",
+      "reason": "score 3: Theoretical statistics preprint on Gaussian approximations."
     },
     {
-      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
-      "reason": "could not verify yet after a second try; dropped"
+      "title": "How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve",
+      "reason": "score 4: Incremental research paper on error bounds and learning curves."
     },
     {
-      "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
-      "reason": "could not verify yet; will retry next run"
+      "title": "Cache Complete Cone Prefill for Local-Attention Decoders",
+      "reason": "score 4: Incremental acceleration method for local-attention decoders."
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "reason": "could not verify yet; will retry next run"
+      "title": "Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems",
+      "reason": "score 3: Survey paper on reproducibility in building energy systems machine learning."
     },
     {
-      "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
-      "reason": "could not verify yet; will retry next run"
+      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+      "reason": "score 5: Academic benchmark paper on long-horizon cyber attacks on agent systems."
+    },
+    {
+      "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+      "reason": "score 4: Incremental wireless tracking research paper using world models."
+    },
+    {
+      "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+      "reason": "score 4: Academic paper on conversational memory pruning and retrieval."
+    },
+    {
+      "title": "$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit",
+      "reason": "score 4: Theoretical machine learning paper on maximal update parametrization for standard attention."
+    },
+    {
+      "title": "Information Required to Preserve Past Learning",
+      "reason": "score 4: Theoretical paper on continual learning and historical information preservation."
+    },
+    {
+      "title": "E-CONAN Framework for Evaluating Textual Generative Models",
+      "reason": "score 4: Academic evaluation framework paper for textual generative models."
+    },
+    {
+      "title": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
+      "reason": "score 5: Empirical study on reasoning denial-of-service defenses for large reasoning models."
+    },
+    {
+      "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
+      "reason": "score 4: Routine application of machine learning methods to oncology."
+    },
+    {
+      "title": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+      "reason": "score 5: Incremental research paper on LLM fingerprinting methods."
+    },
+    {
+      "title": "Does Each Fine-Tuning Run Need Its Own Data Selection Strategy?",
+      "reason": "score 4: Incremental research paper on fine-tuning data selection strategies."
+    },
+    {
+      "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+      "reason": "score 4: Incremental research paper on 3D LMM grounding and counterfactual evaluation."
+    },
+    {
+      "title": "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense",
+      "reason": "score 4: Incremental research paper exploring LLMs writing heuristic programs for time series forecasting."
+    },
+    {
+      "title": "SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models",
+      "reason": "score 4: Incremental research paper on self-verification of radiology reports."
+    },
+    {
+      "title": "AQSpike: Efficient FPGA Hardware Generation for Spiking Neural Networks",
+      "reason": "score 4: Hardware/FPGA optimization research paper for spiking neural networks."
+    },
+    {
+      "title": "A Foundation Model for Two-Sample Testing",
+      "reason": "score 4: Theoretical statistics research paper on foundation models for two-sample testing."
+    },
+    {
+      "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+      "reason": "score 4: Incremental research paper on cost-effective agents via harness self-evolution."
+    },
+    {
+      "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+      "reason": "score 3: Routine arXiv paper on wireless receivers."
+    },
+    {
+      "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+      "reason": "score 4: Incremental arXiv paper on autonomous research problem solving."
+    },
+    {
+      "title": "From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources",
+      "reason": "score 3: Specialized research paper on JEPA latent distance geometry."
+    },
+    {
+      "title": "Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models",
+      "reason": "score 3: Niche arXiv paper on fault diagnosis step-level evaluation."
+    },
+    {
+      "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+      "reason": "score 4: Academic paper on hierarchical recurrent thinking for autonomous research."
+    },
+    {
+      "title": "Teaching LLMs to Know What They Don't Know Before They Try",
+      "reason": "score 4: Academic paper on confidence calibration in LLMs."
+    },
+    {
+      "title": "Asymptotically Optimal Gaussian Bandits with Adaptive Corruption",
+      "reason": "not AI: Theoretical math/bandits paper without direct AI focus."
+    },
+    {
+      "title": "Rather Than Enforcing Gaussianity, Optimize Noise with Muon",
+      "reason": "score 4: Paper discussing noise optimization for diffusion/flow models."
+    },
+    {
+      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+      "reason": "score 4: Academic benchmark paper on multi-agent LLM trust boundaries and over-refusal."
+    },
+    {
+      "title": "GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics",
+      "reason": "score 4: Academic paper on autoregressive flows for molecular dynamics."
+    },
+    {
+      "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+      "reason": "score 5: Incremental benchmark paper on full-duplex voice agents; does not reach the threshold for major research breakthroughs."
+    },
+    {
+      "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing",
+      "reason": "score 5: Interesting safety study on fine-tuned model behaviors, but a bit academic and niche for our general readers."
+    },
+    {
+      "title": "AI isn't out of control. Its CEOs are",
+      "reason": "score 4: General opinion piece on AI leadership and culture; lacks hard news or substantive commentary on technical/policy developments."
+    },
+    {
+      "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
+      "reason": "not AI: Corporate filing news for a commute solutions provider, lacking any significant AI angle."
+    },
+    {
+      "title": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+      "reason": "score 4: Broad macroeconomic outlook for India's startup ecosystem and digital economy in 2027, too general."
+    },
+    {
+      "title": "MediaNama in December 2026: the top 20 stories",
+      "reason": "not AI: Year-end round-up listicle of a media outlet's top stories."
+    },
+    {
+      "title": "India favours platform-led child safety over blanket social media ban; proposes algorithm transparency, tighter safeguards",
+      "reason": "not AI: General social media safety regulations and platform rules, not specifically about artificial intelligence algorithms or models."
+    },
+    {
+      "title": "Quoting Ben Collins",
+      "reason": "not AI: General New Year resolution post by Simon Willison with no specific AI development news."
     }
   ],
   "written": [
     {
-      "id": "f0f5e73fa2f2",
-      "headline": "FSF examines legal and licensing questions around LLM-generated code",
-      "category": "safety",
-      "summary": "The Free Software Foundation's Licensing and Compliance Lab is studying the interaction between free-software licensing and large language models. The organization is running a survey of free-software projects to gather information before issuing its own guidance.",
-      "url": "https://gnu.org/philosophy/tentative-no-llm-code.html",
-      "sources": 2,
+      "id": "6a1ecda269e9",
+      "headline": "Startup uses AI to scan million scientific papers for fake data",
+      "category": "research",
+      "summary": "Startup Blacklight Science used artificial intelligence and conventional programming to scan over a million research papers, flagging 500 papers that appear to contain computer-generated random numbers instead of actual measurements. None of the findings have been independently verified, leaving it unclear whether the cases involve honest mistakes, carelessness, or deliberate fraud.",
+      "url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "sources": 3,
+      "quotes": 1
+    },
+    {
+      "id": "d810b620ef7d",
+      "headline": "AI accord signatories hire outside auditors and set safety deadlines",
+      "category": "policy",
+      "summary": "Six major AI companies have hired independent firms and designated internal assurance teams to monitor AI safety as part of the White House's voluntary AI accord. Director of National Intelligence Jay Clayton announced the measures, which follow deadlines set by the administration's Super Intelligence Force.",
+      "url": "https://techmeme.com/261231/p25",
+      "sources": 3,
       "quotes": 0
     },
     {
-      "id": "8b75178096b7",
-      "headline": "SpaceX launches Grok 5 beta and River AI releases River-1-Base",
-      "category": "voices",
-      "summary": "SpaceX launched a closed beta for Grok 5, a 1.8 trillion parameter model trained on 220,000 NVIDIA GPUs that scores 60 on the Artificial Analysis Intelligence Index. Concurrently, newcomer River AI released River-1-Base, a 2.66 trillion parameter open-weight model built by four people in 60 days.",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-      "sources": 5,
+      "id": "093388bc1449",
+      "headline": "AlphaBelief AI defeats top professionals at multiplayer poker",
+      "category": "research",
+      "summary": "Researchers introduced AlphaBelief, an artificial intelligence that defeated top-100 professionals at multiplayer poker across varying stack sizes and rule variants. Over 12,000 hands, professionals playing against five AlphaBelief copies lost an estimated $97 \\pm 38$ milli-big-blinds per hand.",
+      "url": "https://arxiv.org/abs/2612.50198",
+      "sources": 1,
       "quotes": 0
     },
     {
-      "id": "32e14424f696",
-      "headline": "Google Labs relies on small teams and quick pivots for AI hits",
-      "category": "models",
-      "summary": "Google's experimental unit, Google Labs, uses small teams and quick pivots to develop AI products such as the household assistant CC, Gemini Notebook, and Flow. The unit operates as a low-cost counterweight to Google's massive spending on infrastructure.",
-      "url": "https://techmeme.com/261231/p24",
+      "id": "67be22a062e3",
+      "headline": "Tesla unveils Optimus Gen 3 humanoid robots in autonomous demonstration videos",
+      "category": "industry",
+      "summary": "Tesla released videos showcasing its new Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries. The company stated that the robots operated fully autonomously using onboard cameras and AI compute without human teleoperation.",
+      "url": "https://techmeme.com/261231/p23",
       "sources": 3,
       "quotes": 0
     }
   ],
   "notes": [
-    "dropped non-quote (Josh Woodward): We’re “trying to figure out where we think the world is goin…",
-    "GDELT unavailable: GDELT paused for this run after repeated rate-limiting",
-    "3 kept item(s) carried over to the next run"
+    "dropped unverifiable quote (Derik Kauffman): In theory, someone could have done this years ago, But it wo…"
   ],
   "mode": "full",
   "timings": {
-    "gather": 144.4,
-    "audit": 2.5,
-    "plan": 3.8,
-    "judge": 5.5,
-    "verify and write": 65.1,
-    "videos": 5.9,
-    "tagging": 3.6,
-    "explainers": -0.0,
-    "trackers": 3.9,
-    "claims": 4.5,
-    "model tracker": 0.2,
-    "weekly": -0.0,
-    "builders": -0.0,
-    "top voices": -0.0,
-    "briefing": 4.1,
-    "self-review": 3.0,
-    "photos": 0.4,
-    "stock photos": 0.7,
-    "daily email": 0.0,
-    "alerts": 3.2
+    "gather": 102.2,
+    "audit": 0.0,
+    "plan": 1.7,
+    "judge": 12.4,
+    "verify and write": 78.7,
+    "videos": 4.8,
+    "tagging": 9.8,
+    "explainers": 0.0,
+    "trackers": 4.7,
+    "claims": 22.7,
+    "model tracker": 0.1,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 2.0,
+    "self-review": 0.0,
+    "photos": 0.8,
+    "stock photos": -0.0,
+    "daily email": -0.0,
+    "alerts": 7.4
   },
   "ai_tokens_by_stage": {
-    "audit": 3246,
-    "plan": 2976,
-    "judge": 9934,
-    "verify and write": 23683,
-    "videos": 4018,
-    "tagging": 1856,
-    "trackers": 5234,
-    "claims": 3990,
-    "briefing": 2847,
-    "self-review": 1312
+    "plan": 4884,
+    "judge": 28457,
+    "verify and write": 22887,
+    "videos": 2846,
+    "tagging": 2023,
+    "trackers": 14022,
+    "claims": 4144,
+    "briefing": 2789
   },
-  "fetched": 2270,
-  "fresh": 16,
-  "audit": "coverage 100% of 8 significant stories; 0 missed, 0 added to this run",
+  "fetched": 2262,
+  "fresh": 49,
   "plan": {
-    "focus": "OpenAI admits a Codex bug leaked local code changes while Anthropic faces intense scrutiny over privacy and security decisions.",
+    "focus": "Navigating AI governance shifts, platform accountability, and research integrity amid massive infrastructure expansion and regulatory scrutiny.",
     "priorities": [
-      "OpenAI says a bug from June caused the Codex app to send local code ch (OpenAI discloses another data leakage bug involving local code changes via Codex.)",
-      "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, mo (Tesla demonstrates autonomous Optimus Gen 3 humanoid robots performing complex physical tasks.)",
-      "How Google Labs, the experimental unit behind Gemini Notebook, Flow, a (Bloomberg profiles Google Labs' rapid prototyping strategy for experimental AI agents and Gemini tools.)",
-      "Please Do Not Install Code Generated by LLMs into GNU Packages (GNU project issues formal warning against installing LLM-generated code in software packages.)",
-      "Grok 5 and River-1-Base (Simon Willison analyzes the release of Grok 5 and River-1-Base.)"
+      "DNI Jay Clayton says the signatories of the White House's AI accord ha (Semafor report on DNI Jay Clayton detailing white house AI accord monitoring.)",
+      "India favours platform-led child safety over blanket social media ban; (Mint report on India's approach to child safety and algorithm transparency.)",
+      "Honest errors or fraud? AI audits of scientific papers raise host of q (Science magazine piece on AI audits of scientific papers and honest errors versus fraud.)"
     ],
     "thin_areas": [
-      "research",
-      "models"
+      "india",
+      "research"
     ],
     "searches": [],
     "dig_deeper": [
-      "OpenAI says a bug from June caused the Codex app to send local code ch",
-      "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, mo",
-      "How Google Labs, the experimental unit behind Gemini Notebook, Flow, a"
+      "DNI Jay Clayton says the signatories of the White House's AI accord ha",
+      "India favours platform-led child safety over blanket social media ban;",
+      "Honest errors or fraud? AI audits of scientific papers raise host of q"
     ],
     "mode": "loop",
     "steps": 1,
     "research_budget": 3,
-    "reasoning": "Focusing on major vendor software security disclosures, hardware/robotics breakthroughs, and open-source governance."
+    "reasoning": "Focusing on major policy updates, regulatory shifts in India, and the integrity of AI research audits to balance our coverage across policy, india, and research."
   },
-  "judged": 15,
-  "kept": 7,
+  "judged": 49,
+  "kept": 4,
   "research": {
     "investigated": 3,
     "confirmed": 3,
     "tool_calls": 8
   },
   "research_log": [
-    "Please Do Not Install Code Generated by LLMs into GNU Packages: confirmed (searched “Please Do Not Install Code Generated by LLMs into GNU Packages”; searched “GNU philosophy tentative no llm code”; searched “GNU LLM code guidelines”)",
-    "Grok 5 and River-1-Base: confirmed (searched “Grok 5 SpaceX River 1 Base”; searched “River 1 Base AI model”)",
-    "How Google Labs, the experimental unit behind Gemini Notebook, Flow, a: confirmed (searched “Google Labs Simon Tokumine Bloomberg small teams quick pivots”; searched “Google Labs Bloomberg Simon Tokumine”; read bloomberglaw.com)"
+    "Honest errors or fraud? AI audits of scientific papers raise host of q: confirmed (searched “Honest errors or fraud AI audits of scientific papers raise host of questions”; read statnews.com; searched “Honest errors or fraud AI audits scientific papers”)",
+    "DNI Jay Clayton says the signatories of the White House's AI accord ha: confirmed (searched “Jay Clayton White House AI accord independent firms Ashley Gold Semafor”; read yahoo.com; searched “Jay Clayton AI accord independent firms safety Semafor Ashley Gold”)",
+    "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, mo: confirmed (searched “Tesla Optimus Gen 3 soccer sofa groceries John Koetsier Forbes”; read yahoo.com)"
+  ],
+  "threads": [
+    "White House AI task force and safety standards institute: AI accord signatories hire outside auditors and set safety d"
   ],
   "videos": {
-    "OpenAI": "ok (13 in feed, 0 new)",
-    "Anthropic": "ok (11 in feed, 0 new)",
-    "Google DeepMind": "ok (13 in feed, 0 new)",
-    "Google for Developers": "ok (12 in feed, 2 new)",
-    "AI at Meta": "ok (4 in feed, 0 new)",
-    "Microsoft Research": "ok (9 in feed, 0 new)",
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google DeepMind": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "NVIDIA": "ok (10 in feed, 2 new)",
-    "Hugging Face": "ok (12 in feed, 1 new)",
-    "Mistral AI": "ok (0 in feed, 0 new)",
-    "xAI": "ok (1 in feed, 0 new)",
-    "Two Minute Papers": "ok (11 in feed, 1 new)",
-    "AI Explained": "ok (15 in feed, 0 new)",
-    "Lex Fridman": "ok (15 in feed, 1 new)",
-    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
-    "No Priors": "ok (6 in feed, 0 new)",
-    "Latent Space": "ok (15 in feed, 2 new)",
-    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Mistral AI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Two Minute Papers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (13 in feed, 0 new)",
-    "Hard Fork": "ok (2 in feed, 0 new)",
-    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
-    "Lenny's Podcast": "ok (3 in feed, 0 new)",
-    "20VC": "ok (3 in feed, 0 new)"
+    "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
   },
-  "videos_kept": "9 kept from 9 new",
-  "tagged": 3,
-  "trackers": "filed 1 stories; updated frontier-race",
-  "claims": "488 tracked, 477 open, 0 updated this run",
-  "model_tracker": "80 models, 2 changes today",
+  "videos_kept": "2 kept from 2 new",
+  "tagged": 4,
+  "trackers": "filed 3 stories; updated frontier-race, ai-regulation, copyright",
+  "claims": "491 tracked, 480 open, 0 updated this run",
+  "model_tracker": "80 models, 4 changes today",
   "briefing": "4 themes from 20 stories",
-  "self_review": "17 lines written to data/self_review.md",
-  "photos": "2 saved, 0 unavailable",
-  "stock photos": "1 added",
-  "alerts": "6 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":20}",
-  "ai_requests_run": 26,
-  "ai_tokens_run": 59096,
-  "ai_requests_today": 26,
+  "photos": "4 saved, 0 unavailable",
+  "alerts": "11 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":31}",
+  "ai_requests_run": 30,
+  "ai_tokens_run": 82052,
+  "ai_requests_today": 56,
   "provider_log": []
 }
