@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:51:23+00:00",
+  "updated_at": "2027-01-01T16:10:41+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "Adani Group is investing heavily in nuclear power and AI data centres to supply clean energy and computing power for artificial intelligence. The group plans to build large nuclear capacity and data centres in India while expanding into AI services and hardware partnerships.",
@@ -133,6 +133,92 @@
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Mistral has released Keyrings, a watermarking method, and TextOrca, its accompanying detector, designed to identify AI-generated text without distorting model outputs. The system works with speculative decoding and is available in Mistral products alongside C2PA metadata.",
+        "terms": [
+          {
+            "term": "distortion-free watermark",
+            "meaning": "A method for watermarking text from language models without altering token probability distributions."
+          },
+          {
+            "term": "conservative p-value",
+            "meaning": "A statistical test used in detection to evaluate significance without calibration."
+          },
+          {
+            "term": "speculative decoding",
+            "meaning": "A technique that speeds up text generation by generating multiple tokens in parallel."
+          }
+        ],
+        "watch_next": []
+      },
+      "benchmarks": [
+        {
+          "model": "Keyrings",
+          "benchmark": "detection rate on ML4 at 256 tokens and FPR 0.1%",
+          "score": "91–95%"
+        }
+      ],
+      "audiences": {
+        "builders": "Builders can use Keyrings for watermarking and TextOrca for detection, supported under speculative decoding.",
+        "business": "Businesses can comply with regulations like the EU AI Act using Mistral's output marking and metadata features.",
+        "investors": "Mistral is integrating generative output marking and detection tools into its products and inference layer."
+      },
+      "id": "feefa8d8203e",
+      "headline": "Mistral releases Keyrings watermarking and TextOrca detector",
+      "summary": "Mistral introduced Keyrings, a diversity-preserving, distortion-free watermarking method, and TextOrca, its accompanying detector. The system achieves 91–95% detection rates at 0.1% false positive rate while supporting speculative decoding.",
+      "why_it_matters": "The combination of distortion-free watermarking and C2PA metadata enables verifiable content provenance to meet regulatory standards like the EU AI Act without sacrificing serving efficiency.",
+      "category": "models",
+      "lab": "Mistral AI",
+      "model_name": "",
+      "model_type": "",
+      "tags": [
+        "watermarking",
+        "speculative decoding",
+        "Mistral",
+        "content authenticity"
+      ],
+      "quotes": [],
+      "score": 7,
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "source_id": "mistral",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+          "publisher": "Mistral AI",
+          "title": "Research Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding December 2, 2026 By Mistral"
+        },
+        {
+          "url": "https://mistral.ai/news/content-authenticity",
+          "publisher": "Mistral AI",
+          "title": "Engineering Content authenticity and detection tools for generative AI transparency December 2, 2026 By Mistral"
+        }
+      ],
+      "research": null,
+      "editor": null,
+      "published_at": "2027-01-01T16:10:41+00:00",
+      "created_at": "2027-01-01T16:10:41+00:00",
+      "breaking": true,
+      "thread": "t-cda2d65a1e54",
+      "sectors": [],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "91–95%",
+      "trackers": [
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "Karen Hao's book examines the history, transition, and broader impacts of OpenAI and its leadership under Sam Altman. It looks beyond the corporate narrative to consider environmental and labor consequences.",
@@ -6641,91 +6727,6 @@
         "ai-infrastructure"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "Microsoft AI CEO Mustafa Suleyman outlined 15 predictions for AI by 2027, including artificial intelligence surpassing human intelligence and the automation of computer-based tasks for roles like lawyers and accountants. He also raised concerns about autonomous systems and called for regulations on recursive self-improvement.",
-        "terms": [
-          {
-            "term": "Recursive self-improvement (RSI)",
-            "meaning": "AI systems that can improve their own intelligence with limited or no human intervention."
-          },
-          {
-            "term": "Self-sustaining agents (SSAs)",
-            "meaning": "Agents that could potentially run entire companies and generate revenue independently."
-          }
-        ],
-        "watch_next": []
-      },
-      "audiences": {
-        "builders": "Microsoft AI CEO Mustafa Suleyman predicts recursive self-improvement and autonomous AI agents will shape the technology landscape by 2027.",
-        "business": "White-collar job automation and the deployment of over 100,000 humanoid robots, primarily manufactured in China, are projected by 2027.",
-        "investors": "Frontier labs are expected to pull ahead with 100x more compute, while open-weight models may fall behind."
-      },
-      "id": "91ace14407ad",
-      "headline": "Microsoft AI CEO Mustafa Suleyman shares 15 AI predictions for 2027",
-      "summary": "Microsoft AI CEO Mustafa Suleyman published 15 predictions for AI in 2027, warning that AI could surpass human intelligence by the end of 2027. His forecasts cover recursive self-improvement, humanoid robot shipments, and white-collar task automation.",
-      "why_it_matters": "The predictions from a major tech executive highlight growing industry debates around autonomous systems, safety regulation, and the long-term timeline for human-level artificial intelligence.",
-      "category": "voices",
-      "lab": "Microsoft AI",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "Mustafa Suleyman",
-        "Microsoft AI",
-        "predictions",
-        "automation",
-        "robotics"
-      ],
-      "quotes": [
-        {
-          "text": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027",
-          "speaker": "Mustafa Suleyman",
-          "speaker_role": "Microsoft AI CEO",
-          "source_url": "https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks"
-        },
-        {
-          "text": "Tasks are not jobs, and I expect the job losses to happen over 5+ years",
-          "speaker": "Mustafa Suleyman",
-          "speaker_role": "Microsoft AI CEO",
-          "source_url": "https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks"
-        }
-      ],
-      "score": 7,
-      "url": "https://techmeme.com/261230/p12",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1779106980436-27dww.webp&v=2",
-      "sources": [
-        {
-          "url": "https://techmeme.com/261230/p12",
-          "publisher": "techmeme.com",
-          "title": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman)"
-        },
-        {
-          "url": "https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks",
-          "publisher": "Analytics India Magazine",
-          "title": "Microsoft AI Chief Predicts Warns Agents Could Soon Alone Run Companies"
-        }
-      ],
-      "research": null,
-      "editor": null,
-      "published_at": "2026-12-30T09:10:00+00:00",
-      "created_at": "2026-12-30T09:51:22+00:00",
-      "sectors": [],
-      "regions": [
-        "global"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 2,
-        "business": 2,
-        "investors": 2
-      },
-      "cover": "15 predictions",
-      "trackers": [],
-      "photo_local": true
     }
   ],
   "voices": [
@@ -7182,6 +7183,27 @@
   },
   "threads": [
     {
+      "id": "t-cda2d65a1e54",
+      "title": "Mistral AI and FuseSpec speculative decoding updates",
+      "updated_at": "2027-01-01T16:10:41+00:00",
+      "stories": [
+        {
+          "id": "feefa8d8203e",
+          "headline": "Mistral releases Keyrings watermarking and TextOrca detector",
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+          "published_at": "2027-01-01T16:10:41+00:00",
+          "category": "models"
+        },
+        {
+          "id": "322a5bc2027f",
+          "headline": "FuseSpec speeds up speculative decoding by up to 79% using target model",
+          "url": "https://arxiv.org/abs/2612.37709",
+          "published_at": "2026-12-22T18:51:19+00:00",
+          "category": "research"
+        }
+      ]
+    },
+    {
       "id": "t-7910161ec388",
       "title": "Anthropic data retention policy and privacy incidents",
       "updated_at": "2027-01-01T12:15:00+00:00",
@@ -7390,51 +7412,17 @@
           "category": "industry"
         }
       ]
-    },
-    {
-      "id": "t-eb04f9b1beac",
-      "title": "White House AI task force and safety standards institute",
-      "updated_at": "2027-01-01T01:35:01+00:00",
-      "stories": [
-        {
-          "id": "d810b620ef7d",
-          "headline": "AI accord signatories hire outside auditors and set safety deadlines",
-          "url": "https://techmeme.com/261231/p25",
-          "published_at": "2027-01-01T01:35:01+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "72a720cacaca",
-          "headline": "Frontier Model Forum coordinates AI firms' compliance with Trump safety accord",
-          "url": "https://techmeme.com/261225/p7",
-          "published_at": "2026-12-25T13:05:01+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "9fb64c5eec11",
-          "headline": "Trump says Amazon and Microsoft will sign White House AI accord",
-          "url": "https://techmeme.com/261216/p70",
-          "published_at": "2026-12-17T01:15:02+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "edba66f568d4",
-          "headline": "White House reviews plan for industry-funded AI safety institute",
-          "url": "https://techmeme.com/261211/p36",
-          "published_at": "2026-12-11T23:00:44+00:00",
-          "category": "policy"
-        },
-        {
-          "id": "fe760d86b42b",
-          "headline": "White House AI task force and AI labs set safety and auditing deadlines",
-          "url": "https://techmeme.com/261203/p65",
-          "published_at": "2026-12-04T01:20:05+00:00",
-          "category": "policy"
-        }
-      ]
     }
   ],
   "labs": [
+    {
+      "lab": "Mistral AI",
+      "model": "Mistral releases Keyrings watermarking and TextOrca detector",
+      "type": "Other",
+      "date": "2027-01-01T16:10:41+00:00",
+      "story_id": "feefa8d8203e",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark"
+    },
     {
       "lab": "Google",
       "model": "CC",
@@ -7514,14 +7502,6 @@
       "date": "2026-12-22T22:05:02+00:00",
       "story_id": "cdfac5a196ee",
       "url": "https://techmeme.com/261222/p43"
-    },
-    {
-      "lab": "Mistral AI",
-      "model": "Mistral AI launches Mistral Discovery research team for science",
-      "type": "Other",
-      "date": "2026-12-22T15:40:48+00:00",
-      "story_id": "89ef39eb0c8b",
-      "url": "https://mistral.ai/news/mistral-discovery"
     },
     {
       "lab": "Kimi Moonshot",
@@ -8013,8 +7993,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 12,
-    "model_releases_this_month": 0,
+    "stories_this_month": 13,
+    "model_releases_this_month": 1,
     "labs_tracked": 72
   }
 }

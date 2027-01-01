@@ -1,6 +1,92 @@
 [
   {
     "explainer": {
+      "what_it_means": "Mistral has released Keyrings, a watermarking method, and TextOrca, its accompanying detector, designed to identify AI-generated text without distorting model outputs. The system works with speculative decoding and is available in Mistral products alongside C2PA metadata.",
+      "terms": [
+        {
+          "term": "distortion-free watermark",
+          "meaning": "A method for watermarking text from language models without altering token probability distributions."
+        },
+        {
+          "term": "conservative p-value",
+          "meaning": "A statistical test used in detection to evaluate significance without calibration."
+        },
+        {
+          "term": "speculative decoding",
+          "meaning": "A technique that speeds up text generation by generating multiple tokens in parallel."
+        }
+      ],
+      "watch_next": []
+    },
+    "benchmarks": [
+      {
+        "model": "Keyrings",
+        "benchmark": "detection rate on ML4 at 256 tokens and FPR 0.1%",
+        "score": "91–95%"
+      }
+    ],
+    "audiences": {
+      "builders": "Builders can use Keyrings for watermarking and TextOrca for detection, supported under speculative decoding.",
+      "business": "Businesses can comply with regulations like the EU AI Act using Mistral's output marking and metadata features.",
+      "investors": "Mistral is integrating generative output marking and detection tools into its products and inference layer."
+    },
+    "id": "feefa8d8203e",
+    "headline": "Mistral releases Keyrings watermarking and TextOrca detector",
+    "summary": "Mistral introduced Keyrings, a diversity-preserving, distortion-free watermarking method, and TextOrca, its accompanying detector. The system achieves 91–95% detection rates at 0.1% false positive rate while supporting speculative decoding.",
+    "why_it_matters": "The combination of distortion-free watermarking and C2PA metadata enables verifiable content provenance to meet regulatory standards like the EU AI Act without sacrificing serving efficiency.",
+    "category": "models",
+    "lab": "Mistral AI",
+    "model_name": "",
+    "model_type": "",
+    "tags": [
+      "watermarking",
+      "speculative decoding",
+      "Mistral",
+      "content authenticity"
+    ],
+    "quotes": [],
+    "score": 7,
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+    "source_id": "mistral",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+    "sources": [
+      {
+        "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+        "publisher": "Mistral AI",
+        "title": "Research Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding December 2, 2026 By Mistral"
+      },
+      {
+        "url": "https://mistral.ai/news/content-authenticity",
+        "publisher": "Mistral AI",
+        "title": "Engineering Content authenticity and detection tools for generative AI transparency December 2, 2026 By Mistral"
+      }
+    ],
+    "research": null,
+    "editor": null,
+    "published_at": "2027-01-01T16:10:41+00:00",
+    "created_at": "2027-01-01T16:10:41+00:00",
+    "breaking": true,
+    "thread": "t-cda2d65a1e54",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "91–95%",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "Karen Hao's book examines the history, transition, and broader impacts of OpenAI and its leadership under Sam Altman. It looks beyond the corporate narrative to consider environmental and labor consequences.",
       "terms": [
         {
@@ -25441,7 +25527,8 @@
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/w/index.php?curid=25462782",
       "via": "Wikimedia"
-    }
+    },
+    "thread": "t-cda2d65a1e54"
   },
   {
     "explainer": {
