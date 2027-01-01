@@ -835,6 +835,70 @@
     "date": "2026-12-27",
     "tasks_version": "2026-12-18-hard"
    }
+  },
+  {
+   "id": "2027-01-01-gemini-gemini-decision-2",
+   "date": "2027-01-01",
+   "at": "2027-01-01T13:48:50+00:00",
+   "provider": "gemini",
+   "model": "gemini-decision-2",
+   "trigger": {
+    "kind": "radar",
+    "key": "gemini-decision-2",
+    "name": "Gemini Decision 2"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 618,
+   "stopped": "model unavailable on the free tier",
+   "task_scores": {
+    "fund-report-metrics": 0.571,
+    "income-statement": 0.0
+   },
+   "detail": "model unavailable (404: 404  models/gemini-decision-2 is not found for API version v1main, or is not sup); trying next model",
+   "best_in_bench": {
+    "model": "gemini-flash-lite-latest",
+    "score": 80.6,
+    "date": "2026-12-27",
+    "tasks_version": "2026-12-18-hard"
+   }
+  },
+  {
+   "id": "2027-01-01-nvidia-nvidia-nemotron-3-5-decision-8b",
+   "date": "2027-01-01",
+   "at": "2027-01-01T13:48:50+00:00",
+   "provider": "nvidia",
+   "model": "nvidia/nemotron-3.5-decision-8b",
+   "trigger": {
+    "kind": "radar",
+    "key": "nemotron-3-5-decision",
+    "name": "Nemotron 3.5 Decision"
+   },
+   "test": "DPA Task Bench",
+   "tasks_version": "2026-12-18-hard",
+   "tasks": 21,
+   "available": false,
+   "score": null,
+   "by_type": null,
+   "median_latency_s": null,
+   "tokens": 1479,
+   "stopped": "model unavailable on the free tier",
+   "task_scores": {
+    "fund-report-metrics": 1.0,
+    "income-statement": 0.0
+   },
+   "detail": "model unavailable (404: 404 page not found\n); trying next model",
+   "best_in_bench": {
+    "model": "gemini-flash-lite-latest",
+    "score": 80.6,
+    "date": "2026-12-27",
+    "tasks_version": "2026-12-18-hard"
+   }
   }
  ]
 }
