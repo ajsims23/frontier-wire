@@ -1,5 +1,5 @@
 {
-  "started_at": "2027-01-01T19:10:41+00:00",
+  "started_at": "2027-01-01T21:50:58+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -17,39 +17,260 @@
     "meta-ai": "ok (6)",
     "xai": "ok (6)",
     "microsoft-ai": "ok (10)",
-    "mistral": "ok (6)"
+    "mistral": "ok (6)",
+    "mistral-news": "ok (0)",
+    "hf-models": "ok (55)",
+    "arxiv": "ok (40)",
+    "hf-papers": "ok (8)",
+    "gdelt": "ok (24)",
+    "hn": "ok (22)",
+    "techcrunch-ai": "ok (20)",
+    "verge-ai": "ok (10)",
+    "mit-tr-ai": "ok (10)",
+    "ars-ai": "ok (20)",
+    "aim": "ok (50)",
+    "inc42": "ok (24)",
+    "medianama": "ok (10)",
+    "mint-tech": "ok (35)",
+    "et-tech": "ok (50)",
+    "yourstory": "ok (20)",
+    "gdelt-india": "ok (0) via Bing News (GDELT unavailable)",
+    "crunchbase-news": "ok (10)",
+    "import-ai": "ok (10)",
+    "simon-willison": "ok (30)",
+    "sam-altman": "ok (30)",
+    "bluesky": "ok (25)",
+    "auto-techmeme.com": "ok (15)"
   },
   "dropped": [
     {
-      "title": "Engineering GLM-5.4 is now available on Mistral Cloud, on day zero. Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and…",
-      "reason": "score 4: Third-party model integration on a cloud platform rather than a frontier model release or original research."
+      "title": "Incoming US House speaker Jeffries urges AI pause , FT reports",
+      "reason": "duplicate of b7648474b38e"
+    },
+    {
+      "title": "DC Edit | India Triple Threat : Debt , Cyberattacks and AI Stress",
+      "reason": "score 3: General editorial commentary combining multiple topics without specific new AI developments."
+    },
+    {
+      "title": "Telangana HC Bars Officials from Using AI to Decide Property , Legal Rights",
+      "reason": "duplicate of 671d3f733f98"
+    },
+    {
+      "title": "AI Snoops : Anthropic Admits Sending Sensitive User Data to Vendors Without Consent",
+      "reason": "duplicate of 7fd3671cd50b"
+    },
+    {
+      "title": "Microsoft CEO warns that AI is making it easier , faster to mount cyberattacks",
+      "reason": "score 4: General warning about AI cyberattacks, a rehash of familiar talking points."
+    },
+    {
+      "title": "2027 will be the year of the AI backlash",
+      "reason": "score 4: General opinion commentary on 2027 AI trends and backlash."
+    },
+    {
+      "title": "Virginia Becomes Fifth State Hit with AI Cyberattacks in December",
+      "reason": "score 4: General state-level cyber attack report with a generic AI angle."
+    },
+    {
+      "title": "NYT Claims SpaceX Covertly Trained Grok with Anthropic Claude AI , Musk Calls It Worst Piece of Sh * t Rag",
+      "reason": "duplicate of a9672246fa16"
+    },
+    {
+      "title": "BOKHARI : Anthropic Snooping Scandal Has Effective Altruism Written All Over It",
+      "reason": "score 4: Opinion piece on the Anthropic snooping scandal, repeating existing talking points without new factual reporting."
+    },
+    {
+      "title": "China calls for strict controls on AI to curb extreme risk in new draft law",
+      "reason": "duplicate of 43c5b3acd590"
+    },
+    {
+      "title": "Andrew Garfield looked at personal stories to understand AI creators for Artificial",
+      "reason": "score 3: Entertainment/profile piece about an actor discussing AI creators, not core AI news."
+    },
+    {
+      "title": "AI Will Change How You Do Your Taxes in 2027 Here How",
+      "reason": "score 3: Consumer tax software tip piece, low significance."
+    },
+    {
+      "title": "Five states declare emergencies over growing AI - powered cyber threats",
+      "reason": "score 4: Generic or low-substance syndicated state emergency declaration about AI cyber threats."
+    },
+    {
+      "title": "When the Chatbot Gets It Wrong : AI Defamation Cases",
+      "reason": "score 4: General legal overview of AI defamation cases, no specific new major ruling or lawsuit."
+    },
+    {
+      "title": "Sony Can Now Use Your PlayStation Data To Train AI | The Daily Caller",
+      "reason": "score 4: Consumer gaming data update regarding AI training, routine terms of service shift."
+    },
+    {
+      "title": "New AI guardrails and pet - custody disputes top a list of new laws taking effect in US states",
+      "reason": "duplicate of 1f48316b6bed"
+    },
+    {
+      "title": "Incoming speaker Jeffries calls for a pause in AI development",
+      "reason": "duplicate of b7648474b38e"
+    },
+    {
+      "title": "AI Researcher Warns Self - Improving Systems Could Emerge Within a Year",
+      "reason": "score 4: Vague warning from a researcher about self-improving systems, lacks specific source or breakthrough details."
+    },
+    {
+      "title": "Oracle vs . Alphabet : Which Is the Better AI Cloud Stock to Own for the Next 3 Years ?",
+      "reason": "score 3: Stock picker comparison article, low value for frontier AI readers."
+    },
+    {
+      "title": "Australian author denies AI - generated writing claims",
+      "reason": "not AI: General literary dispute, no direct AI angle or relevance."
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "reason": "duplicate of 51813a995b4b"
+    },
+    {
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "reason": "not AI: Show HN calendar project without any AI features."
+    },
+    {
+      "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+      "reason": "duplicate of 49a1d4cf152b"
+    },
+    {
+      "title": "TRELLIS.3",
+      "reason": "could not verify yet after a second try; dropped"
     }
   ],
-  "written": [],
+  "written": [
+    {
+      "id": "87912ea1744d",
+      "headline": "Arcee AI releases Neo-Flash and Neo-Lite open-weight base models",
+      "category": "models",
+      "summary": "Arcee AI released two open-weight base models: Neo-Flash, a 426B-parameter model trained in about 19 days on 18 trillion tokens, and Neo-Lite, a 206B-parameter model trained on 65 trillion tokens. Both models feature 512,000-token context windows and are available for fine-tuning.",
+      "url": "https://techmeme.com/270101/p13",
+      "sources": 3,
+      "quotes": 0
+    },
+    {
+      "id": "aa6b871619e3",
+      "headline": "Microsoft introduces MAI Cyber 2 Flash to cut cybersecurity costs",
+      "category": "models",
+      "summary": "Microsoft introduced MAI Cyber 2 Flash, a specialized artificial intelligence model designed to identify software vulnerabilities and conduct penetration testing at lower costs. In internal evaluations, the model achieved an 85.14 per cent vulnerability discovery task success rate while incurring about 11 per cent of the inference cost of GPT-6 Cyber.",
+      "url": "https://shanghainews.net/news/279537493/microsoft-introduces-mai-cyber-2-flash-to-cut-ai-powered-cybersecurity-costs-expand-vulnerability-detection",
+      "sources": 4,
+      "quotes": 0
+    }
+  ],
   "notes": [],
-  "mode": "breaking",
+  "mode": "full",
   "timings": {
-    "gather": 10.4,
-    "judge": 2.5,
-    "verify and write": 0.0,
-    "tagging": 0.0,
-    "trackers": 0.0,
-    "photos": 0.0,
+    "gather": 143.0,
+    "audit": -0.0,
+    "plan": 9.5,
+    "judge": 6.0,
+    "verify and write": 59.0,
+    "videos": 10.5,
+    "tagging": 1.6,
+    "explainers": 1.5,
+    "trackers": 3.1,
+    "claims": 1.8,
+    "model tracker": 0.1,
+    "weekly": 0.0,
+    "builders": 0.0,
+    "top voices": 0.0,
+    "briefing": 1.6,
+    "self-review": 0.0,
+    "photos": 0.3,
     "stock photos": 0.0,
-    "alerts": 1.9
+    "daily email": 0.0,
+    "alerts": 7.9
   },
   "ai_tokens_by_stage": {
-    "judge": 3853
+    "plan": 3616,
+    "judge": 15806,
+    "verify and write": 20467,
+    "videos": 3700,
+    "tagging": 1577,
+    "explainers": 1584,
+    "trackers": 9341,
+    "claims": 3905,
+    "briefing": 2746
   },
-  "fetched": 1764,
-  "fresh": 1,
-  "judged": 1,
-  "kept": 0,
-  "trackers": "filed 0 stories; no tracker changed",
-  "photos": "0 saved, 0 unavailable",
-  "alerts": "17 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":0}",
-  "ai_requests_run": 1,
-  "ai_tokens_run": 3853,
-  "ai_requests_today": 222,
-  "provider_log": []
+  "fetched": 2282,
+  "fresh": 29,
+  "plan": {
+    "focus": "Global AI policy debates, safety scandals, and major model releases dominate the headlines as governments and builders grapple with rapid scaling.",
+    "priorities": [
+      "AI Snoops : Anthropic Admits Sending Sensitive User Data to Vendors Wi (Anthropic's admission of sending sensitive user data to vendors highlights crucial enterprise privacy and safety risks.)",
+      "US-based Arcee releases open-weight base models, the 426B-parameter Ne (Arcee releases massive open-weight base models, pushing the boundaries of open-source capabilities.)",
+      "Virginia Becomes Fifth State Hit with AI Cyberattacks in December (Multiple states face AI-driven cyberattacks, underscoring the surging real-world security threat.)",
+      "Incoming US House speaker Jeffries urges AI pause , FT reports (Incoming US House Speaker Jeffries calling for an AI development pause marks a significant political shift.)",
+      "China calls for strict controls on AI to curb extreme risk in new draf (China's strict draft AI law signals intensifying global regulatory fragmentation.)"
+    ],
+    "thin_areas": [
+      "models",
+      "india"
+    ],
+    "searches": [],
+    "dig_deeper": [
+      "AI Snoops : Anthropic Admits Sending Sensitive User Data to Vendors Wi",
+      "US-based Arcee releases open-weight base models, the 426B-parameter Ne",
+      "Virginia Becomes Fifth State Hit with AI Cyberattacks in December"
+    ],
+    "mode": "loop",
+    "steps": 1,
+    "research_budget": 4,
+    "reasoning": "We selected stories covering urgent safety scandals (Anthropic), major technical releases (Arcee's 426B model), escalating cyber threats across US states, and high-level political/regulatory moves in the US and China."
+  },
+  "judged": 26,
+  "kept": 3,
+  "research": {
+    "investigated": 3,
+    "confirmed": 2,
+    "tool_calls": 9
+  },
+  "research_log": [
+    "US-based Arcee releases open-weight base models, the 426B-parameter Ne: confirmed (searched “Arcee AI Neo-Flash Neo-Lite 426B 206B”; searched “Arcee AI Neo-Flash Neo-Lite”; read arcee.ai)",
+    "TRELLIS.3: unconfirmed (searched “TRELLIS.3 microsoft github”; searched “TRELLIS.3 3D microsoft”; searched “TRELLIS 3D microsoft”)",
+    "Microsoft introduces MAI Cyber 2 Flash to cut AI - powered cybersecuri: confirmed (searched “Microsoft MAI Cyber 2 Flash cybersecurity”; read microsoft.com; read tribuneindia.com)"
+  ],
+  "videos": {
+    "OpenAI": "ok (13 in feed, 0 new)",
+    "Anthropic": "ok (11 in feed, 0 new)",
+    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "Google for Developers": "ok (12 in feed, 2 new)",
+    "AI at Meta": "ok (3 in feed, 0 new)",
+    "Microsoft Research": "ok (9 in feed, 2 new)",
+    "NVIDIA": "ok (10 in feed, 1 new)",
+    "Hugging Face": "ok (12 in feed, 1 new)",
+    "Mistral AI": "ok (0 in feed, 0 new)",
+    "xAI": "ok (1 in feed, 0 new)",
+    "Two Minute Papers": "ok (11 in feed, 1 new)",
+    "AI Explained": "ok (15 in feed, 0 new)",
+    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "Dwarkesh Patel": "ok (15 in feed, 0 new)",
+    "No Priors": "ok (6 in feed, 0 new)",
+    "Latent Space": "ok (15 in feed, 0 new)",
+    "Training Data (Sequoia)": "ok (5 in feed, 0 new)",
+    "a16z": "ok (15 in feed, 0 new)",
+    "Big Technology Podcast": "ok (13 in feed, 0 new)",
+    "Hard Fork": "ok (2 in feed, 0 new)",
+    "The Cognitive Revolution": "ok (9 in feed, 0 new)",
+    "Lenny's Podcast": "ok (3 in feed, 0 new)",
+    "20VC": "ok (4 in feed, 0 new)"
+  },
+  "videos_kept": "7 kept from 7 new",
+  "tagged": 2,
+  "explainers": "1 added to earlier stories",
+  "trackers": "filed 3 stories; updated frontier-race, agent-safety",
+  "claims": "497 tracked, 486 open, 0 updated this run",
+  "model_tracker": "80 models, 10 changes today",
+  "briefing": "4 themes from 20 stories",
+  "photos": "2 saved, 0 unavailable",
+  "alerts": "19 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":17}",
+  "ai_requests_run": 27,
+  "ai_tokens_run": 62742,
+  "ai_requests_today": 249,
+  "provider_log": [
+    "gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model"
+  ]
 }

@@ -428,13 +428,23 @@
     "title": "US–China AI restrictions"
   },
   "frontier-race": {
-    "status": "Frontier AI labs and lean new teams closed out the year with major model releases, including xAI's Grok 5 beta, River AI's River-1-Base, and Mistral's new Keyrings watermarking system. Labs continue to push boundaries across agentic reasoning, open-weight scaling, and formal mathematical proofs, while navigating safety guidelines, regulatory watermarking standards, and compute efficiency.",
-    "changed": "Mistral introduced Keyrings, a distortion-free watermarking system alongside its TextOrca detector for verifiable content provenance.",
+    "status": "Frontier AI labs and lean new teams continue rolling out major models and specialized architectures, including Arcee AI's Neo-Flash and Neo-Lite open-weight models and Microsoft's MAI Cyber 2 Flash. Labs are pushing capabilities across agentic reasoning, open-weight scaling, specialized cybersecurity, and watermarking while navigating compute efficiency, safety guardrails, and regulatory standards.",
+    "changed": "Arcee AI and Microsoft released new open-weight and cybersecurity models, expanding the roster of frontier and specialized releases at the start of the year.",
     "timeline": [
       {
         "story_id": "feefa8d8203e",
         "date": "2027-01-01",
         "text": "Mistral released Keyrings watermarking and the TextOrca detector for verifiable content provenance."
+      },
+      {
+        "story_id": "87912ea1744d",
+        "date": "2027-01-01",
+        "text": "Arcee AI released Neo-Flash (426B) and Neo-Lite (206B) open-weight base models with 512k-token context windows."
+      },
+      {
+        "story_id": "aa6b871619e3",
+        "date": "2027-01-01",
+        "text": "Microsoft introduced MAI Cyber 2 Flash for low-cost vulnerability discovery and penetration testing."
       },
       {
         "story_id": "42a70d63982f",
@@ -620,28 +630,21 @@
         "story_id": "583964678885",
         "date": "2026-12-21",
         "text": "Anthropic announced it is expanding safety safeguards to block research on large language model pretraining starting with its next Opus model."
-      },
-      {
-        "story_id": "161319e6b534",
-        "date": "2026-12-21",
-        "text": "GPT-Ada assists physicists in simplifying M-theory model and particle simulations."
-      },
-      {
-        "story_id": "6c6bf9729b70",
-        "date": "2026-12-21",
-        "text": "OpenAI launches Voyager program for early enterprise access to unreleased models."
       }
     ],
     "next": [
       {
-        "text": "Independent verification of OpenAI’s Birch and Swinnerton-Dyer proof by external mathematicians.",
+        "text": "Availability of MAI Cyber 2 Flash in Microsoft Perception",
+        "when": "first quarter of 2027",
+        "story_id": "aa6b871619e3"
+      },
+      {
+        "text": "Post-trained Neo models and a technical report from Arcee AI",
         "when": "",
-        "story_id": "1ac3745ea724"
+        "story_id": "87912ea1744d"
       }
     ],
     "story_ids": [
-      "62ffcac21083",
-      "04441559207d",
       "e879c6fc35d4",
       "cce714811b51",
       "1ff54fdc0513",
@@ -839,10 +842,12 @@
       "3404a6143cae",
       "d92adf5ba91c",
       "8b75178096b7",
-      "feefa8d8203e"
+      "feefa8d8203e",
+      "87912ea1744d",
+      "aa6b871619e3"
     ],
-    "updated_at": "2027-01-01T16:10:41+00:00",
-    "tried_at": "2027-01-01T16:10:41+00:00",
+    "updated_at": "2027-01-01T21:50:58+00:00",
+    "tried_at": "2027-01-01T21:50:58+00:00",
     "title": "The frontier model race"
   },
   "ai-regulation": {
@@ -1600,8 +1605,8 @@
     "title": "India's AI push"
   },
   "agent-safety": {
-    "status": "Security incidents and data breaches continue to impact prominent AI companies and tools, including unauthorized access to customer data at Plaud, code theft at Google, and sandbox vulnerabilities at Mistral. Meanwhile, growing regulatory scrutiny, lawsuits from state attorneys general, and warnings from financial watchdogs highlight mounting concerns over autonomous AI agents, privacy leaks, and cryptographic vulnerabilities. Major tech executives are also preparing to testify before Congress regarding AI safety in February.",
-    "changed": "Recent breaches and vulnerabilities extended to AI note-taking platforms like Plaud, while labs like Anthropic elevated security to a top priority and US agencies flagged specific cryptographic methods threatened by AI research.",
+    "status": "Security incidents, data breaches, and vulnerabilities continue to impact prominent AI companies and tools, including code theft at Google, sandbox breaches at Mistral, unauthorized access at Plaud, and privacy-bypassing desktop features at OpenAI and Anthropic. At the same time, growing regulatory scrutiny, lawsuits from state attorneys general, and warnings from financial watchdogs highlight mounting concerns over autonomous AI agents, cryptographic vulnerabilities, and data leaks. Meanwhile, tech executives are preparing to testify before Congress regarding AI safety in February.",
+    "changed": "Microsoft introduced MAI Cyber 2 Flash, a specialized lower-cost model designed for vulnerability identification and penetration testing.",
     "timeline": [
       {
         "story_id": "fe66db7ac261",
@@ -1612,6 +1617,11 @@
         "story_id": "6c7f2ef3236f",
         "date": "2027-01-01",
         "text": "Plaud disclosed a data breach affecting customer audio recordings, transcriptions, and AI summaries in its AWS cloud storage."
+      },
+      {
+        "story_id": "aa6b871619e3",
+        "date": "2027-01-01",
+        "text": "Microsoft introduced MAI Cyber 2 Flash, a specialized low-cost AI model for vulnerability discovery and penetration testing."
       },
       {
         "story_id": "1b3b36b3bf00",
@@ -1797,11 +1807,6 @@
         "story_id": "efe9a79229db",
         "date": "2026-12-24",
         "text": "Ramulus multi-agent system solves four-decade-old geometry problem"
-      },
-      {
-        "story_id": "b68e38d59dea",
-        "date": "2026-12-24",
-        "text": "New benchmarks test recursive self-improvement for AI agent harnesses"
       }
     ],
     "title": "AI agents and safety incidents",
@@ -1813,17 +1818,16 @@
       },
       {
         "text": "Hearing before the House Energy and Commerce Committee on AI safety",
-        "when": "",
+        "when": "Feb. 9",
         "story_id": "a11cfe078dc6"
       },
       {
         "text": "Ministerial cybersecurity priorities to be set",
-        "when": "",
+        "when": "January",
         "story_id": "1332964c437c"
       }
     ],
     "story_ids": [
-      "7a3f1296623a",
       "ebd9eb949639",
       "41b364560b32",
       "efad726b92b7",
@@ -1958,8 +1962,8 @@
       "a96ef9ab3620",
       "bc08646b05f9",
       "e6bc23098b62",
-      "54e59e78cd45",
       "996a2b0ffaad",
+      "54e59e78cd45",
       "34ea1fa977bb",
       "49717b944fa2",
       "583964678885",
@@ -2022,10 +2026,11 @@
       "0f6c36eaeb97",
       "339d22ae22fb",
       "fe66db7ac261",
-      "6c7f2ef3236f"
+      "6c7f2ef3236f",
+      "aa6b871619e3"
     ],
-    "updated_at": "2027-01-01T18:51:06+00:00",
-    "tried_at": "2027-01-01T18:51:06+00:00"
+    "updated_at": "2027-01-01T21:50:58+00:00",
+    "tried_at": "2027-01-01T21:50:58+00:00"
   },
   "ai-money": {
     "status": "The AI sector faces mounting financial strain from heavy debt loads, rising credit default swaps, and cash burns as hedge funds unwind AI trades. OpenAI posted a $13.5 billion third-quarter operating loss, yet continues to target a public listing in the first half of 2027. Meanwhile, market observers warn that cash-strapped AI startups and Nvidia-backed neoclouds face an impending funding crunch in 2027.",
