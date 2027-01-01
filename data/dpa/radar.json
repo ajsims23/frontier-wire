@@ -819,25 +819,34 @@
      "from": "",
      "to": "assess",
      "why": "Demonstrated capability in decoding historical text and shorthand. May be assessed for extracting unstructured data from degraded historical document archives."
+    },
+    {
+     "date": "2027-01-01",
+     "from": "assess",
+     "to": "hold",
+     "why": "Privacy incidents and vendor audits mean DPA must carefully review data handling and security practices before deploying Claude for financial clients."
     }
    ],
    "evidence": [
+    "7fd3671cd50b",
     "8a6ff6fe0e79",
     "54555716425b",
     "f991ba256218",
     "d8887a09bc5e",
     "a1e895b935bb"
    ],
-   "ring": "assess",
+   "ring": "hold",
    "proposed": "",
    "quadrant": "models",
-   "capability": "research",
-   "rationale": "Multi-agent scaling could accelerate research workflows, but overcaution in long tasks and stock volatility require continued evaluation before deeper integration into DPA pipelines.",
-   "updated": "2026-12-15",
+   "capability": "governance",
+   "rationale": "Privacy incidents and vendor audits mean DPA must carefully review data handling and security practices before deploying Claude for financial clients.",
+   "updated": "2027-01-01",
    "model": "gemini/gemini-3.5-flash-lite",
    "aliases": [
-    "anthropic-claude"
-   ]
+    "anthropic-claude",
+    "claude-ai"
+   ],
+   "moved": "2027-01-01"
   },
   "daybreak-defense-factory": {
    "key": "daybreak-defense-factory",
@@ -4954,6 +4963,7 @@
   "42a70d63982f",
   "42a733130eca",
   "434be2e7a9b5",
+  "43c5b3acd590",
   "459fb45d2a37",
   "4600b918ad26",
   "48f1f10785df",
@@ -5025,6 +5035,7 @@
   "7e6ede063183",
   "7f37f170fafc",
   "7f620094f3e0",
+  "7fd3671cd50b",
   "800ebf42a2d1",
   "8176e92ea46f",
   "817f3317d116",
@@ -5158,16 +5169,16 @@
   "fe7dc88f7aef",
   "fedfedecce3e"
  ],
- "updated_at": "2027-01-01T08:20:56+00:00",
+ "updated_at": "2027-01-01T14:20:51+00:00",
  "takeaways": {
-  "written_at": "2026-12-31T23:20:57+00:00",
-  "sig": "aikosh-platform:hold|artex:hold|claude-code:trial|claude-desktop:hold|claude-opus-5-6:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-ai-consultation-paper:hold|skydive:trial",
-  "headline": "New models and coding tools expand DPA's research and pipeline capabilities while strict data rules demand rigorous tool oversight",
+  "written_at": "2027-01-01T14:20:51+00:00",
+  "sig": "aikosh-platform:hold|artex:hold|claude-code:trial|claude-desktop:hold|claude-opus-5-6:hold|claude:hold|gemini-decision-2:trial|gpt-6-2-astra:assess|gpt-6-3-astra:assess|meity-ai-consultation-paper:hold",
+  "headline": "Tighten security guardrails while testing new financial research and coding models",
   "items": [
    {
-    "title": "Tighten security and compliance controls",
-    "meaning": "Default data retention, endpoint scanning, cyber threats, and MeitY rules require strict security guardrails, policy compliance, and audit protocols across DPA's data pipelines, document extraction, and internal systems.",
-    "use": "Verify API retention settings, audit desktop app permissions, review infrastructure access controls, and ensure public sector data stays on approved secure networks using non-client test files first.",
+    "title": "Enforce security and compliance guardrails",
+    "meaning": "Security vulnerabilities, data retention policies, and upcoming Indian regulations mean DPA must enforce strict guardrails, audit desktop tool permissions, and restrict sensitive data on foreign platforms.",
+    "use": "Audit staff desktop AI permissions and verify API data retention settings on public or synthetic files to protect against endpoint data collection and privacy risks.",
     "items": [
      "claude-opus-5-6",
      "claude-desktop",
@@ -5176,22 +5187,21 @@
     ]
    },
    {
-    "title": "Trial agentic coding and automation tools",
-    "meaning": "Agentic coding tools, desktop control interfaces, and probability-scoring models could accelerate engineering pipelines, automate legacy UI workflows, and improve data quality checks and classification.",
-    "use": "Test Claude Code on a standard pipeline script, run Skydive on 10 portal login tasks, and evaluate Gemini Decision 2 on 100 classification samples using public data.",
+    "title": "Trial new coding and research models",
+    "meaning": "Advanced frontier models and coding assistants could accelerate data pipeline engineering, coding tasks, and multi-step financial research or fund document extraction workflows.",
+    "use": "Test Claude Code on a standard data pipeline ingestion script using synthetic code, and evaluate GPT-6.3 Astra on 15 complex financial research prompts.",
     "items": [
      "claude-code",
-     "skydive",
-     "gemini-decision-2"
+     "gpt-6-3-astra",
+     "gpt-6-2-astra"
     ]
    },
    {
-    "title": "Assess new frontier models for financial research",
-    "meaning": "Advanced financial reasoning and lower pricing in new frontier models could streamline complex private equity fund document extraction, credit research, and financial reporting workflows.",
-    "use": "Test GPT-6.3 Astra on 15 complex financial research prompts and GPT-6.2 Astra on 30 private equity fund reports using synthetic or public datasets to compare accuracy.",
+    "title": "Evaluate models for data quality checks",
+    "meaning": "Low-cost probability-scoring models could improve cost-efficiency and accuracy for document classification and data quality checks on financial deliverables.",
+    "use": "Run Gemini Decision 2 on 100 public financial document classification samples to compare accuracy and token cost against current production models.",
     "items": [
-     "gpt-6-3-astra",
-     "gpt-6-2-astra"
+     "gemini-decision-2"
     ]
    }
   ],
