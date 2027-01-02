@@ -1,45 +1,54 @@
-## Frontier Wire newsroom run — 2027-01-02T03:51:07+00:00
+## Frontier Wire newsroom run — 2027-01-02T06:32:57+00:00
 
-Fetched 2256 items · fresh 6 · judged 6 · kept 2 · **written 1**
-AI: 18 requests, 33,839 tokens this run · 42 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 11,898, plan 5,520, judge 5,103, claims 3,804, videos 3,025, briefing 2,656, tagging 1,232, trackers 601
-Editor-in-chief: Simon Willison maps out 2026 as the year of agents in a loop, while analysts weigh AI impact and human resistance.
-  Priorities: 2026 in LLMs: The year of tools in a loop (Simon Willison's comprehensive annual review of LLMs in 2026 provides essential high-level framing for our builder readership.); Tech analyst Dan Wang reflects on becoming "illegible" to AI, resistin (Dan Wang's insightful commentary on resisting AI automation and becoming illegible to models touches a crucial chord in tech strategy.); MediaNama This Week: Top 10 Stories (26 December – 1 January 2027) (MediaNama's weekly roundup covers crucial regulatory and market developments in India's AI landscape.)
-  Thin areas: india
-  Dig deeper: Simon Willison: Every year I attempt to summarize everything that happ; 2026 in LLMs: The year of tools in a loop; Tech analyst Dan Wang reflects on becoming "illegible" to AI, resistin
+Fetched 2256 items · fresh 9 · judged 9 · kept 2 · **written 1**
+AI: 18 requests, 41,789 tokens this run · 60 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: verify and write 11,510, builders 8,885, judge 5,647, trackers 4,988, claims 3,996, briefing 2,827, plan 2,693, tagging 1,243
+Editor-in-chief: EU copyright reforms target AI lab bargaining power, while India issues satellite licenses to Starlink and Jio.
+  Priorities: EU officials say they are seeking ways to adapt copyright laws to stre (EU moves to strengthen copyright holders in AI training negotiations.); The Indian government grants satellite communication licenses to Space (Starlink, Jio, and OneWeb secure Indian satellite communication licenses.); We would have 10 solutions ready if Twitter pulls out of India: Union  (Indian IT Minister comments on Twitter policy and domestic tech readiness.); NVIDIA publishes gr00t2-robodojo on Hugging Face (NVIDIA publishes gr00t2-robodojo for robotics development.)
+  Thin areas: india, policy
+  Dig deeper: EU officials say they are seeking ways to adapt copyright laws to stre; The Indian government grants satellite communication licenses to Space
 Research agent: investigated 2 stories with 6 tool calls, confirmed 0
 Daily briefing: 4 themes from 20 stories
-Videos: 3 kept from 3 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta ok (3 in feed, 0 new), Microsoft Research ok (9 in feed, 2 new), NVIDIA ok (10 in feed, 1 new), Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z ok (15 in feed, 0 new), Big Technology Podcast ok (13 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC ok (4 in feed, 0 new)
+Videos: no new videos · OpenAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Anthropic failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google DeepMind failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Google for Developers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI at Meta failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Microsoft Research failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, NVIDIA failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hugging Face failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Mistral AI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, xAI failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Two Minute Papers failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, AI Explained failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lex Fridman failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Dwarkesh Patel failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, No Priors failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Latent Space failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Training Data (Sequoia) failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, a16z failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Big Technology Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Hard Fork failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, The Cognitive Revolution failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, Lenny's Podcast failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi, 20VC failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi
+Builders desk: picked 9 from 64 candidates (finance 2, operations 2, sports 2, life 2, developer 1); 8 with pictures, 1 with videos
 Photos: 1 saved, 0 unavailable
-Alerts: 7 events sent: {"subscribers":6,"sent":0,"queued":6}
+Alerts: 9 events sent: {"subscribers":6,"sent":0,"queued":9}
 Claims: 497 tracked, 486 open, 0 updated this run
-Trackers: filed 0 stories; no tracker changed
-Model tracker: 80 models, 4 changes today
+Trackers: filed 1 stories; updated frontier-race
+Model tracker: 80 models, 6 changes today
 Tagged 1 stories by sector, region and deal
-Time: gather 104s, plan 2s, judge 1s, verify and write 9s, videos 2s, claims 2s, briefing 52s, alerts 2s
+Time: gather 100s, plan 2s, judge 2s, verify and write 10s, videos 1s, trackers 2s, claims 2s, builders 43s, briefing 2s, alerts 2s
 
 ### New stories
-- **voices** — [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms)  
-  Simon Willison published his review of 2026 in LLMs, highlighting that agents running tools in a loop became the most important capability of large language models. The year featured Anthropic reaching a trillion-dollar IPO and a significant transformation in software engineering.  
+- **models** — [Nvidia publishes gr00t2-robodojo on Hugging Face](https://huggingface.co/nvidia/gr00t2-robodojo)  
+  Nvidia published the gr00t2-robodojo checkpoint on Hugging Face, featuring 11 billion parameters and bf16 weights. The model achieved a 39.0% success rate across 54 RoboDojo task configurations.  
   _1 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- MediaNama This Week: Top 10 Stories (26 December – 1 January 2027) — score 4: Weekly roundup listicle covering mixed general tech and news items already surfaced elsewhere.
-- How KNMA’s art exhibitions plant new perspectives on the environment — not AI: Art exhibition photo essay with no AI relevance.
-- Simon Willison: Every year I attempt to summarize everything that happened in the world of LLMs in the past 12 months - 2026 was a LOT! Here's this year's… — score 5: Duplicate of Simon Willison's 2026 LLM review piece.
-- How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press) — score 4: Anecdotal consumer use case of ChatGPT in a rescue operation, peripheral to core AI developments.
-- Tech analyst Dan Wang reflects on becoming "illegible" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang) — could not verify yet; will retry next run
+- Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn — not AI: General edtech startup funding decline report, not specifically about AI.
+- From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week — not AI: Weekly startup funding roundup for Indian tech without a specific AI focus.
+- We would have 10 solutions ready if Twitter pulls out of India: Union IT Minister — score 4: Statement by IT Minister regarding social media alternatives to Twitter, with no specific AI relevance.
+- Simon Willison: Spending the weekend desperately trying to come up with some credible predictions! (If you'd asked me for 30 days of predictions on… — score 2: Casual social media post about making predictions, lacking substantive analysis.
+- The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (Pragya Singha Roy/Livemint) — not AI: Satellite communication licenses granted to Starlink, Jio, and OneWeb; no AI angle.
+- Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden/New York Times) — not AI: Obituary for Stewart Brand, internet and PC pioneer, with no AI focus.
+- Tech analyst Dan Wang reflects on becoming "illegible" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang) — score 5: Reflective essay by tech analyst on AI legibility and power, mostly general commentary.
+- EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times) — could not verify yet; will retry next run
 
 </details>
 
+### Sources with problems
+- `r-localllama`: failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'
+For more i
+- `r-sideproject`: failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'
+F
+
 <details><summary>Research agent's work</summary>
 
-- 2026 in LLMs: The year of tools in a loop: unconfirmed (searched “Simon Willison 2026 in LLMs”; searched “"2026 in LLMs" Simon Willison”; read simonwillison.net)
-- Tech analyst Dan Wang reflects on becoming "illegible" to AI, resistin: unconfirmed (searched “Dan Wang illegible to AI”; searched “Dan Wang AI China tech boom”; searched “Dan Wang illegible”)
+- NVIDIA publishes gr00t2-robodojo on Hugging Face: unconfirmed (searched “nvidia gr00t2 robodojo”; searched “nvidia gr00t2 hugging face”; searched “nvidia gr00t2 robodojo”)
+- EU officials say they are seeking ways to adapt copyright laws to stre: unconfirmed (searched “EU copyright laws AI labs training data Barbara Moens Financial Times”; searched “EU copyright law AI labs training data European Commission Barbara Moens”; searched “"Barbara Moens" Financial Times copyright AI labs training data”)
 
 </details>
 
 ### Notes
-- ignored made-up duplicate id ca07ed9e350d for 'Simon Willison: Every year I attempt to summarize '
 - 1 kept item(s) carried over to the next run

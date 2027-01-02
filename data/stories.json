@@ -1,6 +1,112 @@
 [
   {
     "explainer": {
+      "what_it_means": "Nvidia has released a model checkpoint for its GR00T 2 robotics framework trained on RoboDojo demonstrations. Developers can access the 11 billion parameter model files on Hugging Face to evaluate robot behaviors across bimanual tasks.",
+      "terms": [
+        {
+          "term": "checkpoint",
+          "meaning": "A specific version or snapshot of a trained machine learning model."
+        },
+        {
+          "term": "RoboDojo",
+          "meaning": "A benchmark environment used to evaluate robotics policies across multiple task configurations."
+        },
+        {
+          "term": "bf16",
+          "meaning": "A 16-bit floating-point format used to store model weights efficiently."
+        }
+      ],
+      "watch_next": []
+    },
+    "benchmarks": [
+      {
+        "model": "gr00t2-robodojo",
+        "benchmark": "RoboDojo success rate (all 54 task configurations)",
+        "score": "39.0%"
+      }
+    ],
+    "audiences": {
+      "builders": "Nvidia published the gr00t2-robodojo checkpoint on Hugging Face with 11 billion parameters and bf16 weights.",
+      "business": "Nvidia makes its robotics model checkpoint available under the OpenMDW License Agreement, version 1.1.",
+      "investors": "Nvidia continues releasing robotics research artifacts and model checkpoints on public platforms like Hugging Face."
+    },
+    "id": "25a469da820f",
+    "headline": "Nvidia publishes gr00t2-robodojo on Hugging Face",
+    "summary": "Nvidia published the gr00t2-robodojo checkpoint on Hugging Face, featuring 11 billion parameters and bf16 weights. The model achieved a 39.0% success rate across 54 RoboDojo task configurations.",
+    "why_it_matters": "The release gives robotics researchers direct access to Nvidia's GR00T 2 checkpoint for the RoboDojo benchmark under the OpenMDW License Agreement, version 1.1.",
+    "category": "models",
+    "lab": "NVIDIA",
+    "model_name": "gr00t2-robodojo",
+    "model_type": "Other",
+    "tags": [
+      "Nvidia",
+      "robotics",
+      "Hugging Face",
+      "GR00T 2"
+    ],
+    "quotes": [],
+    "score": 8,
+    "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+    "source_id": "hf-models",
+    "desk": "",
+    "ai_relevance": "core",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/gr00t2-robodojo.png",
+    "sources": [
+      {
+        "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+        "publisher": "Hugging Face",
+        "title": "NVIDIA publishes gr00t2-robodojo on Hugging Face"
+      }
+    ],
+    "research": {
+      "steps": 3,
+      "read": 0,
+      "decision": "unconfirmed",
+      "why": "top",
+      "trail": [
+        {
+          "do": "search",
+          "q": "nvidia gr00t2 robodojo",
+          "found": "0"
+        },
+        {
+          "do": "search",
+          "q": "nvidia gr00t2 hugging face",
+          "found": "9"
+        },
+        {
+          "do": "search",
+          "q": "nvidia gr00t2 robodojo",
+          "found": "0"
+        }
+      ],
+      "note": "The specific model nvidia/gr00t2-robodojo on Hugging Face is only documented by its repository listing itself (or a low-activity repository) and is not corroborated by independent news or official NVI",
+      "added": []
+    },
+    "editor": {
+      "priority": true,
+      "why": "NVIDIA publishes gr00t2-robodojo for robotics development."
+    },
+    "published_at": "2027-01-02T04:00:19+00:00",
+    "created_at": "2027-01-02T06:32:57+00:00",
+    "sectors": [],
+    "regions": [
+      "global"
+    ],
+    "deal": null,
+    "relevance": {
+      "builders": 3,
+      "business": 2,
+      "investors": 1
+    },
+    "cover": "11 billion",
+    "trackers": [
+      "frontier-race"
+    ],
+    "photo_local": true
+  },
+  {
+    "explainer": {
       "what_it_means": "An AI model called GPT-6.3 Astra was tested on whether it could figure out what someone was writing by listening only to the sound of the pen on paper, without seeing any images or video. An independent researcher found that the model correctly guessed 11 out of 20 random words and later interpreted a sentence written by an unfamiliar person, though the researcher noted limitations including a small sample size.",
       "terms": [
         {

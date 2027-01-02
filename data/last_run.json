@@ -1,5 +1,5 @@
 {
-  "started_at": "2027-01-02T03:51:07+00:00",
+  "started_at": "2027-01-02T06:32:57+00:00",
   "review_mode": false,
   "providers": [
     "gemini",
@@ -21,9 +21,9 @@
     "mistral-news": "ok (0)",
     "hf-models": "ok (55)",
     "arxiv": "ok (40)",
-    "hf-papers": "ok (8)",
+    "hf-papers": "ok (9)",
     "gdelt": "ok (0) via Bing News (GDELT unavailable)",
-    "hn": "ok (20)",
+    "hn": "ok (19)",
     "techcrunch-ai": "ok (20)",
     "verge-ai": "ok (10)",
     "mit-tr-ai": "ok (10)",
@@ -44,98 +44,110 @@
   },
   "dropped": [
     {
-      "title": "MediaNama This Week: Top 10 Stories (26 December – 1 January 2027)",
-      "reason": "score 4: Weekly roundup listicle covering mixed general tech and news items already surfaced elsewhere."
+      "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+      "reason": "not AI: General edtech startup funding decline report, not specifically about AI."
     },
     {
-      "title": "How KNMA’s art exhibitions plant new perspectives on the environment",
-      "reason": "not AI: Art exhibition photo essay with no AI relevance."
+      "title": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
+      "reason": "not AI: Weekly startup funding roundup for Indian tech without a specific AI focus."
     },
     {
-      "title": "Simon Willison: Every year I attempt to summarize everything that happened in the world of LLMs in the past 12 months - 2026 was a LOT! Here's this year's…",
-      "reason": "score 5: Duplicate of Simon Willison's 2026 LLM review piece."
+      "title": "We would have 10 solutions ready if Twitter pulls out of India: Union IT Minister",
+      "reason": "score 4: Statement by IT Minister regarding social media alternatives to Twitter, with no specific AI relevance."
     },
     {
-      "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
-      "reason": "score 4: Anecdotal consumer use case of ChatGPT in a rescue operation, peripheral to core AI developments."
+      "title": "Simon Willison: Spending the weekend desperately trying to come up with some credible predictions! (If you'd asked me for 30 days of predictions on…",
+      "reason": "score 2: Casual social media post about making predictions, lacking substantive analysis."
+    },
+    {
+      "title": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (Pragya Singha Roy/Livemint)",
+      "reason": "not AI: Satellite communication licenses granted to Starlink, Jio, and OneWeb; no AI angle."
+    },
+    {
+      "title": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden/New York Times)",
+      "reason": "not AI: Obituary for Stewart Brand, internet and PC pioneer, with no AI focus."
     },
     {
       "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "reason": "score 5: Reflective essay by tech analyst on AI legibility and power, mostly general commentary."
+    },
+    {
+      "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
       "reason": "could not verify yet; will retry next run"
     }
   ],
   "written": [
     {
-      "id": "ca07ed9e350d",
-      "headline": "2026 in LLMs: The year of tools in a loop",
-      "category": "voices",
-      "summary": "Simon Willison published his review of 2026 in LLMs, highlighting that agents running tools in a loop became the most important capability of large language models. The year featured Anthropic reaching a trillion-dollar IPO and a significant transformation in software engineering.",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "id": "25a469da820f",
+      "headline": "Nvidia publishes gr00t2-robodojo on Hugging Face",
+      "category": "models",
+      "summary": "Nvidia published the gr00t2-robodojo checkpoint on Hugging Face, featuring 11 billion parameters and bf16 weights. The model achieved a 39.0% success rate across 54 RoboDojo task configurations.",
+      "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
       "sources": 1,
       "quotes": 0
     }
   ],
   "notes": [
-    "ignored made-up duplicate id ca07ed9e350d for 'Simon Willison: Every year I attempt to summarize '",
     "1 kept item(s) carried over to the next run"
   ],
   "mode": "full",
   "timings": {
-    "gather": 103.6,
+    "gather": 100.2,
     "audit": 0.0,
-    "plan": 2.1,
-    "judge": 1.2,
-    "verify and write": 8.7,
-    "videos": 2.1,
+    "plan": 2.3,
+    "judge": 1.6,
+    "verify and write": 9.5,
+    "videos": 1.3,
     "tagging": 0.7,
-    "explainers": 0.0,
-    "trackers": 0.5,
-    "claims": 1.9,
-    "model tracker": 0.0,
-    "weekly": 0.0,
-    "builders": 0.0,
+    "explainers": -0.0,
+    "trackers": 1.6,
+    "claims": 2.0,
+    "model tracker": 0.1,
+    "weekly": -0.0,
+    "builders": 43.4,
     "top voices": 0.0,
-    "briefing": 52.4,
-    "self-review": 0.0,
-    "photos": 0.3,
-    "stock photos": -0.0,
-    "daily email": -0.0,
-    "alerts": 1.8
+    "briefing": 1.7,
+    "self-review": -0.0,
+    "photos": 0.0,
+    "stock photos": 0.0,
+    "daily email": 0.0,
+    "alerts": 1.6
   },
   "ai_tokens_by_stage": {
-    "plan": 5520,
-    "judge": 5103,
-    "verify and write": 11898,
-    "videos": 3025,
-    "tagging": 1232,
-    "trackers": 601,
-    "claims": 3804,
-    "briefing": 2656
+    "plan": 2693,
+    "judge": 5647,
+    "verify and write": 11510,
+    "tagging": 1243,
+    "trackers": 4988,
+    "claims": 3996,
+    "builders": 8885,
+    "briefing": 2827
   },
   "fetched": 2256,
-  "fresh": 6,
+  "fresh": 9,
   "plan": {
-    "focus": "Simon Willison maps out 2026 as the year of agents in a loop, while analysts weigh AI impact and human resistance.",
+    "focus": "EU copyright reforms target AI lab bargaining power, while India issues satellite licenses to Starlink and Jio.",
     "priorities": [
-      "2026 in LLMs: The year of tools in a loop (Simon Willison's comprehensive annual review of LLMs in 2026 provides essential high-level framing for our builder readership.)",
-      "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resistin (Dan Wang's insightful commentary on resisting AI automation and becoming illegible to models touches a crucial chord in tech strategy.)",
-      "MediaNama This Week: Top 10 Stories (26 December – 1 January 2027) (MediaNama's weekly roundup covers crucial regulatory and market developments in India's AI landscape.)"
+      "EU officials say they are seeking ways to adapt copyright laws to stre (EU moves to strengthen copyright holders in AI training negotiations.)",
+      "The Indian government grants satellite communication licenses to Space (Starlink, Jio, and OneWeb secure Indian satellite communication licenses.)",
+      "We would have 10 solutions ready if Twitter pulls out of India: Union  (Indian IT Minister comments on Twitter policy and domestic tech readiness.)",
+      "NVIDIA publishes gr00t2-robodojo on Hugging Face (NVIDIA publishes gr00t2-robodojo for robotics development.)"
     ],
     "thin_areas": [
-      "india"
+      "india",
+      "policy"
     ],
     "searches": [],
     "dig_deeper": [
-      "Simon Willison: Every year I attempt to summarize everything that happ",
-      "2026 in LLMs: The year of tools in a loop",
-      "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resistin"
+      "EU officials say they are seeking ways to adapt copyright laws to stre",
+      "The Indian government grants satellite communication licenses to Space"
     ],
     "mode": "loop",
-    "steps": 2,
+    "steps": 1,
     "research_budget": 3,
-    "reasoning": "We have strong commentary and analysis pieces coming in from top independent voices like Simon Willison and Dan Wang, giving us an opportunity to frame the year in LLMs and deeper societal pushback against AI integration."
+    "reasoning": "We are prioritizing EU copyright developments and Indian satellite licensing as key policy and business shifts, alongside NVIDIA's robotics release."
   },
-  "judged": 6,
+  "judged": 9,
   "kept": 2,
   "research": {
     "investigated": 2,
@@ -143,44 +155,72 @@
     "tool_calls": 6
   },
   "research_log": [
-    "2026 in LLMs: The year of tools in a loop: unconfirmed (searched “Simon Willison 2026 in LLMs”; searched “\"2026 in LLMs\" Simon Willison”; read simonwillison.net)",
-    "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resistin: unconfirmed (searched “Dan Wang illegible to AI”; searched “Dan Wang AI China tech boom”; searched “Dan Wang illegible”)"
+    "NVIDIA publishes gr00t2-robodojo on Hugging Face: unconfirmed (searched “nvidia gr00t2 robodojo”; searched “nvidia gr00t2 hugging face”; searched “nvidia gr00t2 robodojo”)",
+    "EU officials say they are seeking ways to adapt copyright laws to stre: unconfirmed (searched “EU copyright laws AI labs training data Barbara Moens Financial Times”; searched “EU copyright law AI labs training data European Commission Barbara Moens”; searched “\"Barbara Moens\" Financial Times copyright AI labs training data”)"
   ],
   "videos": {
-    "OpenAI": "ok (13 in feed, 0 new)",
-    "Anthropic": "ok (11 in feed, 0 new)",
-    "Google DeepMind": "ok (13 in feed, 0 new)",
+    "OpenAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Anthropic": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Google DeepMind": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Google for Developers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "AI at Meta": "ok (3 in feed, 0 new)",
-    "Microsoft Research": "ok (9 in feed, 2 new)",
-    "NVIDIA": "ok (10 in feed, 1 new)",
+    "AI at Meta": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Microsoft Research": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "NVIDIA": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Hugging Face": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Mistral AI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "xAI": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Two Minute Papers": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "AI Explained": "ok (15 in feed, 0 new)",
-    "Lex Fridman": "ok (15 in feed, 0 new)",
+    "AI Explained": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Lex Fridman": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Dwarkesh Patel": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "No Priors": "ok (6 in feed, 0 new)",
-    "Latent Space": "ok (15 in feed, 0 new)",
+    "No Priors": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Latent Space": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Training Data (Sequoia)": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "a16z": "ok (15 in feed, 0 new)",
-    "Big Technology Podcast": "ok (13 in feed, 0 new)",
-    "Hard Fork": "ok (1 in feed, 0 new)",
+    "a16z": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Big Technology Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
+    "Hard Fork": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "The Cognitive Revolution": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
     "Lenny's Podcast": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi",
-    "20VC": "ok (4 in feed, 0 new)"
+    "20VC": "failed: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/vi"
   },
-  "videos_kept": "3 kept from 3 new",
   "tagged": 1,
-  "trackers": "filed 0 stories; no tracker changed",
+  "trackers": "filed 1 stories; updated frontier-race",
   "claims": "497 tracked, 486 open, 0 updated this run",
-  "model_tracker": "80 models, 4 changes today",
+  "model_tracker": "80 models, 6 changes today",
+  "builders_sources": {
+    "finance-news": "ok (3)",
+    "finance-hn": "ok (2)",
+    "finance-github": "ok (19)",
+    "finance-dev-finance": "ok (2)",
+    "finance-dev-analytics": "ok (2)",
+    "operations-news": "ok (7)",
+    "operations-hn": "ok (8)",
+    "operations-github": "ok (20)",
+    "operations-dev-automation": "ok (4)",
+    "operations-dev-nocode": "ok (4)",
+    "sports-news": "ok (2)",
+    "sports-hn": "ok (13)",
+    "sports-github": "ok (7)",
+    "sports-dev-sports": "ok (0)",
+    "sports-dev-fitness": "ok (0)",
+    "life-news": "ok (4)",
+    "life-hn": "ok (7)",
+    "life-github": "ok (18)",
+    "life-dev-selfimprovement": "ok (0)",
+    "life-dev-learning": "ok (3)",
+    "show-hn": "ok (11)",
+    "github-new": "ok (37)",
+    "hf-spaces": "ok (23)",
+    "product-hunt": "ok (13)",
+    "r-localllama": "failed: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day'\nFor more i",
+    "r-sideproject": "failed: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/SideProject/top/.rss?t=day'\nF"
+  },
+  "builders": "picked 9 from 64 candidates (finance 2, operations 2, sports 2, life 2, developer 1); 8 with pictures, 1 with videos",
   "briefing": "4 themes from 20 stories",
   "photos": "1 saved, 0 unavailable",
-  "alerts": "7 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":6}",
+  "alerts": "9 events sent: {\"subscribers\":6,\"sent\":0,\"queued\":9}",
   "ai_requests_run": 18,
-  "ai_tokens_run": 33839,
-  "ai_requests_today": 42,
+  "ai_tokens_run": 41789,
+  "ai_requests_today": 60,
   "provider_log": []
 }

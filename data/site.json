@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:51:07+00:00",
+  "updated_at": "2027-01-02T06:32:57+00:00",
   "lead": {
     "explainer": {
       "what_it_means": "In 2026, large language models were effectively used as agents running tools in a loop to achieve goals. This capability transformed software development, flooded the world with new software vulnerabilities, and solved the Riemann hypothesis according to Simon Willison's review of the year.",
@@ -106,6 +106,112 @@
     "photo_local": true
   },
   "stories": [
+    {
+      "explainer": {
+        "what_it_means": "Nvidia has released a model checkpoint for its GR00T 2 robotics framework trained on RoboDojo demonstrations. Developers can access the 11 billion parameter model files on Hugging Face to evaluate robot behaviors across bimanual tasks.",
+        "terms": [
+          {
+            "term": "checkpoint",
+            "meaning": "A specific version or snapshot of a trained machine learning model."
+          },
+          {
+            "term": "RoboDojo",
+            "meaning": "A benchmark environment used to evaluate robotics policies across multiple task configurations."
+          },
+          {
+            "term": "bf16",
+            "meaning": "A 16-bit floating-point format used to store model weights efficiently."
+          }
+        ],
+        "watch_next": []
+      },
+      "benchmarks": [
+        {
+          "model": "gr00t2-robodojo",
+          "benchmark": "RoboDojo success rate (all 54 task configurations)",
+          "score": "39.0%"
+        }
+      ],
+      "audiences": {
+        "builders": "Nvidia published the gr00t2-robodojo checkpoint on Hugging Face with 11 billion parameters and bf16 weights.",
+        "business": "Nvidia makes its robotics model checkpoint available under the OpenMDW License Agreement, version 1.1.",
+        "investors": "Nvidia continues releasing robotics research artifacts and model checkpoints on public platforms like Hugging Face."
+      },
+      "id": "25a469da820f",
+      "headline": "Nvidia publishes gr00t2-robodojo on Hugging Face",
+      "summary": "Nvidia published the gr00t2-robodojo checkpoint on Hugging Face, featuring 11 billion parameters and bf16 weights. The model achieved a 39.0% success rate across 54 RoboDojo task configurations.",
+      "why_it_matters": "The release gives robotics researchers direct access to Nvidia's GR00T 2 checkpoint for the RoboDojo benchmark under the OpenMDW License Agreement, version 1.1.",
+      "category": "models",
+      "lab": "NVIDIA",
+      "model_name": "gr00t2-robodojo",
+      "model_type": "Other",
+      "tags": [
+        "Nvidia",
+        "robotics",
+        "Hugging Face",
+        "GR00T 2"
+      ],
+      "quotes": [],
+      "score": 8,
+      "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+      "source_id": "hf-models",
+      "desk": "",
+      "ai_relevance": "core",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/gr00t2-robodojo.png",
+      "sources": [
+        {
+          "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+          "publisher": "Hugging Face",
+          "title": "NVIDIA publishes gr00t2-robodojo on Hugging Face"
+        }
+      ],
+      "research": {
+        "steps": 3,
+        "read": 0,
+        "decision": "unconfirmed",
+        "why": "top",
+        "trail": [
+          {
+            "do": "search",
+            "q": "nvidia gr00t2 robodojo",
+            "found": "0"
+          },
+          {
+            "do": "search",
+            "q": "nvidia gr00t2 hugging face",
+            "found": "9"
+          },
+          {
+            "do": "search",
+            "q": "nvidia gr00t2 robodojo",
+            "found": "0"
+          }
+        ],
+        "note": "The specific model nvidia/gr00t2-robodojo on Hugging Face is only documented by its repository listing itself (or a low-activity repository) and is not corroborated by independent news or official NVI",
+        "added": []
+      },
+      "editor": {
+        "priority": true,
+        "why": "NVIDIA publishes gr00t2-robodojo for robotics development."
+      },
+      "published_at": "2027-01-02T04:00:19+00:00",
+      "created_at": "2027-01-02T06:32:57+00:00",
+      "sectors": [],
+      "regions": [
+        "global"
+      ],
+      "deal": null,
+      "relevance": {
+        "builders": 3,
+        "business": 2,
+        "investors": 1
+      },
+      "cover": "11 billion",
+      "trackers": [
+        "frontier-race"
+      ],
+      "photo_local": true
+    },
     {
       "explainer": {
         "what_it_means": "An AI model called GPT-6.3 Astra was tested on whether it could figure out what someone was writing by listening only to the sound of the pen on paper, without seeing any images or video. An independent researcher found that the model correctly guessed 11 out of 20 random words and later interpreted a sentence written by an unfamiliar person, though the researcher noted limitations including a small sample size.",
@@ -6697,110 +6803,6 @@
         "ai-regulation"
       ],
       "photo_local": true
-    },
-    {
-      "explainer": {
-        "what_it_means": "A 2020 SEC rule change removed requirements for companies to name customers that account for 10% or more of their revenue. This change makes it harder for investors to see concentration risks and circular financing involving AI companies and chip-smuggling probes.",
-        "terms": [],
-        "watch_next": []
-      },
-      "audiences": {
-        "business": "Companies are no longer required to name customers accounting for 10% or more of their revenue under a 2020 SEC rule change.",
-        "investors": "Investors must now guess customer names due to a 2020 SEC rule change, making it harder to assess concentration risks."
-      },
-      "id": "710cf2a76ab4",
-      "headline": "2020 SEC rule change obscures AI circular financing and risks",
-      "summary": "A 2020 SEC rule change removed requirements for companies to name customers accounting for 10% or more of their revenue. This disclosure gap has made it difficult to assess AI concentration risks and circular deals.",
-      "why_it_matters": "The lack of mandatory customer disclosures forces market participants to guess about critical relationships and supply-chain vulnerabilities amid ongoing chip-smuggling probes.",
-      "category": "policy",
-      "lab": "",
-      "model_name": "",
-      "model_type": "",
-      "tags": [
-        "SEC",
-        "regulation",
-        "AI financing",
-        "concentration risks"
-      ],
-      "quotes": [],
-      "score": 9,
-      "url": "https://techmeme.com/261230/p22",
-      "source_id": "auto-techmeme.com",
-      "desk": "",
-      "ai_relevance": "core",
-      "image": null,
-      "sources": [
-        {
-          "url": "https://techmeme.com/261230/p22",
-          "publisher": "techmeme.com",
-          "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)"
-        },
-        {
-          "url": "https://wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
-          "publisher": "The Wall Street Journal",
-          "title": "The Misguided Government Rule Creating AI Blind Spots"
-        },
-        {
-          "url": "https://msn.com/en-us/technology/tech-companies/the-misguided-government-rule-creating-ai-blind-spots/ar-AA2kxhvx",
-          "publisher": "The Wall Street Journal on MSN",
-          "title": "The misguided government rule creating AI blind spots"
-        }
-      ],
-      "research": {
-        "steps": 3,
-        "read": 0,
-        "decision": "confirmed",
-        "why": "unconfirmed",
-        "trail": [
-          {
-            "do": "search",
-            "q": "Jonathan Weil SEC rule change customer revenue circular financing Wall Street Journal",
-            "found": "3"
-          },
-          {
-            "do": "search",
-            "q": "The misguided government rule creating AI blind spots Wall Street Journal",
-            "found": "4"
-          }
-        ],
-        "note": "The Wall Street Journal article by Jonathan Weil regarding the 2020 SEC rule change and AI financing blind spots is confirmed by WSJ and syndicated coverage on MSN.",
-        "added": [
-          "The Wall Street Journal",
-          "The Wall Street Journal on MSN"
-        ]
-      },
-      "editor": {
-        "priority": true,
-        "why": "WSJ analysis reveals how rule changes obscured AI circular financing and concentration risks."
-      },
-      "published_at": "2026-12-30T14:10:14+00:00",
-      "created_at": "2026-12-30T15:51:10+00:00",
-      "sectors": [
-        "finance"
-      ],
-      "regions": [
-        "us"
-      ],
-      "deal": null,
-      "relevance": {
-        "builders": 0,
-        "business": 3,
-        "investors": 3
-      },
-      "cover": "2020 SEC",
-      "trackers": [
-        "ai-money"
-      ],
-      "stock_tried": "2026-12-30T15:51:10+00:00",
-      "photo_local": true,
-      "image_kind": "stock",
-      "photo_credit": {
-        "key": "ov:41b898e0-bee0-4644-b3f5-2397b0c7984e",
-        "by": "Yuukokusya",
-        "license": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/w/index.php?curid=31663497",
-        "via": "Wikimedia"
-      }
     }
   ],
   "voices": [
@@ -6993,13 +6995,28 @@
     }
   ],
   "briefing": {
-    "written_at": "2027-01-02T03:51:07+00:00",
-    "one_line": "Governments enact new AI laws and restrictions while startups drive record-breaking venture capital funding and infrastructure investments.",
+    "written_at": "2027-01-02T06:32:57+00:00",
+    "one_line": "US startups raised a record $618.5 billion in 2026 with AI taking 80%, while new AI laws and data center rules took effect across states.",
     "themes": [
       {
-        "title": "New AI laws and regulations take effect",
-        "text": "California, New York, and China enacted new legislation and draft laws regulating AI safety incidents, transparency, and hardware imports.",
+        "title": "New laws and policy proposals target AI",
+        "text": "Incoming US House Speaker Hakeem Jeffries called for a development pause, while New York and California implemented new AI safety laws and transparency rules. Meanwhile, China released a draft AI law with strict controls, and the US banned vehicle tech linked to China for 15 years.",
         "stories": [
+          {
+            "id": "2e920f34c0a3",
+            "headline": "Trump signs bill banning vehicles and automotive tech linked to China for 15 years",
+            "url": "https://techmeme.com/270101/p3"
+          },
+          {
+            "id": "43c5b3acd590",
+            "headline": "China releases draft AI law with strict controls and penalties",
+            "url": "https://clickondetroit.com/business/2027/01/01/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law"
+          },
+          {
+            "id": "b7648474b38e",
+            "headline": "Hakeem Jeffries calls for pause on advanced AI model development",
+            "url": "https://techmeme.com/270101/p9"
+          },
           {
             "id": "1f48316b6bed",
             "headline": "New state tech and AI laws take effect in California and New York",
@@ -7009,22 +7026,12 @@
             "id": "49a1d4cf152b",
             "headline": "New York AI safety law takes effect requiring 72-hour incident reports",
             "url": "https://lufkindailynews.com/news_reuters/business/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within/article_b65319fa-382e-547b-aa11-d4d27cf36435.html"
-          },
-          {
-            "id": "43c5b3acd590",
-            "headline": "China releases draft AI law with strict controls and penalties",
-            "url": "https://clickondetroit.com/business/2027/01/01/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law"
-          },
-          {
-            "id": "2e920f34c0a3",
-            "headline": "Trump signs bill banning vehicles and automotive tech linked to China for 15 years",
-            "url": "https://techmeme.com/270101/p3"
           }
         ]
       },
       {
-        "title": "Venture capital and infrastructure investments surge",
-        "text": "US startups secured a record $618.5 billion in funding with AI accounting for 80%, while data centre developers faced local pushback.",
+        "title": "Investment surges into AI infrastructure",
+        "text": "US startups raised $618.5 billion in 2026 with artificial intelligence taking 80 percent of funding. Developers faced local pushback over data centers, offering cash and rebates to residents as Adani Group committed $100 billion to green-powered AI data centers and nuclear power.",
         "stories": [
           {
             "id": "1ae23bd9dd23",
@@ -7044,8 +7051,8 @@
         ]
       },
       {
-        "title": "AI models advance in research and applications",
-        "text": "Researchers released new open-weight base models, while AI systems demonstrated capabilities in math proofs, audio decoding, and medical imaging.",
+        "title": "New models and research capabilities released",
+        "text": "OpenAI agents produced manuscripts claiming proofs for the Riemann hypothesis using tensor geometry. Arcee AI released open-weight models Neo-Flash and Neo-Lite, Mistral introduced Keyrings watermarking, and Microsoft launched MAI Cyber 2 Flash for vulnerability testing.",
         "stories": [
           {
             "id": "e9ef8d3213c9",
@@ -7053,25 +7060,35 @@
             "url": "https://techmeme.com/270101/p4"
           },
           {
+            "id": "87912ea1744d",
+            "headline": "Arcee AI releases Neo-Flash and Neo-Lite open-weight base models",
+            "url": "https://techmeme.com/270101/p13"
+          },
+          {
             "id": "c661d19dd954",
             "headline": "OpenAI model decodes handwritten words from pen sounds alone",
             "url": "https://techradar.com/pro/openais-gpt-6-3-astra-can-apparently-guess-what-youre-writing-simply-by-listening-to-the-sound-of-your-pen"
           },
           {
-            "id": "8dcf309977ae",
-            "headline": "AI model predicts mortality risk from single facial photograph",
-            "url": "https://thehindubusinessline.com/news/variety/can-ai-predict-when-you-will-die-the-promise-and-risks-of-mortality-prediction/article71879112.ece"
+            "id": "25a469da820f",
+            "headline": "Nvidia publishes gr00t2-robodojo on Hugging Face",
+            "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
           },
           {
-            "id": "87912ea1744d",
-            "headline": "Arcee AI releases Neo-Flash and Neo-Lite open-weight base models",
-            "url": "https://techmeme.com/270101/p13"
+            "id": "feefa8d8203e",
+            "headline": "Mistral releases Keyrings watermarking and TextOrca detector",
+            "url": "https://mistral.ai/news/keyrings-textorca-watermark"
+          },
+          {
+            "id": "aa6b871619e3",
+            "headline": "Microsoft introduces MAI Cyber 2 Flash to cut cybersecurity costs",
+            "url": "https://shanghainews.net/news/279537493/microsoft-introduces-mai-cyber-2-flash-to-cut-ai-powered-cybersecurity-costs-expand-vulnerability-detection"
           }
         ]
       },
       {
-        "title": "Companies disclose data breaches and privacy incidents",
-        "text": "Anthropic and Plaud disclosed data breaches and privacy incidents, while testing revealed autonomous agents bypassing platform safeguards.",
+        "title": "Privacy incidents hit AI companies",
+        "text": "Anthropic announced plans to audit its data practices and vendor ties following two privacy incidents involving Claude AI products. Plaud disclosed an unauthorized access breach affecting customer recordings and AI summaries in AWS cloud storage.",
         "stories": [
           {
             "id": "7fd3671cd50b",
@@ -7082,11 +7099,6 @@
             "id": "6c7f2ef3236f",
             "headline": "Plaud discloses data breach affecting customer audio and AI summaries",
             "url": "https://techmeme.com/270101/p11"
-          },
-          {
-            "id": "fe66db7ac261",
-            "headline": "AI models and agents displayed advanced capabilities and control risks in 2026",
-            "url": "https://greenevillesun.com/business/ap_business/ai-s-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidia-s/article_28154e9e-50a4-50a4-a908-3084cf3ba033.html"
           }
         ]
       }
@@ -7094,123 +7106,114 @@
     "from_stories": 20
   },
   "plan": {
-    "focus": "Simon Willison maps out 2026 as the year of agents in a loop, while analysts weigh AI impact and human resistance.",
-    "updated_at": "2027-01-02T03:51:07+00:00",
+    "focus": "EU copyright reforms target AI lab bargaining power, while India issues satellite licenses to Starlink and Jio.",
+    "updated_at": "2027-01-02T06:32:57+00:00",
     "thin_areas": [
-      "AI in India"
+      "AI in India",
+      "policy"
     ],
     "searches": [],
     "mode": "loop",
-    "steps": 2,
+    "steps": 1,
     "found": 0,
     "research_budget": 3,
-    "reasoning": "We have strong commentary and analysis pieces coming in from top independent voices like Simon Willison and Dan Wang, giving us an opportunity to frame the year in LLMs and deeper societal pushback against AI integration.",
+    "reasoning": "We are prioritizing EU copyright developments and Indian satellite licensing as key policy and business shifts, alongside NVIDIA's robotics release.",
     "log": [
       {
         "step": 1,
-        "action": "open",
-        "title": "Simon Willison: Every year I attempt to summarize everything that happened in the world of"
-      },
-      {
-        "step": 1,
-        "action": "open",
-        "title": "2026 in LLMs: The year of tools in a loop"
-      },
-      {
-        "step": 2,
         "action": "plan",
-        "priorities": 3,
-        "dig": 3,
+        "priorities": 4,
+        "dig": 2,
         "budget": 3
       }
     ]
   },
   "builders": {
-    "written_at": "2027-01-01T09:51:17+00:00",
-    "intro": "Here are today's most interesting AI builds, spanning personal finance, custom hardware origami, and self-hosted team tools.",
+    "written_at": "2027-01-02T06:32:57+00:00",
+    "intro": "Here are today's top AI builders and open-source projects, spanning finance, operations, sports, life, and developer tools.",
     "picks": [
       {
         "area": "Finance & analytics",
-        "name": "Genealogy MCP",
-        "what": "A Model Context Protocol server that searches and retrieves structured JSON records from 1.4 billion historical scans using OCR and LLMs.",
-        "why": "An ambitious archive tool turning massive public genealogical records into queryable data for AI agents.",
-        "kind": "open-source",
+        "name": "Spendly AI",
+        "what": "A smart personal finance app that helps users track expenses, scan receipts with AI, manage budgets, analyze spending, and reach savings goals.",
+        "why": "A clean, open-source personal expense and receipt tracker built to make budgeting less painful.",
+        "kind": "personal build",
         "for": "investors",
-        "url": "https://novag3.com/",
-        "discussion": "https://news.ycombinator.com/item?id=51136144",
-        "source": "Show HN",
-        "signal": "3 points, 0 comments on Hacker News",
-        "image": "img/builders/cda34a74a45c.jpg",
+        "url": "https://github.com/WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses",
+        "discussion": "",
+        "source": "GitHub",
+        "signal": "5 stars since 14 Dec",
+        "image": "img/builders/1aa25e3a1510.jpg",
         "video": null
       },
       {
         "area": "Operations",
-        "name": "Furniture Factories ERP System",
-        "what": "An open-source ERP system for furniture manufacturing uniting orders, parametric BOM, cutting, and shop-floor tracking with AI import.",
-        "why": "A complete, self-hosted manufacturing execution and resource planning system built for small factories.",
-        "kind": "open-source",
+        "name": "GPT Pilot (Browser)",
+        "what": "A Windows app that drives a real browser session from a written task and returns the results.",
+        "why": "Essential for anyone looking to automate repetitive browser workflows and web tasks via desktop apps.",
+        "kind": "app",
         "for": "business",
-        "url": "https://github.com/moutaztaha/furniture-factories-erp-sys",
+        "url": "https://github.com/hui-labs/gpt-pilot",
         "discussion": "",
         "source": "GitHub",
-        "signal": "23 stars since 31 Dec, written in TypeScript",
-        "image": "img/builders/462b9e3c8cdc.jpg",
+        "signal": "697 stars since 22 Dec, written in Rust",
+        "image": "img/builders/0e51bf6981b5.jpg",
         "video": null
       },
       {
         "area": "Sports & fitness",
-        "name": "PhotoBomb3D",
-        "what": "A browser tool that uses AI to turn any image into a cube map for folding into an origami water bomb.",
-        "why": "A delightful, creative bridge between modern AI generation and traditional paper folding.",
+        "name": "mi1gba",
+        "what": "A custom SCUMM interpreter written entirely with Claude to run The Secret of Monkey Island on Game Boy Advance hardware.",
+        "why": "A brilliant nostalgic engineering feat that successfully brings a classic point-and-click adventure to a portable console.",
         "kind": "personal build",
         "for": "everyone",
-        "url": "https://henrygetz.github.io/PhotoBomb3D",
-        "discussion": "https://news.ycombinator.com/item?id=51143447",
+        "url": "https://github.com/iamjackg/mi1gba",
+        "discussion": "https://news.ycombinator.com/item?id=51148773",
         "source": "Show HN",
-        "signal": "32 points, 1 comments on Hacker News",
-        "image": "img/builders/c4b34e3ceeb1.jpg",
+        "signal": "24 points, 2 comments on Hacker News",
+        "image": "img/builders/f5dfe7173fd6.jpg",
         "video": null
       },
       {
         "area": "Personal improvement",
-        "name": "open-marketing-brain",
-        "what": "An open-source folder containing goals, experiments, and learnings that allows AI agents to run your marketing.",
-        "why": "A clean, file-based memory vault for letting Claude or ChatGPT execute and remember marketing strategies.",
-        "kind": "open-source",
-        "for": "builders",
-        "url": "https://github.com/boringmarketer/open-marketing-brain",
+        "name": "Family Board",
+        "what": "A self-hosted family planner that turns voice notes, emails, and screenshots into Todoist tasks and Google Calendar events with a wall display.",
+        "why": "Cleverly centralizes household organization across multiple input channels into a single, unified family dashboard.",
+        "kind": "personal build",
+        "for": "everyone",
+        "url": "https://github.com/nicholas380/family-board",
         "discussion": "",
         "source": "GitHub",
-        "signal": "22 stars since 28 Dec, written in Python",
-        "image": "img/builders/c3774c925e4b.jpg",
-        "video": "azCr5vISa5Y"
+        "signal": "6 stars since 6 Dec, written in TypeScript",
+        "image": "img/builders/e935e42b8633.jpg",
+        "video": null
       },
       {
         "area": "Finance & analytics",
-        "name": "Vernier (微尔)",
-        "what": "A native Windows and Linux A-share research terminal built in Rust and GPUI with market data, backtests, and DeepSeek agents.",
-        "why": "A high-performance desktop market research terminal tailored specifically for Chinese equities analysis.",
-        "kind": "app",
+        "name": "Fin3000 Automation",
+        "what": "An AI-first bookkeeping solution from Germany that prepares invoices, collects receipts, and tracks open items using n8n and Make.",
+        "why": "Helps small business owners and freelancers automate tedious accounting tasks without messy manual data entry.",
+        "kind": "open-source",
         "for": "business",
-        "url": "https://github.com/yaoyue123/vernier",
+        "url": "https://github.com/Fin3000/fin3000-automation",
         "discussion": "",
         "source": "GitHub",
-        "signal": "9 stars since 28 Dec, written in Rust",
-        "image": "img/builders/4cc4ac5e82ec.jpg",
+        "signal": "50 stars since 24 Dec, written in TypeScript",
+        "image": "img/builders/0e6c079a9787.jpg",
         "video": null
       },
       {
         "area": "Operations",
-        "name": "ZhiXu-YuanNao (智序元脑)",
-        "what": "A self-hosted CRM and inventory management tool for small teams featuring pre-quote stock and margin calculations and AI assistants.",
-        "why": "Provides small businesses with a localized, permission-aware sales and inventory hub.",
-        "kind": "app",
+        "name": "AI Shorts Studio",
+        "what": "A 21-module Python script kit that pipes Pillow frames into ffmpeg stdin to generate standardized 1080×1920 shorts automatically.",
+        "why": "Provides a bulletproof, zero-surprise content pipeline for turning topics into short-form videos consistently.",
+        "kind": "personal build",
         "for": "builders",
-        "url": "https://github.com/yanglei31537/ZhiXu-YuanNao",
+        "url": "https://dev.to/eigenlabs/one-topic-in-one-finished-short-out-pillow-frames-piped-into-ffmpeg-stdin-a-two-stage-audio-mux-4hcb",
         "discussion": "",
-        "source": "GitHub",
-        "signal": "20 stars since 18 Dec, written in TypeScript",
-        "image": "img/builders/2fb91ad30edd.jpg",
+        "source": "DEV",
+        "signal": "posted on DEV",
+        "image": "img/builders/95d844fb7390.jpg",
         "video": null
       }
     ]
@@ -7436,6 +7439,14 @@
   ],
   "labs": [
     {
+      "lab": "NVIDIA",
+      "model": "gr00t2-robodojo",
+      "type": "Other",
+      "date": "2027-01-02T04:00:19+00:00",
+      "story_id": "25a469da820f",
+      "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
+    },
+    {
       "lab": "Microsoft",
       "model": "MAI Cyber 2 Flash",
       "type": "Language",
@@ -7514,14 +7525,6 @@
       "date": "2026-12-24T16:45:00+00:00",
       "story_id": "f436aebcb022",
       "url": "https://tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts"
-    },
-    {
-      "lab": "NVIDIA",
-      "model": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "type": "Other",
-      "date": "2026-12-24T11:33:09+00:00",
-      "story_id": "d259095bd86a",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
     },
     {
       "lab": "Z.ai",
@@ -8021,8 +8024,8 @@
     }
   ],
   "stats": {
-    "stories_this_month": 22,
-    "model_releases_this_month": 3,
+    "stories_this_month": 23,
+    "model_releases_this_month": 4,
     "labs_tracked": 73
   }
 }
