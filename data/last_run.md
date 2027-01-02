@@ -1,68 +1,76 @@
-## Frontier Wire newsroom run — 2027-01-01T21:50:58+00:00
+## Frontier Wire newsroom run — 2027-01-02T00:51:15+00:00
 
-Fetched 2282 items · fresh 29 · judged 26 · kept 3 · **written 2**
-AI: 27 requests, 62,742 tokens this run · 249 requests today · providers: gemini, groq, nvidia, cerebras
-AI tokens by stage: verify and write 20,467, judge 15,806, trackers 9,341, claims 3,905, videos 3,700, plan 3,616, briefing 2,746, explainers 1,584, tagging 1,577
-Editor-in-chief: Global AI policy debates, safety scandals, and major model releases dominate the headlines as governments and builders grapple with rapid scaling.
-  Priorities: AI Snoops : Anthropic Admits Sending Sensitive User Data to Vendors Wi (Anthropic's admission of sending sensitive user data to vendors highlights crucial enterprise privacy and safety risks.); US-based Arcee releases open-weight base models, the 426B-parameter Ne (Arcee releases massive open-weight base models, pushing the boundaries of open-source capabilities.); Virginia Becomes Fifth State Hit with AI Cyberattacks in December (Multiple states face AI-driven cyberattacks, underscoring the surging real-world security threat.); Incoming US House speaker Jeffries urges AI pause , FT reports (Incoming US House Speaker Jeffries calling for an AI development pause marks a significant political shift.); China calls for strict controls on AI to curb extreme risk in new draf (China's strict draft AI law signals intensifying global regulatory fragmentation.)
-  Thin areas: models, india
-  Dig deeper: AI Snoops : Anthropic Admits Sending Sensitive User Data to Vendors Wi; US-based Arcee releases open-weight base models, the 426B-parameter Ne; Virginia Becomes Fifth State Hit with AI Cyberattacks in December
-Research agent: investigated 3 stories with 9 tool calls, confirmed 2
+Fetched 2302 items · fresh 39 · judged 37 · kept 2 · **written 2**
+AI: 24 requests, 66,751 tokens this run · 24 requests today · providers: gemini, groq, nvidia, cerebras
+AI tokens by stage: judge 21,227, verify and write 15,914, trackers 9,345, plan 4,229, claims 3,928, videos 3,709, audit 2,931, briefing 2,638, tagging 1,538, self-review 1,292
+Editor-in-chief: US startups hit record venture funding in 2026 led by AI, while Grok 5 launches with aggressive cost-cutting.
+  Priorities: US startups raised a record $618 . 5B in 2026 , and AI took 80 % of it (PitchBook data shows US startups raised a record $618.5B in 2026 with AI taking 80%, highlighting massive capital concentration.); Elon Musk Unleashes Grok 5 , His Most Powerful AI Yet , and It Undercu (Elon Musk's release of Grok 5 undercuts rivals on cost, signaling escalating price competition in frontier models.); All six big AI developers join New York register as public reports ope (All six major AI developers join the New York AI safety registry as public reporting mandates kick in.); An AI model just read handwritten words from pen sounds alone cracking (Fascinating research achievement: an AI model reads handwritten words from pen sounds alone.); RBI to hire AI , cybersecurity and technology chiefs amid rising cyber (RBI steps up hiring for AI and cybersecurity chiefs amid rising threats to financial institutions.)
+  Thin areas: india, business
+  Dig deeper: US startups raised a record $618 . 5B in 2026 , and AI took 80 % of it; Elon Musk Unleashes Grok 5 , His Most Powerful AI Yet , and It Undercu; All six big AI developers join New York register as public reports ope
+Research agent: investigated 2 stories with 5 tool calls, confirmed 1
 Daily briefing: 4 themes from 20 stories
-Videos: 7 kept from 7 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 2 new), AI at Meta ok (3 in feed, 0 new), Microsoft Research ok (9 in feed, 2 new), NVIDIA ok (10 in feed, 1 new), Hugging Face ok (12 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (11 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (13 in feed, 0 new), Hard Fork ok (2 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (4 in feed, 0 new)
+Threads updated: AI startup funding and IPO financial performance: US startups raised a record $618.5B in 2026 with AI taking 8
+Videos: 7 kept from 7 new · OpenAI ok (13 in feed, 0 new), Anthropic ok (11 in feed, 0 new), Google DeepMind ok (13 in feed, 0 new), Google for Developers ok (12 in feed, 2 new), AI at Meta ok (3 in feed, 0 new), Microsoft Research ok (9 in feed, 2 new), NVIDIA ok (10 in feed, 1 new), Hugging Face ok (12 in feed, 1 new), Mistral AI ok (0 in feed, 0 new), xAI ok (1 in feed, 0 new), Two Minute Papers ok (11 in feed, 1 new), AI Explained ok (15 in feed, 0 new), Lex Fridman ok (15 in feed, 0 new), Dwarkesh Patel ok (15 in feed, 0 new), No Priors ok (6 in feed, 0 new), Latent Space ok (15 in feed, 0 new), Training Data (Sequoia) ok (5 in feed, 0 new), a16z ok (15 in feed, 0 new), Big Technology Podcast ok (13 in feed, 0 new), Hard Fork ok (1 in feed, 0 new), The Cognitive Revolution ok (9 in feed, 0 new), Lenny's Podcast ok (3 in feed, 0 new), 20VC ok (4 in feed, 0 new)
+Daily self-check: coverage 100% of 11 significant stories; 0 missed, 0 added to this run
 Photos: 2 saved, 0 unavailable
-Alerts: 19 events sent: {"subscribers":6,"sent":0,"queued":17}
+Alerts: 8 events sent: {"subscribers":6,"sent":0,"queued":17}
 Claims: 497 tracked, 486 open, 0 updated this run
-Trackers: filed 3 stories; updated frontier-race, agent-safety
-Model tracker: 80 models, 10 changes today
-Explainers: 1 added to earlier stories
+Trackers: filed 2 stories; updated frontier-race, ai-money
+Model tracker: 80 models, 4 changes today
 Tagged 2 stories by sector, region and deal
-Time: gather 143s, plan 10s, judge 6s, verify and write 59s, videos 10s, tagging 2s, explainers 2s, trackers 3s, claims 2s, briefing 2s, alerts 8s
+Self-review written (see the newsroom issue)
+Time: gather 142s, audit 3s, plan 1s, judge 8s, verify and write 107s, videos 3s, tagging 1s, trackers 3s, claims 2s, briefing 1s, alerts 3s
 
 ### New stories
-- **models** — [Arcee AI releases Neo-Flash and Neo-Lite open-weight base models](https://techmeme.com/270101/p13)  
-  Arcee AI released two open-weight base models: Neo-Flash, a 426B-parameter model trained in about 19 days on 18 trillion tokens, and Neo-Lite, a 206B-parameter model trained on 65 trillion tokens. Both models feature 512,000-token context windows and are available for fine-tuning.  
+- **research** — [OpenAI model decodes handwritten words from pen sounds alone](https://techradar.com/pro/openais-gpt-6-3-astra-can-apparently-guess-what-youre-writing-simply-by-listening-to-the-sound-of-your-pen)  
+  An independent researcher tested OpenAI's GPT-6.3 Astra to see if it could interpret handwritten words using only audio recordings of a pen moving across paper. Without seeing any visual information, the model correctly identified 11 out of 20 randomly generated words and later decoded a sentence written by an unfamiliar person.  
   _3 source(s), 0 verified quote(s)_
-- **models** — [Microsoft introduces MAI Cyber 2 Flash to cut cybersecurity costs](https://shanghainews.net/news/279537493/microsoft-introduces-mai-cyber-2-flash-to-cut-ai-powered-cybersecurity-costs-expand-vulnerability-detection)  
-  Microsoft introduced MAI Cyber 2 Flash, a specialized artificial intelligence model designed to identify software vulnerabilities and conduct penetration testing at lower costs. In internal evaluations, the model achieved an 85.14 per cent vulnerability discovery task success rate while incurring about 11 per cent of the inference cost of GPT-6 Cyber.  
-  _4 source(s), 0 verified quote(s)_
+- **industry** — [US startups raised a record $618.5B in 2026 with AI taking 80%](https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook)  
+  US startups raised a record $618.5 billion in 2026, nearly double the amount raised in 2025 according to PitchBook data. Artificial intelligence companies accounted for 80 percent of the total funding.  
+  _2 source(s), 0 verified quote(s)_
 
 <details><summary>Dropped</summary>
 
-- Incoming US House speaker Jeffries urges AI pause , FT reports — duplicate of b7648474b38e
-- DC Edit | India Triple Threat : Debt , Cyberattacks and AI Stress — score 3: General editorial commentary combining multiple topics without specific new AI developments.
-- Telangana HC Bars Officials from Using AI to Decide Property , Legal Rights — duplicate of 671d3f733f98
-- AI Snoops : Anthropic Admits Sending Sensitive User Data to Vendors Without Consent — duplicate of 7fd3671cd50b
-- Microsoft CEO warns that AI is making it easier , faster to mount cyberattacks — score 4: General warning about AI cyberattacks, a rehash of familiar talking points.
-- 2027 will be the year of the AI backlash — score 4: General opinion commentary on 2027 AI trends and backlash.
-- Virginia Becomes Fifth State Hit with AI Cyberattacks in December — score 4: General state-level cyber attack report with a generic AI angle.
-- NYT Claims SpaceX Covertly Trained Grok with Anthropic Claude AI , Musk Calls It Worst Piece of Sh * t Rag — duplicate of a9672246fa16
-- BOKHARI : Anthropic Snooping Scandal Has Effective Altruism Written All Over It — score 4: Opinion piece on the Anthropic snooping scandal, repeating existing talking points without new factual reporting.
-- China calls for strict controls on AI to curb extreme risk in new draft law — duplicate of 43c5b3acd590
-- Andrew Garfield looked at personal stories to understand AI creators for Artificial — score 3: Entertainment/profile piece about an actor discussing AI creators, not core AI news.
-- AI Will Change How You Do Your Taxes in 2027 Here How — score 3: Consumer tax software tip piece, low significance.
-- Five states declare emergencies over growing AI - powered cyber threats — score 4: Generic or low-substance syndicated state emergency declaration about AI cyber threats.
-- When the Chatbot Gets It Wrong : AI Defamation Cases — score 4: General legal overview of AI defamation cases, no specific new major ruling or lawsuit.
-- Sony Can Now Use Your PlayStation Data To Train AI | The Daily Caller — score 4: Consumer gaming data update regarding AI training, routine terms of service shift.
-- New AI guardrails and pet - custody disputes top a list of new laws taking effect in US states — duplicate of 1f48316b6bed
-- Incoming speaker Jeffries calls for a pause in AI development — duplicate of b7648474b38e
-- AI Researcher Warns Self - Improving Systems Could Emerge Within a Year — score 4: Vague warning from a researcher about self-improving systems, lacks specific source or breakthrough details.
-- Oracle vs . Alphabet : Which Is the Better AI Cloud Stock to Own for the Next 3 Years ? — score 3: Stock picker comparison article, low value for frontier AI readers.
-- Australian author denies AI - generated writing claims — not AI: General literary dispute, no direct AI angle or relevance.
-- Newer Claude seems more willing to implement user tracking — duplicate of 51813a995b4b
-- Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling — not AI: Show HN calendar project without any AI features.
-- A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge) — duplicate of 49a1d4cf152b
-- TRELLIS.3 — could not verify yet after a second try; dropped
+- Year in review : Saskatchewan biggest AI stories of 2026 — score 3: Local year-in-review listicle.
+- Artificial intelligence , science , robots and the economy — score 3: Broad overview piece touching on AI and economics without original reporting.
+- Elon Musk Unleashes Grok 5 , His Most Powerful AI Yet , and It Undercuts Rivals on Cost — duplicate of 42a70d63982f
+- AI Tollbooth and The Most Important Company in the World — score 4: Stock market opinion commentary piece.
+- California New Chatbot Law Starts Today : Big Companies Must Now Offer a Way to Reach a Human — duplicate of 1f48316b6bed
+- Anthropic to audit data practices , vendor ties after privacy incidents — duplicate of 7fd3671cd50b
+- TTEC Uses AI to Support Agents , Not Replace Them — score 4: Incremental corporate announcement about customer service agent tooling.
+- Refusing AI as an Instrument of State Violence & the Fascist Agenda — score 3: Opinion piece on AI and state politics, low-signal commentary.
+- All six big AI developers join New York register as public reports open — duplicate of 49a1d4cf152b
+- AI & the Future of Democracy : Surveillance , Political Control , Disinformation , & the Need for AI Literacy — score 3: General commentary on AI, surveillance, and democracy without new factual developments.
+- AI can help detect cancer earlier for patients who can afford it — score 3: General health/opinion piece on AI in cancer detection.
+- AI Fundamentally Threatens Education and Democratic Life Itself — score 3: Opinion piece on AI threats to education, lacks concrete news value.
+- AI Data Centers & the Environment - New Politics — score 3: Opinion commentary on data centers and environmental impact without new reporting.
+- AI Versus Critical Thinking in Education — score 3: Opinion article discussing AI versus critical thinking in education.
+- DAILY MAIL COMMENT : Curb the dangers of AI - enabled crime — score 3: Tabloid comment piece calling for curbs on AI-enabled crime, lacks hard news or new policy details.
+- Detecting speech without AI in just 18 KiB of C — score 3: Non-AI speech detection approach in C code, light technical project.
+- Crusader Kings III and AI Use — score 2: Discussion on video game policy and AI use in Crusader Kings III.
+- Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer — not AI: CPU out-of-order pipeline simulator, no AI angle.
+- Show HN: Big Wide – A social network built on RSS — not AI: RSS social network, no AI angle.
+- Plaud says a hacker may have accessed your private recordings and conversations — duplicate of 6c7f2ef3236f
+- Microsoft introduces MAI Cyber 2 Flash to cut AI - powered cybersecurity costs , expand vulnerability detection — duplicate of aa6b871619e3
+- AI - driven cyber threats , DPDP compliance deadline to accelerate India cybersecurity spending in 2027 — duplicate of 23df6f1f9cc1
+- RBI to hire AI , cybersecurity and technology chiefs amid rising cyber threats to banks — duplicate of 62f8f1f97437
+- ACB to use AI to track assets held by benamis of corrupt officials : DG — score 4: Anti-corruption bureau using AI for asset tracking is an incremental local government application, below threshold.
+- Tripura DGP Puneet Rastogi Takes Charge , Prioritizes AI and Border Surveillance — score 3: Routine state police leadership announcement mentioning AI surveillance.
+- AI Dreams Take Stage At CES 2027 Exhibit But Fears Lurk in Background — score 3: Generic preview/commentary on CES 2027 AI exhibits.
+- Andrew Garfield calls Luca Guadagnino Artificial urgent as AI leaders hold the reins of our future amid Sam Altman Doomsday prep concerns — not AI: Celebrity commentary and vague pop culture article mixed with miscellaneous AI mentions, not news.
+- From AI to Aircraft Manufacturing : Gautam Adani Outlines Five Big Bets for India Future | Odisha Diary , Latest Odisha News , Breaking News Odisha — score 5: Duplicate of Adani Group AI data centre announcement already covered in 1ae23bd9dd23.
+- Adani Group investment plans : ₹2 . 5 lakh crore nuclear power , $100 billion AI data centres — score 5: Duplicate of Adani Group AI data centre investment already published as 1ae23bd9dd23.
+- Gautam Adani lays out five big bets for 2027 to strengthen India AI , energy and manufacturing capabilities — score 5: Duplicate of Adani Group investment plans already published as 1ae23bd9dd23.
+- Anthropic Indian - Origin CTO Rahul Patil Apologises For Privacy Lapses , Say Feel Deeply For Mistakes — score 4: General rehash of Anthropic privacy incident apologies.
+- AI In Indian Cinema : Balancing Innovation With Artistic Integrity — score 4: General commentary piece on AI in Indian cinema, lacks hard news value.
+- AI May Force Cybersecurity Overhaul , Warns Ashwini Vaishnaw — score 5: Duplicate of Ashwini Vaishnaw warning on cybersecurity already published as 23df6f1f9cc1.
+- China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian) — duplicate of 43c5b3acd590
 
 </details>
 
 <details><summary>Research agent's work</summary>
 
-- US-based Arcee releases open-weight base models, the 426B-parameter Ne: confirmed (searched “Arcee AI Neo-Flash Neo-Lite 426B 206B”; searched “Arcee AI Neo-Flash Neo-Lite”; read arcee.ai)
-- TRELLIS.3: unconfirmed (searched “TRELLIS.3 microsoft github”; searched “TRELLIS.3 3D microsoft”; searched “TRELLIS 3D microsoft”)
-- Microsoft introduces MAI Cyber 2 Flash to cut AI - powered cybersecuri: confirmed (searched “Microsoft MAI Cyber 2 Flash cybersecurity”; read microsoft.com; read tribuneindia.com)
+- An AI model just read handwritten words from pen sounds alone cracking: confirmed (searched “AI model handwritten words pen sounds decoder”; read cryptobriefing.com)
+- US startups raised a record $618 . 5B in 2026 , and AI took 80 % of it: unconfirmed (searched “US startups record 618 5 billion 2026 AI 80 percent PitchBook”; searched “PitchBook US startups 618.5 billion 2026 AI”; searched “GeekWire US startups 618.5 billion 2026 PitchBook”)
 
 </details>
-
-### Notes
-- gemini/gemini-3.5-flash-lite: per-minute limit hit; trying next model
